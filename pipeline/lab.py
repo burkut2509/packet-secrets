@@ -59,14 +59,14 @@ def syn():
 
 def ipinfo(addr):
     a = ipaddress.ip_address(addr)
-    print(f">>> ipaddress.ip_address('{addr}')")
+    print(f">>> ip_address('{addr}')")
     for k in ("is_private", "is_global", "is_loopback", "is_multicast"):
         print(f"  {k:<12} = {getattr(a, k)}")
 
 def subnet(cidr):
     n = ipaddress.ip_network(cidr, strict=False)
     hosts = list(n.hosts())
-    print(f">>> ipaddress.ip_network('{cidr}')")
+    print(f">>> ip_network('{cidr}')")
     print(f"  network   = {n.network_address}")
     print(f"  netmask   = {n.netmask}")
     print(f"  broadcast = {n.broadcast_address}")

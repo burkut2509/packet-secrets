@@ -197,7 +197,7 @@ def scene_chain(d, sc, t, dur):
             r = 26
             d.ellipse((x - r, y - r, x + r, y + r), fill=col(p.get("color"), "orange"))
             if p.get("label"):
-                d.text((x - 50, y), p["label"], font=font("mono", 34), fill=col(p.get("color"), "orange"), anchor="rm")
+                d.text((x - 110, y), p["label"], font=font("mono", 34), fill=col(p.get("color"), "orange"), anchor="rm")
 
 def scene_compare(d, sc, t, dur):
     for side, cx, delay in (("left", 290, 0.15), ("right", 790, 0.45)):
@@ -213,7 +213,7 @@ def scene_compare(d, sc, t, dur):
             icon(d, b["icon"], cx, top + 300, c, 0.6)
         for i, line in enumerate(b.get("lines", [])[:4]):
             ctext(d, (cx, top + 470 + i * 62), line, fit_font(d, line, "Inter-SemiBold.otf", 44, 400), WHITE)
-    if sc.get("vs", True):
+    if sc.get("vs", False):
         ctext(d, (W/2, 910), "VS", font("Inter-Black.otf", 44), DIM)
 
 def scene_list(d, sc, t, dur):
@@ -265,22 +265,34 @@ def scene_terminal(d, sc, t, dur):
         d.ellipse((x0 + 30 + i*44, y0 + 22, x0 + 56 + i*44, y0 + 48), fill=COLORS[cc])
     title = sc.get("title", "packet-secrets lab")
     ctext(d, ((x0 + x1) / 2, y0 + 36), title, font("mono", 28), DIM)
-    f = font("mono", 32); lh = 44; maxc = 52
-    shown = lines[:16]
+    longest = max((len(l) for l in lines), default=20)
+    size = 38 if len(lines) <= 6 else (34 if len(lines) <= 10 else 28)
+    while size > 28 and longest * d.textlength("M", font=font("mono", size)) > (x1 - x0 - 72) and len(lines) * 2 * size * 1.4 > (y1 - y0 - 140):
+        size -= 2
+    f = font("mono", size); lh = int(size * 1.42)
+    maxc = int((x1 - x0 - 72) // d.textlength("M", font=f))
+    shown = []
+    for line in lines:
+        while len(line) > maxc:
+            cut = line.rfind(" ", 0, maxc)
+            cut = cut if cut > maxc // 2 else maxc
+            shown.append(line[:cut]); line = "   " + line[cut:].lstrip()
+        shown.append(line)
+    shown = shown[:19]
     t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
     n = int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + (1 if t > t0 else 0))
     hl = [h.lower() for h in sc.get("highlightLines", [])]
     for i, line in enumerate(shown[:n]):
         y = y0 + 110 + i * lh
-        txt = line if len(line) <= maxc else line[:maxc - 1] + "…"
+        txt = line
         hit = any(h in line.lower() for h in hl)
         if hit:
-            d.rectangle((x0 + 20, y - 6, x1 - 20, y + lh - 10), fill=(20, 60, 80))
-        cl = COLORS["green"] if line.startswith(("$", ">>>")) else (COLORS["cyan"] if hit else (205, 214, 240))
+            d.rectangle((x0 + 20, y - 6, x1 - 20, y + lh - 6), fill=(20, 60, 80))
+        cl = COLORS["green"] if line.startswith(("$", ">>>", "   ")) and (line.startswith(("$", ">>>"))) else (COLORS["cyan"] if hit else (205, 214, 240))
         d.text((x0 + 36, y), txt, font=f, fill=cl)
     if n < len(shown) and int(t * 3) % 2 == 0:
         y = y0 + 110 + n * lh
-        d.rectangle((x0 + 36, y, x0 + 56, y + 34), fill=COLORS["green"])
+        d.rectangle((x0 + 36, y, x0 + 36 + size * 0.6, y + size), fill=COLORS["green"])
     if sc.get("caption"):
         ctext(d, (W / 2, y1 + 70), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 40, 960), DIM)
 
@@ -333,9 +345,10 @@ def frame(sc, t, dur, chunks, hl, talk=0.0):
     background(d, t)
     chip = sc.get("chip")
     if chip:
-        f = font("Inter-Bold.otf", 40); cw = d.textlength(chip, font=f)
-        rr(d, (W/2 - cw/2 - 40, 300, W/2 + cw/2 + 40, 380), 40, fill=(24, 36, 72), outline=COLORS["cyan"], width=3)
-        ctext(d, (W/2, 340), chip, f, COLORS["cyan"])
+        f = fit_font(d, chip, "Inter-Bold.otf", 40, 680); cw = d.textlength(chip, font=f)
+        cx = max(W/2, 250 + cw/2 + 40)
+        rr(d, (cx - cw/2 - 40, 300, cx + cw/2 + 40, 380), 40, fill=(24, 36, 72), outline=COLORS["cyan"], width=3)
+        ctext(d, (cx, 340), chip, f, COLORS["cyan"])
     SCENES[sc["type"]](d, sc, t, dur)
     if sc["type"] not in ("cta",) and not sc.get("noMascot"):
         mascot(d, 120, 345, 0.36, t, talk)
@@ -343,7 +356,8 @@ def frame(sc, t, dur, chunks, hl, talk=0.0):
     return im
 
 # Channel voice: a fixed blend of stock voices, so it is not identical to any single stock voice.
-VOICE_BLENDS = {"packet": {"am_michael": 0.45, "am_onyx": 0.30, "am_eric": 0.25}}
+VOICE_BLENDS = {"packet": {"am_onyx": 0.5, "am_fenrir": 0.35, "am_michael": 0.15}}
+VOICE_PITCH = {"packet": 0.95}  # <1 = slightly deeper, tempo kept
 
 def tts(spec, outdir):
     import soundfile as sf
@@ -356,7 +370,14 @@ def tts(spec, outdir):
     for i, sc in enumerate(spec["scenes"]):
         smp, sr = k.create(sc["say"], voice=v, speed=spec.get("speed", 1.08), lang="en-us")
         smp = np.concatenate([smp, np.zeros(int(sr * 0.25), dtype=smp.dtype)])
-        sf.write(outdir / f"vo_{i:02d}.wav", smp, sr)
+        raw = outdir / f"vo_{i:02d}.raw.wav"; sf.write(raw, smp, sr)
+        pf = VOICE_PITCH.get(spec.get("voice", "packet"), 1.0)
+        if pf != 1.0:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                            f"asetrate={int(sr*pf)},aresample={sr},atempo={1/pf:.5f}", str(outdir / f"vo_{i:02d}.wav")], check=True)
+            smp, sr = sf.read(outdir / f"vo_{i:02d}.wav")
+        else:
+            os.replace(raw, outdir / f"vo_{i:02d}.wav")
         durs.append(len(smp) / sr)
     return durs
 
