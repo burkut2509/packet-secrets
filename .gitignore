@@ -1,3 +1,6 @@
 .work/
 preview.png
 __pycache__/
+
+.work/
+audio.wav

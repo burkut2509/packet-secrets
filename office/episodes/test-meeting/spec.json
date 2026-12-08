@@ -1,0 +1,18 @@
+{
+  "id": "test-meeting",
+  "youtube": {"title": "The 5-Minute Quick Sync", "description": "It's never 5 minutes.\n\n#officehumor #corporatelife #meetings #shorts", "categoryId": "23"},
+  "beats": [
+    {"set": "meeting", "clock": ["10:00"], "board": ["QUICK SYNC", "5 min max"], "cast": {"dev": {"expr": "happy"}, "boss": {"expr": "happy"}, "coworker": {}},
+     "caption": {"words": ["\"QUICK", "5", "MIN", "SYNC\""], "hl": 1},
+     "lines": [{"who": "boss", "text": "Okay team, super quick sync. Five minutes, tops."}]},
+    {"set": "meeting", "clock": ["10:05", "11:47"], "board": ["Q3 ROADMAP", "Q4 ROADMAP", "2031 VISION", "SYNERGY"], "sfx": ["whoosh"], "dur": 4.5,
+     "cast": {"dev": {"pose": "sleep"}, "boss": {"pose": "point", "expr": "happy"}, "coworker": {"expr": "tired"}},
+     "caption": {"words": ["5", "MINUTES", "LATER..."], "hl": 1}},
+    {"set": "meeting", "clock": ["11:48"], "board": ["ACTION ITEMS:", "none"], "cast": {"dev": {"expr": "shocked"}, "boss": {"expr": "happy"}, "coworker": {"expr": "shocked"}},
+     "caption": {"words": ["THE", "CONCLUSION"], "hl": 1}, "sfx": ["pop"],
+     "lines": [{"who": "boss", "text": "Great sync! Let's schedule a follow-up to discuss this."}]},
+    {"set": "talk", "cast": {"dev": {"pose": "facepalm", "expr": "sad"}, "coworker": {"pose": "shrug", "expr": "tired"}}, "sfx": ["sad"],
+     "caption": {"words": ["COULD'VE", "BEEN", "AN", "EMAIL"], "hl": 3},
+     "lines": [{"who": "dev", "text": "That could have been an email."}, {"who": "coworker", "text": "Everything could have been an email."}]}
+  ]
+}

@@ -1,0 +1,8 @@
+# Daily run — Just One Tiny Fix (3 Shorts per day)
+
+1. `bash pipeline/setup.sh` (shared setup).
+2. Read `office/topics.json`; take the next 3 backlog premises (or write fresher ones if they fit better). Look at the specs of the last 6 episodes in `office/episodes/` and do NOT repeat their structure or punchline type.
+3. Write `office/episodes/<date>-0N/spec.json` per `office/SPEC.md`: 12-25 s, 4-7 beats, a real joke with setup → escalation → punchline. Titles short and funny, no clickbait the video doesn't deliver.
+4. `python3 office/render.py --preview ...`, LOOK at `preview.png` (overlaps, cut-off text, characters overlapping). Fix, then render.
+5. Move used premises to `done` (with date and title), commit, push. Check the raw URLs return 200.
+6. Buffer YouTube channel "Just One Tiny Fix": metadata.youtube `{type: short, title, categoryId: "23", madeForKids: false, privacy: public}`.
