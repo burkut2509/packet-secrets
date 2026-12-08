@@ -245,8 +245,8 @@ def mascot(d, cx, cy, s, t, talk):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=c, outline=(40, 20, 10), width=max(3, int(10 * s)))
     lw = max(2, int(7 * s))
     d.line([(cx, cy - r), (cx, cy + r)], fill=(40, 20, 10), width=lw); d.line([(cx - r, cy), (cx + r, cy)], fill=(40, 20, 10), width=lw)
-    d.arc((cx - r * 1.6, cy - r, cx - r * 0.35, cy + r), -60, 60, fill=(40, 20, 10), width=lw)
-    d.arc((cx + r * 0.35, cy - r, cx + r * 1.6, cy + r), 120, 240, fill=(40, 20, 10), width=lw)
+    d.arc((cx - r * 1.6, cy - r, cx - r * 0.35, cy + r), -48, 48, fill=(40, 20, 10), width=lw)
+    d.arc((cx + r * 0.35, cy - r, cx + r * 1.6, cy + r), 132, 228, fill=(40, 20, 10), width=lw)
     blink = (t % 3.2) < 0.12
     for ex in (-38, 38):
         x, y = cx + ex * s, cy - 18 * s
