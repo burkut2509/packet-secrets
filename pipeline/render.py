@@ -237,8 +237,64 @@ def scene_cta(d, sc, t, dur):
     ctext(d, (W/2, 860), "FOLLOW", font("Inter-Black.otf", int(84 * pulse)), WHITE)
     ctext(d, (W/2, 1040), "@packetsecrets", font("mono", 46), COLORS["cyan"])
 
+def mascot(d, cx, cy, s, t, talk):
+    """Packy: the channel's packet mascot. talk = 0..1 mouth opening from voice loudness."""
+    c = COLORS["cyan"]; bob = math.sin(t * 4) * 8 * s
+    cy += bob
+    w, h = 300 * s, 210 * s
+    rr(d, (cx - w/2, cy - h/2, cx + w/2, cy + h/2), int(40*s), fill=(16, 26, 52), outline=c, width=max(3, int(14*s)))
+    d.line([(cx - w/2 + 24*s, cy - h/2 + 26*s), (cx, cy - 10*s), (cx + w/2 - 24*s, cy - h/2 + 26*s)], fill=c, width=max(3, int(10*s)))
+    blink = (t % 3.2) < 0.12
+    for ex in (-62, 62):
+        x, y = cx + ex*s, cy + 22*s
+        if blink:
+            d.line([(x - 22*s, y), (x + 22*s, y)], fill=WHITE, width=max(2, int(8*s)))
+        else:
+            d.ellipse((x - 24*s, y - 24*s, x + 24*s, y + 24*s), fill=WHITE)
+            d.ellipse((x - 10*s + 6*s, y - 10*s, x + 10*s + 6*s, y + 10*s), fill=BG)
+    mo = 6*s + 26*s * talk
+    d.ellipse((cx - 22*s, cy + 62*s - mo/2, cx + 22*s, cy + 62*s + mo/2), fill=COLORS["orange"])
+
+def scene_terminal(d, sc, t, dur):
+    lines = sc.get("lines", [])
+    x0, y0, x1, y1 = 50, 500, 1030, 1330
+    rr(d, (x0, y0, x1, y1), 28, fill=(6, 9, 20), outline=(40, 56, 96), width=4)
+    rr(d, (x0, y0, x1, y0 + 70), 28, fill=(22, 32, 62))
+    d.rectangle((x0, y0 + 40, x1, y0 + 70), fill=(22, 32, 62))
+    for i, cc in enumerate(("pink", "yellow", "green")):
+        d.ellipse((x0 + 30 + i*44, y0 + 22, x0 + 56 + i*44, y0 + 48), fill=COLORS[cc])
+    title = sc.get("title", "packet-secrets lab")
+    ctext(d, ((x0 + x1) / 2, y0 + 36), title, font("mono", 28), DIM)
+    f = font("mono", 32); lh = 44; maxc = 52
+    shown = lines[:16]
+    t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
+    n = int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + (1 if t > t0 else 0))
+    hl = [h.lower() for h in sc.get("highlightLines", [])]
+    for i, line in enumerate(shown[:n]):
+        y = y0 + 110 + i * lh
+        txt = line if len(line) <= maxc else line[:maxc - 1] + "…"
+        hit = any(h in line.lower() for h in hl)
+        if hit:
+            d.rectangle((x0 + 20, y - 6, x1 - 20, y + lh - 10), fill=(20, 60, 80))
+        cl = COLORS["green"] if line.startswith(("$", ">>>")) else (COLORS["cyan"] if hit else (205, 214, 240))
+        d.text((x0 + 36, y), txt, font=f, fill=cl)
+    if n < len(shown) and int(t * 3) % 2 == 0:
+        y = y0 + 110 + n * lh
+        d.rectangle((x0 + 36, y, x0 + 56, y + 34), fill=COLORS["green"])
+    if sc.get("caption"):
+        ctext(d, (W / 2, y1 + 70), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 40, 960), DIM)
+
+def scene_cta2(d, sc, t, dur):
+    s = 1.3 + 0.05 * math.sin(t * 5)
+    mascot(d, W/2, 720, s, t, 0)
+    pulse = 1 + 0.06 * math.sin(t * 7)
+    bw, bh = 560 * pulse, 160 * pulse
+    rr(d, (W/2 - bw/2, 1010 - bh/2, W/2 + bw/2, 1010 + bh/2), 80, fill=COLORS["pink"])
+    ctext(d, (W/2, 1010), "FOLLOW", font("Inter-Black.otf", int(80 * pulse)), WHITE)
+    ctext(d, (W/2, 1170), "@packetsecrets", font("mono", 46), COLORS["cyan"])
+
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
-          "compare": scene_compare, "list": scene_list, "cta": scene_cta}
+          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal}
 
 # ---------------------------------------------------------------- captions
 def caption_chunks(text, dur):
@@ -272,7 +328,7 @@ def draw_caption(d, chunks, t, hl):
             return
 
 # ---------------------------------------------------------------- frame + render
-def frame(sc, t, dur, chunks, hl):
+def frame(sc, t, dur, chunks, hl, talk=0.0):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
     background(d, t)
     chip = sc.get("chip")
@@ -281,16 +337,24 @@ def frame(sc, t, dur, chunks, hl):
         rr(d, (W/2 - cw/2 - 40, 300, W/2 + cw/2 + 40, 380), 40, fill=(24, 36, 72), outline=COLORS["cyan"], width=3)
         ctext(d, (W/2, 340), chip, f, COLORS["cyan"])
     SCENES[sc["type"]](d, sc, t, dur)
+    if sc["type"] not in ("cta",) and not sc.get("noMascot"):
+        mascot(d, 120, 345, 0.36, t, talk)
     draw_caption(d, chunks, t, hl)
     return im
+
+# Channel voice: a fixed blend of stock voices, so it is not identical to any single stock voice.
+VOICE_BLENDS = {"packet": {"am_michael": 0.45, "am_onyx": 0.30, "am_eric": 0.25}}
 
 def tts(spec, outdir):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(str(MODELS / "kokoro.onnx"), str(MODELS / "voices.bin"))
+    v = spec.get("voice", "packet")
+    if v in VOICE_BLENDS:
+        v = sum(k.get_voice_style(n) * w for n, w in VOICE_BLENDS[v].items()).astype(np.float32)
     durs = []
     for i, sc in enumerate(spec["scenes"]):
-        smp, sr = k.create(sc["say"], voice=spec.get("voice", "am_michael"), speed=spec.get("speed", 1.08), lang="en-us")
+        smp, sr = k.create(sc["say"], voice=v, speed=spec.get("speed", 1.08), lang="en-us")
         smp = np.concatenate([smp, np.zeros(int(sr * 0.25), dtype=smp.dtype)])
         sf.write(outdir / f"vo_{i:02d}.wav", smp, sr)
         durs.append(len(smp) / sr)
@@ -300,6 +364,11 @@ def render(spec_path, only_preview=False):
     spec_path = Path(spec_path); spec = json.loads(spec_path.read_text())
     outdir = spec_path.parent; work = outdir / ".work"; work.mkdir(exist_ok=True)
     hl = {w.lower() for w in spec.get("highlight", [])}
+    for sc in spec["scenes"]:
+        if sc["type"] == "terminal" and sc.get("lab"):
+            out = subprocess.run([sys.executable, str(ROOT / "lab.py"), *sc["lab"]], capture_output=True, text=True, timeout=60)
+            sc["lines"] = [l for l in out.stdout.splitlines() if l.strip()]
+            (outdir / f"lab_{sc['lab'][0]}.txt").write_text(out.stdout)
     durs = tts(spec, work)
     total = sum(durs)
     if only_preview:
@@ -308,15 +377,19 @@ def render(spec_path, only_preview=False):
             ch = caption_chunks(sc.get("show", sc["say"]), dur)
             sheet.paste(frame(sc, dur * 0.7, dur, ch, hl).resize((270, 480)), (270 * i, 0))
         sheet.save(outdir / "preview.png"); print("preview", outdir / "preview.png", round(total, 1), "s"); return
+    import soundfile as sf
     files = []
     for i, (sc, dur) in enumerate(zip(spec["scenes"], durs)):
         ch = caption_chunks(sc.get("show", sc["say"]), dur)
         n = int(round(dur * FPS)); tmp = work / f"s{i:02d}.tmp.mp4"; fin = work / f"s{i:02d}.mp4"
+        a, sr = sf.read(work / f"vo_{i:02d}.wav"); hop = sr // FPS
+        env = np.array([np.sqrt(np.mean(a[j*hop:(j+1)*hop] ** 2)) if j*hop < len(a) else 0 for j in range(n)])
+        env = np.clip(env / (env.max() + 1e-6) * 1.4, 0, 1)
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                               "-pix_fmt", "yuv420p", str(tmp)], stdin=subprocess.PIPE)
         for j in range(n):
-            p.stdin.write(frame(sc, j / FPS, dur, ch, hl).tobytes())
+            p.stdin.write(frame(sc, j / FPS, dur, ch, hl, float(env[j])).tobytes())
         p.stdin.close()
         if p.wait() != 0: sys.exit(f"scene {i} failed")
         os.replace(tmp, fin); files.append(fin)
@@ -326,8 +399,10 @@ def render(spec_path, only_preview=False):
     run("-f", "concat", "-safe", "0", "-i", "v.txt", "-c", "copy", "video.mp4")
     run("-f", "concat", "-safe", "0", "-i", "a.txt", "-c", "pcm_s16le", "voice.wav")
     run("-f", "lavfi", "-i", f"aevalsrc='0.05*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.25*t))+0.035*sin(2*PI*164.8*t)+0.03*sin(2*PI*220*t)*(0.5+0.5*sin(2*PI*0.5*t))':s=24000:d={total}", "pad.wav")
-    run("-i", "video.mp4", "-i", "voice.wav", "-i", "pad.wav", "-filter_complex",
-        f"[2:a]volume=0.5,afade=t=out:st={max(0, total - 1.5)}:d=1.5[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
+    cta_at = sum(durs[:-1]) if spec["scenes"][-1]["type"] == "cta" else total
+    run("-f", "lavfi", "-i", "aevalsrc='0.22*sin(2*PI*880*t)*exp(-6*t)*lt(t,0.18)+0.22*sin(2*PI*1318.5*(t-0.16))*exp(-5*(t-0.16))*gte(t,0.16)':s=24000:d=1.2", "chime.wav")
+    run("-i", "video.mp4", "-i", "voice.wav", "-i", "pad.wav", "-i", "chime.wav", "-filter_complex",
+        f"[2:a]volume=0.5,afade=t=out:st={max(0, total - 1.5)}:d=1.5[m];[3:a]adelay={int(cta_at*1000)}|{int(cta_at*1000)}[c];[1:a][m][c]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", "final.tmp.mp4")
     os.replace(work / "final.tmp.mp4", outdir / "video.mp4")
     print("video", outdir / "video.mp4", round(total, 1), "s")

@@ -5,7 +5,11 @@
    A title must never promise something the video doesn't do; if it names a length ("in 30 seconds"), it must match the rendered duration.
    Optionally check demand with vidIQ keyword research and pick the clearest, searchable title (≤ 60 chars, no clickbait that the video doesn't deliver).
 3. For each, write `episodes/<YYYY-MM-DD>-0N/spec.json` following `pipeline/SPEC.md`:
-   25-45 s, 5-8 scenes, hook first, `cta` last, technically correct facts only, varied scene types (not the same template every time).
+   25-45 s, 5-8 scenes, hook first, `cta` last, technically correct facts only.
+   Variety rules (YouTube penalises template-looking channels):
+   - The 3 Shorts of a day use 3 different formats, e.g. "Explained" (step by step), "Myth vs Fact" (compare/list), "What happens when..." (flow/chain), "In my lab" (terminal-led), "3 things" (list).
+   - Each Short includes at least one `terminal` scene when the topic allows real lab output (DNS, TLS, TCP/SYN, IP, subnet).
+   - Do not reuse the same scene-type sequence as any of the previous 6 Shorts (check their spec.json).
 4. `python3 pipeline/render.py --preview ...` and LOOK at `preview.png`: no overlapping text, nothing cut off. Fix and re-check.
 5. Render the videos, move the topics from `backlog` to `done`, commit and push to `main`.
 6. Check each raw URL returns HTTP 200 and `video/mp4`-ish content.

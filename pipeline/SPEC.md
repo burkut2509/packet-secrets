@@ -8,7 +8,7 @@
     "description": "2-4 sentences, then hashtags like #networking #shorts",
     "categoryId": "28"
   },
-  "voice": "am_michael", "speed": 1.08,
+  "voice": "packet", "speed": 1.08,
   "highlight": ["dns", "tcp", "tls"],
   "scenes": [ ... ]
 }
@@ -27,10 +27,17 @@ Scene types (timing values `at`, `lockAt`, `from`, `to` are fractions 0-1 of the
 | `chain` | `nodes` (2-5, vertical path); `packet`: {`label`,`from`,`to`,`color`}; node `note` = small grey text |
 | `compare` | `left` / `right`: {`head`,`lines`[≤4],`color`,`icon`}; `vs` (bool) |
 | `list` | `items`: up to 5 strings or {`text`,`color`} |
-| `cta` | end card; say "Follow for one network secret every day." |
+| `terminal` | REAL tool output: `lab`: one of ["dns",name,ip] / ["tls"] / ["syn"] / ["ip",addr] / ["subnet",cidr] (runs pipeline/lab.py at render time), or `lines` for text you produced by actually running a command; `highlightLines` (substrings), `title`, `typeUntil` (0-1), `caption` |
+| `cta` | end card with the mascot + signature chime; say "Follow for one network secret every day." |
 
 Node: `{"icon": "...", "label": "...", "color": "..."}`. Icons: laptop, phone, server, router, ap (Wi-Fi), cloud,
 hacker, lock, switch, cable. Colors: cyan, orange, green, pink, yellow, white, dim.
 
 Rules of thumb: 25-45 s total, 5-8 scenes, the first scene is a hook that names the payoff, the last scene is `cta`.
 Keep each `say` to 1-2 short sentences. Facts must be technically correct.
+
+## Channel identity (do not change without asking Kutay)
+- Voice: always `"voice": "packet"` (a fixed blend defined in render.py, not a single stock voice).
+- Mascot "Packy" (the packet with eyes) appears automatically top-left and in the end card; set `noMascot: true` on a scene only if it collides with something.
+- Never fake tool output. Terminal scenes show only real output from `lab.py` or commands actually run; narrate it as "in my lab", never as a capture of a real public site.
+- No third-party logos, screenshots, footage or photos.
