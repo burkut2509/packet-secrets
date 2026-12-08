@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-08-01",
+  "youtube": {
+    "title": "How the Internet Actually Works in 40 Seconds",
+    "description": "What really happens in the split second after you hit Enter: DNS lookup, TCP handshake, TLS encryption and the HTTP request, animated step by step.\n\n#networking #howinternetworks #dns #tcp #shorts",
+    "categoryId": "28"
+  },
+  "voice": "am_michael", "speed": 1.08,
+  "highlight": ["enter", "blink", "dns", "ip", "address", "tcp", "handshake", "syn", "syn-ack", "ack", "tls", "keys", "page", "google.com"],
+  "scenes": [
+    {"type": "title", "chip": "HOW THE INTERNET WORKS", "big": "ENTER", "sub": "< 0.1 s",
+     "say": "You hit Enter. In less than a blink, your computer has a whole conversation with servers across the internet."},
+    {"type": "flow", "chip": "STEP 1 · DNS LOOKUP", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "DNS server", "color": "orange"},
+     "packets": [{"label": "google.com = ?", "dir": "right", "at": 0.3, "color": "cyan", "travel": 1.6}],
+     "say": "First problem: it has no idea where google dot com lives. So it asks a DNS server: what's the IP address?",
+     "show": "First problem: it has no idea where google.com lives. So it asks a DNS server: what's the IP address?"},
+    {"type": "flow", "chip": "STEP 1 · DNS ANSWER", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "DNS server", "color": "orange"},
+     "packets": [{"label": "142.250.180.14", "dir": "left", "at": 0.05, "color": "orange", "travel": 1.8}],
+     "result": {"text": "IP: 142.250.180.14", "at": 0.45, "color": "green"},
+     "say": "The answer comes back as a number, an IP address. Now it knows exactly where to go."},
+    {"type": "flow", "chip": "STEP 2 · TCP HANDSHAKE", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "Google", "color": "pink"},
+     "packets": [{"label": "SYN", "dir": "right", "at": 0.22, "color": "cyan"}, {"label": "SYN-ACK", "dir": "left", "at": 0.4, "color": "pink"}, {"label": "ACK", "dir": "right", "at": 0.58, "color": "cyan"}],
+     "result": {"text": "Connected", "at": 0.8, "color": "green"},
+     "say": "Next, the TCP handshake. Sin. Sin-ack. Ack. Three messages, just to say hello.",
+     "show": "Next, the TCP handshake. SYN. SYN-ACK. ACK. Three messages, just to say hello."},
+    {"type": "flow", "chip": "STEP 3 · TLS ENCRYPTION", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "Google", "color": "pink"},
+     "packets": [{"label": "KEY", "dir": "right", "at": 0.1, "color": "orange"}, {"label": "KEY", "dir": "left", "at": 0.3, "color": "orange"}],
+     "lockAt": 0.55, "wire": "dashed", "result": {"text": "Encrypted", "at": 0.6, "color": "green"},
+     "say": "Then TLS. They agree on secret keys, so nobody in the middle can read a single byte."},
+    {"type": "flow", "chip": "STEP 4 · HTTP REQUEST", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "Google", "color": "pink"}, "wire": "green",
+     "packets": [{"label": "GET /", "dir": "right", "at": 0.05, "color": "cyan"}, {"label": "200 OK", "dir": "left", "at": 0.35, "color": "green"}],
+     "result": {"text": "Page loaded", "at": 0.65, "color": "green"},
+     "say": "Only now does your browser ask for the page. All of that, before you could blink."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}

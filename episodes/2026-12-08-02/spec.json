@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-08-02",
+  "youtube": {
+    "title": "DNS Explained in 30 Seconds",
+    "description": "DNS is the internet's phone book. Here is how your device turns a name like youtube.com into an IP address: resolver, root, TLD and authoritative servers, then caching.\n\n#dns #networking #dnsexplained #shorts",
+    "categoryId": "28"
+  },
+  "voice": "am_michael", "speed": 1.08,
+  "highlight": ["dns", "phone", "book", "resolver", "root", ".com", "ip", "cache", "cached", "seconds"],
+  "scenes": [
+    {"type": "title", "chip": "DNS EXPLAINED", "big": "DNS", "sub": "the internet's phone book",
+     "say": "Computers don't understand names like youtube dot com. They only understand numbers. DNS is the phone book that translates.",
+     "show": "Computers don't understand names like youtube.com. They only understand numbers. DNS is the phone book that translates."},
+    {"type": "flow", "chip": "STEP 1 · ASK THE RESOLVER", "left": {"icon": "phone", "label": "You"}, "right": {"icon": "server", "label": "Resolver", "color": "orange"},
+     "packets": [{"label": "youtube.com?", "dir": "right", "at": 0.25, "color": "cyan", "travel": 1.4}],
+     "say": "Your device asks a resolver, usually run by your internet provider, or by Google or Cloudflare."},
+    {"type": "chain", "chip": "STEP 2 · THE HUNT", "nodes": [
+        {"icon": "server", "label": "Resolver", "color": "orange"},
+        {"icon": "server", "label": "Root server", "note": "ask the .com servers", "color": "pink"},
+        {"icon": "server", "label": ".com server", "note": "ask YouTube's servers", "color": "pink"},
+        {"icon": "server", "label": "YouTube's DNS", "note": "here is the IP", "color": "green"}],
+     "packet": {"label": "?", "from": 0.1, "to": 0.85, "color": "cyan"},
+     "say": "If it doesn't know, it asks a root server, which points to the dot com servers, which point to YouTube's own DNS servers.",
+     "show": "If it doesn't know, it asks a root server, which points to the .com servers, which point to YouTube's own DNS servers."},
+    {"type": "flow", "chip": "STEP 3 · THE ANSWER", "left": {"icon": "phone", "label": "You"}, "right": {"icon": "server", "label": "Resolver", "color": "orange"},
+     "packets": [{"label": "142.250.74.238", "dir": "left", "at": 0.1, "color": "green", "travel": 1.5}],
+     "result": {"text": "Saved in cache", "at": 0.6, "color": "green"},
+     "say": "The IP address comes back, and it gets cached, so the next time, the answer is instant."},
+    {"type": "title", "chip": "WHY IT MATTERS", "big": "NO DNS", "sub": "= no internet", "subColor": "pink",
+     "say": "That's why when DNS breaks, it feels like the whole internet is down, even when it isn't."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-08-03",
+  "youtube": {
+    "title": "How HTTPS Encryption Actually Works",
+    "description": "That little lock icon is doing a lot. How your browser and a website agree on a secret key without ever sending it, then encrypt everything with it.\n\n#encryption #https #cybersecurity #networking #shorts",
+    "categoryId": "28"
+  },
+  "voice": "am_michael", "speed": 1.08,
+  "highlight": ["http", "https", "password", "lock", "public", "key", "secret", "aes", "encrypted", "math"],
+  "scenes": [
+    {"type": "title", "chip": "ENCRYPTION EXPLAINED", "icon": "lock", "color": "green", "big": "HTTPS", "sub": "what the lock really means",
+     "say": "That little lock in your browser bar is hiding some of the smartest math on the internet."},
+    {"type": "flow", "chip": "WITHOUT HTTPS", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "hacker", "label": "Anyone on Wi-Fi", "color": "pink"}, "wire": "red",
+     "packets": [{"label": "pass=hunter2", "dir": "right", "at": 0.25, "color": "pink", "travel": 1.6}],
+     "say": "Without it, your password travels as plain text. Anyone on the same coffee shop Wi-Fi could read it."},
+    {"type": "flow", "chip": "STEP 1 · KEY EXCHANGE", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "Website", "color": "cyan"},
+     "packets": [{"label": "public part", "dir": "right", "at": 0.15, "color": "orange"}, {"label": "public part", "dir": "left", "at": 0.4, "color": "orange"}],
+     "result": {"text": "Same secret on both sides", "at": 0.7, "color": "green"},
+     "say": "So first, your browser and the website swap public values. Using clever math, both sides calculate the same secret key, without ever sending it."},
+    {"type": "flow", "chip": "STEP 2 · ENCRYPT EVERYTHING", "left": {"icon": "laptop", "label": "You"}, "right": {"icon": "server", "label": "Website", "color": "cyan"}, "wire": "green",
+     "packets": [{"label": "x9#Qe!7Lp", "dir": "right", "at": 0.2, "color": "green", "travel": 1.4}],
+     "lockAt": 0.1,
+     "say": "From then on, everything is encrypted with that shared key, usually using AES."},
+    {"type": "compare", "chip": "WHAT AN ATTACKER SEES", "left": {"head": "HTTP", "lines": ["pass=hunter2", "fully readable"], "color": "pink", "icon": "hacker"}, "right": {"head": "HTTPS", "lines": ["x9#Qe!7Lp...", "random noise"], "color": "green", "icon": "lock"},
+     "say": "So even if someone grabs your traffic, all they get is random noise."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}
