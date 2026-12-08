@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-09-02",
+  "youtube": {
+    "title": "Why Is Your Wi-Fi Slow? 3 Real Reasons",
+    "description": "Fast internet plan, slow Wi-Fi? Three common reasons: the wrong band (2.4 GHz vs 5 GHz), walls and distance, and crowded channels shared with your neighbors. Plus a quick fix.\n\n#wifi #slowwifi #networking #techtips #shorts",
+    "categoryId": "28"
+  },
+  "voice": "packet", "speed": 1.08,
+  "highlight": ["slow", "wi-fi", "three", "band", "walls", "distance", "channels", "2.4", "5", "gigahertz", "neighbors", "fix"],
+  "scenes": [
+    {"type": "title", "chip": "WHY IS MY WI-FI SLOW?", "icon": "ap", "color": "cyan", "big": "SLOW WI-FI", "sub": "3 real reasons", "subColor": "pink",
+     "say": "Your internet plan is fast, but your Wi-Fi feels slow. Here are three real reasons."},
+    {"type": "list", "chip": "THE 3 REASONS",
+     "items": [{"text": "Wrong band", "color": "orange"}, {"text": "Walls & distance", "color": "pink"}, {"text": "Crowded channels", "color": "yellow"}],
+     "say": "One: the wrong band. Two: walls and distance. Three: crowded channels."},
+    {"type": "compare", "chip": "REASON 1 · THE BAND", 
+     "left": {"head": "2.4 GHz", "lines": ["longer range", "slower", "crowded"], "color": "orange", "icon": "ap"},
+     "right": {"head": "5 GHz", "lines": ["much faster", "shorter range", "weaker thru walls"], "color": "green", "icon": "ap"},
+     "say": "Two point four gigahertz reaches further, but it's slower and crowded. Five gigahertz is much faster, but walls weaken it more.",
+     "show": "2.4 GHz reaches further, but it's slower and crowded. 5 GHz is much faster, but walls weaken it more."},
+    {"type": "flow", "chip": "REASON 2 · WALLS", "left": {"icon": "phone", "label": "You"}, "right": {"icon": "ap", "label": "Router", "color": "orange"}, "wire": "red",
+     "packets": [{"label": "data", "dir": "left", "at": 0.1, "color": "pink", "travel": 1.0}, {"label": "resend", "dir": "left", "at": 0.45, "color": "orange", "travel": 1.0}],
+     "result": {"text": "Lower speed", "at": 0.75, "color": "pink"},
+     "say": "Every wall weakens the signal, so your device drops to a slower speed and has to resend data more often."},
+    {"type": "chain", "chip": "REASON 3 · CROWDED CHANNELS",
+     "nodes": [
+       {"icon": "ap", "label": "Your router", "note": "channel 6", "color": "cyan"},
+       {"icon": "ap", "label": "Neighbor A", "note": "channel 6", "color": "pink"},
+       {"icon": "ap", "label": "Neighbor B", "note": "channel 6", "color": "pink"}
+     ],
+     "say": "On two point four gigahertz, only three channels don't overlap. If your neighbors share yours, everyone has to take turns.",
+     "show": "On 2.4 GHz, only three channels don't overlap. If your neighbors share yours, everyone has to take turns."},
+    {"type": "title", "chip": "QUICK FIX", "big": "FIX IT", "sub": "5 GHz + router up high", "subColor": "green",
+     "say": "Quick fix: use five gigahertz when you're near the router, and put the router up high, in the middle of your home.",
+     "show": "Quick fix: use 5 GHz when you're near the router, and put the router up high, in the middle of your home."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}

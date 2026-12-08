@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-09-03",
+  "youtube": {
+    "title": "How Undersea Cables Carry the Internet",
+    "description": "Almost all data between continents travels through cables on the ocean floor, not satellites. What happens when you open a website hosted on another continent: landing stations, pulses of light in glass fiber, and why ship anchors are a bigger threat than sharks.\n\n#internet #underseacables #networking #fiberoptic #shorts",
+    "categoryId": "28"
+  },
+  "voice": "packet", "speed": 1.08,
+  "highlight": ["ocean", "floor", "space", "99", "cable", "cables", "landing", "station", "light", "glass", "milliseconds", "anchors", "sharks", "hose"],
+  "scenes": [
+    {"type": "title", "chip": "UNDER THE OCEAN", "icon": "cable", "color": "cyan", "big": "99%", "sub": "travels under the sea",
+     "say": "About ninety nine percent of internet data between continents doesn't go through space. It travels along the ocean floor.",
+     "show": "About 99% of internet data between continents doesn't go through space. It travels along the ocean floor."},
+    {"type": "chain", "chip": "WHAT HAPPENS WHEN...",
+     "nodes": [
+       {"icon": "laptop", "label": "You", "note": "in Europe", "color": "cyan"},
+       {"icon": "server", "label": "Landing station", "note": "cable comes ashore", "color": "orange"},
+       {"icon": "cable", "label": "Undersea cable", "note": "6,000+ km of fiber", "color": "cyan"},
+       {"icon": "server", "label": "US data center", "note": "the website lives here", "color": "green"}
+     ],
+     "packet": {"label": "req", "from": 0.1, "to": 0.85, "color": "orange"},
+     "say": "Open a website hosted in America, and your request reaches a landing station on the coast, then dives into a cable across the Atlantic."},
+    {"type": "flow", "chip": "LIGHT IN GLASS", "left": {"icon": "server", "label": "Europe", "color": "cyan"}, "right": {"icon": "server", "label": "USA", "color": "green"}, "wire": "green",
+     "packets": [{"label": "light pulses", "dir": "right", "at": 0.15, "color": "yellow", "travel": 1.6}],
+     "result": {"text": "~30 ms one way", "at": 0.6, "color": "green"},
+     "say": "Inside, your data is pulses of light in glass fibers. It crosses the ocean in about thirty milliseconds.",
+     "show": "Inside, your data is pulses of light in glass fibers. It crosses the ocean in about 30 milliseconds."},
+    {"type": "list", "chip": "3 CABLE FACTS",
+     "items": [{"text": "As thick as a garden hose", "color": "cyan"}, {"text": "Hundreds wrap the planet", "color": "orange"}, {"text": "Top threat: ship anchors", "color": "pink"}],
+     "say": "In the deep sea, a cable is about as thick as a garden hose. Hundreds of them wrap the planet. And the biggest threat isn't sharks. It's ship anchors and fishing gear."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}

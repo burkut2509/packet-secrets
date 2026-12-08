@@ -1,0 +1,5 @@
+>>> ip_address('192.168.1.20')
+  is_private   = True
+  is_global    = False
+  is_loopback  = False
+  is_multicast = False

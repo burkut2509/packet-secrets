@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-09-01",
+  "youtube": {
+    "title": "Public vs Private IP Address Explained",
+    "description": "On home Wi-Fi your phone usually has two IP addresses: a private one that only works inside your home, and a public one from your internet provider that websites see. Checked in my lab with Python, plus the 3 private ranges and how NAT lets a whole house share one IP.\n\n#ipaddress #networking #nat #shorts",
+    "categoryId": "28"
+  },
+  "voice": "packet", "speed": 1.08,
+  "highlight": ["two", "private", "public", "ip", "nat", "internet", "provider", "websites", "lab", "python", "ranges"],
+  "scenes": [
+    {"type": "title", "chip": "IP ADDRESS EXPLAINED", "big": "2 IPs", "sub": "private + public",
+     "say": "On home Wi-Fi, your phone is most likely using two IP addresses right now. A private one, and a public one."},
+    {"type": "compare", "chip": "PRIVATE VS PUBLIC", 
+     "left": {"head": "Private", "lines": ["192.168.1.20", "inside your home", "set by your router"], "color": "cyan", "icon": "phone"},
+     "right": {"head": "Public", "lines": ["from your ISP", "what websites see", "shared by the house"], "color": "orange", "icon": "router"},
+     "say": "The private one only works inside your home. The public one comes from your internet provider, and it's what websites see."},
+    {"type": "terminal", "chip": "IN MY LAB", "lab": ["ip", "192.168.1.20"], "title": "packet-secrets lab · python",
+     "highlightLines": ["is_private", "is_global"], "typeUntil": 0.6, "caption": "real output · Python ipaddress module",
+     "say": "In my lab, Python checks one nine two dot one six eight dot one dot twenty. Private: true. Global: false.",
+     "show": "In my lab, Python checks 192.168.1.20. Private: true. Global: false."},
+    {"type": "list", "chip": "THE 3 PRIVATE RANGES",
+     "items": [{"text": "10.x.x.x", "color": "cyan"}, {"text": "172.16 - 172.31.x.x", "color": "cyan"}, {"text": "192.168.x.x", "color": "cyan"}],
+     "say": "Private addresses come from three ranges: ten, one seventy two sixteen to thirty one, and one ninety two one sixty eight.",
+     "show": "Private addresses come from three ranges: 10, 172.16 to 31, and 192.168."},
+    {"type": "chain", "chip": "HOW YOU GET ONLINE",
+     "nodes": [
+       {"icon": "phone", "label": "Your phone", "note": "192.168.1.20", "color": "cyan"},
+       {"icon": "router", "label": "Router (NAT)", "note": "swaps in public IP", "color": "orange"},
+       {"icon": "cloud", "label": "Website", "note": "sees public IP only", "color": "green"}
+     ],
+     "packet": {"label": "req", "from": 0.1, "to": 0.8, "color": "orange"},
+     "say": "When you open a website, your router swaps your private address for the public one. That's called NAT, and it lets a whole house share one IP."},
+    {"type": "cta", "say": "Follow for one network secret every day."}
+  ]
+}

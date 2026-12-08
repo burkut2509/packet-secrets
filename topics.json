@@ -15,21 +15,27 @@
       "date": "2026-12-08",
       "id": "2026-12-08-03",
       "title": "How HTTPS Encryption Actually Works"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "2026-12-09-01",
+      "title": "Public vs Private IP Address Explained",
+      "topic": "What is an IP address (public vs private)"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "2026-12-09-02",
+      "title": "Why Is Your Wi-Fi Slow? 3 Real Reasons",
+      "topic": "Why your Wi-Fi is slow (2.4 GHz vs 5 GHz, interference, distance)"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "2026-12-09-03",
+      "title": "How Undersea Cables Carry the Internet",
+      "topic": "How undersea internet cables connect continents"
     }
   ],
   "backlog": [
-    {
-      "topic": "What is an IP address (public vs private)",
-      "keyword": "what is an ip address"
-    },
-    {
-      "topic": "Why your Wi-Fi is slow (2.4 GHz vs 5 GHz, interference, distance)",
-      "keyword": "why is my wifi slow"
-    },
-    {
-      "topic": "How undersea internet cables connect continents",
-      "keyword": "undersea internet cables"
-    },
     {
       "topic": "What a router actually does vs a modem",
       "keyword": "router vs modem"
