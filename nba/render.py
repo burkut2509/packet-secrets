@@ -323,7 +323,7 @@ def scene_cta2(d, sc, t, dur):
     bw, bh = 560 * pulse, 160 * pulse
     rr(d, (W/2 - bw/2, 1010 - bh/2, W/2 + bw/2, 1010 + bh/2), 80, fill=(220, 60, 50))
     ctext(d, (W/2, 1010), "TAKİP ET", font("Inter-Black.otf", int(76 * pulse)), WHITE)
-    ctext(d, (W/2, 1170), "@nba1o1", font("mono", 46), COLORS["orange"])
+    ctext(d, (W/2, 1170), "@nba1o1tr", font("mono", 46), COLORS["orange"])
 
 WOOD, WOOD2, LINEC = (214, 160, 100), (200, 146, 88), (250, 245, 235)
 def court_xy(x, y):  # normalised 0-1 -> pixels on the half court (hoop at top)

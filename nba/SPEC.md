@@ -2,7 +2,7 @@
 
 Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
 - `"lang": "tr"` — Turkish voice (Piper `tr_TR-dfki-medium`, installed by `nba/setup_voice.sh`). Write `say` in natural spoken Turkish; write numbers as words when the voice should read them a certain way.
-- Theme: warm dark background, orange accents, mascot "Topik" (a basketball with eyes). End card says "TAKİP ET" + @nba1o1.
+- Theme: warm dark background, orange accents, mascot "Topik" (a basketball with eyes). End card says "TAKİP ET" + @nba1o1tr.
 - `youtube.categoryId`: "17" (Sports).
 - Extra scene types:
   - `court`: half-court seen from above (hoop at top). `highlight`: paint | three; `players`: [{x, y (0-1), team: a|b, label, ball, to:[x,y], at, travel}]; `arrows`: [{from:[x,y], to:[x,y], at, color}]; `timer`: {from, to, span} shot clock; `label`: text under the court.
