@@ -3,7 +3,7 @@
 1. `bash pipeline/setup.sh`
 2. Read `topics.json`. Take the first 3 backlog items (skip any already in `done`).
    A title must never promise something the video doesn't do; if it names a length ("in 30 seconds"), it must match the rendered duration.
-   Optionally check demand with vidIQ keyword research and pick the clearest, searchable title (≤ 60 chars, no clickbait that the video doesn't deliver).
+   Optionally check demand with vidIQ keyword research (at most 1 vidIQ call per run: credits are limited, 150/month shared by 3 channels) and pick the clearest, searchable title (≤ 60 chars, no clickbait that the video doesn't deliver).
 3. For each, write `episodes/<YYYY-MM-DD>-0N/spec.json` following `pipeline/SPEC.md`:
    25-45 s, 5-8 scenes, hook first, `cta` last, technically correct facts only.
    Variety rules (YouTube penalises template-looking channels):
