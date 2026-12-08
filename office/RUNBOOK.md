@@ -8,3 +8,4 @@
 6. Buffer YouTube channel "Just One Tiny Fix": metadata.youtube `{type: short, title, categoryId: "23", madeForKids: false, privacy: public}`.
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
+**Quality: follow /QUALITY.md before scheduling.**

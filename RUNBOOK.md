@@ -21,3 +21,4 @@
 8. If anything fails, do not publish half-broken videos; report what failed.
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
+**Quality: follow /QUALITY.md before scheduling.**

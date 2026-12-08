@@ -10,3 +10,4 @@
 7. Buffer channel "nba1o1": metadata.youtube `{type: short, title (Turkish, ≤ 60 chars), categoryId: "17", madeForKids: false, privacy: public}`; description in Turkish with 3-5 hashtags incl. #nba #basketbol #shorts.
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
+**Quality: follow /QUALITY.md before scheduling.**
