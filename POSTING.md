@@ -23,3 +23,4 @@ and shift the windows ±1 h toward the slots that got the most views; note the c
 - The first 1.5 seconds of the video must show the payoff/question (the hook). The title and the hook must match.
 
 ## Change log
+**Night studio:** a separate night task keeps each channel 1–2 days ahead and works through /IMPROVEMENTS.md.
