@@ -1,40 +1,142 @@
 {
   "note": "Backlog for Packet Secrets Shorts. The daily run takes the first 3 items from 'backlog', moves them to 'done' with the date, and may add new ideas backed by vidIQ data. Keep titles under 60 characters.",
   "done": [
-    {"date": "2026-12-08", "id": "2026-12-08-01", "title": "How the Internet Actually Works in 40 Seconds"},
-    {"date": "2026-12-08", "id": "2026-12-08-02", "title": "DNS Explained in 30 Seconds"},
-    {"date": "2026-12-08", "id": "2026-12-08-03", "title": "How HTTPS Encryption Actually Works"}
+    {
+      "date": "2026-12-08",
+      "id": "2026-12-08-01",
+      "title": "How the Internet Actually Works in 40 Seconds"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "2026-12-08-02",
+      "title": "DNS Explained: How Your Phone Finds Any Website"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "2026-12-08-03",
+      "title": "How HTTPS Encryption Actually Works"
+    }
   ],
   "backlog": [
-    {"topic": "What is an IP address (public vs private)", "keyword": "what is an ip address"},
-    {"topic": "Why your Wi-Fi is slow (2.4 GHz vs 5 GHz, interference, distance)", "keyword": "why is my wifi slow"},
-    {"topic": "How undersea internet cables connect continents", "keyword": "undersea internet cables"},
-    {"topic": "What a router actually does vs a modem", "keyword": "router vs modem"},
-    {"topic": "What is a VPN and what it does NOT hide", "keyword": "what is a vpn"},
-    {"topic": "Ping explained: what latency really means", "keyword": "what is ping"},
-    {"topic": "What happens when you join public Wi-Fi (risks)", "keyword": "public wifi dangers"},
-    {"topic": "What is the cloud (it's just someone else's servers)", "keyword": "what is the cloud"},
-    {"topic": "Ports explained: why 443 and 80", "keyword": "what is a port in networking"},
-    {"topic": "TCP vs UDP in 30 seconds", "keyword": "tcp vs udp"},
-    {"topic": "What is a firewall", "keyword": "what is a firewall"},
-    {"topic": "How NAT lets a whole house share one IP", "keyword": "nat explained"},
-    {"topic": "What is a MAC address", "keyword": "mac address explained"},
-    {"topic": "DHCP: how your phone gets an IP when it joins Wi-Fi", "keyword": "dhcp explained"},
-    {"topic": "What is a DDoS attack", "keyword": "ddos attack explained"},
-    {"topic": "Phishing: how a fake login page steals passwords", "keyword": "what is phishing"},
-    {"topic": "What is 5G vs Wi-Fi", "keyword": "5g vs wifi"},
-    {"topic": "How a mesh Wi-Fi system works", "keyword": "mesh wifi explained"},
-    {"topic": "What is a data center", "keyword": "data center"},
-    {"topic": "Quantum computers vs encryption (what is quantum-safe crypto)", "keyword": "quantum cryptography"},
-    {"topic": "What is IPv6 and why we ran out of IPv4", "keyword": "ipv4 vs ipv6"},
-    {"topic": "How a switch differs from a router", "keyword": "switch vs router"},
-    {"topic": "What is a CDN (why Netflix loads fast)", "keyword": "what is a cdn"},
-    {"topic": "Man-in-the-middle attacks explained", "keyword": "man in the middle attack"},
-    {"topic": "What is a subnet mask", "keyword": "subnet mask explained"},
-    {"topic": "How traceroute shows every hop", "keyword": "traceroute explained"},
-    {"topic": "What is BGP (how the internet routes between countries)", "keyword": "bgp explained"},
-    {"topic": "What is two-factor authentication and why SMS is weakest", "keyword": "two factor authentication"},
-    {"topic": "What is an API (in network terms)", "keyword": "what is an api"},
-    {"topic": "Why restarting your router actually works", "keyword": "restart router"}
+    {
+      "topic": "What is an IP address (public vs private)",
+      "keyword": "what is an ip address"
+    },
+    {
+      "topic": "Why your Wi-Fi is slow (2.4 GHz vs 5 GHz, interference, distance)",
+      "keyword": "why is my wifi slow"
+    },
+    {
+      "topic": "How undersea internet cables connect continents",
+      "keyword": "undersea internet cables"
+    },
+    {
+      "topic": "What a router actually does vs a modem",
+      "keyword": "router vs modem"
+    },
+    {
+      "topic": "What is a VPN and what it does NOT hide",
+      "keyword": "what is a vpn"
+    },
+    {
+      "topic": "Ping explained: what latency really means",
+      "keyword": "what is ping"
+    },
+    {
+      "topic": "What happens when you join public Wi-Fi (risks)",
+      "keyword": "public wifi dangers"
+    },
+    {
+      "topic": "What is the cloud (it's just someone else's servers)",
+      "keyword": "what is the cloud"
+    },
+    {
+      "topic": "Ports explained: why 443 and 80",
+      "keyword": "what is a port in networking"
+    },
+    {
+      "topic": "TCP vs UDP in 30 seconds",
+      "keyword": "tcp vs udp"
+    },
+    {
+      "topic": "What is a firewall",
+      "keyword": "what is a firewall"
+    },
+    {
+      "topic": "How NAT lets a whole house share one IP",
+      "keyword": "nat explained"
+    },
+    {
+      "topic": "What is a MAC address",
+      "keyword": "mac address explained"
+    },
+    {
+      "topic": "DHCP: how your phone gets an IP when it joins Wi-Fi",
+      "keyword": "dhcp explained"
+    },
+    {
+      "topic": "What is a DDoS attack",
+      "keyword": "ddos attack explained"
+    },
+    {
+      "topic": "Phishing: how a fake login page steals passwords",
+      "keyword": "what is phishing"
+    },
+    {
+      "topic": "What is 5G vs Wi-Fi",
+      "keyword": "5g vs wifi"
+    },
+    {
+      "topic": "How a mesh Wi-Fi system works",
+      "keyword": "mesh wifi explained"
+    },
+    {
+      "topic": "What is a data center",
+      "keyword": "data center"
+    },
+    {
+      "topic": "Quantum computers vs encryption (what is quantum-safe crypto)",
+      "keyword": "quantum cryptography"
+    },
+    {
+      "topic": "What is IPv6 and why we ran out of IPv4",
+      "keyword": "ipv4 vs ipv6"
+    },
+    {
+      "topic": "How a switch differs from a router",
+      "keyword": "switch vs router"
+    },
+    {
+      "topic": "What is a CDN (why Netflix loads fast)",
+      "keyword": "what is a cdn"
+    },
+    {
+      "topic": "Man-in-the-middle attacks explained",
+      "keyword": "man in the middle attack"
+    },
+    {
+      "topic": "What is a subnet mask",
+      "keyword": "subnet mask explained"
+    },
+    {
+      "topic": "How traceroute shows every hop",
+      "keyword": "traceroute explained"
+    },
+    {
+      "topic": "What is BGP (how the internet routes between countries)",
+      "keyword": "bgp explained"
+    },
+    {
+      "topic": "What is two-factor authentication and why SMS is weakest",
+      "keyword": "two factor authentication"
+    },
+    {
+      "topic": "What is an API (in network terms)",
+      "keyword": "what is an api"
+    },
+    {
+      "topic": "Why restarting your router actually works",
+      "keyword": "restart router"
+    }
   ]
 }
