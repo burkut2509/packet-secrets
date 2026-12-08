@@ -6,3 +6,5 @@
 4. `python3 office/render.py --preview ...`, LOOK at `preview.png` (overlaps, cut-off text, characters overlapping). Fix, then render.
 5. Move used premises to `done` (with date and title), commit, push. Check the raw URLs return 200.
 6. Buffer YouTube channel "Just One Tiny Fix": metadata.youtube `{type: short, title, categoryId: "23", madeForKids: false, privacy: public}`.
+
+**Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**

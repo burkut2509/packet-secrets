@@ -8,3 +8,5 @@
    Then `python3 nba/check_audio.py nba/episodes/<id>`: it must exit 0 (WER ≤ 0.15). If not, rephrase the badly pronounced sentence and render again (max 2 retries; otherwise skip that Short and report).
 6. Move topics to `done`, commit, push, check raw URLs return 200.
 7. Buffer channel "nba1o1": metadata.youtube `{type: short, title (Turkish, ≤ 60 chars), categoryId: "17", madeForKids: false, privacy: public}`; description in Turkish with 3-5 hashtags incl. #nba #basketbol #shorts.
+
+**Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**

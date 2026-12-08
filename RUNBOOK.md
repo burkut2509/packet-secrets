@@ -19,3 +19,5 @@
    `text` = description, `assets = [{video: {url: <raw url>}}]`.
    Free plan allows 10 scheduled posts at once: never queue more than 9.
 8. If anything fails, do not publish half-broken videos; report what failed.
+
+**Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
