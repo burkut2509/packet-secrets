@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
-# Turkish voice for nba1o1 (Piper, voice "dfki"). Needs huggingface.co / hf.co allowed in Claude settings.
+# Turkish narrator for nba1o1: Chatterbox Multilingual (MIT). Needs huggingface.co + *.hf.co allowed in Claude settings.
+# (The earlier Piper tr_TR-dfki voice is CC-BY-NC-SA = no commercial use, so it is NOT used.)
 set -e
-pip install -q --break-system-packages piper-tts 2>&1 | grep -vi warning || true
-M="${PS_MODELS:-$HOME/ps-models}"; mkdir -p "$M"
-B=https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR/dfki/medium
-[ -s "$M/tr_TR-dfki-medium.onnx" ] || curl -sfL -o "$M/tr_TR-dfki-medium.onnx" "$B/tr_TR-dfki-medium.onnx"
-[ -s "$M/tr_TR-dfki-medium.onnx.json" ] || curl -sfL -o "$M/tr_TR-dfki-medium.onnx.json" "$B/tr_TR-dfki-medium.onnx.json"
+pip install -q --break-system-packages chatterbox-tts faster-whisper librosa 2>&1 | grep -vi -E "warning|dependency|camelot" || true
+python3 -c "from chatterbox.mtl_tts import ChatterboxMultilingualTTS as M; M.from_pretrained(device='cpu')" >/dev/null 2>&1
 echo "turkish voice ok"

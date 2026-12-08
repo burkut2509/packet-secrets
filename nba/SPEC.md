@@ -1,7 +1,7 @@
 # nba1o1 — episode spec (`nba/episodes/<id>/spec.json`)
 
 Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
-- `"lang": "tr"` — Turkish voice (Piper `tr_TR-dfki-medium`, installed by `nba/setup_voice.sh`). Write `say` in natural spoken Turkish; write numbers as words when the voice should read them a certain way.
+- `"lang": "tr"` — Turkish narrator: Chatterbox Multilingual (MIT) with our own reference clip `nba/voice_ref_tr.wav`, installed by `nba/setup_voice.sh`. Do NOT use the Piper tr_TR-dfki voice (CC-BY-NC-SA, no commercial use). Write `say` in natural spoken Turkish; write numbers as words ("üç", "yirmi dört").
 - Theme: warm dark background, orange accents, mascot "Topik" (a basketball with eyes). End card says "TAKİP ET" + @nba1o1tr.
 - `youtube.categoryId`: "17" (Sports).
 - Extra scene types:

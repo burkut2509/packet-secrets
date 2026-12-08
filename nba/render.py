@@ -451,21 +451,22 @@ def frame(sc, t, dur, chunks, hl, talk=0.0):
 VOICE_BLENDS = {"packet": {"am_onyx": 0.5, "am_fenrir": 0.35, "am_michael": 0.15}}
 VOICE_PITCH = {"packet": 0.95}  # <1 = slightly deeper, tempo kept
 
-PIPER_TR = Path(os.environ.get("NBA_VOICE", str(MODELS / "tr_TR-dfki-medium.onnx")))
+VOICE_REF_TR = ROOT.parent / "nba" / "voice_ref_tr.wav"  # our own generated reference clip (male narrator timbre)
 
 def tts(spec, outdir):
     import soundfile as sf
     if spec.get("lang", "tr") == "tr":
-        if not PIPER_TR.exists():
-            sys.exit("Turkish voice model missing: run nba/setup_voice.sh (needs huggingface.co access)")
-        from piper import PiperVoice, SynthesisConfig
-        import wave
-        pv = PiperVoice.load(str(PIPER_TR)); cfg = SynthesisConfig(length_scale=spec.get("lengthScale", 0.92))
+        # Chatterbox Multilingual (MIT licence, commercial use OK). Weights come from Hugging Face.
+        import torch, torchaudio as ta
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        torch.set_num_threads(max(1, os.cpu_count() or 4))
+        m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
         durs = []
         for i, sc in enumerate(spec["scenes"]):
-            raw = outdir / f"vo_{i:02d}.raw.wav"
-            with wave.open(str(raw), "wb") as wf: pv.synthesize_wav(sc["say"], wf, syn_config=cfg)
-            smp, sr = sf.read(raw); smp = np.concatenate([smp, np.zeros(int(sr * 0.25))])
+            wav = m.generate(sc["say"], language_id="tr", audio_prompt_path=str(VOICE_REF_TR),
+                             exaggeration=spec.get("exaggeration", 0.5), cfg_weight=spec.get("cfgWeight", 0.5))
+            smp = wav.squeeze(0).numpy(); sr = m.sr
+            smp = np.concatenate([smp, np.zeros(int(sr * 0.25), dtype=smp.dtype)])
             sf.write(outdir / f"vo_{i:02d}.wav", smp, sr); durs.append(len(smp) / sr)
         return durs
     from kokoro_onnx import Kokoro
