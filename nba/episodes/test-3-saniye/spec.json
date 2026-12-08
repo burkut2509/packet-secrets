@@ -1,0 +1,20 @@
+{
+  "id": "test-3-saniye",
+  "lang": "tr",
+  "youtube": {"title": "NBA'de 3 Saniye Kuralı Nedir?", "description": "Hücum oyuncusu boyalı alanda 3 saniyeden fazla kalamaz. Kural neden var, ne zaman sayılır?\n\n#nba #basketbol #shorts", "categoryId": "17"},
+  "highlight": ["3", "saniye", "boyalı", "alan", "faul", "top"],
+  "scenes": [
+    {"type": "title", "chip": "OYUNUN KURALLARI", "big": "3 SANİYE", "sub": "boyalı alanın gizli kuralı",
+     "say": "Pivotlar neden potanın altında öylece bekleyemiyor? Cevap: üç saniye kuralı."},
+    {"type": "court", "chip": "KURAL", "highlight": "paint", "label": "BOYALI ALAN", "timer": {"from": 3, "to": 0, "span": 0.8},
+     "players": [{"x": 0.5, "y": 0.28, "team": "a", "label": "5"}, {"x": 0.2, "y": 0.65, "team": "a", "label": "1", "ball": true}],
+     "say": "Hücumdaki oyuncu, takımı topa sahipken boyalı alanda üç saniyeden fazla kalamaz."},
+    {"type": "court", "chip": "NASIL KURTULUR?", "highlight": "paint",
+     "players": [{"x": 0.5, "y": 0.28, "team": "a", "label": "5", "to": [0.82, 0.35], "at": 0.3}, {"x": 0.2, "y": 0.65, "team": "a", "label": "1", "ball": true}],
+     "arrows": [{"from": [0.5, 0.28], "to": [0.82, 0.35], "at": 0.25}],
+     "say": "Süre dolmadan alandan çıkarsa sayaç sıfırlanır. Şut atılırken sayılmaz."},
+    {"type": "stat", "chip": "NEDEN VAR?", "name": "Kuralın amacı", "items": [{"value": "1936", "count": false, "label": "kuralın doğduğu yıl", "color": "orange"}, {"value": "3", "unit": " sn", "label": "alanda en fazla süre", "color": "blue"}],
+     "say": "Kural, uzun oyuncuların potanın altını işgal etmesini engellemek için getirildi."},
+    {"type": "cta", "say": "Basketbolu öğrenmek için takip et."}
+  ]
+}

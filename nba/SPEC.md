@@ -1,0 +1,15 @@
+# nba1o1 — episode spec (`nba/episodes/<id>/spec.json`)
+
+Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
+- `"lang": "tr"` — Turkish voice (Piper `tr_TR-dfki-medium`, installed by `nba/setup_voice.sh`). Write `say` in natural spoken Turkish; write numbers as words when the voice should read them a certain way.
+- Theme: warm dark background, orange accents, mascot "Topik" (a basketball with eyes). End card says "TAKİP ET" + @nba1o1.
+- `youtube.categoryId`: "17" (Sports).
+- Extra scene types:
+  - `court`: half-court seen from above (hoop at top). `highlight`: paint | three; `players`: [{x, y (0-1), team: a|b, label, ball, to:[x,y], at, travel}]; `arrows`: [{from:[x,y], to:[x,y], at, color}]; `timer`: {from, to, span} shot clock; `label`: text under the court.
+  - `stat`: `name`, `sub`, `items`: up to 4 × {value, unit, label, color, count:false for years}.
+
+## Content rules (important)
+- Turkish language, correct spelling and diacritics (ç, ğ, ı, İ, ö, ş, ü).
+- Every fact, number and date must be verified with a web search that same day (official NBA rulebook / NBA.com / Basketball-Reference). Prefer career/season totals that are stable; say the season when quoting a season stat. If unsure, leave it out.
+- No NBA/team logos, no player photos, no game footage, no team uniforms or official colours. Names and stats as facts are fine. Never imply this is an official NBA channel.
+- Formats to rotate: "Kural" (a rule explained on the court), "Oyuncu" (one player's story + 3-4 stats), "Neden?" (why something in basketball is the way it is), "Rekor" (a record and its context).
