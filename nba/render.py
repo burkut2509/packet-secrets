@@ -445,6 +445,7 @@ SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain":
           "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat}
 
 # ---------------------------------------------------------------- captions
+LIFT, CAP_Y, CAP_MAXW = 130, 1360, 900  # caption at ~71% height, away from the right-side buttons
 def caption_chunks(text, dur):
     words = text.split(); chunks, cur = [], []
     for w in words:
@@ -465,13 +466,13 @@ def draw_caption(d, chunks, t, hl):
             pop = ease((t - a) / 0.12)
             line = " ".join(tr_upper(w) for w in words)
             size = 84
-            while d.textlength(line, font=font("Inter-Black.otf", size)) > 960: size -= 4
+            while d.textlength(line, font=font("Inter-Black.otf", size)) > CAP_MAXW: size -= 4
             f = font("Inter-Black.otf", size * (0.85 + 0.15 * pop))
             x = W / 2 - d.textlength(line, font=f) / 2
             for w in words:
                 key = w.lower().strip(",.?:!\"'")
                 c = COLORS["orange"] if key in hl else WHITE
-                d.text((x, 1480), tr_upper(w), font=f, fill=c, anchor="lm", stroke_width=10, stroke_fill=BG)
+                d.text((x, CAP_Y), tr_upper(w), font=f, fill=c, anchor="lm", stroke_width=10, stroke_fill=BG)
                 x += d.textlength(tr_upper(w) + " ", font=f)
             return
 
@@ -488,6 +489,9 @@ def frame(sc, t, dur, chunks, hl, talk=0.0):
     SCENES[sc["type"]](d, sc, t, dur)
     if sc["type"] not in ("cta",) and not sc.get("noMascot"):
         mascot(d, 120, 345, 0.36, t, talk)
+    # Shorts safe zone: lift the whole picture so captions and visuals stay clear of YouTube's bottom overlay
+    lifted = Image.new("RGB", (W, H), BG); background(ImageDraw.Draw(lifted), t)
+    lifted.paste(im.crop((0, LIFT, W, H)), (0, 0)); im = lifted; d = ImageDraw.Draw(im)
     draw_caption(d, chunks, t, hl)
     return im
 

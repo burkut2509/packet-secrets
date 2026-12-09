@@ -5,7 +5,6 @@ POSTING rules; after a change, render every channel's test episode with --previe
 if nothing regressed. Mark the item done with the date and a one-line note.
 
 ## Open
-- [ ] PRIORITY all: Shorts safe zone — captions sit at ~77% height, where YouTube's title/channel overlay covers them. Move captions up to ~62-68% and keep the bottom 22% free of important text; re-layout scenes so nothing collides
 - [ ] PRIORITY packet + nba: visuals use too little of the frame (small diagrams, tiny 2nd-line text, lots of empty space). Scale diagrams/cards up ~1.3-1.5x, minimum on-screen text size ~42 px at 1080 wide
 - [ ] PRIORITY office: bottom ~35% is empty floor — frame tighter (camera zoom on characters/desk) so faces and screen text are bigger on a phone
 - [ ] packet: shorter target 25-35 s (current 35-41 s) and a terminal/lab or field-case moment in most Shorts, not just some
@@ -22,3 +21,4 @@ if nothing regressed. Mark the item done with the date and a one-line note.
 
 ## Done
 - [x] 2026-12-09 nba: sample sheet for Kutay — `team_badge()` + `player_back()` in nba/render.py (not used by any scene yet), `python3 nba/sample_sheet.py` → nba/samples/badges_players.png. Approved by Kutay 2026-12-09 (skin tone per real player added; team colours now allowed in nba/SPEC.md).
+- [x] 2026-12-09 all: Shorts safe zone — picture lifted 130 px, captions at y=1360 (~71%), max width 900 (packet + nba). Office captions are at the top already.
