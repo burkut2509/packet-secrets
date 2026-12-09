@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-09-01",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "3 Saniye Kuralı: Pivotlar Neden Bekleyemez?",
+  "description": "Hücum oyuncusu, takımı topa sahipken boyalı alanda en fazla 3 saniye kalabilir. Sayım ne zaman durur, cezası ne, kural ne zamandan beri var? 30 saniyede anlattık.\n\n#nba #basketbol #shorts #basketbolkuralları",
+  "categoryId": "17"
+ },
+ "highlight": [
+  "üç",
+  "saniye",
+  "boyalı",
+  "alanda",
+  "şut",
+  "rakibe"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-10-violations-and-penalties",
+  "https://official.nba.com/2015-16-points-of-emphasis-memos-memo-12-the-offensive-three-second-rule/",
+  "https://en.wikipedia.org/wiki/Three_seconds_rule",
+  "https://www.basketballmanitoba.ca/2006/08/rules-history.html"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "TAHMİN ET",
+   "big": "DÜDÜK?",
+   "sub": "uzun oyuncu potanın altında bekliyor",
+   "say": "Bu uzun oyuncu potanın altında bekliyor. Sence hakem düdük çalacak mı?"
+  },
+  {
+   "type": "court",
+   "chip": "KURAL",
+   "highlight": "paint",
+   "label": "BOYALI ALAN",
+   "timer": {
+    "from": 3,
+    "to": 0,
+    "span": 0.85
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.3,
+     "team": "a",
+     "label": "5"
+    },
+    {
+     "x": 0.47,
+     "y": 0.42,
+     "team": "b",
+     "label": "4"
+    },
+    {
+     "x": 0.18,
+     "y": 0.7,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    }
+   ],
+   "say": "Evet. Takımı topa sahipken, hücum oyuncusu boyalı alanda en fazla üç saniye kalabilir."
+  },
+  {
+   "type": "court",
+   "chip": "İSTİSNA",
+   "highlight": "paint",
+   "label": "ATIŞ HAREKETİ = SAYIM DURUR",
+   "players": [
+    {
+     "x": 0.62,
+     "y": 0.4,
+     "team": "a",
+     "label": "5",
+     "ball": true,
+     "to": [
+      0.53,
+      0.16
+     ],
+     "at": 0.3,
+     "travel": 1.2
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.62,
+      0.4
+     ],
+     "to": [
+      0.53,
+      0.18
+     ],
+     "at": 0.2,
+     "color": "yellow"
+    }
+   ],
+   "say": "Ama atış hareketine başladıysa ya da alandan çıkmak üzereyse, sayım durur."
+  },
+  {
+   "type": "court",
+   "chip": "ÇIKIŞ",
+   "highlight": "paint",
+   "label": "ALANDAN ÇIK = SAYIM BİTER",
+   "players": [
+    {
+     "x": 0.45,
+     "y": 0.3,
+     "team": "a",
+     "label": "5",
+     "to": [
+      0.85,
+      0.42
+     ],
+     "at": 0.04,
+     "travel": 0.9
+    },
+    {
+     "x": 0.18,
+     "y": 0.7,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.45,
+      0.3
+     ],
+     "to": [
+      0.83,
+      0.42
+     ],
+     "at": 0.0,
+     "color": "green"
+    }
+   ],
+   "say": "Alandan çıktığında sayım biter. Top karşı takıma geçerse de sayım sıfırlanır."
+  },
+  {
+   "type": "stat",
+   "chip": "CEZA VE TARİH",
+   "name": "3 saniye ihlali",
+   "sub": "uzunlar potanın altını işgal etmesin diye",
+   "items": [
+    {
+     "value": "3",
+     "unit": " sn",
+     "label": "alanda en fazla",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1936",
+     "count": false,
+     "label": "kuralın geldiği yıl",
+     "color": "blue"
+    },
+    {
+     "value": "TOP",
+     "count": false,
+     "label": "karşı takıma geçer",
+     "color": "pink"
+    }
+   ],
+   "say": "Cezası: hücum hakkı karşı takıma geçer. Bu kural, uzunlar potanın altını işgal etmesin diye var."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolu öğrenmek için takip et."
+  }
+ ]
+}

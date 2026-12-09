@@ -1,35 +1,135 @@
 {
-  "done": [],
-  "backlog": [
-    {"format": "Kural", "topic": "3 saniye kuralı (hücum)"},
-    {"format": "Oyuncu", "topic": "Stephen Curry: üçlük devrimi"},
-    {"format": "Kural", "topic": "24 saniye şut saati ve 14 saniyeye dönmesi"},
-    {"format": "Rekor", "topic": "Wilt Chamberlain'in 100 sayılık maçı (1962)"},
-    {"format": "Kural", "topic": "Adım (travelling) kuralı ve 'gather step'"},
-    {"format": "Oyuncu", "topic": "Nikola Jokić: 2. tur 41. sıradan MVP'liğe"},
-    {"format": "Neden?", "topic": "Üçlük çizgisi neden köşelerde daha yakın?"},
-    {"format": "Kural", "topic": "Goaltending (topun düşüşte engellenmesi)"},
-    {"format": "Oyuncu", "topic": "LeBron James: NBA'in en çok sayı atan oyuncusu"},
-    {"format": "Kural", "topic": "Faul limiti: 6 faulde oyundan çıkma"},
-    {"format": "Rekor", "topic": "Tek maçta en çok asist / ribaund rekorları"},
-    {"format": "Kural", "topic": "Takım faulü ve bonus serbest atışlar"},
-    {"format": "Oyuncu", "topic": "Hedo Türkoğlu: NBA'de En Çok Gelişen Oyuncu ödülü"},
-    {"format": "Neden?", "topic": "Sezon neden 82 maç?"},
-    {"format": "Kural", "topic": "8 saniye kuralı (geri alandan çıkış)"},
-    {"format": "Oyuncu", "topic": "Alperen Şengün: All-Star seçilen ilk Türk"},
-    {"format": "Kural", "topic": "Charge vs blocking faul ve yarım daire"},
-    {"format": "Rekor", "topic": "En uzun galibiyet serisi (Lakers, 33 maç)"},
-    {"format": "Neden?", "topic": "Draft lotarisi nasıl çalışır?"},
-    {"format": "Kural", "topic": "Teknik faul nedir, kaç teknikte atılırsın?"},
-    {"format": "Oyuncu", "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı"},
-    {"format": "Kural", "topic": "Savunma 3 saniye kuralı"},
-    {"format": "Neden?", "topic": "Maaş tavanı (salary cap) nedir?"},
-    {"format": "Rekor", "topic": "Kariyerde en çok şampiyonluk (Bill Russell, 11)"},
-    {"format": "Kural", "topic": "Clear path faul"},
-    {"format": "Oyuncu", "topic": "Michael Jordan'ın 6 final MVP'si"},
-    {"format": "Kural", "topic": "Uzatma (overtime) kaç dakika?"},
-    {"format": "Neden?", "topic": "Play-in turnuvası nedir?"},
-    {"format": "Oyuncu", "topic": "Mehmet Okur: NBA şampiyonu ilk Türk oyuncu"},
-    {"format": "Kural", "topic": "Coach's challenge: koç itirazı"}
-  ]
+ "done": [
+  {
+   "format": "Kural",
+   "topic": "3 saniye kuralı (hücum)",
+   "date": "2026-12-09",
+   "id": "2026-12-09-01",
+   "title": "3 Saniye Kuralı: Pivotlar Neden Bekleyemez?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Stephen Curry: üçlük devrimi",
+   "date": "2026-12-09",
+   "id": "2026-12-09-02",
+   "title": "Stephen Curry: Tek Sezonda 402 Üçlük"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Wilt Chamberlain'in 100 sayılık maçı (1962)",
+   "date": "2026-12-09",
+   "id": "2026-12-09-03",
+   "title": "Wilt Chamberlain'in 100 Sayısı: Videosu Bile Yok"
+  }
+ ],
+ "backlog": [
+  {
+   "format": "Kural",
+   "topic": "24 saniye şut saati ve 14 saniyeye dönmesi"
+  },
+  {
+   "format": "Kural",
+   "topic": "Adım (travelling) kuralı ve 'gather step'"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Nikola Jokić: 2. tur 41. sıradan MVP'liğe"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Üçlük çizgisi neden köşelerde daha yakın?"
+  },
+  {
+   "format": "Kural",
+   "topic": "Goaltending (topun düşüşte engellenmesi)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "LeBron James: NBA'in en çok sayı atan oyuncusu"
+  },
+  {
+   "format": "Kural",
+   "topic": "Faul limiti: 6 faulde oyundan çıkma"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok asist / ribaund rekorları"
+  },
+  {
+   "format": "Kural",
+   "topic": "Takım faulü ve bonus serbest atışlar"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Hedo Türkoğlu: NBA'de En Çok Gelişen Oyuncu ödülü"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Sezon neden 82 maç?"
+  },
+  {
+   "format": "Kural",
+   "topic": "8 saniye kuralı (geri alandan çıkış)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Alperen Şengün: All-Star seçilen ilk Türk"
+  },
+  {
+   "format": "Kural",
+   "topic": "Charge vs blocking faul ve yarım daire"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En uzun galibiyet serisi (Lakers, 33 maç)"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Draft lotarisi nasıl çalışır?"
+  },
+  {
+   "format": "Kural",
+   "topic": "Teknik faul nedir, kaç teknikte atılırsın?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı"
+  },
+  {
+   "format": "Kural",
+   "topic": "Savunma 3 saniye kuralı"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Maaş tavanı (salary cap) nedir?"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Kariyerde en çok şampiyonluk (Bill Russell, 11)"
+  },
+  {
+   "format": "Kural",
+   "topic": "Clear path faul"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Michael Jordan'ın 6 final MVP'si"
+  },
+  {
+   "format": "Kural",
+   "topic": "Uzatma (overtime) kaç dakika?"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Play-in turnuvası nedir?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Mehmet Okur: NBA şampiyonu ilk Türk oyuncu"
+  },
+  {
+   "format": "Kural",
+   "topic": "Coach's challenge: koç itirazı"
+  }
+ ]
 }

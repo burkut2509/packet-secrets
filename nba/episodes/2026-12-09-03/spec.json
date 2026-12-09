@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-09-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Wilt Chamberlain'in 100 Sayısı: Videosu Bile Yok",
+  "description": "2 Mart 1962'de Wilt Chamberlain, Knicks'e karşı tek maçta 100 sayı attı. Maç televizyonda yayınlanmadı; bugün elimizde sadece birkaç fotoğraf ve son çeyreğin radyo kaydı var. 2026'da Bam Adebayo 83 sayıyla yaklaştı ama rekor hâlâ Wilt'in.\n\n#nba #basketbol #shorts #wiltchamberlain #nbarekor",
+  "categoryId": "17"
+ },
+ "highlight": [
+  "100",
+  "sayı",
+  "video",
+  "televizyonda",
+  "radyo",
+  "rekor",
+  "chamberlain'de"
+ ],
+ "sources": [
+  "https://www.nba.com/history/top-moments/1962-wilt-chamberlain-100-points",
+  "https://www.history.com/this-day-in-history/march-2/wilt-chamberlain-scores-100-points",
+  "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+  "https://www.espn.com/nba/story/_/id/7622578/nba-wilt-chamberlain-100-point-game-50-years-later",
+  "https://www.nba.com/news/most-points-scored-by-a-player-in-an-nba-game",
+  "https://www.nba.com/news/bam-adebayo-surprise-83-point-game"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NBA REKORU",
+   "big": "100 SAYI",
+   "sub": "ama tek bir video yok",
+   "say": "Tek maçta yüz sayı. En bi ey tarihinin en büyük rekoru. Ama bu maçın tek bir video kaydı bile yok.",
+   "show": "Tek maçta 100 sayı. NBA tarihinin en büyük rekoru. Ama bu maçın tek bir video kaydı bile yok."
+  },
+  {
+   "type": "stat",
+   "chip": "2 MART 1962",
+   "name": "Wilt Chamberlain",
+   "sub": "Warriors 169 - 147 Knicks · Hershey",
+   "items": [
+    {
+     "value": "100",
+     "label": "sayı",
+     "color": "orange"
+    },
+    {
+     "value": "4124",
+     "label": "salondaki seyirci",
+     "color": "blue"
+    }
+   ],
+   "say": "Wilt Chamberlain, bu rekoru Knicks'e karşı kırdı. Salonda sadece birkaç bin seyirci vardı."
+  },
+  {
+   "type": "stat",
+   "chip": "NASIL?",
+   "name": "Sayıların dökümü",
+   "items": [
+    {
+     "value": "36",
+     "label": "saha basketi",
+     "color": "orange"
+    },
+    {
+     "value": "28/32",
+     "count": false,
+     "label": "serbest atış",
+     "color": "green"
+    },
+    {
+     "value": "50,4",
+     "count": false,
+     "label": "o sezon maç başına",
+     "color": "blue"
+    }
+   ],
+   "say": "Otuz altı saha basketi, yirmi sekiz serbest atış. O sezonki ortalaması bile inanılmazdı."
+  },
+  {
+   "type": "compare",
+   "chip": "PEKİ VİDEO?",
+   "say": "Maç televizyonda yayınlanmadı. Bugün elimizde birkaç fotoğraf ve son çeyreğin radyo kaydı var.",
+   "left": {
+    "head": "YOK",
+    "color": "pink",
+    "icon": "laptop",
+    "lines": [
+     "TV yayını",
+     "video kaydı"
+    ]
+   },
+   "right": {
+    "head": "VAR",
+    "color": "green",
+    "icon": "ap",
+    "lines": [
+     "birkaç fotoğraf",
+     "radyo kaydı",
+     "(son çeyrek)"
+    ]
+   }
+  },
+  {
+   "type": "stat",
+   "chip": "EN YAKIN SKORLAR",
+   "name": "Tek maçta en çok sayı",
+   "items": [
+    {
+     "value": "100",
+     "label": "Wilt Chamberlain, 1962",
+     "color": "orange"
+    },
+    {
+     "value": "83",
+     "label": "Bam Adebayo, 2026",
+     "color": "green"
+    },
+    {
+     "value": "81",
+     "label": "Kobe Bryant, 2006",
+     "color": "blue"
+    }
+   ],
+   "say": "En çok yaklaşan, Bam Adebayo oldu. Ama rekor hâlâ Chamberlain'de."
+  },
+  {
+   "type": "cta",
+   "say": "Daha fazla basketbol rekoru için takip et."
+  }
+ ]
+}

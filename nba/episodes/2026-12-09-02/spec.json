@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-09-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Stephen Curry: Tek Sezonda 402 Üçlük",
+  "description": "2015-16 sezonunda 402 üçlükle rekor kırdı ve oy birliğiyle seçilen ilk MVP oldu. Sonra Ray Allen'ın kariyer rekorunu geçti ve 4.000 üçlüğe ulaşan ilk oyuncu oldu. Stephen Curry'nin üçlük devrimi sayılarla.\n\n#nba #basketbol #shorts #stephencurry #warriors",
+  "categoryId": "17"
+ },
+ "highlight": [
+  "402",
+  "üçlük",
+  "curry",
+  "curry'ye",
+  "ilk",
+  "4.000",
+  "değerli"
+ ],
+ "sources": [
+  "https://www.nba.com/news/stephen-curry-set-to-become-first-player-to-reach-4000-career-3-pointers-made",
+  "https://pr.nba.com/stephen-curry-2015-16-kia-nba-mvp-award-warriors",
+  "https://www.nba.com/warriors/news/curry-mvp-20160510",
+  "https://www.cbssports.com/nba/news/warriors-stephen-curry-becomes-first-nba-player-to-make-4000-3-pointers-and-5000-is-within-his-reach"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "SAYILARLA",
+   "big": "402 ÜÇLÜK",
+   "sub": "tek sezonda",
+   "say": "Tek sezonda dört yüz iki üçlük. Bu rekor Stefın Köri'ye ait.",
+   "show": "Tek sezonda 402 üçlük. Bu rekor Stephen Curry'ye ait."
+  },
+  {
+   "type": "court",
+   "chip": "ÜÇLÜK ÇİZGİSİ",
+   "highlight": "three",
+   "label": "ÇİZGİNİN DIŞI = 3 SAYI",
+   "players": [
+    {
+     "x": 0.2,
+     "y": 0.78,
+     "team": "a",
+     "label": "30",
+     "ball": true
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.22,
+      0.74
+     ],
+     "to": [
+      0.5,
+      0.1
+     ],
+     "at": 0.3,
+     "color": "yellow"
+    }
+   ],
+   "say": "O, uzaktan şutu bir istisna olmaktan çıkarıp oyunun merkezine taşıdı."
+  },
+  {
+   "type": "stat",
+   "chip": "2015-16",
+   "name": "Rekor sezon",
+   "sub": "Golden State Warriors",
+   "items": [
+    {
+     "value": "402",
+     "label": "üçlük, NBA rekoru",
+     "color": "orange"
+    },
+    {
+     "value": "131/131",
+     "count": false,
+     "label": "MVP oyu: oy birliği",
+     "color": "green"
+    }
+   ],
+   "say": "O sezon bu rekoru kırdı ve oy birliğiyle seçilen ilk en değerli oyuncu oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "KARİYER REKORU",
+   "name": "Ray Allen'ı geçti",
+   "sub": "2021, Madison Square Garden",
+   "items": [
+    {
+     "value": "2973",
+     "label": "Ray Allen'ın rekoru",
+     "color": "blue"
+    },
+    {
+     "value": "2974",
+     "label": "Curry'nin üçlüğü",
+     "color": "orange"
+    }
+   ],
+   "say": "Sonra Ray Allen'in kariyer üçlük rekorunu da geçti.",
+   "show": "Sonra Ray Allen'ın kariyer üçlük rekorunu da geçti."
+  },
+  {
+   "type": "title",
+   "chip": "13 MART 2025",
+   "big": "4.000",
+   "sub": "kariyer üçlüğü, bir ilk",
+   "say": "Ve kariyerinde dört bin üçlük sayısına ulaşan ilk oyuncu oldu.",
+   "show": "Ve kariyerinde 4.000 üçlük sayısına ulaşan ilk oyuncu oldu."
+  },
+  {
+   "type": "cta",
+   "say": "Her gün bir basketbol hikayesi için takip et."
+  }
+ ]
+}
