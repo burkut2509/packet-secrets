@@ -38,3 +38,8 @@ Before scheduling, compare the 3 new Shorts with the channel's last 9 and change
 - Never give health, finance or legal advice.
 - Call to action: these are YouTube channels — always "subscribe" / "abone ol" (screen and voice), never "follow" /
   "takip et". Office sketches may end with a short spoken or on-screen "subscribe" line after the punchline.
+  Before scheduling, grep every spec for "follow" / "takip" and LOOK at the end-card frame of the final render
+  (2026-12-10 Packet Shorts slipped through with FOLLOW because they were rendered before the renderer fix).
+- Hook frame: at 0.0–1.0 s the main visual must already be on screen (not only a caption on an empty background), and
+  the first line must be a question, a surprising number or a contradiction — not a definition ("X and Y are two
+  different jobs" is weak; "Your 'modem' is probably also your router — here's why that matters" is better).
