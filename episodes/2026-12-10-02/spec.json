@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-10-02",
+ "youtube": {
+  "title": "How VPN Works (And 3 Things It Won't Hide)",
+  "description": "A VPN encrypts everything between your device and the VPN server, so public Wi-Fi and your internet provider only see a tunnel. But it doesn't hide who you are when you log in, it doesn't hide your browsing from the VPN company, and it doesn't stop phishing or malware.\n\n#vpn #cybersecurity #privacy #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "vpn",
+  "encrypts",
+  "tunnel",
+  "three",
+  "not",
+  "log",
+  "company",
+  "phishing",
+  "malware",
+  "trust",
+  "office",
+  "provider"
+ ],
+ "scenes": [
+  {
+   "type": "flow",
+   "chip": "HOW A VPN WORKS",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "VPN server",
+    "color": "green"
+   },
+   "wire": "solid",
+   "lockAt": 0.08,
+   "packets": [
+    {
+     "label": "encrypted",
+     "dir": "right",
+     "at": 0.25,
+     "color": "green",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "3 things it won't hide",
+    "at": 0.6,
+    "color": "pink"
+   },
+   "say": "A VPN encrypts everything between you and its server. But there are three things it won't hide."
+  },
+  {
+   "type": "chain",
+   "chip": "WHO SEES WHAT",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "You",
+     "note": "real IP",
+     "color": "cyan"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi + ISP",
+     "note": "see only a tunnel",
+     "color": "dim"
+    },
+    {
+     "icon": "server",
+     "label": "VPN server",
+     "note": "decrypts + forwards",
+     "color": "green"
+    },
+    {
+     "icon": "cloud",
+     "label": "Website",
+     "note": "sees the VPN's IP",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "req",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "green"
+   },
+   "say": "Café Wi-Fi and your provider only see scrambled data going to the VPN. Websites see the VPN's IP, not yours."
+  },
+  {
+   "type": "list",
+   "chip": "3 THINGS IT WON'T HIDE",
+   "items": [
+    {
+     "text": "You, once you log in",
+     "color": "pink"
+    },
+    {
+     "text": "Your sites, from the VPN",
+     "color": "orange"
+    },
+    {
+     "text": "Phishing & malware",
+     "color": "yellow"
+    }
+   ],
+   "say": "One: when you log in, the site knows it's you. Two: the VPN company can see which sites you visit. Three: it won't stop phishing or malware on its own."
+  },
+  {
+   "type": "compare",
+   "chip": "ON THE JOB",
+   "left": {
+    "head": "Privacy VPN",
+    "lines": [
+     "hides IP from sites",
+     "you trust the VPN",
+     "not your ISP"
+    ],
+    "color": "orange",
+    "icon": "cloud"
+   },
+   "right": {
+    "head": "Work VPN",
+    "lines": [
+     "reaches office",
+     "servers securely",
+     "like being at desk"
+    ],
+    "color": "cyan",
+    "icon": "server"
+   },
+   "say": "At work, engineers use VPNs for the original reason: reaching office servers securely from anywhere."
+  },
+  {
+   "type": "title",
+   "chip": "BOTTOM LINE",
+   "icon": "lock",
+   "color": "green",
+   "big": "TRUST",
+   "sub": "moved, not removed",
+   "subColor": "orange",
+   "say": "Bottom line: a VPN doesn't remove trust. It moves it from your provider to the VPN company."
+  },
+  {
+   "type": "cta",
+   "say": "Follow for a new network secret every day."
+  }
+ ]
+}

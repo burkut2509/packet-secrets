@@ -33,21 +33,27 @@
       "id": "2026-12-09-03",
       "title": "How Undersea Cables Carry the Internet",
       "topic": "How undersea internet cables connect continents"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "2026-12-10-01",
+      "title": "Router vs Modem: What's the Difference?",
+      "topic": "What a router actually does vs a modem"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "2026-12-10-02",
+      "title": "How VPN Works (And 3 Things It Won't Hide)",
+      "topic": "What is a VPN and what it does NOT hide"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "2026-12-10-03",
+      "title": "What Is Ping? What Those ms Really Mean",
+      "topic": "Ping explained: what latency really means"
     }
   ],
   "backlog": [
-    {
-      "topic": "What a router actually does vs a modem",
-      "keyword": "router vs modem"
-    },
-    {
-      "topic": "What is a VPN and what it does NOT hide",
-      "keyword": "what is a vpn"
-    },
-    {
-      "topic": "Ping explained: what latency really means",
-      "keyword": "what is ping"
-    },
     {
       "topic": "What happens when you join public Wi-Fi (risks)",
       "keyword": "public wifi dangers"

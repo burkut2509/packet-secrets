@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-10-01",
+ "youtube": {
+  "title": "Router vs Modem: What's the Difference?",
+  "description": "Your modem and your router do two different jobs, even when your ISP puts them in one box. The modem talks to your internet provider; the router runs your home network, hands out local IPs and does NAT. Plus how to find your router's address with ip route or ipconfig.\n\n#router #modem #networking #homenetwork #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "modem",
+  "router",
+  "provider",
+  "home",
+  "network",
+  "gateway",
+  "default",
+  "wi-fi",
+  "nat",
+  "line",
+  "light",
+  "two",
+  "jobs"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "MODEM VS ROUTER",
+   "left": {
+    "head": "Modem",
+    "lines": [
+     "talks to your ISP",
+     "fiber, cable or DSL",
+     "gets 1 public IP"
+    ],
+    "color": "orange",
+    "icon": "cable"
+   },
+   "right": {
+    "head": "Router",
+    "lines": [
+     "runs your home",
+     "hands out local IPs",
+     "NAT + firewall"
+    ],
+    "color": "cyan",
+    "icon": "router"
+   },
+   "say": "Your modem and your router are two different jobs. The modem talks to your provider. The router runs your home network."
+  },
+  {
+   "type": "chain",
+   "chip": "THE PATH OUT OF YOUR HOUSE",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "note": "192.168.1.20",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "NAT, DHCP, Wi-Fi",
+     "color": "cyan"
+    },
+    {
+     "icon": "cable",
+     "label": "Modem",
+     "note": "converts the line signal",
+     "color": "orange"
+    },
+    {
+     "icon": "cloud",
+     "label": "Your ISP",
+     "note": "the internet",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "data",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Your data goes laptop, router, modem, then out over the line to your provider."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    "$ python3 lab.py route",
+    "default via 192.0.2.1 dev eth0",
+    "192.0.2.0/24 dev eth0 scope link"
+   ],
+   "title": "packet-secrets lab · routing table",
+   "highlightLines": [
+    "default via"
+   ],
+   "typeUntil": 0.35,
+   "caption": "real output · lab machine routing table",
+   "say": "In my lab, the routing table has one default route. That address is the gateway: the router every outside packet leaves through.",
+   "show": "In my lab, the routing table has one default route. That address is the gateway: the router every outside packet leaves through."
+  },
+  {
+   "type": "compare",
+   "chip": "MYTH VS FACT",
+   "left": {
+    "head": "Myth",
+    "lines": [
+     "the modem",
+     "makes your Wi-Fi"
+    ],
+    "color": "pink",
+    "icon": "cable"
+   },
+   "right": {
+    "head": "Fact",
+    "lines": [
+     "the router part",
+     "makes your Wi-Fi"
+    ],
+    "color": "green",
+    "icon": "ap"
+   },
+   "say": "Myth: the modem makes your Wi-Fi. Fact: Wi-Fi comes from the router part, even inside a combo box."
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "cable",
+   "color": "orange",
+   "big": "CHECK THE LIGHT",
+   "sub": "line or Wi-Fi?",
+   "subColor": "green",
+   "say": "Internet down? Check the modem's online light first. If it's off, the problem is the line to your provider, not your Wi-Fi."
+  },
+  {
+   "type": "cta",
+   "say": "Follow, and tomorrow you'll know one more network secret."
+  }
+ ]
+}

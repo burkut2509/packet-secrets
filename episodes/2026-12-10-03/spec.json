@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-10-03",
+ "youtube": {
+  "title": "What Is Ping? What Those ms Really Mean",
+  "description": "Ping sends an ICMP echo request and times the echo reply: the number is the round trip in milliseconds. Real ping from my lab, why latency is not the same as bandwidth, why distance sets a minimum, and why no reply doesn't always mean a server is down.\n\n#ping #latency #networking #gaming #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "ping",
+  "milliseconds",
+  "echo",
+  "request",
+  "reply",
+  "round",
+  "trip",
+  "latency",
+  "speed",
+  "distance",
+  "hundred",
+  "kilometers",
+  "firewalls",
+  "port",
+  "icmp",
+  "0.07"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    "$ python3 lab.py ping 127.0.0.1",
+    "64 bytes from 127.0.0.1: icmp_seq=1 ttl=64 time=0.068 ms",
+    "64 bytes from 127.0.0.1: icmp_seq=2 ttl=64 time=0.090 ms",
+    "64 bytes from 127.0.0.1: icmp_seq=3 ttl=64 time=0.075 ms",
+    "64 bytes from 127.0.0.1: icmp_seq=4 ttl=64 time=0.075 ms",
+    "rtt min/avg/max = 0.068/0.077/0.090 ms"
+   ],
+   "title": "packet-secrets lab · ping",
+   "highlightLines": [
+    "rtt min/avg/max"
+   ],
+   "typeUntil": 0.3,
+   "caption": "real output · ping to my own machine",
+   "say": "I just pinged my own machine: about zero point zero eight milliseconds. So what does that number actually measure?",
+   "show": "I just pinged my own machine: about 0.08 milliseconds. So what does that number actually measure?"
+  },
+  {
+   "type": "flow",
+   "chip": "HOW PING WORKS",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Server",
+    "color": "green"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "echo request",
+     "dir": "right",
+     "at": 0.1,
+     "color": "orange",
+     "travel": 1.1
+    },
+    {
+     "label": "echo reply",
+     "dir": "left",
+     "at": 0.5,
+     "color": "green",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "time = round trip",
+    "at": 0.78,
+    "color": "cyan"
+   },
+   "say": "Ping sends a tiny I C M P echo request. The other side sends an echo reply. The time is the full round trip.",
+   "show": "Ping sends a tiny ICMP echo request. The other side sends an echo reply. The time is the full round trip."
+  },
+  {
+   "type": "compare",
+   "chip": "PING IS NOT SPEED",
+   "left": {
+    "head": "Latency",
+    "lines": [
+     "one trip's delay",
+     "milliseconds",
+     "games + calls"
+    ],
+    "color": "orange",
+    "icon": "phone"
+   },
+   "right": {
+    "head": "Bandwidth",
+    "lines": [
+     "data per second",
+     "megabits/s",
+     "downloads"
+    ],
+    "color": "cyan",
+    "icon": "cable"
+   },
+   "say": "Ping is latency, not speed. A gigabit line can still have high ping if the server is far away."
+  },
+  {
+   "type": "title",
+   "chip": "DISTANCE SETS THE FLOOR",
+   "big": "+1 ms",
+   "sub": "per 100 km of fiber",
+   "subColor": "yellow",
+   "say": "Light in fiber is fast, but not instant. Every hundred kilometers adds about one millisecond to the round trip."
+  },
+  {
+   "type": "flow",
+   "chip": "ENGINEER TIP",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "lock",
+    "label": "Firewall",
+    "color": "pink"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "ping",
+     "dir": "right",
+     "at": 0.1,
+     "color": "orange",
+     "travel": 0.9
+    }
+   ],
+   "result": {
+    "text": "no reply ≠ down",
+    "at": 0.5,
+    "color": "pink"
+   },
+   "say": "And no reply doesn't always mean down. Many firewalls block ping, so engineers also test the real port, like four forty three.",
+   "show": "And no reply doesn't always mean down. Many firewalls block ping, so engineers also test the real port, like 443."
+  },
+  {
+   "type": "cta",
+   "say": "Follow for more network secrets like this, daily."
+  }
+ ]
+}
