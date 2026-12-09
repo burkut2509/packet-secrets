@@ -273,15 +273,21 @@ def team_badge(d, cx, cy, r, abbr, c1, c2, ink=None):
         sx, sy, k = cx + a * r * 0.90, cy, r * 0.10
         d.polygon([(sx + k * math.cos(math.pi / 2 + i * math.pi * 0.8), sy - k * math.sin(math.pi / 2 + i * math.pi * 0.8)) for i in range(5)], fill=c1)
 
-def player_back(d, cx, top, s, surname, number, c1, c2, skin=(150, 100, 70)):
-    """Original back-view player silhouette with surname + number (no likeness, no real uniform). Sample for approval."""
+SKIN = {"light": (238, 200, 170), "medium": (176, 122, 84), "dark": (102, 64, 42)}
+HAIR = {"light": (70, 46, 30), "medium": (40, 28, 22), "dark": (24, 18, 15)}
+
+def player_back(d, cx, top, s, surname, number, c1, c2, skin="medium"):
+    """Original back-view player silhouette with surname + number (no likeness, no real uniform).
+    skin: "light" | "medium" | "dark" (match the real player) or an RGB tuple."""
     dark = (30, 20, 16); lw = max(2, int(5 * s))
+    hair = HAIR.get(skin, (40, 28, 22)) if isinstance(skin, str) else (40, 28, 22)
+    skin = SKIN.get(skin, SKIN["medium"]) if isinstance(skin, str) else skin
     hx, hy, hr = cx, top + 70 * s, 62 * s
     d.rounded_rectangle((cx - 30 * s, hy + 40 * s, cx + 30 * s, hy + 90 * s), int(10 * s), fill=skin, outline=dark, width=lw)  # neck
     for a in (-1, 1):  # arms
         x0, x1 = cx + a * 136 * s, cx + a * 182 * s
         d.rounded_rectangle((min(x0, x1), top + 178 * s, max(x0, x1), top + 430 * s), int(23 * s), fill=skin, outline=dark, width=lw)
-    d.ellipse((hx - hr, hy - hr, hx + hr, hy + hr), fill=(40, 28, 22), outline=dark, width=lw)  # head (hair, from behind)
+    d.ellipse((hx - hr, hy - hr, hx + hr, hy + hr), fill=hair, outline=dark, width=lw)  # head (hair, from behind)
     body = [(cx - 150 * s, top + 165 * s), (cx - 70 * s, top + 145 * s), (cx + 70 * s, top + 145 * s), (cx + 150 * s, top + 165 * s),
             (cx + 132 * s, top + 470 * s), (cx - 132 * s, top + 470 * s)]
     d.polygon(body, fill=c1, outline=dark, width=lw)
