@@ -28,7 +28,7 @@ Scene types (timing values `at`, `lockAt`, `from`, `to` are fractions 0-1 of the
 | `compare` | `left` / `right`: {`head`,`lines`[≤4],`color`,`icon`}; `vs` (bool) |
 | `list` | `items`: up to 5 strings or {`text`,`color`} |
 | `terminal` | REAL tool output: `lab`: one of ["dns",name,ip] / ["tls"] / ["syn"] / ["ip",addr] / ["subnet",cidr] (runs pipeline/lab.py at render time), or `lines` for text you produced by actually running a command; `highlightLines` (substrings), `title`, `typeUntil` (0-1), `caption` |
-| `cta` | end card with the mascot + signature chime; say "Follow for one network secret every day." |
+| `cta` | end card with the mascot + signature chime; say a "subscribe" line, e.g. "Subscribe for one network secret every day." (vary the wording; always "subscribe", never "follow") |
 
 Node: `{"icon": "...", "label": "...", "color": "..."}`. Icons: laptop, phone, server, router, ap (Wi-Fi), cloud,
 hacker, lock, switch, cable. Colors: cyan, orange, green, pink, yellow, white, dim.

@@ -34,3 +34,5 @@ Before scheduling, compare the 3 new Shorts with the channel's last 9 and change
   with an example). No filler, no shock/outrage bait, no fake urgency.
 - Packet Secrets: add a practical "network engineer" angle in every Short (what you'd actually check/do on the job).
 - Never give health, finance or legal advice.
+- Call to action: these are YouTube channels — always "subscribe" / "abone ol" (screen and voice), never "follow" /
+  "takip et". Office sketches may end with a short spoken or on-screen "subscribe" line after the punchline.

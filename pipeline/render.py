@@ -234,7 +234,7 @@ def scene_cta(d, sc, t, dur):
     pulse = 1 + 0.06 * math.sin(t * 7)
     bw, bh = 560 * pulse, 170 * pulse
     rr(d, (W/2 - bw/2, 860 - bh/2, W/2 + bw/2, 860 + bh/2), 85, fill=COLORS["pink"])
-    ctext(d, (W/2, 860), "FOLLOW", font("Inter-Black.otf", int(84 * pulse)), WHITE)
+    ctext(d, (W/2, 860), "SUBSCRIBE", font("Inter-Black.otf", int(70 * pulse)), WHITE)
     ctext(d, (W/2, 1040), "@packetsecrets", font("mono", 46), COLORS["cyan"])
 
 def mascot(d, cx, cy, s, t, talk):
@@ -302,7 +302,7 @@ def scene_cta2(d, sc, t, dur):
     pulse = 1 + 0.06 * math.sin(t * 7)
     bw, bh = 560 * pulse, 160 * pulse
     rr(d, (W/2 - bw/2, 1010 - bh/2, W/2 + bw/2, 1010 + bh/2), 80, fill=COLORS["pink"])
-    ctext(d, (W/2, 1010), "FOLLOW", font("Inter-Black.otf", int(80 * pulse)), WHITE)
+    ctext(d, (W/2, 1010), "SUBSCRIBE", font("Inter-Black.otf", int(70 * pulse)), WHITE)
     ctext(d, (W/2, 1170), "@packetsecrets", font("mono", 46), COLORS["cyan"])
 
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
