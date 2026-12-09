@@ -9,3 +9,8 @@
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
 **Quality: follow /QUALITY.md before scheduling.**
+
+**Single character (from 2026-12-09):** every sketch has ONLY Dev on screen and only Dev's voice. Other people exist
+only off-screen: as chat bubbles / emails / sticky notes / phone call text on screen (generic UI, no real app brands),
+a door knock, a calendar popup, etc. Do not use the boss or coworker characters or voices. Use the "talk" and
+"meeting" sets only with Dev alone (e.g. Dev in an empty meeting room on a call).

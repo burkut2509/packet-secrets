@@ -28,8 +28,8 @@ Before scheduling, compare the 3 new Shorts with the channel's last 9 and change
 - Structure: rotate formats (myth vs fact, story, quiz/"guess first", countdown, comparison, live lab/demo). No two
   Shorts in a row with the same format; the opening line and hook style must differ every time.
 - Visuals: vary scene types, sets, colours and camera framing; the end card/CTA line must vary (rotate wording).
-- Office (Just One Tiny Fix): the outcome must change every time — Dev sometimes wins, sometimes the boss/coworker
-  is right, twist endings, running gags that evolve. Never "same situation, same ending".
+- Office (Just One Tiny Fix): the outcome must change every time — Dev sometimes wins, sometimes the off-screen
+  person (chat/email/call) is right, twist endings, running gags that evolve. Never "same situation, same ending".
 - Substance: every Short must teach or deliver something specific (a real fact, a real command output, a real rule
   with an example). No filler, no shock/outrage bait, no fake urgency.
 - Packet Secrets: add a practical "network engineer" angle in every Short (what you'd actually check/do on the job).
