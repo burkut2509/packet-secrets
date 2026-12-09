@@ -11,9 +11,9 @@ Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
 ## Content rules (important)
 - Turkish language, correct spelling and diacritics (ç, ğ, ı, İ, ö, ş, ü).
 - Every fact, number and date must be verified with a web search that same day (official NBA rulebook / NBA.com / Basketball-Reference). Prefer career/season totals that are stable; say the season when quoting a season stat. If unsure, leave it out.
-- No NBA/team logos, no player photos, no game footage, no team uniforms or official colours. Names and stats as facts are fine. Never imply this is an official NBA channel.
+- No NBA/team logos, no player photos, no game footage, no copies of real uniform designs. Team colours ARE allowed (Kutay approved 2026-12-09) on our own original drawings: `team_badge()` badges and `player_back()` figures. Names and stats as facts are fine. Never imply this is an official NBA channel.
 - Formats to rotate: "Kural" (a rule explained on the court), "Oyuncu" (one player's story + 3-4 stats), "Neden?" (why something in basketball is the way it is), "Rekor" (a record and its context).
 
 ## Player figures (helper `player_back()` in render.py, approved look 2026-12-09)
 - Skin tone must match the real player: `skin="light" | "medium" | "dark"` (Kutay's request). Back view only, surname + number, no likeness.
-- Team badges (`team_badge()`): Kutay liked the sample sheet (nba/samples/badges_players.png); the "no official colours" rule above still stands until he explicitly lifts it.
+- Team badges (`team_badge()`): approved by Kutay 2026-12-09 (see nba/samples/badges_players.png) and may be used in episodes, in team colours with the team abbreviation.

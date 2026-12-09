@@ -17,4 +17,4 @@ if nothing regressed. Mark the item done with the date and a one-line note.
 - [ ] office: Dev visual variety — shirt colours per episode, coffee mug, headphones
 
 ## Done
-- [x] 2026-12-09 nba: sample sheet for Kutay — `team_badge()` + `player_back()` in nba/render.py (not used by any scene yet), `python3 nba/sample_sheet.py` → nba/samples/badges_players.png. Awaiting Kutay's approval: nba/SPEC.md currently forbids official team colours, so badges stay out of episodes until he approves.
+- [x] 2026-12-09 nba: sample sheet for Kutay — `team_badge()` + `player_back()` in nba/render.py (not used by any scene yet), `python3 nba/sample_sheet.py` → nba/samples/badges_players.png. Approved by Kutay 2026-12-09 (skin tone per real player added; team colours now allowed in nba/SPEC.md).
