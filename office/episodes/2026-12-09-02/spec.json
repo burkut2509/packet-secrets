@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-09-02",
+ "youtube": {
+  "title": "Password Reset Revealed the Boss's Password",
+  "description": "Your new password must not match your last 12 passwords... or anyone else's.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "clock": "09:00",
+   "day": "Monday",
+   "sky": "day",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "PASSWORD\nEXPIRED",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "PASSWORD",
+     "EXPIRED",
+     "AGAIN"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Again? I changed it last month!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": [
+    "09:01",
+    "09:44"
+   ],
+   "day": "Monday",
+   "sky": "day",
+   "coffee": [
+    1,
+    4
+   ],
+   "mess": [
+    0,
+    0.6
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "Can't match your\nlast 12 passwords",
+    "color": "dark"
+   },
+   "caption": {
+    "words": [
+     "NOT",
+     "THE",
+     "LAST",
+     "12"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fluffy twelve. Fluffy thirteen. Fluffy fourteen!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "09:45",
+   "day": "Monday",
+   "sky": "day",
+   "coffee": 4,
+   "mess": 0.6,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "ALREADY IN USE\nBY: BOSS",
+    "color": "blue"
+   },
+   "caption": {
+    "words": [
+     "ALREADY",
+     "USED",
+     "BY..."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Wait. It tells me who's using it?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "09:46",
+   "day": "Monday",
+   "sky": "day",
+   "coffee": 4,
+   "mess": 0.6,
+   "sfx": [
+    "phone"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "ALREADY IN USE\nBY: BOSS",
+    "color": "blue"
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "IS",
+     "LOCKED",
+     "OUT"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev! I'm locked out again. Any idea what my password is?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "09:46",
+   "day": "Monday",
+   "sky": "day",
+   "coffee": 4,
+   "mess": 0.6,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 2.5,
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "ALREADY IN USE\nBY: BOSS",
+    "color": "blue"
+   },
+   "caption": {
+    "words": [
+     "\"FLUFFY",
+     "FOURTEEN,",
+     "SIR\""
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fluffy fourteen, sir."
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,22 @@
 {
-  "done": [],
+  "done": [
+    {
+      "premise": "Just one tiny fix at 4:55 PM on Friday (deploy breaks production)",
+      "date": "2026-12-09",
+      "title": "Friday 4:55 PM Deploy: Just One Tiny Fix"
+    },
+    {
+      "premise": "Password expired: must not match the last 12 passwords",
+      "date": "2026-12-09",
+      "title": "Password Reset Revealed the Boss's Password"
+    },
+    {
+      "premise": "The Slack message 'Hey' with nothing else",
+      "date": "2026-12-09",
+      "title": "When Your Coworker Just Says \"Hey\""
+    }
+  ],
   "backlog": [
-    "Just one tiny fix at 4:55 PM on Friday (deploy breaks production)",
     "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
     "Accidentally hitting Reply All",
     "Talking for 2 minutes while on mute",
@@ -17,7 +32,6 @@
     "The laptop update that starts right before the big presentation",
     "Being 'volunteered' for a new project",
     "Daily stand-up that is actually a sit-down for an hour",
-    "Password expired: must not match the last 12 passwords",
     "Calendar invite: 7:30 AM, no agenda",
     "The 'small favor' that becomes your whole week",
     "Pretending to type when the boss walks by",
@@ -25,7 +39,6 @@
     "When the Wi-Fi drops during your one important call",
     "Sending the file without the attachment",
     "'Let's circle back' (nobody ever circles back)",
-    "The Slack message 'Hey' with nothing else",
     "Performance review: 'meets expectations'",
     "Code works on my machine",
     "Last day before vacation: everything catches fire",

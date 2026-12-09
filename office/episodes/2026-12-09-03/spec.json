@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-09-03",
+  "youtube": {"title": "When Your Coworker Just Says \"Hey\"", "description": "\"hey\" ... and then nothing. For 45 minutes.\n\n#officehumor #worklife #shorts", "categoryId": "23"},
+  "beats": [
+    {"set": "desk", "clock": "10:02", "sky": "day", "coffee": 1, "sfx": ["ding"],
+     "cast": {"dev": {"pose": "idle", "expr": "shocked"}}, "laptop": {"mode": "text", "text": "Coworker:\nhey", "color": "blue"},
+     "caption": {"words": ["SHE", "JUST", "SAID", "\"HEY\""], "hl": 3},
+     "lines": [{"who": "dev", "text": "Just hey? No context?"}]},
+    {"set": "desk", "clock": ["10:03", "10:47"], "sky": "day", "coffee": [1, 4], "mess": [0, 0.7], "sfx": ["typing"],
+     "cast": {"dev": {"pose": "phone", "expr": "tired"}}, "laptop": {"mode": "text", "text": "Coworker\nis typing...", "color": "blue"},
+     "caption": {"words": ["STILL", "TYPING..."], "hl": 1},
+     "lines": [{"who": "dev", "text": "Am I fired? Did I break something? Is this about the fish in the microwave?"}]},
+    {"set": "desk", "clock": "10:48", "sky": "day", "coffee": 4, "mess": 0.9, "sfx": ["alarm"], "flash": true,
+     "cast": {"dev": {"pose": "arms_up", "expr": "shocked"}}, "laptop": {"mode": "text", "text": "Coworker\nstopped typing", "color": "red"},
+     "caption": {"words": ["SHE", "STOPPED", "TYPING"], "hl": 1},
+     "lines": [{"who": "dev", "text": "She stopped typing! That's even worse!"}]},
+    {"set": "talk", "sfx": ["pop"], "mess": 0.9,
+     "cast": {"coworker": {"pose": "talk", "expr": "happy"}, "dev": {"pose": "idle", "expr": "shocked"}},
+     "caption": {"words": ["JUST", "SAYING", "HEY"], "hl": 2},
+     "lines": [{"who": "coworker", "text": "Hey! I just wanted to say hey."}, {"who": "dev", "text": "Oh. Phew. Hey."}]},
+    {"set": "talk", "sfx": ["alarm"], "mess": 0.9, "dur": 2.5,
+     "cast": {"coworker": {"pose": "shrug", "expr": "neutral"}, "dev": {"pose": "facepalm", "expr": "sad"}},
+     "caption": {"words": ["YOU'RE", "PRESENTING", "IN", "5"], "hl": 3},
+     "lines": [{"who": "coworker", "text": "Oh, and you're presenting in five minutes."}]}
+  ]
+}

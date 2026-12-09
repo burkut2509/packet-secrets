@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-09-01",
+ "youtube": {
+  "title": "Friday 4:55 PM Deploy: Just One Tiny Fix",
+  "description": "One tiny fix before the weekend. What could go wrong?\n\n#officehumor #programmerhumor #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "clock": "16:55",
+   "day": "Friday",
+   "sky": "sunset",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "code"
+   },
+   "caption": {
+    "words": [
+     "FRIDAY",
+     "4:55",
+     "PM",
+     "DEPLOY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Just one tiny fix, then I'm out for the weekend."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": [
+    "16:58",
+    "16:59"
+   ],
+   "day": "Friday",
+   "sky": "sunset",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "progress",
+    "text": "DEPLOYING"
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "TINY",
+     "FIX"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Deployed. What could possibly go wrong?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "17:00",
+   "day": "Friday",
+   "sky": "sunset",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "point",
+     "expr": "angry"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "PROD\nDOWN",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "PRODUCTION:",
+     "DOWN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev. Why is the whole website showing a cat picture?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": [
+    "17:01",
+    "23:58"
+   ],
+   "day": "Friday",
+   "sky": "day>night",
+   "coffee": [
+    1,
+    8
+   ],
+   "mess": [
+    0,
+    1
+   ],
+   "sfx": [
+    "typing",
+    "whoosh"
+   ],
+   "dur": 3.5,
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "code"
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "WEEKEND"
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "set": "meeting",
+   "board": [
+    "INCIDENT REVIEW",
+    "root cause: ???"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "MONDAY",
+     "POST-MORTEM"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So, Dev. What exactly was the tiny fix?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "board": [
+    "INCIDENT REVIEW",
+    "root cause: a typo",
+    "in a comment"
+   ],
+   "sfx": [
+    "sad"
+   ],
+   "dur": 2.5,
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "WAS",
+     "A",
+     "TYPO"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I fixed a typo. In a comment."
+    }
+   ]
+  }
+ ]
+}
