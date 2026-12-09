@@ -22,3 +22,4 @@
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
 **Quality: follow /QUALITY.md before scheduling.**
+**From the field:** about every second day, one of the 3 Shorts uses an unused case from /field_cases.json (format "From the field: …"), following its rules, and marks it used.

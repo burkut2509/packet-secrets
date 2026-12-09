@@ -1,0 +1,14 @@
+{
+  "_rules": "Real situations from the channel owner's own network-engineering work, anonymized. Use at most one 'From the field' Short per day. Never add company/venue names, hostnames, IPs, AP counts, customer or vendor-support details beyond what is here; never invent what happened — tell the situation, then teach the general check/fix that is technically correct. Mark a case used with date + title.",
+  "cases": [
+    {"id": "capwap-image-stuck", "situation": "A new access point never came online: it sat in the 'downloading image' stage of joining the controller because its firmware version didn't match the controller's.", "lesson": "How APs join a wireless controller (CAPWAP discovery, join, image download) and why version mismatch traps them; what to check first.", "used": null},
+    {"id": "aaa-method-list", "situation": "Console login on some switches kept failing after central authentication (TACACS+) was set up, while others worked.", "lesson": "AAA method lists: order, the 'local' fallback, and why console and VTY lines can behave differently.", "used": null},
+    {"id": "rogue-ap", "situation": "In a large, busy Wi-Fi site, unknown access points kept showing up in the controller's rogue list.", "lesson": "What a rogue AP is, friendly vs malicious, and why you classify before you contain.", "used": null},
+    {"id": "high-density-rf", "situation": "Tuning Wi-Fi for a large indoor site with many APs: channels and power had to be managed automatically.", "lesson": "Why more APs can make Wi-Fi worse; automatic channel/power assignment (DCA/TPC) and band steering in plain words.", "used": null},
+    {"id": "snmp-v2-to-v3", "situation": "Moving switch monitoring from SNMPv2c to SNMPv3.", "lesson": "Why v2c community strings are basically passwords in clear text, and what v3 adds (auth + encryption).", "used": null},
+    {"id": "wrong-oids", "situation": "The monitoring OIDs that were supposed to return clients-per-WLAN and throughput returned nothing useful.", "lesson": "What an OID/MIB is and how to verify one yourself with snmpwalk before trusting it.", "used": null},
+    {"id": "ap-controller-move", "situation": "Moving access points from one wireless controller to another by making the new controller their primary, instead of relying on rediscovery.", "lesson": "Primary/secondary controller settings and why it's the clean way to migrate APs.", "used": null},
+    {"id": "gui-tls-error", "situation": "A controller's web GUI refused to open in a modern browser with a TLS error.", "lesson": "TLS version/cipher mismatch between old devices and new browsers, and the safe fix (update, not downgrade).", "used": null},
+    {"id": "poe-ap", "situation": "An AP kept rebooting or never powered up properly on its switch port.", "lesson": "PoE budgets and classes: why a port can be 'up' but the AP still underpowered.", "used": null}
+  ]
+}
