@@ -4,7 +4,9 @@
    (clear payoff, surprising, fits the channel, not similar to the last 6 episodes).
 2. Hooks & titles: for each Short write 3 hook lines and 3 titles; pick the pair that is most specific and curious
    without overpromising (see POSTING.md).
-3. Script: read the script aloud in your head; cut every word that doesn't move the story; ≤ 45 s.
+3. Script: read the script aloud in your head; cut filler words that don't move the story; ≤ 45 s for Office and
+   nba. Packet Secrets: never drop information to hit a length — completeness first (Kutay's decision: tech viewers
+   watch to the end); up to ~60 s is fine. Reviewers must not shorten Packet Shorts for length alone.
 4. Watch-and-revise loop — do this for EVERY one of the 3 Shorts, on the FINAL render (not only previews):
    "Watch" = extract 10 frames (evenly spaced + one at each scene start; ffmpeg -ss … -frames:v 1) and LOOK at them,
    AND transcribe the audio with timestamps (faster-whisper; nba: nba/check_audio.py) and compare it with the
