@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-10-02",
+ "youtube": {
+  "title": "Have You Tried Turning It Off and On Again?",
+  "description": "Seven hours of expert debugging vs. one button.\n\n#officehumor #techsupport #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "sad"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "LAPTOP",
+     "FROZE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Dev, my laptop froze. Can you take a look?"
+    },
+    {
+     "who": "dev",
+     "text": "Leave it to the expert."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": [
+    "10:05",
+    "17:40"
+   ],
+   "sky": "day>sunset",
+   "coffee": [
+    1,
+    3
+   ],
+   "mess": [
+    0,
+    0.8
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "code"
+   },
+   "caption": {
+    "words": [
+     "7",
+     "HOURS",
+     "OF",
+     "DEBUGGING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Kernel logs. Driver rollback. Registry. BIOS. Still frozen."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "17:41",
+   "sky": "sunset",
+   "coffee": 3,
+   "mess": 0.8,
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "STILL\nFROZEN",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "OFF",
+     "AND",
+     "ON?"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Did you try turning it off and on again?"
+    },
+    {
+     "who": "dev",
+     "text": "Please. That never actually works."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "17:42",
+   "sky": "sunset",
+   "coffee": 3,
+   "mess": 0.8,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "IT\nWORKS",
+    "color": "green"
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "WORKED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Thirty seconds later."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "17:42",
+   "sky": "sunset",
+   "coffee": 3,
+   "mess": 0.8,
+   "sfx": [
+    "sad"
+   ],
+   "dur": 2.5,
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "IT\nWORKS",
+    "color": "green"
+   },
+   "caption": {
+    "words": [
+     "SHE'S",
+     "BILLING",
+     "ME"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Thanks, expert. I'll send you my invoice."
+    }
+   ]
+  }
+ ]
+}

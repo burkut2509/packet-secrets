@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-10-03",
+ "youtube": {
+  "title": "On Mute During My Best Idea Ever",
+  "description": "Two minutes of pure genius. Then the red microphone icon.\n\n#officehumor #remotework #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "clock": "11:02",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "TEAM CALL\n12 people",
+    "color": "blue"
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "BEST",
+     "IDEA",
+     "EVER"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "And that's how we cut our cloud bill in half. Any questions?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "11:02",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "YOU ARE\nMUTED",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "2",
+     "MINUTES.",
+     "ON",
+     "MUTE."
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Muted. For two whole minutes."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "11:03",
+   "sky": "day",
+   "coffee": 2,
+   "mess": 0.5,
+   "sfx": [
+    "typing"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "TEAM CALL\nunmuted",
+    "color": "blue"
+   },
+   "caption": {
+    "words": [
+     "TAKE",
+     "TWO"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Okay, so, um, the cloud... thing. It's cheaper? I think?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "whoosh"
+   ],
+   "mess": 0.5,
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "WE",
+     "HEARD",
+     "BOTH"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Dev, your mute icon is broken. We heard both versions."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "sad"
+   ],
+   "mess": 0.5,
+   "dur": 2.5,
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "TAKE",
+     "TWO",
+     "WINS"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "The boss liked the second one. Shorter."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-10-01",
+ "youtube": {
+  "title": "Pretending to Type When the Boss Walks By",
+  "description": "Keyboard smashing as a career strategy. 10/10, would encrypt again.\n\n#officehumor #worklife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "clock": "14:47",
+   "sky": "day",
+   "coffee": 3,
+   "mess": 0.3,
+   "cast": {
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "zzz",
+    "color": "dark"
+   },
+   "caption": {
+    "words": [
+     "2:47",
+     "PM",
+     "SLUMP"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Two forty-seven p.m. Peak productivity."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "14:48",
+   "sky": "day",
+   "coffee": 3,
+   "mess": 0.3,
+   "sfx": [
+    "typing"
+   ],
+   "flash": true,
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "asdfjkl;\nqwertyuiop",
+    "color": "dark"
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "INCOMING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Look busy. Look busy. Look busy!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "14:48",
+   "sky": "day",
+   "coffee": 3,
+   "mess": 0.3,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "asdfjkl;\nqwertyuiop",
+    "color": "dark"
+   },
+   "caption": {
+    "words": [
+     "UH...",
+     "ENCRYPTION?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev. What is that?"
+    },
+    {
+     "who": "dev",
+     "text": "That's, uh, a new encryption algorithm, sir."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "sfx": [
+    "whoosh"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "board": [
+    "ASDFJKL;",
+    "Q4 STRATEGY",
+    "by Dev"
+   ],
+   "caption": {
+    "words": [
+     "EVEN",
+     "HE",
+     "CAN'T",
+     "READ",
+     "IT"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev's encryption is so strong, even he can't read it."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "sfx": [
+    "ding"
+   ],
+   "dur": 2.5,
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "board": [
+    "ASDFJKL;",
+    "Q4 STRATEGY",
+    "by Dev"
+   ],
+   "caption": {
+    "words": [
+     "HEAD",
+     "OF",
+     "SECURITY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I'm head of security now. Please don't ask me anything."
+    }
+   ]
+  }
+ ]
+}
