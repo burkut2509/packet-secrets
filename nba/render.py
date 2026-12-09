@@ -257,6 +257,44 @@ def mascot(d, cx, cy, s, t, talk):
     mo = 6 * s + 22 * s * talk
     d.ellipse((cx - 20 * s, cy + 38 * s - mo / 2, cx + 20 * s, cy + 38 * s + mo / 2), fill=(40, 20, 10))
 
+def team_badge(d, cx, cy, r, abbr, c1, c2, ink=None):
+    """Original round team badge (no real logos): two-tone ring, ball seams, abbreviation. Sample for approval."""
+    ink = ink or WHITE; dark = (30, 20, 16)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=c2, outline=dark, width=max(3, int(r * 0.05)))
+    ri = r * 0.80
+    d.ellipse((cx - ri, cy - ri, cx + ri, cy + ri), fill=c1, outline=dark, width=max(2, int(r * 0.03)))
+    sc = tuple(int(v * 0.78) for v in c1); lw = max(2, int(r * 0.035))
+    d.arc((cx - ri * 1.55, cy - ri, cx - ri * 0.30, cy + ri), -50, 50, fill=sc, width=lw)
+    d.arc((cx + ri * 0.30, cy - ri, cx + ri * 1.55, cy + ri), 130, 230, fill=sc, width=lw)
+    d.line([(cx, cy - ri), (cx, cy + ri)], fill=sc, width=lw)
+    f = fit_font(d, abbr, "Inter-Black.otf", r * 0.62, ri * 1.7)
+    ctext(d, (cx, cy + r * 0.02), abbr, f, ink)
+    for a in (-1, 1):  # two small stars on the outer ring
+        sx, sy, k = cx + a * r * 0.90, cy, r * 0.10
+        d.polygon([(sx + k * math.cos(math.pi / 2 + i * math.pi * 0.8), sy - k * math.sin(math.pi / 2 + i * math.pi * 0.8)) for i in range(5)], fill=c1)
+
+def player_back(d, cx, top, s, surname, number, c1, c2, skin=(150, 100, 70)):
+    """Original back-view player silhouette with surname + number (no likeness, no real uniform). Sample for approval."""
+    dark = (30, 20, 16); lw = max(2, int(5 * s))
+    hx, hy, hr = cx, top + 70 * s, 62 * s
+    d.rounded_rectangle((cx - 30 * s, hy + 40 * s, cx + 30 * s, hy + 90 * s), int(10 * s), fill=skin, outline=dark, width=lw)  # neck
+    for a in (-1, 1):  # arms
+        x0, x1 = cx + a * 136 * s, cx + a * 182 * s
+        d.rounded_rectangle((min(x0, x1), top + 178 * s, max(x0, x1), top + 430 * s), int(23 * s), fill=skin, outline=dark, width=lw)
+    d.ellipse((hx - hr, hy - hr, hx + hr, hy + hr), fill=(40, 28, 22), outline=dark, width=lw)  # head (hair, from behind)
+    body = [(cx - 150 * s, top + 165 * s), (cx - 70 * s, top + 145 * s), (cx + 70 * s, top + 145 * s), (cx + 150 * s, top + 165 * s),
+            (cx + 132 * s, top + 470 * s), (cx - 132 * s, top + 470 * s)]
+    d.polygon(body, fill=c1, outline=dark, width=lw)
+    d.line([(cx - 150 * s, top + 165 * s), (cx - 132 * s, top + 470 * s)], fill=c2, width=max(3, int(10 * s)))
+    d.line([(cx + 150 * s, top + 165 * s), (cx + 132 * s, top + 470 * s)], fill=c2, width=max(3, int(10 * s)))
+    d.rounded_rectangle((cx - 140 * s, top + 465 * s, cx + 140 * s, top + 600 * s), int(14 * s), fill=c1, outline=dark, width=lw)  # shorts
+    d.line([(cx, top + 520 * s), (cx, top + 600 * s)], fill=dark, width=lw)
+    for a in (-1, 1):  # legs
+        d.rounded_rectangle((cx + a * 70 * s - 32 * s, top + 600 * s, cx + a * 70 * s + 32 * s, top + 760 * s), int(18 * s), fill=skin, outline=dark, width=lw)
+    name = tr_upper(surname)
+    ctext(d, (cx, top + 210 * s), name, fit_font(d, name, "Inter-Black.otf", 44 * s, 230 * s), c2)
+    ctext(d, (cx, top + 330 * s), str(number), font("Inter-Black.otf", 150 * s), c2, stroke=0)
+
 def _packy_unused(d, cx, cy, s, t, talk):
     """Packy: the channel's packet mascot. talk = 0..1 mouth opening from voice loudness."""
     c = COLORS["cyan"]; bob = math.sin(t * 4) * 8 * s

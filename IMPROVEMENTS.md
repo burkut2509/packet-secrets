@@ -5,7 +5,6 @@ POSTING rules; after a change, render every channel's test episode with --previe
 if nothing regressed. Mark the item done with the date and a one-line note.
 
 ## Open
-- [ ] nba: sample sheet for Kutay — 6 original team-colour badges with abbreviations + 3 back-view player silhouettes (surname + number); send him the image via report link for approval
 - [ ] office: 2 new sets (kitchen/coffee machine, elevator) so sketches don't all happen at the desk
 - [ ] office: new poses (running, celebrating, hiding under desk) + matching expressions
 - [ ] all: smoother scene transitions (slide/zoom) instead of hard cuts, kept inside each scene file
@@ -18,3 +17,4 @@ if nothing regressed. Mark the item done with the date and a one-line note.
 - [ ] office: Dev visual variety — shirt colours per episode, coffee mug, headphones
 
 ## Done
+- [x] 2026-12-09 nba: sample sheet for Kutay — `team_badge()` + `player_back()` in nba/render.py (not used by any scene yet), `python3 nba/sample_sheet.py` → nba/samples/badges_players.png. Awaiting Kutay's approval: nba/SPEC.md currently forbids official team colours, so badges stay out of episodes until he approves.
