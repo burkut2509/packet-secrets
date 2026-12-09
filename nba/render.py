@@ -417,6 +417,21 @@ def scene_court(d, sc, t, dur):
     if sc.get("label"):
         ctext(d, (W / 2, 1380), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 52, 960), col(sc.get("labelColor"), "orange"))
 
+def scene_player(d, sc, t, dur):
+    """Original player card: back-view figure in team colours + original team badge (approved look)."""
+    tm = sc.get("team", {}); c1 = tuple(tm.get("c1", (40, 40, 60))); c2 = tuple(tm.get("c2", (255, 200, 60)))
+    if sc.get("name"):
+        nm = tr_upper(sc["name"])
+        ctext(d, (W/2, 470), nm, fit_font(d, nm, "Inter-Black.otf", 96, 960), WHITE)
+    a = ease(min(1, t / 0.5))
+    player_back(d, W/2 - 40, 545 + (1 - a) * 90, 0.92, sc.get("surname", ""), sc.get("number", ""), c1, c2, sc.get("skin", "medium"))
+    if tm.get("abbr") and t > 0.3:
+        b = ease(min(1, (t - 0.3) / 0.35))
+        team_badge(d, 860, 720, 105 * (0.6 + 0.4 * b), tm["abbr"], c1, c2)
+    if sc.get("sub") and t > 0.6:
+        f = fit_font(d, sc["sub"], "Inter-ExtraBold.otf", 54, 960)
+        ctext(d, (W/2, 1300), sc["sub"], f, COLORS["orange"])
+
 def lerp_c(a, b, t): return tuple(int(lerp(x, y, t)) for x, y in zip(a, b))
 
 def scene_stat(d, sc, t, dur):
@@ -442,7 +457,7 @@ def scene_stat(d, sc, t, dur):
         d.text((480, y + 70), it["label"], font=fit_font(d, it["label"], "Inter-ExtraBold.otf", 50, 460), fill=WHITE, anchor="lm")
 
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
-          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat}
+          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player}
 
 # ---------------------------------------------------------------- captions
 LIFT, CAP_Y, CAP_MAXW = 130, 1360, 900  # caption at ~71% height, away from the right-side buttons
@@ -505,17 +520,27 @@ def tts(spec, outdir):
     import soundfile as sf
     if spec.get("lang", "tr") == "tr":
         # Chatterbox Multilingual (MIT licence, commercial use OK). Weights come from Hugging Face.
-        import torch, torchaudio as ta
-        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-        torch.set_num_threads(max(1, os.cpu_count() or 4))
-        m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-        durs = []
+        # Cache per sentence (key: text + voice settings + optional "take"), so a re-render only re-voices the
+        # scenes whose text changed. Set "take": 2, 3... on a scene to force a fresh take of the same text.
+        import hashlib, shutil
+        cache = Path(spec.get("_episode_dir", outdir)) / "tts_cache"; cache.mkdir(parents=True, exist_ok=True)
+        ex, cfg = spec.get("exaggeration", 0.5), spec.get("cfgWeight", 0.5)
+        m = None; durs = []
         for i, sc in enumerate(spec["scenes"]):
-            wav = m.generate(sc["say"], language_id="tr", audio_prompt_path=str(VOICE_REF_TR),
-                             exaggeration=spec.get("exaggeration", 0.5), cfg_weight=spec.get("cfgWeight", 0.5))
-            smp = wav.squeeze(0).numpy(); sr = m.sr
-            smp = np.concatenate([smp, np.zeros(int(sr * 0.25), dtype=smp.dtype)])
-            sf.write(outdir / f"vo_{i:02d}.wav", smp, sr); durs.append(len(smp) / sr)
+            key = hashlib.sha1(f"{sc['say']}|{ex}|{cfg}|{VOICE_REF_TR.name}|{sc.get('take', 1)}".encode()).hexdigest()[:16]
+            hit = cache / f"{key}.wav"
+            if not hit.exists():
+                if m is None:
+                    import torch
+                    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+                    torch.set_num_threads(max(1, os.cpu_count() or 4))
+                    m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+                wav = m.generate(sc["say"], language_id="tr", audio_prompt_path=str(VOICE_REF_TR), exaggeration=ex, cfg_weight=cfg)
+                smp = wav.squeeze(0).numpy()
+                smp = np.concatenate([smp, np.zeros(int(m.sr * 0.25), dtype=smp.dtype)])
+                sf.write(hit, smp, m.sr)
+            shutil.copy(hit, outdir / f"vo_{i:02d}.wav")
+            smp, sr = sf.read(hit); durs.append(len(smp) / sr)
         return durs
     from kokoro_onnx import Kokoro
     k = Kokoro(str(MODELS / "kokoro.onnx"), str(MODELS / "voices.bin"))

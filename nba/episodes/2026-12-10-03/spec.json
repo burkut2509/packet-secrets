@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-10-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Köşe Üçlük Neden Daha Yakın?",
+  "categoryId": "17",
+  "description": "NBA'de üçlük çizgisi tepede 7,24 m, köşede 6,70 m. Sebep sahanın eni: çizgi köşede de uzak olsaydı oyuncuya kenar çizgiye kadar sadece 38 cm kalırdı.\n\n#nba #basketbol #shorts #üçlük #neden"
+ },
+ "highlight": [
+  "köşe",
+  "köşede",
+  "yakın",
+  "otuz",
+  "sekiz",
+  "38",
+  "kısa",
+  "genişliğinde"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Basketball_court",
+  "https://www.cbssports.com/nba/news/stats-show-that-the-short-corner-is-a-myth",
+  "https://www.si.com/college-basketball/how-far-is-the-college-three-point-line-compared-to-the-nba-line",
+  "https://global.espn.com/nba/story/_/id/38811296/wrongly-measured-3-point-line-nuggets-court-repainted-tipoff-vs-mavs",
+  "https://rcp.micro.blog/2026/05/09/the-corner-three-is-killing.html"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NEDEN?",
+   "big": "KÖŞE ÜÇLÜK",
+   "sub": "neden daha yakın?",
+   "say": "Üçlük çizgisi köşede neden daha yakın? Cevap, sahanın genişliğinde."
+  },
+  {
+   "type": "court",
+   "chip": "ÜÇLÜK ÇİZGİSİ",
+   "highlight": "three",
+   "label": "TEPE 7,24 M · KÖŞE 6,70 M",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.86,
+     "team": "a",
+     "label": "A"
+    },
+    {
+     "x": 0.05,
+     "y": 0.12,
+     "team": "a",
+     "label": "B"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.84
+     ],
+     "to": [
+      0.5,
+      0.06
+     ],
+     "at": 0.1,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.07,
+      0.12
+     ],
+     "to": [
+      0.46,
+      0.05
+     ],
+     "at": 0.5,
+     "color": "green"
+    }
+   ],
+   "say": "Tepede çizgi potaya yedi metre yirmi dört santim uzakta. Köşede ise altı metre yetmiş.",
+   "show": "Tepede çizgi potaya 7,24 metre uzakta. Köşede ise 6,70."
+  },
+  {
+   "type": "stat",
+   "chip": "SAHANIN ENİ",
+   "name": "Potadan kenar çizgiye",
+   "sub": "saha eni 15,24 m, pota tam ortada",
+   "items": [
+    {
+     "value": "7,62 m",
+     "count": false,
+     "label": "potadan kenar çizgiye",
+     "color": "blue"
+    },
+    {
+     "value": "7,24 m",
+     "count": false,
+     "label": "çizgi köşede uzak olsa",
+     "color": "orange"
+    },
+    {
+     "value": "38 cm",
+     "count": false,
+     "label": "oyuncuya kalan yer",
+     "color": "pink"
+    }
+   ],
+   "say": "Potadan kenar çizgiye yedi metre altmış iki santim var. Çizgi köşede de uzak olsaydı, oyuncuya sadece otuz sekiz santim kalırdı. Bir ayakkabı zor sığar.",
+   "show": "Potadan kenar çizgiye 7,62 metre var. Çizgi köşede de uzak olsaydı, oyuncuya sadece 38 santim kalırdı. Bir ayakkabı zor sığar."
+  },
+  {
+   "type": "title",
+   "chip": "SONUÇ",
+   "big": "EN KISA ÜÇLÜK",
+   "sub": "köşeden atılır",
+   "say": "Bu yüzden köşe, sahadaki en kısa üçlük. Takımlar da bu şutu çok sever."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun neden'lerini öğrenmek için abone ol.",
+   "show": "Basketbolun nedenlerini öğrenmek için abone ol."
+  }
+ ]
+}

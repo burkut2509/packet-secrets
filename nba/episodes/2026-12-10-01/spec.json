@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-10-01",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "24 Saniye Kuralı: Neden Tam 24?",
+  "categoryId": "17",
+  "description": "Her hücumun 24 saniyesi var. Bu sayı 1954'te basit bir hesapla bulundu: maçtaki saniyeler bölü atılan şutlar. 2018'den beri hücum ribaundunda saat 14'e dönüyor.\n\n#nba #basketbol #shorts #kurallar #şutsaati"
+ },
+ "highlight": [
+  "24",
+  "yirmi",
+  "dört",
+  "14",
+  "on",
+  "şut",
+  "saat",
+  "1954"
+ ],
+ "sources": [
+  "https://www.nba.com/history/season-recap/1954-55",
+  "https://en.wikipedia.org/wiki/Shot_clock",
+  "https://www.deseret.com/2005/11/27/19924823/history-of-the-shot-clock/",
+  "https://www.thebasketballfans.com/history/shot-clock-history/",
+  "https://www.nba.com/article/2018/09/21/nba-board-governors-approves-rule-changes",
+  "https://www.fiba.basketball/en/news/nba-implements-fibas-14-second-shot-clock-rule"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NEDEN 24?",
+   "big": "24 SANİYE",
+   "sub": "neden tam bu sayı?",
+   "say": "Her hücumun sadece yirmi dört saniyesi var. Peki neden tam yirmi dört?",
+   "show": "Her hücumun sadece 24 saniyesi var. Peki neden tam 24?"
+  },
+  {
+   "type": "court",
+   "chip": "KURAL",
+   "label": "24 SN İÇİNDE ŞUT ÇEMBERE DEĞMELİ",
+   "timer": {
+    "from": 24,
+    "to": 0,
+    "span": 1.0
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.92,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.3,
+      0.7
+     ],
+     "at": 0.1,
+     "travel": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.55,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.45,
+     "y": 0.75,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Top elinize geçince saat başlar. Süre bitmeden şut çembere değmezse, top rakibe geçer."
+  },
+  {
+   "type": "stat",
+   "chip": "1954 · BİR HESAP",
+   "name": "Danny BIASONE'un hesabı",
+   "sub": "Syracuse Nationals'ın sahibi",
+   "items": [
+    {
+     "value": "2880",
+     "label": "saniye: bir maç",
+     "color": "blue"
+    },
+    {
+     "value": "120",
+     "label": "şut: iki takım toplam",
+     "color": "green"
+    },
+    {
+     "value": "24",
+     "label": "saniye: şut başına",
+     "color": "orange"
+    }
+   ],
+   "say": "Fikir bir takım sahibinden geldi. Bir maçta iki bin sekiz yüz seksen saniye vardı, takımlar toplam yüz yirmi şut atıyordu. Böl: yirmi dört.",
+   "show": "Fikir bir takım sahibinden geldi. Bir maçta 2880 saniye vardı, takımlar toplam 120 şut atıyordu. Böl: 24."
+  },
+  {
+   "type": "court",
+   "chip": "2018'DEN BERİ",
+   "highlight": "paint",
+   "label": "HÜCUM RİBAUNDU = SAAT 14'E DÖNER",
+   "timer": {
+    "from": 14,
+    "to": 10,
+    "span": 1.0
+   },
+   "players": [
+    {
+     "x": 0.38,
+     "y": 0.22,
+     "team": "a",
+     "label": "5",
+     "ball": true
+    },
+    {
+     "x": 0.62,
+     "y": 0.25,
+     "team": "b",
+     "label": "4"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.05
+     ],
+     "to": [
+      0.4,
+      0.2
+     ],
+     "at": 0.05,
+     "color": "yellow"
+    }
+   ],
+   "say": "Bir de ince ayar var: hücum ribaundunu alırsan saat yirmi dörde değil, on dörde döner.",
+   "show": "Bir de ince ayar var: hücum ribaundunu alırsan saat 24'e değil, 14'e döner."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun kurallarını öğrenmek için abone ol."
+  }
+ ]
+}

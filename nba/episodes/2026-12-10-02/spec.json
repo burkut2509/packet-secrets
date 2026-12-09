@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-10-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Nikola Jokić: 41. Sıradan 3 MVP'ye",
+  "categoryId": "17",
+  "description": "2014 draftında 41. sıradan seçildi, o an yayında reklam dönüyordu. Sonra 3 kez MVP oldu, 2023'te şampiyonluk ve Finaller MVP'si geldi. MVP olan en geriden seçilmiş oyuncu: Nikola Jokić.\n\n#nba #basketbol #shorts #jokic #nuggets"
+ },
+ "highlight": [
+  "41.",
+  "kırk",
+  "üç",
+  "jokić",
+  "jokić'in",
+  "şampiyon",
+  "en",
+  "geriden",
+  "reklam"
+ ],
+ "sources": [
+  "https://www.si.com/nba/nikola-jokic-never-eaten-taco-bell-iconic-nba-draft-moment",
+  "https://www.cbssports.com/nba/news/is-nikola-jokic-the-most-unlikely-mvp-in-nba-history-that-depends-on-the-context-of-the-question",
+  "https://businessinsider.nl/nba-mvp-nikola-jokic-was-such-a-little-known-prospect-that-espn-played-a-taco-bell-commercial-while-he-was-drafted",
+  "https://awfulannouncing.com/nba/nikola-jokic-taco-bell-commercial.html",
+  "https://bleacherreport.com/articles/25163278-video-nikola-jokic-says-hes-never-eaten-taco-bell-after-draft-night-commercial",
+  "https://www.cbssports.com/nba/news/shai-gilgeous-alexander-mvp-thunder-back-to-back/"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "2014 DRAFTI",
+   "big": "41.",
+   "sub": "sıradan seçildi",
+   "say": "Draftta kırk birinci sıradan seçildi. Seçildiği an, yayında bir reklam dönüyordu.",
+   "show": "Draftta 41. sıradan seçildi. Seçildiği an, yayında bir reklam dönüyordu."
+  },
+  {
+   "type": "player",
+   "chip": "OYUNCU",
+   "name": "NIKOLA JOKIĆ",
+   "surname": "JOKIĆ",
+   "number": 15,
+   "skin": "light",
+   "team": {
+    "abbr": "DEN",
+    "c1": [
+     13,
+     34,
+     64
+    ],
+    "c2": [
+     255,
+     198,
+     39
+    ]
+   },
+   "sub": "Denver Nuggets · Sırbistan",
+   "say": "Bu oyuncu Nikola Yokiç. Televizyon onun seçildiği anı bile göstermedi.",
+   "show": "Bu oyuncu Nikola Jokić. Televizyon onun seçildiği anı bile göstermedi."
+  },
+  {
+   "type": "stat",
+   "chip": "SONRA NE OLDU?",
+   "name": "Reklam arasından zirveye",
+   "sub": "MVP: 2021 · 2022 · 2024",
+   "items": [
+    {
+     "value": "3",
+     "label": "kez MVP",
+     "color": "orange"
+    },
+    {
+     "value": "2023",
+     "count": false,
+     "label": "şampiyonluk",
+     "color": "green"
+    }
+   ],
+   "say": "Sonra üç kez en değerli oyuncu seçildi. İki bin yirmi üçte şampiyon oldu ve finallerin de en değerli oyuncusu oldu.",
+   "show": "Sonra üç kez en değerli oyuncu seçildi. 2023'te şampiyon oldu ve finallerin de en değerli oyuncusu oldu."
+  },
+  {
+   "type": "title",
+   "chip": "REKOR",
+   "big": "EN GERİDEN",
+   "sub": "seçilip MVP olan oyuncu",
+   "say": "Böylece en değerli oyuncu ödülünü kazanan, draftta en geriden seçilmiş oyuncu oldu."
+  },
+  {
+   "type": "title",
+   "chip": "BONUS",
+   "big": "HİÇ YEMEDİ",
+   "sub": "o reklamın restoranında",
+   "say": "Ve diyor ki, o reklam yüzünden o restoranda hiç yemek yemedi."
+  },
+  {
+   "type": "cta",
+   "say": "Her gün bir oyuncu hikayesi için abone ol."
+  }
+ ]
+}
