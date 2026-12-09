@@ -4,6 +4,11 @@ Rules: one item per run; only original drawings/sounds or MIT/Apache/CC0 code; n
 POSTING rules; after a change, render every channel's test episode with --preview, LOOK at the frames, and push only
 if nothing regressed. Mark the item done with the date and a one-line note.
 
+Channel priority (Kutay, 2026-12-09): Packet Secrets and nba1o1 are the core channels (Kutay will also film his own
+content for them), so when two items are equally important, pick the Packet/nba one first. Just One Tiny Fix may be
+replaced next week (chess, or an English NBA channel) — but its daily quality must NOT drop meanwhile; only avoid big
+long-term investments that are specific to it.
+
 ## Open
 - [ ] PRIORITY packet + nba: visuals use too little of the frame (small diagrams, tiny 2nd-line text, lots of empty space). Scale diagrams/cards up ~1.3-1.5x, minimum on-screen text size ~42 px at 1080 wide
 - [ ] PRIORITY office: bottom ~35% is empty floor — frame tighter (camera zoom on characters/desk) so faces and screen text are bigger on a phone
