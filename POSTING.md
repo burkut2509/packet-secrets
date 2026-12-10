@@ -24,3 +24,14 @@ and shift the windows ±1 h toward the slots that got the most views; note the c
 
 ## Change log
 **Night studio:** a separate night task keeps each channel 1–2 days ahead and works through /IMPROVEMENTS.md.
+
+## Buffer posting cap — MUST follow (added 2026-12-10 after two failed posts)
+Buffer (free plan) refuses a YouTube post if the channel already has 3 posts in the previous 24 hours (rolling, not
+per calendar day). Error: "The daily posting limit for this channel has been reached!". Failed posts are NOT retried.
+Rule for every new post: list the channel's sent + scheduled posts; the new dueAt must be at least 24 h 15 min after
+the channel's post that is 3 places earlier (use its sentAt if sent, else its dueAt), and every later scheduled post
+must still satisfy the same rule. Pick the random minute inside the window but never earlier than that limit; if the
+limit falls after the window end, use limit + a few minutes anyway (slots may drift later — the daily review watches
+the drift and reports if a slot leaves its window by more than 60 min).
+Reserve videos (made but failed on the cap; kept as Buffer drafts): nba 2026-12-10-01 "24 Saniye Kuralı",
+packet 2026-12-10-01 "Router vs Modem". Use one when a nightly run for that channel fails, instead of leaving a gap.
