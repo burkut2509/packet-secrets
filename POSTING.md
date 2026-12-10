@@ -29,9 +29,20 @@ and shift the windows ±1 h toward the slots that got the most views; note the c
 Buffer (free plan) refuses a YouTube post if the channel already has 3 posts in the previous 24 hours (rolling, not
 per calendar day). Error: "The daily posting limit for this channel has been reached!". Failed posts are NOT retried.
 Rule for every new post: list the channel's sent + scheduled posts; the new dueAt must be at least 24 h 15 min after
-the channel's post that is 3 places earlier (use its sentAt if sent, else its dueAt), and every later scheduled post
+the channel's post that is 3 places earlier (use its sentAt if sent, else its dueAt; 24 h 10 min for Packet Secrets and
+nba1o1), and every later scheduled post
 must still satisfy the same rule. Pick the random minute inside the window but never earlier than that limit; if the
 limit falls after the window end, use limit + a few minutes anyway (slots may drift later — the daily review watches
 the drift and reports if a slot leaves its window by more than 60 min).
 Reserve videos (made but failed on the cap; kept as Buffer drafts): nba 2026-12-10-01 "24 Saniye Kuralı",
 packet 2026-12-10-01 "Router vs Modem". Use one when a nightly run for that channel fails, instead of leaving a gap.
+
+### Channel priority under the cap (Kutay, 2026-12-10)
+- Packet Secrets and nba1o1 must NEVER have a gap: always 3 posts per day. Let their slots drift later (≈10 min/day)
+  instead of skipping; their windows may stretch by up to +2 h 30 min. Never use a "2-video reset day" on them.
+- Just One Tiny Fix absorbs all gaps: when its slots drift > 60 min past a window, give JOTF a 2-video day to reset.
+- nba1o1 weekly review video (Monday 22:00 TR): it counts toward the cap. On that day the nba1o1 daily task schedules
+  only 2 Shorts and the weekly video is the 3rd post (still 3 posts that day — no gap). Use the reserve video only
+  if a nightly run fails.
+- If Packet/nba drift would exceed +2 h 30 min, report it to Kutay in the daily review (a paid Buffer plan or a
+  one-time reset is then needed).

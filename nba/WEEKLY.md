@@ -17,7 +17,8 @@ Source: Kutay writes each week's team/player/fantasy analysis in the Claude doc
 5. Full QUALITY.md loop (3 watches). Files go to nba/weekly/<week date>/ (spec, video, review.md).
 6. Blog: write blog.md in the same folder — his analysis as a readable Turkish article with headings and a stats
    table (same facts, no new opinions). Not published anywhere yet.
-7. Schedule in Buffer on the nba1o1 channel, Monday 22:00 Türkiye time (20:00 Belgrade; if that is past, the next
+7. Schedule in Buffer on the nba1o1 channel (see the cap rule in POSTING.md: on that day only 2 daily Shorts — if 3
+   are already scheduled for that day, move the latest of them to the reserve drafts), Monday 22:00 Türkiye time (20:00 Belgrade; if that is past, the next
    day same time). Title per POSTING.md, e.g. "NBA Haftalık: …" with the week's biggest story. Short → type short;
    video → type video; categoryId 17.
 8. Mark the week in the doc heading as [İŞLENDİ] and report to Kutay in Turkish.
