@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-11-02",
+  "youtube": {
+    "title": "What Is the Cloud? It's Someone Else's Computer",
+    "description": "Your photos in the cloud live on real disks in a data center you could drive to. Why providers keep several copies, what you actually rent (SaaS, PaaS, IaaS), how the cloud differs from your own server, and why engineers spread apps across regions.\n\n#cloud #cloudcomputing #datacenter #networking #shorts",
+    "categoryId": "28"
+  },
+  "voice": "packet",
+  "speed": 1.08,
+  "highlight": ["cloud", "photos", "disk", "building", "copies", "rent", "servers", "region", "saas", "paas", "iaas", "data", "center", "pay"],
+  "scenes": [
+    {
+      "type": "chain",
+      "chip": "WHERE IS THE CLOUD?",
+      "nodes": [
+        {"icon": "phone", "label": "Your photo", "color": "cyan"},
+        {"icon": "router", "label": "Your router"},
+        {"icon": "cloud", "label": "Internet"},
+        {"icon": "server", "label": "Data center", "color": "green", "note": "a real disk"}
+      ],
+      "packet": {"label": "photo", "from": 0.0, "to": 0.75, "color": "orange"},
+      "say": "Your photos aren't in the sky. They're on a real disk, in a building you could drive to.",
+      "show": "Your photos aren't in the sky. They're on a real disk, in a building you could drive to."
+    },
+    {
+      "type": "title",
+      "chip": "WHY IT DOESN'T GET LOST",
+      "icon": "server",
+      "big": "Many copies",
+      "sub": "on different disks",
+      "subColor": "yellow",
+      "say": "The cloud is someone else's computers. Big providers keep several copies of your data, often in different buildings, so one dead disk loses nothing."
+    },
+    {
+      "type": "compare",
+      "chip": "OWN SERVER VS CLOUD",
+      "left": {"head": "Own server", "lines": ["buy up front", "you fix it", "fixed size"], "color": "orange", "icon": "server"},
+      "right": {"head": "Cloud", "lines": ["pay per use", "they fix it", "grow in minutes"], "color": "cyan", "icon": "cloud"},
+      "say": "Your own server: you buy it up front and you fix it. The cloud: you pay for what you use, and you can grow in minutes."
+    },
+    {
+      "type": "list",
+      "chip": "WHAT YOU RENT",
+      "items": [
+        {"text": "SaaS: just the app", "color": "cyan"},
+        {"text": "PaaS: you bring code", "color": "yellow"},
+        {"text": "IaaS: you rent servers", "color": "orange"}
+      ],
+      "say": "And you rent different layers. Software as a service: you just use the app. Platform: you bring your code. Infrastructure: you rent the servers themselves."
+    },
+    {
+      "type": "flow",
+      "chip": "ENGINEER TIP",
+      "left": {"icon": "server", "label": "Region A", "color": "pink"},
+      "right": {"icon": "server", "label": "Region B", "color": "green"},
+      "wire": "green",
+      "packets": [{"label": "users", "dir": "right", "at": 0.35, "color": "green", "travel": 1.2}],
+      "result": {"text": "fail over", "at": 0.6, "color": "green"},
+      "say": "The cloud is still hardware, and a whole region can go down. That's why engineers run important apps in two regions, so users fail over to the other one."
+    },
+    {
+      "type": "cta",
+      "say": "Want more secrets like this? Subscribe."
+    }
+  ]
+}

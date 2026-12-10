@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-11-01",
+ "youtube": {
+  "title": "Is Free Wi-Fi Safe? What Others Can See",
+  "description": "On free Wi-Fi, HTTPS keeps your passwords and messages encrypted, but people on the same network can still see which sites you visit and when. The bigger risk is an evil twin hotspot. Real TLS handshake from my lab, a story from the field about rogue access points, and three habits that keep you safe.\n\n#wifi #publicwifi #cybersecurity #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "free",
+  "wi-fi",
+  "https",
+  "passwords",
+  "messages",
+  "sites",
+  "evil",
+  "twin",
+  "fake",
+  "rogue",
+  "classify",
+  "contain",
+  "vpn",
+  "certificate",
+  "encrypted",
+  "auto-join"
+ ],
+ "scenes": [
+  {
+   "type": "flow",
+   "chip": "FREE WI-FI",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "hacker",
+    "label": "Same Wi-Fi",
+    "color": "pink"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "HTTPS",
+     "dir": "right",
+     "at": 0.0,
+     "color": "green",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "what can they see?",
+    "at": 0.45,
+    "color": "yellow"
+   },
+   "say": "Is free Wi-Fi safe? Here's what a stranger on the same network can actually see."
+  },
+  {
+   "type": "compare",
+   "chip": "WITH HTTPS",
+   "left": {
+    "head": "They see",
+    "lines": [
+     "site names",
+     "when you visit",
+     "how much data"
+    ],
+    "color": "pink",
+    "icon": "hacker"
+   },
+   "right": {
+    "head": "They don't",
+    "lines": [
+     "your passwords",
+     "your messages",
+     "page contents"
+    ],
+    "color": "green",
+    "icon": "lock"
+   },
+   "say": "With HTTPS, they can't read your passwords or messages. But they can still see which sites you visit, when, and how much data."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lab": [
+    "tls"
+   ],
+   "title": "packet-secrets lab · tls",
+   "highlightLines": [
+    "TLSv1.3",
+    "AES_256"
+   ],
+   "typeUntil": 0.35,
+   "caption": "real output · TLS handshake on my own machine",
+   "say": "In my lab, this is a TLS one point three handshake. After it, everything is encrypted. That's the lock protecting you on open Wi-Fi.",
+   "show": "In my lab, this is a TLS 1.3 handshake. After it, everything is encrypted. That's the lock protecting you on open Wi-Fi."
+  },
+  {
+   "type": "flow",
+   "chip": "THE REAL RISK",
+   "left": {
+    "icon": "phone",
+    "label": "Your phone"
+   },
+   "right": {
+    "icon": "hacker",
+    "label": "Fake hotspot",
+    "color": "pink"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "auto-join",
+     "dir": "right",
+     "at": 0.25,
+     "color": "orange",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "evil twin",
+    "at": 0.6,
+    "color": "pink"
+   },
+   "say": "The bigger risk is an evil twin: a fake hotspot with the same name. Your phone may join it on its own, and it can show you a fake login page."
+  },
+  {
+   "type": "chain",
+   "chip": "FROM THE FIELD",
+   "nodes": [
+    {
+     "icon": "ap",
+     "label": "Unknown AP",
+     "color": "orange",
+     "note": "shows up on site"
+    },
+    {
+     "icon": "server",
+     "label": "Rogue list",
+     "note": "wireless controller"
+    },
+    {
+     "icon": "switch",
+     "label": "Classify",
+     "color": "yellow",
+     "note": "friendly or malicious?"
+    },
+    {
+     "icon": "lock",
+     "label": "Then contain",
+     "color": "green",
+     "note": "only the malicious ones"
+    }
+   ],
+   "packet": {
+    "label": "AP",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "From the field: at a big, busy Wi-Fi site, unknown access points kept showing up in the controller's rogue list. The rule: classify first, friendly or malicious, and only then contain."
+  },
+  {
+   "type": "list",
+   "chip": "YOUR 3 HABITS",
+   "items": [
+    {
+     "text": "Turn off auto-join",
+     "color": "cyan"
+    },
+    {
+     "text": "Never skip cert warnings",
+     "color": "orange"
+    },
+    {
+     "text": "VPN on open Wi-Fi",
+     "color": "green"
+    }
+   ],
+   "say": "Your habits: turn off auto-join for open networks, never click through a certificate warning, and use a VPN on public Wi-Fi."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and get one network secret every day."
+  }
+ ]
+}

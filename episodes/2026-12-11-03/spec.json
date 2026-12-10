@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-11-03",
+ "youtube": {
+  "title": "What Is a Port? Why HTTPS Uses 443",
+  "description": "An IP address gets a packet to the right machine; the port number gets it to the right program. Why the web uses 80 and 443, real port checks from my lab, and how engineers tell a closed port from a firewall.\n\n#networking #ports #https #cybersecurity #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "port",
+  "ports",
+  "443",
+  "80",
+  "53",
+  "22",
+  "ip",
+  "address",
+  "program",
+  "refused",
+  "timeout",
+  "firewall",
+  "listening",
+  "65,535",
+  "machine",
+  "door"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "ONE IP ADDRESS",
+   "icon": "server",
+   "big": "65,535",
+   "sub": "ports on one IP",
+   "subColor": "orange",
+   "say": "One IP address, over sixty five thousand doors. So why do secure websites use door four forty three?",
+   "show": "One IP address, 65,535 doors. So why do secure websites use door 443?"
+  },
+  {
+   "type": "chain",
+   "chip": "IP VS PORT",
+   "nodes": [
+    {
+     "icon": "cloud",
+     "label": "Internet"
+    },
+    {
+     "icon": "server",
+     "label": "IP address",
+     "color": "cyan",
+     "note": "finds the machine"
+    },
+    {
+     "icon": "lock",
+     "label": "Port 443",
+     "color": "green",
+     "note": "finds the program"
+    }
+   ],
+   "packet": {
+    "label": "to :443",
+    "from": 0.1,
+    "to": 0.8,
+    "color": "orange"
+   },
+   "say": "The IP address gets your packet to the right machine. The port number gets it to the right program on that machine."
+  },
+  {
+   "type": "list",
+   "chip": "STANDARD DOORS",
+   "items": [
+    {
+     "text": "80 · HTTP",
+     "color": "orange"
+    },
+    {
+     "text": "443 · HTTPS",
+     "color": "green"
+    },
+    {
+     "text": "53 · DNS",
+     "color": "cyan"
+    },
+    {
+     "text": "22 · SSH",
+     "color": "yellow"
+    }
+   ],
+   "say": "These numbers are an official standard. Eighty for web, four forty three for secure web, fifty three for D N S, twenty two for S S H. Your browser assumes them, so you never type them.",
+   "show": "These numbers are an official standard. 80 for web, 443 for secure web, 53 for DNS, 22 for SSH. Your browser assumes them, so you never type them."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    "$ python3 -m http.server 8080 &",
+    "$ nc -zv 127.0.0.1 8080",
+    "Connection to 127.0.0.1 8080 port [tcp/http-alt] succeeded!",
+    "$ nc -zv 127.0.0.1 8081",
+    "nc: connect to 127.0.0.1 port 8081 (tcp) failed: Connection refused"
+   ],
+   "title": "packet-secrets lab · ports",
+   "highlightLines": [
+    "succeeded",
+    "refused"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · port checks on my own machine",
+   "say": "In my lab, a web server listens on port eighty eighty, and the check succeeds. Port eighty eighty one? Connection refused. Nothing is listening there.",
+   "show": "In my lab, a web server listens on port 8080, and the check succeeds. Port 8081? Connection refused. Nothing is listening there."
+  },
+  {
+   "type": "compare",
+   "chip": "ENGINEER TIP",
+   "left": {
+    "head": "Refused",
+    "lines": [
+     "host answered",
+     "nothing listening"
+    ],
+    "color": "orange",
+    "icon": "server"
+   },
+   "right": {
+    "head": "Timeout",
+    "lines": [
+     "no answer",
+     "often a firewall"
+    ],
+    "color": "pink",
+    "icon": "lock"
+   },
+   "say": "Engineers read the error. Refused means the host answered, but no program is on that port. A timeout usually means a firewall silently dropped it."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe so you never miss a network secret."
+  }
+ ]
+}
