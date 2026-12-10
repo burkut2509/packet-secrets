@@ -29,11 +29,24 @@
       "premise": "Talking for 2 minutes while on mute",
       "date": "2026-12-10",
       "title": "On Mute During My Best Idea Ever"
+    },
+    {
+      "premise": "Accidentally hitting Reply All",
+      "date": "2026-12-11",
+      "title": "Reply All to 4,000 People by Accident"
+    },
+    {
+      "premise": "Code works on my machine",
+      "date": "2026-12-11",
+      "title": "It Works on My Machine (So We Shipped It)"
+    },
+    {
+      "premise": "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
+      "date": "2026-12-11",
+      "title": "The Quick 15-Minute Meeting That Took 3 Hours"
     }
   ],
   "backlog": [
-    "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
-    "Accidentally hitting Reply All",
     "'Can you see my screen?' (sharing the wrong window)",
     "The printer that only breaks when you're in a hurry",
     "Asking for a day off: 'we're a family here'",
@@ -52,7 +65,6 @@
     "Sending the file without the attachment",
     "'Let's circle back' (nobody ever circles back)",
     "Performance review: 'meets expectations'",
-    "Code works on my machine",
     "Last day before vacation: everything catches fire",
     "Company 'pizza party' instead of a raise",
     "Coffee machine broken: office productivity graph"

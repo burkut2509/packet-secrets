@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-11-02",
+  "youtube": {"title": "It Works on My Machine (So We Shipped It)", "description": "The code only runs on one laptop in the whole world. The boss found a solution.\n\n#programmerhumor #officehumor #shorts", "categoryId": "23"},
+  "beats": [
+    {"set": "talk", "sfx": ["pop"],
+     "cast": {"coworker": {"pose": "point", "expr": "angry"}, "dev": {"pose": "shrug", "expr": "happy"}},
+     "caption": {"words": ["WORKS", "ON", "MY", "MACHINE"], "hl": 3},
+     "lines": [{"who": "coworker", "text": "Dev, your code crashes on every server we own."},
+               {"who": "dev", "text": "Weird. It works on my machine."}]},
+    {"set": "desk", "clock": "15:10", "sky": "day", "coffee": 2, "sfx": ["ding"],
+     "cast": {"dev": {"pose": "point", "expr": "happy"}},
+     "laptop": {"mode": "text", "text": "ALL TESTS\nPASSED", "color": "green"},
+     "caption": {"words": ["MY", "LAPTOP:", "FLAWLESS"], "hl": 2},
+     "lines": [{"who": "dev", "text": "See? All green. Must be your servers."}]},
+    {"set": "meeting", "sfx": ["alarm"],
+     "board": ["SERVERS: CRASH", "staging: crash", "backup: crash", "Dev's laptop: fine"],
+     "cast": {"boss": {"pose": "idle", "expr": "neutral"}, "dev": {"pose": "idle", "expr": "happy"}, "coworker": {"pose": "point", "expr": "angry"}},
+     "caption": {"words": ["ONLY", "HIS", "LAPTOP"], "hl": 1},
+     "lines": [{"who": "coworker", "text": "It runs on exactly one computer on Earth. His."}]},
+    {"set": "meeting",
+     "board": ["SERVERS: CRASH", "staging: crash", "backup: crash", "Dev's laptop: fine"],
+     "cast": {"boss": {"pose": "talk", "expr": "happy"}, "dev": {"pose": "arms_up", "expr": "happy"}, "coworker": {"pose": "idle", "expr": "shocked"}},
+     "caption": {"words": ["THE", "BOSS", "HAS", "A", "PLAN"], "hl": 4},
+     "lines": [{"who": "boss", "text": "Then the solution is obvious."},
+               {"who": "boss", "text": "We ship Dev's laptop to the customer. Overnight."}]},
+    {"set": "desk", "clock": "09:05", "sky": "day", "coffee": 1, "sfx": ["ding"], "dur": 2.5,
+     "cast": {"dev": {"pose": "idle", "expr": "shocked"}, "boss": {"pose": "talk", "expr": "happy"}},
+     "laptop": {"mode": "text", "text": "LAPTOP\nIN TRANSIT", "color": "blue"},
+     "caption": {"words": ["YOU", "SHIP", "NEXT"], "hl": 1},
+     "lines": [{"who": "boss", "text": "Great news! It works. Now they want the developer too. Your flight's at six."}]}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-11-03",
+  "youtube": {"title": "The Quick 15-Minute Meeting That Took 3 Hours", "description": "\"Quick sync, in and out.\" Three hours and one font later...\n\n#officehumor #meetings #shorts", "categoryId": "23"},
+  "beats": [
+    {"set": "meeting", "clock": "14:00", "sfx": ["pop"],
+     "board": ["QUICK SYNC", "15 min, tops"],
+     "cast": {"boss": {"pose": "talk", "expr": "happy"}, "dev": {"pose": "idle", "expr": "neutral"}, "coworker": {"pose": "idle", "expr": "neutral"}},
+     "caption": {"words": ["15", "MINUTES.", "TOPS."], "hl": 0},
+     "lines": [{"who": "boss", "text": "Quick fifteen-minute sync. In and out. I promise."}]},
+    {"set": "meeting", "clock": ["14:15", "15:40"], "sfx": ["whoosh"], "mess": [0, 0.7], "dur": 3,
+     "board": ["QUICK SYNC", "1. the font", "2. the font", "3. the font?"],
+     "cast": {"boss": {"pose": "point", "expr": "happy"}, "dev": {"pose": "sleep", "expr": "tired"}, "coworker": {"pose": "facepalm", "expr": "tired"}},
+     "caption": {"words": ["STILL", "ON", "ITEM", "1"], "hl": 3},
+     "lines": [{"who": "boss", "text": "Back to the font. Is it too... fonty?"}]},
+    {"set": "meeting", "clock": "17:02", "sfx": ["ding"], "mess": 0.9,
+     "board": ["QUICK SYNC", "font: Arial", "(again)"],
+     "cast": {"boss": {"pose": "talk", "expr": "happy"}, "dev": {"pose": "idle", "expr": "tired"}, "coworker": {"pose": "idle", "expr": "tired"}},
+     "caption": {"words": ["3", "HOURS", "LATER"], "hl": 1},
+     "lines": [{"who": "boss", "text": "Great progress, team. Let's book a follow-up."}]},
+    {"set": "meeting", "clock": "17:03", "mess": 0.9,
+     "board": ["QUICK SYNC", "font: Arial", "(again)"],
+     "cast": {"boss": {"pose": "idle", "expr": "happy"}, "dev": {"pose": "arms_up", "expr": "happy"}, "coworker": {"pose": "phone", "expr": "happy"}},
+     "caption": {"words": ["SHE", "SAVED", "US?"], "hl": 1},
+     "lines": [{"who": "coworker", "text": "Already booked it."},
+               {"who": "dev", "text": "Wait, you're on our side?"}]},
+    {"set": "meeting", "clock": "17:03", "sfx": ["sad"], "mess": 0.9, "dur": 2.5,
+     "board": ["NEXT: QUICK SYNC", "tomorrow 8:00", "15 min, tops"],
+     "cast": {"boss": {"pose": "idle", "expr": "happy"}, "dev": {"pose": "facepalm", "expr": "sad"}, "coworker": {"pose": "shrug", "expr": "happy"}},
+     "caption": {"words": ["TOMORROW,", "8", "AM"], "hl": 1},
+     "lines": [{"who": "coworker", "text": "Quick fifteen minutes. Tomorrow at eight."}]}
+  ]
+}

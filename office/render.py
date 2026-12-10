@@ -195,15 +195,16 @@ def caption(d, cap, t):
     words, hl = cap.get("words", []), cap.get("hl")
     if not words: return
     size = 92
-    while sum(d.textlength(w + " ", font=font("Inter-Black.otf", size)) for w in words) > 1000 and size > 40: size -= 4
+    gapw = lambda fo: fo.getlength(" ") + 0.3 * fo.size  # extra ~0.3 em so word chips never touch
+    while sum(d.textlength(w, font=font("Inter-Black.otf", size)) + gapw(font("Inter-Black.otf", size)) for w in words) > 1000 and size > 40: size -= 4
     pop = ease(t / 0.15)
     f = font("Inter-Black.otf", size * (0.85 + 0.15 * pop))
-    tw = sum(d.textlength(w + " ", font=f) for w in words); x = W / 2 - tw / 2; y = 230
+    g = gapw(f); tw = sum(d.textlength(w, font=f) + g for w in words) - g; x = W / 2 - tw / 2; y = 230
     for i, w in enumerate(words):
         ww = d.textlength(w, font=f)
         if i == hl: d.rounded_rectangle((x - 14, y - f.size * 0.68, x + ww + 14, y + f.size * 0.56), 22, fill=YEL, outline=INK, width=7)
         d.text((x, y), w, font=f, fill=INK if i == hl else WHITE, anchor="lm", stroke_width=0 if i == hl else 10, stroke_fill=INK)
-        x += d.textlength(w + " ", font=f)
+        x += ww + g
 
 def draw(beat, t, dur, talks, mess_base):
     im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
