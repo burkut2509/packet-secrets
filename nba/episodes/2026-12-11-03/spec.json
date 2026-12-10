@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-11-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "NBA Rekorları: Tek Maçta 30 Asist, 55 Ribaund",
+  "categoryId": "17",
+  "description": "Scott Skiles 30 Aralık 1990'da Denver'a karşı 30 asist yaptı; o güne kadarki en iyisi 18'di. Wilt Chamberlain 24 Kasım 1960'ta Boston'a karşı 55 ribaund aldı ama maçı kaybetti. 1976'dan beri kimse tek maçta 40 ribaunda bile ulaşamadı.\n\n#nba #basketbol #shorts #rekor #nbatarihi"
+ },
+ "highlight": [
+  "30",
+  "otuz",
+  "55",
+  "elli",
+  "beş",
+  "18",
+  "on",
+  "sekiz",
+  "kırk",
+  "40",
+  "kaybetti"
+ ],
+ "sources": [
+  "https://www.nba.com/magic/news/remembering-scott-skiles-30-assist-game-25-years-later",
+  "https://www.nba.com/news/most-assists-by-a-player-in-a-single-nba-game",
+  "https://www.guinnessworldrecords.com/world-records/640351-most-assists-by-an-individual-in-an-nba-game",
+  "https://www.nba.com/news/the-most-rebounds-by-a-player-in-a-single-nba-game",
+  "https://www.guinnessworldrecords.com/world-records/428474-most-rebounds-in-an-nba-game",
+  "https://www.history.com/this-day-in-history/november-24/wilt-chamberlain-sets-nba-rebounds-record",
+  "https://www.foxsports.com/stories/nba/one-done-twenty-five-years-ago-the-orlando-magics-scott-skiles-dished-30-assists",
+  "https://www.basketball-reference.com/boxscores/196011240PHW.html",
+  "https://en.wikipedia.org/wiki/List_of_NBA_single-game_rebounding_leaders"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "TEK MAÇ REKORLARI",
+   "left": {
+    "head": "ASİST",
+    "big": "30",
+    "lines": [
+     "Scott Skiles",
+     "1990"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "RİBAUND",
+    "big": "55",
+    "lines": [
+     "Wilt Chamberlain",
+     "1960"
+    ],
+    "color": "green"
+   },
+   "vs": true,
+   "say": "Tek maçta otuz asist, tek maçta elli beş ribaund. İki rekor da hâlâ duruyor.",
+   "show": "Tek maçta 30 asist, tek maçta 55 ribaund. İki rekor da hâlâ duruyor.",
+   "delays": [
+    0,
+    0.04
+   ]
+  },
+  {
+   "type": "stat",
+   "chip": "30 ARALIK 1990",
+   "name": "SCOTT SKILES",
+   "sub": "Orlando Magic · Denver'a karşı",
+   "items": [
+    {
+     "value": "30",
+     "label": "asist, tek maçta",
+     "color": "orange"
+    },
+    {
+     "value": "18",
+     "label": "önceki kariyer rekoru",
+     "color": "blue"
+    }
+   ],
+   "say": "Orlando'dan Scot Skayls, Denver'a karşı otuz asist yaptı. Oysa o güne kadarki en iyisi sadece on sekizdi.",
+   "show": "Orlando'dan Scott Skiles, Denver'a karşı 30 asist yaptı. Oysa o güne kadarki en iyisi sadece 18'di."
+  },
+  {
+   "type": "title",
+   "chip": "18 → 30",
+   "big": "+12",
+   "sub": "kariyer rekoruna tek gecede",
+   "say": "Yani kendi en iyisini tek gecede on iki asistle geçti. Ve otuz asist, En Bi Ey tarihinde bir ilkti.",
+   "show": "Yani kendi en iyisini tek gecede 12 asistle geçti. Ve 30 asist, NBA tarihinde bir ilkti."
+  },
+  {
+   "type": "stat",
+   "chip": "24 KASIM 1960",
+   "name": "WILT CHAMBERLAIN",
+   "sub": "Philadelphia Warriors · Boston'a karşı",
+   "items": [
+    {
+     "value": "55",
+     "label": "ribaund, tek maçta",
+     "color": "green"
+    },
+    {
+     "value": "3",
+     "label": "sayı farkla yenildiler",
+     "color": "pink"
+    }
+   ],
+   "say": "Ribaund rekoru daha eski. Vilt Çembırlen, Boston'a karşı elli beş ribaund aldı. Ama takımı maçı kaybetti.",
+   "show": "Ribaund rekoru daha eski. Wilt Chamberlain, Boston'a karşı 55 ribaund aldı. Ama takımı maçı kaybetti."
+  },
+  {
+   "type": "stat",
+   "chip": "1976'DAN BERİ",
+   "name": "KİMSE 40 ALAMADI",
+   "sub": "en yakını: Moses Malone, 1979",
+   "items": [
+    {
+     "value": "37",
+     "label": "ribaund: Moses Malone",
+     "color": "blue"
+    },
+    {
+     "value": "40",
+     "label": "ribaunda ulaşan yok",
+     "color": "pink"
+    }
+   ],
+   "say": "Bin dokuz yüz yetmiş altıdan beri kimse tek maçta kırk ribaunda bile ulaşamadı. En yakını, Mozis Malon'un otuz yedisi.",
+   "show": "1976'dan beri kimse tek maçta 40 ribaunda bile ulaşamadı. En yakını, Moses Malone'un 37'si."
+  },
+  {
+   "type": "cta",
+   "say": "Kırılmayan rekorlar için abone ol."
+  }
+ ]
+}

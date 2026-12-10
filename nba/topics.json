@@ -41,28 +41,37 @@
    "date": "2026-12-10",
    "id": "2026-12-10-03",
    "title": "Köşe Üçlük Neden Daha Yakın?"
+  },
+  {
+   "format": "Kural",
+   "topic": "Adım (travelling) kuralı ve 'gather step'",
+   "date": "2026-12-11",
+   "id": "2026-12-11-01",
+   "title": "Adım Kuralı: NBA'de 3 Adım Neden Çalınmıyor?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "LeBron James: NBA'in en çok sayı atan oyuncusu",
+   "date": "2026-12-11",
+   "id": "2026-12-11-02",
+   "title": "LeBron James: 39 Yıllık Rekoru Nasıl Kırdı?"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok asist / ribaund rekorları",
+   "date": "2026-12-11",
+   "id": "2026-12-11-03",
+   "title": "NBA Rekorları: Tek Maçta 30 Asist, 55 Ribaund"
   }
  ],
  "backlog": [
   {
    "format": "Kural",
-   "topic": "Adım (travelling) kuralı ve 'gather step'"
-  },
-  {
-   "format": "Kural",
    "topic": "Goaltending (topun düşüşte engellenmesi)"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "LeBron James: NBA'in en çok sayı atan oyuncusu"
   },
   {
    "format": "Kural",
    "topic": "Faul limiti: 6 faulde oyundan çıkma"
-  },
-  {
-   "format": "Rekor",
-   "topic": "Tek maçta en çok asist / ribaund rekorları"
   },
   {
    "format": "Kural",

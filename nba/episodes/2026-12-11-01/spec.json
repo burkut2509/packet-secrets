@@ -1,0 +1,211 @@
+{
+ "id": "2026-12-11-01",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Adım Kuralı: NBA'de 3 Adım Neden Çalınmıyor?",
+  "categoryId": "17",
+  "description": "NBA'de oyuncular topu aldıktan sonra üç adım atıyor gibi görünür. Sırrı 'gather' yani toplama anı: topu topladıktan sonra iki adım hakkın var, toplarken yerde olan ayak sayılmaz. NBA bu tanımı 2019'da kural kitabına yazdı.\n\n#nba #basketbol #shorts #kurallar #adım"
+ },
+ "highlight": [
+  "üç",
+  "3",
+  "iki",
+  "2",
+  "toplama",
+  "sayılmaz",
+  "ihlal",
+  "adım"
+ ],
+ "sources": [
+  "https://official.nba.com/new-language-in-nba-rule-book-regarding-traveling-violations/",
+  "https://videorulebook.nba.com/archive/legal-play-gather-and-then-takes-2-steps",
+  "https://videorulebook.nba.com/archive/travel-on-drive-too-many-steps-after-gather",
+  "https://www.nba.com/news/board-governors-clarification-traveling-official-release"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "ADIM MI?",
+   "label": "1 · 2 · 3 ADIM?",
+   "players": [
+    {
+     "x": 0.82,
+     "y": 0.92,
+     "team": "a",
+     "label": "7",
+     "ball": true,
+     "to": [
+      0.6,
+      0.32
+     ],
+     "at": 0.05,
+     "travel": 2.4
+    },
+    {
+     "x": 0.4,
+     "y": 0.45,
+     "team": "b",
+     "label": "4"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.82,
+      0.92
+     ],
+     "to": [
+      0.69,
+      0.76
+     ],
+     "at": 0.05,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.69,
+      0.73
+     ],
+     "to": [
+      0.77,
+      0.56
+     ],
+     "at": 0.28,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.76,
+      0.53
+     ],
+     "to": [
+      0.62,
+      0.36
+     ],
+     "at": 0.5,
+     "color": "yellow"
+    }
+   ],
+   "say": "Bu oyuncu topu aldıktan sonra üç adım atıyor. Peki hakem neden düdük çalmıyor?",
+   "show": "Bu oyuncu topu aldıktan sonra 3 adım atıyor. Peki hakem neden düdük çalmıyor?"
+  },
+  {
+   "type": "title",
+   "chip": "SIR: TOPLAMA ANI",
+   "big": "TOPLAMA",
+   "sub": "\"gather\" anı",
+   "say": "Sır, toplama anında. Oyuncu topu iki eliyle tuttuğu an, topu toplamış olur."
+  },
+  {
+   "type": "court",
+   "chip": "KURAL",
+   "highlight": "paint",
+   "label": "TOPLARKEN BASAN AYAK SAYILMAZ",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.74,
+     "y": 0.72,
+     "team": "a",
+     "label": "0"
+    },
+    {
+     "x": 0.66,
+     "y": 0.52,
+     "team": "a",
+     "label": "1"
+    },
+    {
+     "x": 0.58,
+     "y": 0.32,
+     "team": "a",
+     "label": "2",
+     "ball": true
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.74,
+      0.72
+     ],
+     "to": [
+      0.66,
+      0.55
+     ],
+     "at": 0.3,
+     "color": "green"
+    },
+    {
+     "from": [
+      0.66,
+      0.52
+     ],
+     "to": [
+      0.59,
+      0.35
+     ],
+     "at": 0.55,
+     "color": "green"
+    }
+   ],
+   "say": "Kural şöyle: topu topladıktan sonra iki adım hakkın var. Toplarken yere basan ayak ise sayılmaz.",
+   "show": "Kural şöyle: topu topladıktan sonra 2 adım hakkın var. Toplarken yere basan ayak ise sayılmaz."
+  },
+  {
+   "type": "court",
+   "chip": "DÜDÜK!",
+   "label": "3. ADIM = ADIM İHLALİ",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.66,
+     "y": 0.52,
+     "team": "a",
+     "label": "1"
+    },
+    {
+     "x": 0.58,
+     "y": 0.32,
+     "team": "a",
+     "label": "2"
+    },
+    {
+     "x": 0.5,
+     "y": 0.14,
+     "team": "a",
+     "label": "3",
+     "ball": true
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.58,
+      0.32
+     ],
+     "to": [
+      0.51,
+      0.17
+     ],
+     "at": 0.25,
+     "color": "pink"
+    }
+   ],
+   "say": "Ama iki adımdan sonra bir adım daha atarsan, bu adım ihlali olur. Top rakibe geçer."
+  },
+  {
+   "type": "title",
+   "chip": "KURAL KİTABI",
+   "big": "2019",
+   "sub": "toplama anı yazıya geçti",
+   "say": "En Bi Ey bu toplama anını, iki bin on dokuzda kural kitabına resmen yazdı.",
+   "show": "NBA bu toplama anını, 2019'da kural kitabına resmen yazdı."
+  },
+  {
+   "type": "cta",
+   "say": "Hakemi senden önce anlamak için abone ol."
+  }
+ ]
+}

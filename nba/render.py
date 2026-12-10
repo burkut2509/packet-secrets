@@ -202,7 +202,8 @@ def scene_chain(d, sc, t, dur):
                 d.text((x - 110, y), p["label"], font=font("mono", 34), fill=col(p.get("color"), "orange"), anchor="rm")
 
 def scene_compare(d, sc, t, dur):
-    for side, cx, delay in (("left", 290, 0.15), ("right", 790, 0.45)):
+    dl = sc.get("delays", [0.15, 0.45])  # nba: [0, 0.05] when the compare is the hook (cards on screen at once)
+    for side, cx, delay in (("left", 290, dl[0]), ("right", 790, dl[1])):
         b = sc.get(side)
         if not b: continue
         a = ease((t - delay * dur) / 0.4)
@@ -213,6 +214,8 @@ def scene_compare(d, sc, t, dur):
         ctext(d, (cx, top + 90), tr_upper(b["head"]), fit_font(d, tr_upper(b["head"]), "Inter-Black.otf", 72, 400), c)
         if b.get("icon"):
             icon(d, b["icon"], cx, top + 300, c, 0.6)
+        elif b.get("big"):  # big number in the card's empty middle (nba)
+            ctext(d, (cx, top + 290), str(b["big"]), fit_font(d, str(b["big"]), "Inter-Black.otf", 210, 400), WHITE)
         for i, line in enumerate(b.get("lines", [])[:4]):
             ctext(d, (cx, top + 470 + i * 62), line, fit_font(d, line, "Inter-SemiBold.otf", 44, 400), WHITE)
     if sc.get("vs", False):

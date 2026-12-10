@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-11-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "LeBron James: 39 Yıllık Rekoru Nasıl Kırdı?",
+  "categoryId": "17",
+  "description": "Kareem Abdul-Jabbar'ın 38.387 sayılık rekoru 1984'ten beri duruyordu. LeBron James Şubat 2023'te Oklahoma City'ye karşı bir fadeaway şutla onu geçti, Kareem de salondaydı. Mart 2024'te 40.000 sayıyı geçen ilk oyuncu oldu.\n\n#nba #basketbol #shorts #lebronjames #lakers"
+ },
+ "highlight": [
+  "39",
+  "otuz",
+  "dokuz",
+  "38.387",
+  "40.000",
+  "kırk",
+  "bin",
+  "ilk",
+  "lebron"
+ ],
+ "sources": [
+  "https://www.npr.org/2023/02/07/1152839238/lebron-james-nba-scoring-record-kareem-abdul-jabbar",
+  "https://www.nbcnews.com/news/us-news/lebron-james-breaks-nba-scoring-record-38388th-point-surpassing-kareem-rcna69064",
+  "https://www.cbssports.com/nba/news/lebron-james-breaks-nba-scoring-record-25-numbers-to-know-as-one-of-sports-most-hallowed-marks-falls",
+  "https://www.nba.com/lakers/history/history-day-in-photos-lebron-scoring-record",
+  "https://www.cbssports.com/nba/news/watch-lebron-james-scores-his-40000th-career-point-at-home-against-nuggets",
+  "https://nbcsports.com/nba/news/watch-lebron-james-become-first-player-in-nba-history-to-reach-40-000-career-points"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "39 YILLIK REKOR",
+   "name": "LEBRON JAMES",
+   "surname": "JAMES",
+   "number": 6,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "sub": "Şubat 2023 · Lakers",
+   "say": "Neredeyse otuz dokuz yıl, kimse bu rekoru geçemedi. Sonra LeBron Ceyms geldi.",
+   "show": "Neredeyse 39 yıl, kimse bu rekoru geçemedi. Sonra LeBron James geldi."
+  },
+  {
+   "type": "stat",
+   "chip": "ESKİ REKOR",
+   "name": "KAREEM ABDUL-JABBAR",
+   "sub": "1984'ten beri NBA'in sayı kralı",
+   "items": [
+    {
+     "value": "38.387",
+     "label": "kariyer sayısı",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1984",
+     "count": false,
+     "label": "rekorun başladığı yıl",
+     "color": "orange"
+    }
+   ],
+   "say": "Rekor, Kerim Abdul Cabbar'ındı: otuz sekiz bin üç yüz seksen yedi sayı. Bin dokuz yüz seksen dörtten beri ondaydı.",
+   "show": "Rekor, Kareem Abdul-Jabbar'ındı: 38387 sayı. 1984'ten beri ondaydı."
+  },
+  {
+   "type": "court",
+   "chip": "ŞUBAT 2023 · OKC'YE KARŞI",
+   "label": "38.388. SAYI",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.72,
+     "y": 0.42,
+     "team": "a",
+     "label": "6",
+     "ball": true,
+     "to": [
+      0.8,
+      0.5
+     ],
+     "at": 0.15,
+     "travel": 0.8
+    },
+    {
+     "x": 0.62,
+     "y": 0.36,
+     "team": "b",
+     "label": "",
+     "to": [
+      0.68,
+      0.42
+     ],
+     "at": 0.15,
+     "travel": 0.8
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.8,
+      0.48
+     ],
+     "to": [
+      0.5,
+      0.08
+     ],
+     "at": 0.45,
+     "color": "orange"
+    }
+   ],
+   "say": "Şubat iki bin yirmi üç, Oklahoma Siti'ye karşı. Geriye düşerek attığı bir şutla rekor onun oldu.",
+   "show": "Şubat 2023, Oklahoma City'ye karşı. Geriye düşerek attığı bir şutla rekor onun oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "SONRA NE OLDU?",
+   "name": "BİR YIL SONRA",
+   "sub": "NBA tarihinde bir ilk",
+   "items": [
+    {
+     "value": "40.000",
+     "count": false,
+     "label": "sayıyı geçen ilk oyuncu",
+     "color": "green"
+    },
+    {
+     "value": "2024",
+     "count": false,
+     "label": "Mart, Denver'a karşı",
+     "color": "orange"
+    }
+   ],
+   "say": "Bir yıl sonra, Mart iki bin yirmi dörtte, kırk bin sayıyı geçen ilk oyuncu oldu.",
+   "show": "Bir yıl sonra, Mart 2024'te, 40 bin sayıyı geçen ilk oyuncu oldu."
+  },
+  {
+   "type": "title",
+   "chip": "O GECE",
+   "big": "KAREEM",
+   "sub": "salondan izledi",
+   "say": "Ve o gece Kerim de salondaydı. Rekorunun kırılışını yerinden izledi.",
+   "show": "Ve o gece Kareem de salondaydı. Rekorunun kırılışını yerinden izledi."
+  },
+  {
+   "type": "cta",
+   "say": "Bir efsane hikayesi daha için abone ol."
+  }
+ ]
+}
