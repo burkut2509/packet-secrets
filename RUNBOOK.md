@@ -23,3 +23,6 @@
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
 **Quality: follow /QUALITY.md before scheduling.**
 **From the field:** about every second day, one of the 3 Shorts uses an unused case from /field_cases.json (format "From the field: …"), following its rules, and marks it used.
+**Titles (daily review 2026-12-10, Buffer data 12-08…12-10):** concrete question/benefit titles ("Public vs Private IP
+Address Explained" 608 views, "How Undersea Cables Carry the Internet" 589) beat "… in 30/40 Seconds" titles (65 and 145
+views). Prefer a concrete topic + curiosity; use "in N seconds" at most once a week.

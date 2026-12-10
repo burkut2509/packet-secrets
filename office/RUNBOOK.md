@@ -12,3 +12,7 @@
 
 **Main character:** Dev is the fixed lead and is in every sketch. Other characters (boss, coworker, new ones) may
 appear as needed; vary who appears and how the sketch ends.
+
+**Variety inside a day (daily review 2026-12-10):** the 3 Shorts of a day use at least 2 different sets, and no two of
+them show the same character line-up (e.g. not boss + Dev + ops at the meeting table twice). Max 3 characters at the
+meeting table; check in the preview that no arm or head overlaps a neighbour.
