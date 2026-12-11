@@ -62,13 +62,30 @@
    "date": "2026-12-11",
    "id": "2026-12-11-03",
    "title": "NBA Rekorları: Tek Maçta 30 Asist, 55 Ribaund"
+  },
+  {
+   "format": "Kural",
+   "topic": "Goaltending (topun düşüşte engellenmesi)",
+   "date": "2026-12-12",
+   "id": "2026-12-12-01",
+   "title": "Goaltending Nedir? Bu Blok Neden Sayı Oldu?"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Sezon neden 82 maç?",
+   "date": "2026-12-12",
+   "id": "2026-12-12-02",
+   "title": "NBA Sezonu Neden 82 Maç? Cevap 1967'de"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Hedo Türkoğlu: NBA'de En Çok Gelişen Oyuncu ödülü",
+   "date": "2026-12-12",
+   "id": "2026-12-12-03",
+   "title": "Hedo Türkoğlu: Bir Sezonda 13'ten 19,5 Sayıya"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "Goaltending (topun düşüşte engellenmesi)"
-  },
   {
    "format": "Kural",
    "topic": "Faul limiti: 6 faulde oyundan çıkma"
@@ -76,14 +93,6 @@
   {
    "format": "Kural",
    "topic": "Takım faulü ve bonus serbest atışlar"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Hedo Türkoğlu: NBA'de En Çok Gelişen Oyuncu ödülü"
-  },
-  {
-   "format": "Neden?",
-   "topic": "Sezon neden 82 maç?"
   },
   {
    "format": "Kural",

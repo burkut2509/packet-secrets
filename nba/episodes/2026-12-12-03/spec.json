@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-12-03",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Hedo Türkoğlu: Bir Sezonda 13'ten 19,5 Sayıya",
+  "categoryId": "17",
+  "description": "Hedo Türkoğlu 2006-07'de maç başı 13,3 sayı atıyordu; 2007-08'de Orlando'da 19,5 sayı, 5,7 ribaund ve 5 asist ortalaması yakaladı ve NBA'in En Çok Gelişen Oyuncu ödülünü kazandı. Bir yıl sonra Orlando'yla NBA finaline çıktı.\n\n#nba #basketbol #shorts #hedoturkoglu #orlandomagic"
+ },
+ "highlight": [
+  "hedo",
+  "türkoğlu",
+  "on",
+  "üç",
+  "dokuz",
+  "buçuk",
+  "ödül",
+  "ödülü",
+  "gelişen",
+  "finaline",
+  "13",
+  "19,5",
+  "16."
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hedo_T%C3%BCrko%C4%9Flu",
+  "https://the.honoluluadvertiser.com/article/2008/Apr/28/br/hawaii80428037.html",
+  "https://www.statscrew.com/basketball/stats/p-turkohe01",
+  "https://www.nba.com/magic/news/orlando-magic-35th-anniversary-spotlight-hedo-turkoglu"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "13 → 19,5",
+   "name": "HEDO TÜRKOĞLU",
+   "surname": "TÜRKOĞLU",
+   "number": 15,
+   "skin": "light",
+   "team": {
+    "abbr": "ORL",
+    "c1": [
+     0,
+     125,
+     197
+    ],
+    "c2": [
+     196,
+     206,
+     211
+    ]
+   },
+   "sub": "2007-08 · Orlando",
+   "say": "Bir sezonda maç başı on üç sayıdan on dokuz buçuğa. Bu sıçrama Hedo Türkoğlu'na bir En Bi Ey ödülü getirdi.",
+   "show": "Bir sezonda maç başı 13 sayıdan 19,5'e. Bu sıçrama Hedo Türkoğlu'na bir NBA ödülü getirdi."
+  },
+  {
+   "type": "stat",
+   "chip": "2000 DRAFTI",
+   "name": "SACRAMENTO KINGS",
+   "sub": "Efes Pilsen'den NBA'e",
+   "items": [
+    {
+     "value": "16.",
+     "label": "sıradan seçildi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2000",
+     "label": "draft yılı",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "İki binde Sakramento onu draftta on altıncı sıradan seçti.",
+   "show": "2000'de Sacramento onu draftta 16. sıradan seçti."
+  },
+  {
+   "type": "stat",
+   "chip": "SIÇRAMA",
+   "name": "2007-08 SEZONU",
+   "sub": "Orlando Magic · maç başı",
+   "items": [
+    {
+     "value": "13,3",
+     "label": "önceki sezon sayı",
+     "color": "dim",
+     "count": false
+    },
+    {
+     "value": "19,5",
+     "label": "sayı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "5,7",
+     "label": "ribaund",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "5,0",
+     "label": "asist",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "İki bin yedi, sekiz sezonunda maç başı on dokuz buçuk sayı, beş virgül yedi ribaund ve beş asist ortalaması yakaladı.",
+   "show": "2007-08 sezonunda maç başı 19,5 sayı, 5,7 ribaund ve 5 asist ortalaması yakaladı."
+  },
+  {
+   "type": "title",
+   "chip": "2008 · NBA ÖDÜLÜ",
+   "big": "EN ÇOK GELİŞEN",
+   "sub": "Oyuncu Ödülü",
+   "color": "yellow",
+   "say": "Ve iki bin sekizde, En Bi Ey'in En Çok Gelişen Oyuncu ödülünü kazandı.",
+   "show": "Ve 2008'de, NBA'in En Çok Gelişen Oyuncu ödülünü kazandı."
+  },
+  {
+   "type": "stat",
+   "chip": "SONRASI",
+   "name": "BİR YIL SONRA",
+   "sub": "Orlando ile",
+   "items": [
+    {
+     "value": "2009",
+     "label": "NBA finali",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "15",
+     "label": "NBA sezonu",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2016",
+     "label": "federasyon başkanı",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Bir yıl sonra Orlando'yla En Bi Ey finaline çıktı. On beş sezon oynadı, iki bin on altıdan beri de federasyon başkanı.",
+   "show": "Bir yıl sonra Orlando'yla NBA finaline çıktı. 15 sezon oynadı, 2016'dan beri de federasyon başkanı."
+  },
+  {
+   "type": "cta",
+   "say": "Türk oyuncuların En Bi Ey hikayeleri için abone ol.",
+   "show": "Türk oyuncuların NBA hikayeleri için abone ol."
+  }
+ ]
+}

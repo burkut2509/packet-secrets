@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-12-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA Sezonu Neden 82 Maç? Cevap 1967'de",
+  "categoryId": "17",
+  "description": "NBA'de her takım 1967-68 sezonundan beri 82 maç oynuyor. O yıl lig 12 takıma çıktı: kendi grubundaki 5 rakiple 8'er, diğer gruptaki 6 takımla 7'şer maç, toplam 82. Bugün 30 takımla hesap değişti ama sayı aynı kaldı.\n\n#nba #basketbol #shorts #neden #nbatarihi"
+ },
+ "highlight": [
+  "82",
+  "seksen",
+  "iki",
+  "1967",
+  "neden",
+  "sekizer",
+  "yedişer",
+  "otuz",
+  "aynı",
+  "gelir"
+ ],
+ "sources": [
+  "https://www.nbcsports.com/nba/news/why-are-there-82-games-anyway-nobody-really-knows",
+  "https://www.foxbusiness.com/sports/nba-82-game-regular-season-schedule",
+  "https://dunkest.com/en/nba/news/194538/how-nba-works"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NEDEN?",
+   "big": "82 MAÇ",
+   "sub": "neden 80 değil?",
+   "subColor": "yellow",
+   "say": "En Bi Ey'de her takım tam seksen iki maç oynar. Neden seksen değil de seksen iki?",
+   "show": "NBA'de her takım tam 82 maç oynar. Neden 80 değil de 82?"
+  },
+  {
+   "type": "title",
+   "chip": "1967-68 SEZONU",
+   "big": "12 TAKIM",
+   "sub": "iki yeni takım katıldı",
+   "color": "blue",
+   "say": "Lig bile kesin nedenini açıklamıyor. Ama hesap, bin dokuz yüz altmış yedide on iki takımla kuruldu.",
+   "show": "Lig bile kesin nedenini açıklamıyor. Ama hesap, 1967'de 12 takımla kuruldu."
+  },
+  {
+   "type": "stat",
+   "chip": "1967'NİN HESABI",
+   "name": "5 × 8 + 6 × 7",
+   "sub": "kendi grubu + diğer grup",
+   "items": [
+    {
+     "value": "40",
+     "label": "5 rakiple 8'er maç",
+     "color": "orange"
+    },
+    {
+     "value": "42",
+     "label": "6 takımla 7'şer maç",
+     "color": "blue"
+    },
+    {
+     "value": "82",
+     "label": "toplam maç",
+     "color": "green"
+    }
+   ],
+   "say": "Her takım, kendi grubundaki beş rakiple sekizer, diğer gruptaki altı takımla yedişer maç yaptı. Toplam: seksen iki.",
+   "show": "Her takım, kendi grubundaki 5 rakiple sekizer, diğer gruptaki 6 takımla yedişer maç yaptı. Toplam: 82."
+  },
+  {
+   "type": "stat",
+   "chip": "BUGÜN",
+   "name": "30 TAKIM",
+   "sub": "hesap değişti, sayı aynı",
+   "items": [
+    {
+     "value": "16",
+     "label": "tümen rakipleriyle",
+     "color": "orange"
+    },
+    {
+     "value": "36",
+     "label": "konferans rakipleriyle",
+     "color": "blue"
+    },
+    {
+     "value": "30",
+     "label": "diğer konferansla",
+     "color": "yellow"
+    },
+    {
+     "value": "82",
+     "label": "yine 82",
+     "color": "green"
+    }
+   ],
+   "say": "Bugün lig otuz takım. Tümen rakipleriyle on altı, konferansla otuz altı, diğer konferansla otuz maç. Yine seksen iki.",
+   "show": "Bugün lig 30 takım. Tümen rakipleriyle 16, konferansla 36, diğer konferansla 30 maç. Yine 82."
+  },
+  {
+   "type": "compare",
+   "chip": "NEDEN KISALMIYOR?",
+   "left": {
+    "head": "82 maç",
+    "big": "41",
+    "lines": [
+     "iç saha maçı",
+     "bilet + yayın"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "Kısa sezon",
+    "big": "−",
+    "lines": [
+     "daha az bilet",
+     "daha az gelir"
+    ],
+    "color": "pink"
+   },
+   "say": "Peki neden kısaltılmıyor? Çünkü daha az iç saha maçı, daha az bilet ve yayın geliri demek.",
+   "delays": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun neden böyle olduğunu öğrenmek için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-12-01",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Goaltending Nedir? Bu Blok Neden Sayı Oldu?",
+  "categoryId": "17",
+  "description": "Top potaya doğru düşerken ona dokunmak yasak: buna goaltending denir. Savunma yaparsa şut ikilikse iki, üçlükse üç sayı verilir; hücum yaparsa sayı iptal olur. Kural 1944'te üniversite basketbolunda, uzun pivotlar yüzünden geldi.\n\n#nba #basketbol #shorts #kurallar #goaltending"
+ },
+ "highlight": [
+  "blok",
+  "sayı",
+  "neden",
+  "goaltending",
+  "goltending",
+  "yasak",
+  "düşerken",
+  "iki",
+  "üç",
+  "iptal",
+  "1944"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-11-basket-interference-goaltending",
+  "https://jr.nba.com/goaltending/",
+  "https://en.wikipedia.org/wiki/Goaltending_(basketball)",
+  "https://soonersports.com/news/2012/12/28/208392302"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TEMİZ BLOK?",
+   "label": "BLOK GEÇERSİZ · SAYI VERİLDİ",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.72,
+     "team": "a",
+     "label": "7"
+    },
+    {
+     "x": 0.3,
+     "y": 0.3,
+     "team": "b",
+     "label": "4",
+     "to": [
+      0.44,
+      0.16
+     ],
+     "at": 0.25,
+     "travel": 0.7
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.68
+     ],
+     "to": [
+      0.5,
+      0.16
+     ],
+     "at": 0.0,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.47,
+      0.16
+     ],
+     "to": [
+      0.12,
+      0.3
+     ],
+     "at": 0.45,
+     "color": "pink"
+    }
+   ],
+   "say": "Bu blok temiz görünüyor. Ama hakem sayıyı verdi. Neden?"
+  },
+  {
+   "type": "title",
+   "chip": "KURALIN ADI",
+   "big": "GOALTENDING",
+   "sub": "düşen topa dokunmak yasak",
+   "say": "Bunun adı goltending. Top potaya doğru düşerken ona dokunmak yasak.",
+   "show": "Bunun adı goaltending. Top potaya doğru düşerken ona dokunmak yasak."
+  },
+  {
+   "type": "court",
+   "chip": "NE ZAMAN YASAK?",
+   "label": "TEPE NOKTASINDAN SONRA DOKUNMA",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.78,
+     "y": 0.62,
+     "team": "a",
+     "label": "7"
+    },
+    {
+     "x": 0.56,
+     "y": 0.3,
+     "team": "b",
+     "label": "4"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.76,
+      0.58
+     ],
+     "to": [
+      0.64,
+      0.12
+     ],
+     "at": 0.05,
+     "color": "green"
+    },
+    {
+     "from": [
+      0.64,
+      0.12
+     ],
+     "to": [
+      0.52,
+      0.12
+     ],
+     "at": 0.35,
+     "color": "pink"
+    }
+   ],
+   "say": "Şut tepe noktasını geçti ve girme şansı var. Bu andan sonra topa dokunursan, ihlal olur."
+  },
+  {
+   "type": "court",
+   "chip": "ÇEMBER VE PANYA",
+   "highlight": "paint",
+   "label": "PANYADAN İNEN TOP DA YASAK",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.42,
+     "y": 0.22,
+     "team": "b",
+     "label": "4"
+    },
+    {
+     "x": 0.62,
+     "y": 0.5,
+     "team": "a",
+     "label": "7"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.6,
+      0.46
+     ],
+     "to": [
+      0.5,
+      0.04
+     ],
+     "at": 0.05,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.5,
+      0.04
+     ],
+     "to": [
+      0.5,
+      0.12
+     ],
+     "at": 0.4,
+     "color": "pink"
+    }
+   ],
+   "say": "Top çemberin üstündeyken ya da panyaya çarpıp potaya inerken de aynı kural geçerli."
+  },
+  {
+   "type": "compare",
+   "chip": "CEZASI",
+   "left": {
+    "head": "Savunma",
+    "big": "+2/+3",
+    "lines": [
+     "sayı geçerli",
+     "ikilik ya da üçlük"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "Hücum",
+    "big": "0",
+    "lines": [
+     "sayı iptal",
+     "top rakibe"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "say": "Savunma yaparsa, şut ikilikse iki, üçlükse üç sayı verilir. Hücum yaparsa sayı iptal, top rakibe geçer.",
+   "delays": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "type": "title",
+   "chip": "NEREDEN ÇIKTI?",
+   "big": "1944",
+   "sub": "uzunlar topu çemberden çeliyordu",
+   "say": "Kural bin dokuz yüz kırk dörtte üniversite basketbolunda geldi. Çünkü uzun pivotlar, topu çemberin üstünden çeliyordu.",
+   "show": "Kural 1944'te üniversite basketbolunda geldi. Çünkü uzun pivotlar, topu çemberin üstünden çeliyordu."
+  },
+  {
+   "type": "cta",
+   "say": "Kuralları maçtan önce öğrenmek için abone ol."
+  }
+ ]
+}
