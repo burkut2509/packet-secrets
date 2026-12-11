@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-12-03",
+ "youtube": {
+  "title": "How NAT Lets Your Whole House Share One IP",
+  "description": "Your phone, laptop and TV all reach the internet through one public IP address. NAT explained step by step: how the router rewrites addresses and ports, the translation table that sends each reply to the right device, the one-line Linux rule from my lab, and why port forwarding exists.\n\n#nat #networking #ipaddress #homenetwork #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "nat",
+  "public",
+  "private",
+  "ip",
+  "port",
+  "ports",
+  "table",
+  "router",
+  "reply",
+  "masquerade",
+  "forwarding",
+  "40002",
+  "laptop"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "ONE IP · MANY DEVICES",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Phone, laptop, TV",
+     "note": "private 192.168.1.x"
+    },
+    {
+     "icon": "router",
+     "label": "Home router",
+     "color": "cyan",
+     "note": "one public IP"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet"
+    }
+   ],
+   "packet": {
+    "label": "request",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Every device in your house goes online with the same public IP address. So how does each reply find the right device?"
+  },
+  {
+   "type": "flow",
+   "chip": "STEP 1 · GOING OUT",
+   "left": {
+    "icon": "laptop",
+    "label": "192.168.1.31"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Router",
+    "color": "cyan"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "from .31:51514",
+     "dir": "right",
+     "at": 0.08,
+     "color": "orange",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "→ 203.0.113.7:40002",
+    "at": 0.5,
+    "color": "cyan"
+   },
+   "say": "When your laptop sends a packet, the router swaps its private address for the house's public IP, and often picks a new port number too."
+  },
+  {
+   "type": "list",
+   "chip": "STEP 2 · NAT TABLE",
+   "items": [
+    {
+     "text": "phone .20:51514 ↔ 40001",
+     "color": "orange"
+    },
+    {
+     "text": "laptop .31:51514 ↔ 40002",
+     "color": "cyan"
+    },
+    {
+     "text": "TV .44:60210 ↔ 40003",
+     "color": "green"
+    }
+   ],
+   "say": "It writes every swap into a table. Two devices can even use the same port inside. Outside, the router gives them different ports."
+  },
+  {
+   "type": "flow",
+   "chip": "STEP 3 · THE REPLY",
+   "left": {
+    "icon": "router",
+    "label": "Router",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Website"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "to :40002",
+     "dir": "left",
+     "at": 0.08,
+     "color": "green",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "table → laptop",
+    "at": 0.5,
+    "color": "green"
+   },
+   "say": "The reply comes back to port forty thousand and two. The router looks it up in the table and forwards it to your laptop.",
+   "show": "The reply comes back to port 40002. The router looks it up in the table and forwards it to your laptop."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    "$ iptables -t nat -A POSTROUTING -s 192.168.1.0/24 -o wan0 -j MASQUERADE",
+    "$ iptables -t nat -nvL POSTROUTING | tr -s ' '",
+    "Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)",
+    " pkts bytes target prot opt in out source destination ",
+    " 0 0 MASQUERADE 0 -- * wan0 192.168.1.0/24 0.0.0.0/0 "
+   ],
+   "title": "packet-secrets lab · linux nat",
+   "highlightLines": [
+    "MASQUERADE"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · rule added on my lab machine (test interface wan0)",
+   "say": "On a Linux router it's one rule. In my lab: masquerade everything from the home network going out the internet side."
+  },
+  {
+   "type": "compare",
+   "chip": "ENGINEER TIP",
+   "left": {
+    "head": "Outbound",
+    "lines": [
+     "table entry made",
+     "works by itself"
+    ],
+    "color": "green",
+    "icon": "laptop"
+   },
+   "right": {
+    "head": "Inbound",
+    "lines": [
+     "no table entry",
+     "nowhere to go"
+    ],
+    "color": "pink",
+    "icon": "server"
+   },
+   "say": "That's why a camera or game server at home can't be reached from outside. A new incoming connection has no table entry, so the router doesn't know where to send it. Port forwarding adds that entry by hand."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and tomorrow you get another network secret."
+  }
+ ]
+}

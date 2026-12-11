@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-12-01",
+ "youtube": {
+  "title": "TCP vs UDP: Why Video Calls Choose UDP",
+  "description": "TCP checks that every byte arrives; UDP just sends and moves on. Guess which one carries your video call, see the difference in a real test from my lab, and learn why HTTP/3 runs on UDP and what engineers check when calls stutter.\n\n#tcp #udp #networking #tcpvsudp #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "tcp",
+  "udp",
+  "video",
+  "call",
+  "handshake",
+  "lost",
+  "refused",
+  "5",
+  "quic",
+  "http/3",
+  "firewall",
+  "blocked"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "GUESS FIRST",
+   "icon": "cable",
+   "big": "TCP or UDP?",
+   "sub": "which one carries your video call",
+   "subColor": "orange",
+   "say": "Your video call uses one of these two. One checks every byte, the other doesn't care if packets get lost. Guess which one."
+  },
+  {
+   "type": "flow",
+   "chip": "TCP · RELIABLE",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Server",
+    "color": "cyan"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "SYN",
+     "dir": "right",
+     "at": 0.12,
+     "color": "orange",
+     "travel": 0.8
+    },
+    {
+     "label": "SYN-ACK",
+     "dir": "left",
+     "at": 0.3,
+     "color": "green",
+     "travel": 0.8
+    },
+    {
+     "label": "ACK",
+     "dir": "right",
+     "at": 0.48,
+     "color": "cyan",
+     "travel": 0.8
+    }
+   ],
+   "result": {
+    "text": "numbered · acked · resent",
+    "at": 0.7,
+    "color": "cyan"
+   },
+   "say": "TCP shakes hands first. Sin, sin-ack, ack. Then every piece of data is numbered, confirmed, and sent again if it gets lost.",
+   "show": "TCP shakes hands first. SYN, SYN-ACK, ACK. Then every piece of data is numbered, confirmed, and sent again if it gets lost."
+  },
+  {
+   "type": "flow",
+   "chip": "UDP · FAST",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Server",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "data",
+     "dir": "right",
+     "at": 0.05,
+     "color": "orange",
+     "travel": 0.7
+    },
+    {
+     "label": "data",
+     "dir": "right",
+     "at": 0.25,
+     "color": "orange",
+     "travel": 0.7
+    },
+    {
+     "label": "data",
+     "dir": "right",
+     "at": 0.45,
+     "color": "orange",
+     "travel": 0.7
+    }
+   ],
+   "result": {
+    "text": "no handshake · no resend",
+    "at": 0.65,
+    "color": "orange"
+   },
+   "say": "UDP skips all of that. No handshake, no confirmations. It sends the packets and moves on."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    ">>> tcp.connect(('127.0.0.1', 9999))",
+    "ConnectionRefusedError: [Errno 111] Connection refused",
+    ">>> udp.sendto(b'hello', ('127.0.0.1', 9999))",
+    "5"
+   ],
+   "title": "packet-secrets lab · tcp vs udp",
+   "highlightLines": [
+    "refused",
+    "5"
+   ],
+   "typeUntil": 0.6,
+   "caption": "real output · port 9999 on my own machine, nothing listening",
+   "say": "In my lab, nothing listens on port ninety nine ninety nine. TCP tries to connect and is refused. UDP sends five bytes anyway, with no error.",
+   "show": "In my lab, nothing listens on port 9999. TCP tries to connect and is refused. UDP sends 5 bytes anyway, with no error."
+  },
+  {
+   "type": "list",
+   "chip": "THE ANSWER",
+   "items": [
+    {
+     "text": "Video calls · UDP",
+     "color": "orange"
+    },
+    {
+     "text": "Downloads · TCP",
+     "color": "cyan"
+    },
+    {
+     "text": "Email · TCP",
+     "color": "cyan"
+    },
+    {
+     "text": "HTTP/3 · QUIC on UDP",
+     "color": "green"
+    }
+   ],
+   "say": "The answer is UDP. A late video frame is useless, so skipping it beats waiting. Downloads and email need every byte, so they use TCP. And H T T P three runs QUIC on top of UDP.",
+   "show": "The answer is UDP. A late video frame is useless, so skipping it beats waiting. Downloads and email need every byte, so they use TCP. And HTTP/3 runs QUIC on top of UDP."
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "lock",
+   "big": "UDP blocked?",
+   "sub": "calls fall back to TCP",
+   "subColor": "yellow",
+   "say": "Engineer tip: if calls stutter on one network but websites load fine, check if a firewall blocks UDP. Many call apps then fall back to TCP, and quality drops."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe and get one network secret every day."
+  }
+ ]
+}

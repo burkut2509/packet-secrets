@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-12-02",
+ "youtube": {
+  "title": "Firewall Explained: How It Decides Allow or Drop",
+  "description": "A basic firewall never reads your message: it judges each packet by five values on the outside, then walks its rules top-down until one matches. A real drop rule tested in my lab, why replies still get back in (stateful firewalls), and the default-deny habit engineers use.\n\n#firewall #cybersecurity #networking #iptables #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "firewall",
+  "rule",
+  "rules",
+  "drop",
+  "dropped",
+  "allow",
+  "deny",
+  "five",
+  "port",
+  "ports",
+  "stateful",
+  "timed",
+  "3",
+  "log"
+ ],
+ "scenes": [
+  {
+   "type": "flow",
+   "chip": "AT THE FIREWALL",
+   "left": {
+    "icon": "cloud",
+    "label": "Internet"
+   },
+   "right": {
+    "icon": "lock",
+    "label": "Firewall",
+    "color": "pink"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "to port 22",
+     "dir": "right",
+     "at": 0.05,
+     "color": "orange",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "DROPPED",
+    "at": 0.5,
+    "color": "pink"
+   },
+   "say": "A firewall just dropped this packet without reading a word of it. So what did it actually look at?"
+  },
+  {
+   "type": "list",
+   "chip": "THE FIVE-TUPLE",
+   "items": [
+    {
+     "text": "Source IP",
+     "color": "cyan"
+    },
+    {
+     "text": "Destination IP",
+     "color": "cyan"
+    },
+    {
+     "text": "Protocol · TCP / UDP",
+     "color": "yellow"
+    },
+    {
+     "text": "Source port",
+     "color": "orange"
+    },
+    {
+     "text": "Destination port",
+     "color": "orange"
+    }
+   ],
+   "say": "A basic firewall checks five values on the outside: where it's from, where it's going, the protocol, and both port numbers. Engineers call it the five-tuple."
+  },
+  {
+   "type": "chain",
+   "chip": "RULES · TOP DOWN",
+   "nodes": [
+    {
+     "icon": "lock",
+     "label": "Rule 1: allow 443",
+     "color": "green",
+     "note": "HTTPS in"
+    },
+    {
+     "icon": "lock",
+     "label": "Rule 2: allow 22",
+     "color": "yellow",
+     "note": "only from office IP"
+    },
+    {
+     "icon": "lock",
+     "label": "Rule 3: deny all",
+     "color": "pink",
+     "note": "everything else"
+    }
+   ],
+   "packet": {
+    "label": "port 22",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Then it reads its rules from the top, and the first rule that matches wins. This packet wasn't from the office, so it fell through to the last rule: deny everything else."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "lines": [
+    "$ nc -zv 127.0.0.1 8080",
+    "Connection to 127.0.0.1 8080 port [tcp/http-alt] succeeded!",
+    "$ iptables -A INPUT -p tcp --dport 8080 -j DROP",
+    "$ nc -zv -w 3 127.0.0.1 8080",
+    "nc: connect to 127.0.0.1 port 8080 (tcp) timed out: Operation now in progress",
+    "$ iptables -nvL INPUT | grep 8080 | tr -s ' '",
+    " 3 180 DROP 6 -- * * 0.0.0.0/0 0.0.0.0/0 tcp dpt:8080"
+   ],
+   "title": "packet-secrets lab · iptables",
+   "highlightLines": [
+    "succeeded",
+    "DROP",
+    "timed out"
+   ],
+   "typeUntil": 0.6,
+   "caption": "real output · a web server and a firewall rule on my own machine",
+   "say": "In my lab, a web server on port eighty eighty answers. I add one drop rule, and the same check times out. The counter shows three packets dropped: my first try and two retries.",
+   "show": "In my lab, a web server on port 8080 answers. I add one drop rule, and the same check times out. The counter shows 3 packets dropped: my first try and 2 retries."
+  },
+  {
+   "type": "compare",
+   "chip": "STATEFUL",
+   "left": {
+    "head": "Reply",
+    "lines": [
+     "you asked first",
+     "let back in"
+    ],
+    "color": "green",
+    "icon": "laptop"
+   },
+   "right": {
+    "head": "Unsolicited",
+    "lines": [
+     "nobody asked",
+     "dropped"
+    ],
+    "color": "pink",
+    "icon": "hacker"
+   },
+   "say": "Most firewalls today are stateful. They remember connections you started, so the replies get back in, while unsolicited packets from outside are dropped."
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "lock",
+   "big": "Default deny",
+   "sub": "allow only what you need",
+   "subColor": "green",
+   "say": "Engineer tip: deny by default, allow only the ports you need, and log the drops. When something breaks, that log is the first place to look."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe for a new network secret every day."
+  }
+ ]
+}

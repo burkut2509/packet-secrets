@@ -69,21 +69,27 @@
    "id": "2026-12-11-03",
    "title": "What Is a Port? Why HTTPS Uses 443",
    "topic": "Ports explained: why 443 and 80"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "2026-12-12-01",
+   "title": "TCP vs UDP: Why Video Calls Choose UDP",
+   "topic": "TCP vs UDP in 30 seconds"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "2026-12-12-02",
+   "title": "Firewall Explained: How It Decides Allow or Drop",
+   "topic": "What is a firewall"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "2026-12-12-03",
+   "title": "How NAT Lets Your Whole House Share One IP",
+   "topic": "How NAT lets a whole house share one IP"
   }
  ],
  "backlog": [
-  {
-   "topic": "TCP vs UDP in 30 seconds",
-   "keyword": "tcp vs udp"
-  },
-  {
-   "topic": "What is a firewall",
-   "keyword": "what is a firewall"
-  },
-  {
-   "topic": "How NAT lets a whole house share one IP",
-   "keyword": "nat explained"
-  },
   {
    "topic": "What is a MAC address",
    "keyword": "mac address explained"
