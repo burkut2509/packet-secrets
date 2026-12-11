@@ -31,6 +31,11 @@ def col(c, default="cyan"): return COLORS.get(c or default, COLORS[default])
 def ease(x):
     x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
 def lerp(a, b, t): return a + (b - a) * t
+ENTRY = 0.25  # s; scene-start rule: main visual on screen at once, short entry from >= 70 %
+def enter(t, at=0.0, start=0.7):
+    """0 before `at`, then start..1 over ENTRY seconds (never an empty frame at a scene start)."""
+    if t < at: return 0.0
+    return start + (1 - start) * ease((t - at) / ENTRY)
 
 # ---------------------------------------------------------------- primitives
 def rr(d, box, r, fill=None, outline=None, width=4):
@@ -200,10 +205,10 @@ def scene_chain(d, sc, t, dur):
                 d.text((x - 110, y), p["label"], font=font("mono", 34), fill=col(p.get("color"), "orange"), anchor="rm")
 
 def scene_compare(d, sc, t, dur):
-    for side, cx, delay in (("left", 290, 0.15), ("right", 790, 0.45)):
+    for side, cx, delay in (("left", 290, 0.0), ("right", 790, 0.45)):
         b = sc.get(side)
         if not b: continue
-        a = ease((t - delay * dur) / 0.4)
+        a = enter(t, delay * dur)
         if a <= 0: continue
         c = col(b.get("color"), "pink" if side == "left" else "green")
         top = 560 + (1 - a) * 60
@@ -219,9 +224,9 @@ def scene_compare(d, sc, t, dur):
 def scene_list(d, sc, t, dur):
     items = sc["items"][:5]
     for i, it in enumerate(items):
-        at = (0.1 + i * (0.75 / max(1, len(items)))) * dur
+        at = 0.0 if i == 0 else (0.1 + i * (0.75 / max(1, len(items)))) * dur
         if t < at: continue
-        a = ease((t - at) / 0.3)
+        a = enter(t, at)
         y = 560 + i * 170
         x0 = 90 + (1 - a) * 80
         c = col(it.get("color") if isinstance(it, dict) else None, "cyan")
@@ -280,7 +285,7 @@ def scene_terminal(d, sc, t, dur):
         shown.append(line)
     shown = shown[:19]
     t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
-    n = int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + (1 if t > t0 else 0))
+    n = max(1, min(len(shown), int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + 1)))
     hl = [h.lower() for h in sc.get("highlightLines", [])]
     for i, line in enumerate(shown[:n]):
         y = y0 + 110 + i * lh

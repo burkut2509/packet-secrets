@@ -33,6 +33,11 @@ def tr_upper(s): return s.replace("i", "İ").replace("ı", "I").upper()
 def ease(x):
     x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
 def lerp(a, b, t): return a + (b - a) * t
+ENTRY = 0.25  # s; scene-start rule: main visual on screen at once, short entry from >= 70 %
+def enter(t, at=0.0, start=0.7):
+    """0 before `at`, then start..1 over ENTRY seconds (never an empty frame at a scene start)."""
+    if t < at: return 0.0
+    return start + (1 - start) * ease((t - at) / ENTRY)
 
 # ---------------------------------------------------------------- primitives
 def rr(d, box, r, fill=None, outline=None, width=4):
@@ -203,10 +208,10 @@ def scene_chain(d, sc, t, dur):
 
 def scene_compare(d, sc, t, dur):
     dl = sc.get("delays", [0.15, 0.45])  # nba: [0, 0.05] when the compare is the hook (cards on screen at once)
-    for side, cx, delay in (("left", 290, dl[0]), ("right", 790, dl[1])):
+    for side, cx, delay in (("left", 290, 0.0), ("right", 790, dl[1])):
         b = sc.get(side)
         if not b: continue
-        a = ease((t - delay * dur) / 0.4)
+        a = enter(t, delay * dur)
         if a <= 0: continue
         c = col(b.get("color"), "pink" if side == "left" else "green")
         top = 560 + (1 - a) * 60
@@ -224,9 +229,9 @@ def scene_compare(d, sc, t, dur):
 def scene_list(d, sc, t, dur):
     items = sc["items"][:5]
     for i, it in enumerate(items):
-        at = (0.1 + i * (0.75 / max(1, len(items)))) * dur
+        at = 0.0 if i == 0 else (0.1 + i * (0.75 / max(1, len(items)))) * dur
         if t < at: continue
-        a = ease((t - at) / 0.3)
+        a = enter(t, at)
         y = 560 + i * 170
         x0 = 90 + (1 - a) * 80
         c = col(it.get("color") if isinstance(it, dict) else None, "cyan")
@@ -347,7 +352,7 @@ def scene_terminal(d, sc, t, dur):
         shown.append(line)
     shown = shown[:19]
     t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
-    n = int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + (1 if t > t0 else 0))
+    n = max(1, min(len(shown), int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + 1)))
     hl = [h.lower() for h in sc.get("highlightLines", [])]
     for i, line in enumerate(shown[:n]):
         y = y0 + 110 + i * lh
@@ -426,7 +431,7 @@ def scene_player(d, sc, t, dur):
     if sc.get("name"):
         nm = tr_upper(sc["name"])
         ctext(d, (W/2, 470), nm, fit_font(d, nm, "Inter-Black.otf", 96, 960), WHITE)
-    a = ease(min(1, t / 0.5))
+    a = enter(t)
     player_back(d, W/2 - 40, 545 + (1 - a) * 90, 0.92, sc.get("surname", ""), sc.get("number", ""), c1, c2, sc.get("skin", "medium"))
     if tm.get("abbr") and t > 0.3:
         b = ease(min(1, (t - 0.3) / 0.35))
@@ -444,7 +449,7 @@ def scene_stat(d, sc, t, dur):
         ctext(d, (W / 2, 610), sc["sub"], fit_font(d, sc["sub"], "Inter-SemiBold.otf", 42, 960), DIM)
     items = sc.get("items", [])[:4]
     for i, it in enumerate(items):
-        at = (0.08 + i * 0.12) * dur
+        at = 0.0 if i == 0 else (0.08 + i * 0.12) * dur
         if t < at: continue
         k = ease((t - at) / 0.8)
         y = 720 + i * 170
