@@ -46,3 +46,10 @@ packet 2026-12-10-01 "Router vs Modem". Use one when a nightly run for that chan
   if a nightly run fails.
 - If Packet/nba drift would exceed +2 h 30 min, report it to Kutay in the daily review (a paid Buffer plan or a
   one-time reset is then needed).
+
+### Update 2026-12-11
+On 11 Dec the morning post of every channel failed with the cap error although each channel had only 2 posts in the
+previous 24 h — the free-plan cap now behaves like 2 posts per rolling 24 h (Buffer's docs say "Free plan: 2 posts
+per day"). Keep producing and scheduling 3 per day anyway (a refused post costs nothing), but the daily review must
+move every refused post to Buffer drafts (reserve) and list it in its report. Reserve list grows in Buffer drafts.
+When Kutay moves Buffer to a paid plan, publish reserves into free slots and delete this update.
