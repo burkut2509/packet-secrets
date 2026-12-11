@@ -10,20 +10,20 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY packet + nba: visuals use too little of the frame (small diagrams, tiny 2nd-line text, lots of empty space). Scale diagrams/cards up ~1.3-1.5x, minimum on-screen text size ~42 px at 1080 wide. Still true on 2026-12-11 renders: chain-node notes (monospace grey), compare-card bodies, nba stat-row labels ("ribaund: Moses Malone") are ~20-24 px; the lower-middle third (between visual and caption) is empty
-- [ ] PRIORITY office: meeting-table set is crowded — 3-4 characters overlap (raised arms cross neighbours' heads, chairs merge) in 12-11-02 and 12-11-03; widen seat spacing or scale characters down there. Laptop screen text must fit (12-11-02 "LAPTOP IN TRANSIT" is cut to "IN TRANSI"): auto-shrink laptop text to the screen width
-- [ ] all: end card is identical on every Short (packet envelope + SUBSCRIBE, nba ball + ABONE OL) — QUALITY.md requires the end card/CTA to vary. Add 2-3 end-card layouts per channel (e.g. "next secret" teaser card, mascot pose variants, quiz-answer card) and pick one at random per Short, never the same twice in a row
-- [ ] office: bottom ~35% is empty floor — frame tighter (camera zoom on characters/desk) so faces and screen text are bigger on a phone (still the case on 2026-12-11)
-- [ ] packet: a terminal/lab or field-case moment in most Shorts, not just some
-- [ ] packet: new scene type "packet journey" (packet moves hop-by-hop across a map of routers with labels)
-- [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics (12-11-02 LeBron 1984→2023→2024 would have used it)
+- [ ] PRIORITY packet + nba: visuals use too little of the frame (small diagrams, tiny 2nd-line text, lots of empty space). Scale diagrams/cards up ~1.3-1.5x, minimum on-screen text size ~42 px at 1080 wide. Still true on all six 2026-12-12 renders (daily review 12-11): terminal text, chain-node notes, compare-card bodies ("table entry made works by itself"), nba stat-row labels and single-number scenes ("1944" + small subtitle) are ~20-26 px, and the band between the visual (ends ~y=620) and the caption (y=1360) is empty in almost every frame — use it (bigger visual or move the visual down)
+- [ ] PRIORITY all: end card is identical on every Short — all 9 Shorts of 2026-12-12 end on the same frame (packet envelope + SUBSCRIBE + @packetsecrets, nba ball + ABONE OL + @nba1o1tr). QUALITY.md requires the end card/CTA to vary (inauthentic/repetitive-content risk). Add 2-3 end-card layouts per channel (e.g. "next secret" teaser card with tomorrow's topic, mascot pose variants, quiz-answer card) and pick one per Short, never the same twice in a row
+- [ ] PRIORITY office: framing. (a) Bottom ~40% is empty floor in every 12-11/12-12 frame — zoom the camera on characters/desk so faces and screen text are ~1.4x bigger on a phone. (b) Props get covered/cut: in 12-12-03 ops stands in front of the laptop ("UPDATING 99%" half hidden); 12-11-02 laptop text was cut to "IN TRANSI" — auto-shrink laptop text to the screen width and never place a standing character over the desk prop. (c) Meeting table: max 3 characters, no arm/head overlapping a neighbour (12-11-02/03 overlapped; 12-12 with 2 people was fine)
+- [ ] English channels: audio check never runs — all three 2026-12-12 packet review.md say "faster-whisper not installed -> skipped". Add `pip install --break-system-packages faster-whisper` (tiny/base model, CPU) to pipeline/setup.sh and a small `pipeline/check_audio.py` (like nba/check_audio.py) so packet + office Shorts get a transcript-vs-script check
+- [ ] packet: new scene type "packet journey" (packet moves hop-by-hop across a map of routers with labels) — would give NAT/firewall/traceroute topics a different look from the flow/chain diagrams used in every Short
+- [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics (12-12-02 "1967 → bugün" and 12-12-03 Hedo 2000→2008→2009→2016 would both have used it)
 - [ ] all: progress bar at top of the video (retention cue)
 - [ ] all: smoother scene transitions (slide/zoom) instead of hard cuts, kept inside each scene file
-- [ ] office: 2 new sets (kitchen/coffee machine, elevator) + new poses (running, celebrating, hiding under desk) — small, reusable only. Needed: 2 of tomorrow's 3 Shorts use the same meeting-table set with the same boss/Dev/ops line-up
+- [ ] office: 2 new sets (kitchen/coffee machine, elevator) + new poses (running, celebrating, hiding under desk) — small, reusable only. Today only desk / standing-talk / meeting exist; 12-12-01 and 12-12-02 both use desk + standing-talk
 
 Parked (lower value now): packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-11 (daily review) packet: terminal/lab moment in most Shorts — all three 12-12 Shorts have a real-output terminal scene (python sockets, iptables DROP, iptables MASQUERADE). Item closed; keep it as a runbook rule.
 - [x] 2026-12-11 (night studio) scene-start empty frames: new `enter()` helper (entry 0.25 s from 70 %) in pipeline/render.py and
   nba/render.py. compare: first card on screen at t=0 (nba `delays[0]` ignored), 2nd card keeps its reveal with a 0.25 s entry;
   list: item 1 at t=0; terminal: first (command) line at t=0; nba stat: first row at t=0 (count-up kept); nba player: 0.25 s

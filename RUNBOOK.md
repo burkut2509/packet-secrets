@@ -10,6 +10,10 @@
    - The 3 Shorts of a day use 3 different formats, e.g. "Explained" (step by step), "Myth vs Fact" (compare/list), "What happens when..." (flow/chain), "In my lab" (terminal-led), "3 things" (list).
    - Each Short includes at least one `terminal` scene when the topic allows real lab output (DNS, TLS, TCP/SYN, IP, subnet).
    - Do not reuse the same scene-type sequence as any of the previous 6 Shorts (check their spec.json).
+   - Vary the skeleton, not only the scene types (daily review 2026-12-11): all three 12-12 Shorts ran
+     hook → diagram → "IN MY LAB" terminal → "ENGINEER TIP" card → cta. Per day, at most one Short may end with a
+     separate engineer-tip card; in the others put the job angle elsewhere (open cold on the terminal output, weave
+     the tip into the lab scene, or end on a quiz/"what would you check?" question).
 4. `python3 pipeline/render.py --preview ...` and LOOK at `preview.png`: no overlapping text, nothing cut off. Fix and re-check.
 5. Render the videos, move the topics from `backlog` to `done`, commit and push to `main`.
 6. Check each raw URL returns HTTP 200 and `video/mp4`-ish content.
