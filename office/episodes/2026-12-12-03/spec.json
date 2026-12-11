@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-12-03",
+ "youtube": {
+  "title": "Laptop Update Right Before the Big Demo",
+  "description": "Two minutes to the client demo. Windows had other plans.\n\n#techhumor #officehumor #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:58",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "progress",
+    "text": "UPDATING 1%"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "DEMO",
+     "IN",
+     "2",
+     "MINUTES"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Two minutes to the client demo, and now you update?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:59",
+   "coffee": 1,
+   "flash": true,
+   "sfx": [
+    "typing"
+   ],
+   "mess": [
+    0.1,
+    0.6
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DO NOT TURN OFF\nYOUR COMPUTER",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "REMIND",
+     "ME",
+     "TOMORROW!"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Skip. Later. Remind me tomorrow!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 1,
+   "mess": 0.6,
+   "laptop": {
+    "mode": "text",
+    "text": "UPDATING\n99%",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "CLIENT",
+     "IS",
+     "HERE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Dev, the client is waiting. Ready?"
+    },
+    {
+     "who": "dev",
+     "text": "Ninety-nine percent!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "10:00",
+    "10:25"
+   ],
+   "coffee": [
+    1,
+    4
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "mess": [
+    0.6,
+    1
+   ],
+   "dur": 2.6,
+   "laptop": {
+    "mode": "text",
+    "text": "UPDATING\n99%",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "99%",
+     "FOR",
+     "25",
+     "MINUTES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Ninety-nine percent. For twenty-five minutes."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:26",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "CLIENT DEMO",
+    "status: updating"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "CLIENT:",
+     "ALSO",
+     "UPDATING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Good news. The client's laptop is updating too."
+    },
+    {
+     "who": "dev",
+     "text": "Finally. Someone who gets me."
+    }
+   ]
+  }
+ ]
+}

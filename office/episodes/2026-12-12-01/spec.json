@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-12-01",
+ "youtube": {
+  "title": "Can You See My Screen? (Wrong Window)",
+  "description": "He shared his screen. Just not the slides.\n\n#officehumor #zoommeeting #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SHARING\nSCREEN...",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "CAN",
+     "YOU",
+     "SEE",
+     "MY",
+     "SCREEN?"
+    ],
+    "hl": 4
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Can everyone see my screen? Great. Let's look at my slides."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 2.6,
+   "laptop": {
+    "mode": "text",
+    "text": "DRAFT:\nTHIS MEETING\nCOULD BE\nAN EMAIL",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NOT",
+     "THE",
+     "SLIDES"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Those were not his slides."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 1,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "mess": [
+    0,
+    0.8
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DRAFT:\nTHIS MEETING\nCOULD BE\nAN EMAIL",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "40",
+     "PEOPLE",
+     "SAW",
+     "IT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Wrong window. Wrong window! Forty people saw that."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "whoosh"
+   ],
+   "mess": 0.8,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "OFFICE.",
+     "NOW."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev. My office. Now."
+    },
+    {
+     "who": "dev",
+     "text": "Sir, I can explain."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.8,
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "MEETINGS",
+     "CANCELLED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Best idea all year. Every meeting is an email now."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "coffee": 1,
+   "clock": [
+    "15:00",
+    "17:00"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "CALENDAR:\nEMPTY",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "sleep",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DEV",
+     "1,",
+     "MEETINGS",
+     "0"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Dev's calendar has been empty ever since. Subscribe for more."
+    }
+   ]
+  }
+ ]
+}

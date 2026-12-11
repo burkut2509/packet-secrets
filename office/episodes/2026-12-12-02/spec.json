@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-12-02",
+ "youtube": {
+  "title": "The Office Thermostat Is a Placebo",
+  "description": "78 vs 64. All day. Then someone checked the wires.\n\n#officehumor #thermostat #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "78°F",
+     "IN",
+     "DECEMBER?"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Who set the thermostat to seventy-eight?"
+    },
+    {
+     "who": "boss",
+     "text": "Me. It's freezing in here."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "typing"
+   ],
+   "mess": 0.4,
+   "laptop": {
+    "mode": "text",
+    "text": "THERMOSTAT\n64°F",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "64°F.",
+     "QUIETLY."
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Dev quietly sets it to sixty-four."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day>sunset",
+   "sfx": [
+    "whoosh"
+   ],
+   "mess": [
+    0.4,
+    0.9
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "ALL",
+     "DAY",
+     "LONG"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Seventy-eight."
+    },
+    {
+     "who": "dev",
+     "text": "Sixty-four."
+    },
+    {
+     "who": "boss",
+     "text": "Seventy-eight!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.9,
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT'S",
+     "NOT",
+     "CONNECTED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "You know that thermostat isn't connected to anything, right?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "A",
+     "PLACEBO",
+     "THERMOSTAT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Facilities put it there so people stop filing tickets."
+    },
+    {
+     "who": "boss",
+     "text": "Then why do I feel so warm?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "coffee": 2,
+   "mess": 0.9,
+   "laptop": {
+    "mode": "text",
+    "text": "THERMOSTAT\n64°F",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "STILL",
+     "FEELS",
+     "COOLER"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Weird. I still feel cooler."
+    }
+   ]
+  }
+ ]
+}

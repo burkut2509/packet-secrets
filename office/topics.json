@@ -44,18 +44,30 @@
       "premise": "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
       "date": "2026-12-11",
       "title": "The Quick 15-Minute Meeting That Took 3 Hours"
+    },
+    {
+      "premise": "'Can you see my screen?' (sharing the wrong window)",
+      "date": "2026-12-12",
+      "title": "Can You See My Screen? (Wrong Window)"
+    },
+    {
+      "premise": "Air conditioning war: freezing vs. boiling",
+      "date": "2026-12-12",
+      "title": "The Office Thermostat Is a Placebo"
+    },
+    {
+      "premise": "The laptop update that starts right before the big presentation",
+      "date": "2026-12-12",
+      "title": "Laptop Update Right Before the Big Demo"
     }
   ],
   "backlog": [
-    "'Can you see my screen?' (sharing the wrong window)",
     "The printer that only breaks when you're in a hurry",
     "Asking for a day off: 'we're a family here'",
     "Out-of-office message vs. getting pinged anyway",
     "'Per my last email'",
     "The coworker who microwaves fish",
-    "Air conditioning war: freezing vs. boiling",
     "Monday 9 AM vs Friday 5 PM energy",
-    "The laptop update that starts right before the big presentation",
     "Being 'volunteered' for a new project",
     "Daily stand-up that is actually a sit-down for an hour",
     "Calendar invite: 7:30 AM, no agenda",
