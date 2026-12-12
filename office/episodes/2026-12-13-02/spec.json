@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-13-02",
+ "youtube": {
+  "title": "The Printer Knows When You're in a Hurry",
+  "description": "One page. One meeting. One printer that can smell panic.\n\n#officehumor #printer #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "clock": "13:57",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "alarm"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "PRINTER:\nOFFLINE",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "PRINTER",
+     "SENSES",
+     "FEAR"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Not now! I need one page for the meeting. One!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "13:58",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "typing"
+   ],
+   "mess": [
+    0.1,
+    0.6
+   ],
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "PAPER JAM\nIN TRAY 4",
+    "color": "red"
+   },
+   "caption": {
+    "words": [
+     "PAPER",
+     "JAM:",
+     "TRAY",
+     "4"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Paper jam in tray four? We don't have a tray four!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "pop"
+   ],
+   "mess": 0.6,
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "SMELLS",
+     "PANIC"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "It can smell panic. Act like you don't need it."
+    },
+    {
+     "who": "dev",
+     "text": "That is not how printers work."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "13:59",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.6,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "PRINTER:\nREADY",
+    "color": "green"
+   },
+   "caption": {
+    "words": [
+     "ACT",
+     "CASUAL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "La la la. I don't need this page at all."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": "14:00",
+   "sky": "day",
+   "coffee": 2,
+   "sfx": [
+    "whoosh"
+   ],
+   "flash": true,
+   "mess": [
+    0.6,
+    1
+   ],
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "laptop": {
+    "mode": "progress",
+    "text": "PRINTING 1/47"
+   },
+   "caption": {
+    "words": [
+     "47",
+     "COPIES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It worked. One copy for every time he clicked print. Forty-seven."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "sad"
+   ],
+   "mess": 1,
+   "dur": 2.6,
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "MEETING'S",
+     "ONLINE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Also, the meeting's on video. Nobody needed paper."
+    }
+   ]
+  }
+ ]
+}

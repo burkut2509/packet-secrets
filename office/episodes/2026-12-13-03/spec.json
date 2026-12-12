@@ -1,0 +1,273 @@
+{
+ "id": "2026-12-13-03",
+ "youtube": {
+  "title": "Fell Asleep in a Meeting and Got a Project",
+  "description": "Rule one of meetings: asleep means yes. Rule two: it works both ways.\n\n#officehumor #meetings #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "NEW PROJECT",
+    "lead: ???",
+    "weekends: yes"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHO",
+     "WANTS",
+     "TO",
+     "LEAD?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Who wants to lead the new project? Weekends included."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "NEW PROJECT",
+    "lead: ???",
+    "weekends: yes"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "phone",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "DEV",
+     "WAS",
+     "ASLEEP"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Everyone got a sudden phone call. Dev was asleep."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:01",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "NEW PROJECT",
+    "lead: DEV",
+    "weekends: yes"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ASLEEP",
+     "=",
+     "YES"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev! Thanks for volunteering!"
+    },
+    {
+     "who": "dev",
+     "text": "I was asleep!"
+    },
+    {
+     "who": "boss",
+     "text": "Asleep means yes."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "clock": [
+    "18:00",
+    "23:40"
+   ],
+   "sky": "day>night",
+   "coffee": [
+    2,
+    6
+   ],
+   "mess": [
+    0.2,
+    0.9
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "laptop": {
+    "mode": "text",
+    "text": "NEW PROJECT\nTEAM: 1",
+    "color": "dark"
+   },
+   "caption": {
+    "words": [
+     "TEAM",
+     "OF",
+     "ONE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Week one. A team of one."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "sfx": [
+    "pop"
+   ],
+   "mess": 0.9,
+   "board": [
+    "NEW PROJECT",
+    "lead: Dev",
+    "deputy: ???"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ANY",
+     "VOLUNTEERS?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I need a deputy. Any volunteers?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:01",
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.9,
+   "dur": 2.6,
+   "board": [
+    "NEW PROJECT",
+    "lead: Dev",
+    "deputy: OPS"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ASLEEP",
+     "MEANS",
+     "YES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Thanks for volunteering!"
+    },
+    {
+     "who": "coworker",
+     "text": "I was asleep!"
+    },
+    {
+     "who": "dev",
+     "text": "Asleep means yes. Subscribe. Asleep counts."
+    }
+   ]
+  }
+ ]
+}
