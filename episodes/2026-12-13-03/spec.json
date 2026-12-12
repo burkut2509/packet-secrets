@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-13-03",
+ "youtube": {
+  "title": "DDoS Attack Explained: Myth vs Fact",
+  "description": "A DDoS attack doesn't break in or steal your data: it floods a service until real users can't get through. Myth vs fact, the three kinds of DDoS, a real SYN-flood defense switched on in my lab, how providers scrub floods upstream, and the baseline habit engineers rely on.\n\n#ddos #cybersecurity #networking #infosec #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "ddos",
+  "myth",
+  "fact",
+  "flood",
+  "floods",
+  "botnet",
+  "syn",
+  "cookies",
+  "scrubbing",
+  "baseline",
+  "steal",
+  "512",
+  "distributed"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "MYTH VS FACT",
+   "vs": false,
+   "left": {
+    "head": "Myth",
+    "lines": [
+     "a break-in",
+     "data stolen"
+    ],
+    "color": "pink",
+    "icon": "hacker"
+   },
+   "right": {
+    "head": "Fact",
+    "lines": [
+     "no break-in",
+     "users blocked"
+    ],
+    "color": "green",
+    "icon": "server"
+   },
+   "say": "Myth: a dee-doss attack means hackers broke in and stole your data. Fact: nobody breaks in at all. And that's what makes it so hard to stop.",
+   "show": "Myth: a DDoS attack means hackers broke in and stole your data. Fact: nobody breaks in at all. And that's what makes it so hard to stop."
+  },
+  {
+   "type": "flow",
+   "chip": "DISTRIBUTED DENIAL OF SERVICE",
+   "left": {
+    "icon": "hacker",
+    "label": "Botnet",
+    "color": "pink"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Your server"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "GET /",
+     "dir": "right",
+     "at": 0.02,
+     "color": "orange",
+     "travel": 0.7
+    },
+    {
+     "label": "SYN",
+     "dir": "right",
+     "at": 0.16,
+     "color": "orange",
+     "travel": 0.7
+    },
+    {
+     "label": "GET /",
+     "dir": "right",
+     "at": 0.3,
+     "color": "orange",
+     "travel": 0.7
+    },
+    {
+     "label": "SYN",
+     "dir": "right",
+     "at": 0.44,
+     "color": "orange",
+     "travel": 0.7
+    }
+   ],
+   "result": {
+    "text": "OVERLOADED",
+    "at": 0.65,
+    "color": "pink"
+   },
+   "say": "Thousands of hijacked devices, often cameras and home routers, send traffic at the same time, until the server or its internet link can't keep up.",
+   "show": "Thousands of hijacked devices, often cameras and home routers, send traffic at the same time until the server or its link can't keep up."
+  },
+  {
+   "type": "list",
+   "chip": "3 KINDS",
+   "items": [
+    {
+     "text": "Volume · fill the pipe",
+     "color": "orange"
+    },
+    {
+     "text": "Protocol · e.g. SYN flood",
+     "color": "yellow"
+    },
+    {
+     "text": "Application · fake requests",
+     "color": "pink"
+    }
+   ],
+   "say": "There are three kinds: floods that fill the pipe, protocol attacks like a SYN flood that fill connection tables, and application attacks that spam heavy web requests."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · sysctl",
+   "lines": [
+    "$ sysctl net.ipv4.tcp_syncookies",
+    "net.ipv4.tcp_syncookies = 1",
+    "$ sysctl net.ipv4.tcp_max_syn_backlog",
+    "net.ipv4.tcp_max_syn_backlog = 512"
+   ],
+   "highlightLines": [
+    "= 1",
+    "= 512"
+   ],
+   "typeUntil": 0.5,
+   "caption": "real output · kernel settings on my lab machine",
+   "say": "In my lab, Linux has SYN cookies switched on. When the queue of half-open connections overflows, the server stops storing them and hides the state in its reply instead."
+  },
+  {
+   "type": "chain",
+   "chip": "STOP IT UPSTREAM",
+   "nodes": [
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "color": "pink",
+     "note": "flood + real users"
+    },
+    {
+     "icon": "lock",
+     "label": "Scrubbing / CDN",
+     "color": "yellow",
+     "note": "drops the flood"
+    },
+    {
+     "icon": "server",
+     "label": "Your server",
+     "color": "green",
+     "note": "clean traffic only"
+    }
+   ],
+   "packet": {
+    "label": "real user",
+    "from": 0.1,
+    "to": 0.9,
+    "color": "green"
+   },
+   "say": "Big floods can't be stopped at your own server, because your link fills up first. So providers send traffic through scrubbing centers or a CDN that drops the flood upstream."
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "lock",
+   "big": "Know your normal",
+   "sub": "baseline + rate limits",
+   "subColor": "green",
+   "say": "Engineer tip: know your normal traffic baseline and set rate limits before an attack, so you spot the spike in minutes, not hours."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe so you don't miss tomorrow's network secret."
+  }
+ ]
+}

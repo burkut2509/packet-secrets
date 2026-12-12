@@ -87,21 +87,27 @@
    "id": "2026-12-12-03",
    "title": "How NAT Lets Your Whole House Share One IP",
    "topic": "How NAT lets a whole house share one IP"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "2026-12-13-01",
+   "title": "MAC Address vs IP Address: Why Phones Fake MACs",
+   "topic": "What is a MAC address"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "2026-12-13-02",
+   "title": "DHCP Explained: How Your Phone Gets an IP",
+   "topic": "DHCP: how your phone gets an IP when it joins Wi-Fi"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "2026-12-13-03",
+   "title": "DDoS Attack Explained: Myth vs Fact",
+   "topic": "What is a DDoS attack"
   }
  ],
  "backlog": [
-  {
-   "topic": "What is a MAC address",
-   "keyword": "mac address explained"
-  },
-  {
-   "topic": "DHCP: how your phone gets an IP when it joins Wi-Fi",
-   "keyword": "dhcp explained"
-  },
-  {
-   "topic": "What is a DDoS attack",
-   "keyword": "ddos attack explained"
-  },
   {
    "topic": "Phishing: how a fake login page steals passwords",
    "keyword": "what is phishing"

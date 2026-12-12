@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-13-01",
+ "youtube": {
+  "title": "MAC Address vs IP Address: Why Phones Fake MACs",
+  "description": "Your phone probably uses a made-up MAC address on your Wi-Fi, and that's on purpose. How to spot a software-made MAC (real output from my lab), how MAC and IP addresses split the job, why the MAC changes at every router hop, and why phones randomize it.\n\n#macaddress #ipaddress #networking #wifi #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "mac",
+  "ip",
+  "fake",
+  "random",
+  "private",
+  "hop",
+  "router",
+  "local",
+  "two",
+  "2",
+  "02",
+  "track",
+  "tracked",
+  "48"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · MAC address",
+   "lines": [
+    "$ cat /sys/class/net/eth0/address",
+    "02:fc:00:00:00:01",
+    "$ python3 mac_bits.py eth0",
+    "locally administered: True",
+    "multicast: False"
+   ],
+   "highlightLines": [
+    "02:fc",
+    "True"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · the network card of my lab machine",
+   "say": "This MAC address was made up by software, not burned into a chip. Can you spot the clue? It's the two at the start.",
+   "show": "This MAC address was made up by software, not burned into a chip. Can you spot the clue? It's the 2 at the start."
+  },
+  {
+   "type": "compare",
+   "chip": "MAC VS IP",
+   "left": {
+    "head": "MAC",
+    "lines": [
+     "48 bits",
+     "names the card",
+     "local network only"
+    ],
+    "color": "orange",
+    "icon": "laptop"
+   },
+   "right": {
+    "head": "IP",
+    "lines": [
+     "32 bits (IPv4)",
+     "names the target",
+     "works end to end"
+    ],
+    "color": "cyan",
+    "icon": "cloud"
+   },
+   "say": "A MAC address names a network card on your local network. An IP address names where the packet is going, across the whole internet."
+  },
+  {
+   "type": "chain",
+   "chip": "EVERY HOP",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "color": "cyan",
+     "note": "new MAC header"
+    },
+    {
+     "icon": "router",
+     "label": "Home router",
+     "color": "orange",
+     "note": "new MAC header"
+    },
+    {
+     "icon": "router",
+     "label": "ISP router",
+     "color": "orange",
+     "note": "new MAC header"
+    },
+    {
+     "icon": "server",
+     "label": "Server",
+     "color": "green",
+     "note": "same destination IP"
+    }
+   ],
+   "packet": {
+    "label": "dst IP stays",
+    "from": 0.1,
+    "to": 0.9,
+    "color": "yellow"
+   },
+   "say": "At every router the packet gets a fresh MAC header for the next hop, but the destination IP stays the same all the way."
+  },
+  {
+   "type": "list",
+   "chip": "WHY PHONES FAKE IT",
+   "items": [
+    {
+     "text": "Every Wi-Fi sees your MAC",
+     "color": "white"
+    },
+    {
+     "text": "Same MAC = trackable",
+     "color": "pink"
+    },
+    {
+     "text": "Phones: new MAC per Wi-Fi",
+     "color": "green"
+    },
+    {
+     "text": "Clue: that 'local' bit is set",
+     "color": "yellow"
+    }
+   ],
+   "say": "Every Wi-Fi network sees your MAC. If it never changed, hotspots could track you from place to place. So iPhones and Android phones use a random private MAC for each network, with that same local bit set."
+  },
+  {
+   "type": "title",
+   "chip": "QUIZ",
+   "icon": "router",
+   "big": "Reservation broke?",
+   "sub": "what would you check first?",
+   "subColor": "yellow",
+   "say": "Engineer quiz: your router's fixed IP reservation stopped working for one phone. What would you check first? Hint: look at the MAC. Tell me in the comments."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and tomorrow you get another network secret."
+  }
+ ]
+}

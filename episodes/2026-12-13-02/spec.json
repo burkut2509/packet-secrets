@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-13-02",
+ "youtube": {
+  "title": "DHCP Explained: How Your Phone Gets an IP",
+  "description": "When your phone joins Wi-Fi it has no IP address at all. DHCP fixes that in four messages: Discover, Offer, Request, Acknowledge (DORA). The first Discover packet built in my lab, what the lease hands out besides the IP, and what a 169.254 address tells an engineer.\n\n#dhcp #ipaddress #networking #wifi #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "dhcp",
+  "discover",
+  "offer",
+  "request",
+  "acknowledge",
+  "acknowledges",
+  "dora",
+  "lease",
+  "zero",
+  "broadcast",
+  "gateway",
+  "dns",
+  "169",
+  "254"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "JOINING WI-FI",
+   "icon": "phone",
+   "big": "0.0.0.0",
+   "sub": "your phone's IP when it joins Wi-Fi",
+   "subColor": "orange",
+   "say": "When your phone joins Wi-Fi, its IP address is zero, zero, zero, zero. So how does it ask for a real one?",
+   "show": "When your phone joins Wi-Fi, its IP address is 0.0.0.0. So how does it ask for a real one?"
+  },
+  {
+   "type": "flow",
+   "chip": "4 MESSAGES · DORA",
+   "left": {
+    "icon": "phone",
+    "label": "Phone"
+   },
+   "right": {
+    "icon": "router",
+    "label": "DHCP server",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "DISCOVER",
+     "dir": "right",
+     "at": 0.03,
+     "color": "cyan",
+     "travel": 0.9
+    },
+    {
+     "label": "OFFER",
+     "dir": "left",
+     "at": 0.27,
+     "color": "orange",
+     "travel": 0.9
+    },
+    {
+     "label": "REQUEST",
+     "dir": "right",
+     "at": 0.5,
+     "color": "cyan",
+     "travel": 0.9
+    },
+    {
+     "label": "ACK",
+     "dir": "left",
+     "at": 0.7,
+     "color": "green",
+     "travel": 0.9
+    }
+   ],
+   "result": {
+    "text": "192.168.1.23",
+    "at": 0.86,
+    "color": "green"
+   },
+   "say": "It shouts a Discover to everyone. The DHCP server, usually your router, Offers an address. The phone Requests it, and the server Acknowledges. Engineers call it DORA."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · scapy",
+   "lines": [
+    "$ python3 dhcp_discover.py",
+    "Ether / IP / UDP / BOOTP / DHCP",
+    "IP.src  = 0.0.0.0",
+    "IP.dst  = 255.255.255.255",
+    "UDP     = 68 -> 67",
+    "DHCP    = discover"
+   ],
+   "highlightLines": [
+    "0.0.0.0",
+    "255.255.255.255",
+    "68 -> 67"
+   ],
+   "typeUntil": 0.6,
+   "caption": "real output · a DHCP Discover built with Scapy on my machine",
+   "say": "In my lab I built that first Discover with Scapy. It comes from zero dot zero dot zero dot zero, goes to the broadcast address, from UDP port sixty-eight to sixty-seven.",
+   "show": "In my lab I built that first Discover with Scapy. It comes from 0.0.0.0, goes to the broadcast address, from UDP port 68 to 67."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT THE LEASE GIVES",
+   "items": [
+    {
+     "text": "IP address",
+     "color": "green"
+    },
+    {
+     "text": "Subnet mask",
+     "color": "cyan"
+    },
+    {
+     "text": "Default gateway",
+     "color": "cyan"
+    },
+    {
+     "text": "DNS servers",
+     "color": "yellow"
+    },
+    {
+     "text": "Lease time",
+     "color": "orange"
+    }
+   ],
+   "say": "And you get more than an IP: a subnet mask, the default gateway, DNS servers and a lease time. The lease is why your phone quietly renews it later."
+  },
+  {
+   "type": "compare",
+   "chip": "ON THE JOB",
+   "left": {
+    "head": "192.168.1.23",
+    "lines": [
+     "DHCP answered",
+     "all good"
+    ],
+    "color": "green",
+    "icon": "phone"
+   },
+   "right": {
+    "head": "169.254.37.12",
+    "lines": [
+     "no DHCP reply",
+     "self-assigned"
+    ],
+    "color": "pink",
+    "icon": "phone"
+   },
+   "say": "On the job, a device showing one six nine dot two five four never got a DHCP reply, so it gave itself a link-local address. Check the DHCP server and the connection first.",
+   "show": "On the job, a device showing 169.254 never got a DHCP reply, so it gave itself a link-local address. Check the DHCP server and the connection first."
+  },
+  {
+   "type": "cta",
+   "say": "Hit subscribe for a new network secret every day."
+  }
+ ]
+}
