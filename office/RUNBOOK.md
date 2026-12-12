@@ -16,3 +16,6 @@ appear as needed; vary who appears and how the sketch ends.
 **Variety inside a day (daily review 2026-12-10):** the 3 Shorts of a day use at least 2 different sets, and no two of
 them show the same character line-up (e.g. not boss + Dev + ops at the meeting table twice). Max 3 characters at the
 meeting table; check in the preview that no arm or head overlaps a neighbour.
+
+**Continuity (daily review 2026-12-12):** the wall clock and any on-screen counters must never go backwards between
+beats (12-13-03 showed 10:01 → 10:00 → 10:01). Check the `clock` values in the spec before rendering.

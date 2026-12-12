@@ -30,3 +30,6 @@
 **Titles (daily review 2026-12-10, Buffer data 12-08…12-10):** concrete question/benefit titles ("Public vs Private IP
 Address Explained" 608 views, "How Undersea Cables Carry the Internet" 589) beat "… in 30/40 Seconds" titles (65 and 145
 views). Prefer a concrete topic + curiosity; use "in N seconds" at most once a week.
+**Hook readability (daily review 2026-12-12):** if a Short opens cold on a `terminal`, keep it to the 2–3 lines that
+carry the hook and make sure the clue is readable on a phone in the 0.3 s frame (12-13-01 opened on "02:fc:…" at ~20 px —
+nobody can "spot the clue" at that size). Otherwise open on a big compare/title visual and show the terminal later.
