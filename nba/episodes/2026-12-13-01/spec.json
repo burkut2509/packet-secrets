@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-13-01",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "En Uzun Galibiyet Serisi: Lakers'ın 33 Maçı",
+  "categoryId": "17",
+  "description": "1971-72 Los Angeles Lakers, 5 Kasım 1971'den 7 Ocak 1972'ye kadar üst üste 33 maç kazandı. Seriyi, bir önceki rekorun sahibi Milwaukee Bucks bitirdi. Lakers sezonu 69-13 kapattı ve şampiyon oldu. Bu rekor hâlâ duruyor.\n\n#nba #basketbol #shorts #lakers #nbatarihi"
+ },
+ "highlight": [
+  "otuz",
+  "üç",
+  "33",
+  "yirmi",
+  "20",
+  "sekiz",
+  "28",
+  "altmış",
+  "69-13",
+  "şampiyon",
+  "rekor",
+  "baks",
+  "bucks"
+ ],
+ "sources": [
+  "https://www.nba.com/history/top-moments/1972-lakers-win-streak",
+  "https://en.wikipedia.org/wiki/1971%E2%80%9372_Los_Angeles_Lakers_season",
+  "https://en.wikipedia.org/wiki/List_of_NBA_longest_winning_streaks",
+  "https://theanalyst.com/articles/the-longest-winning-streaks-in-nba-history"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NBA REKORU",
+   "big": "33",
+   "sub": "maç üst üste galibiyet",
+   "color": "orange",
+   "say": "Kasım'dan Ocak'a kadar tek maç kaybetmediler. Tam otuz üç galibiyet, üst üste.",
+   "show": "Kasım'dan Ocak'a kadar tek maç kaybetmediler. Tam 33 galibiyet, üst üste."
+  },
+  {
+   "type": "stat",
+   "chip": "1971-72",
+   "name": "LOS ANGELES LAKERS",
+   "sub": "5 Kasım 1971 → 7 Ocak 1972",
+   "items": [
+    {
+     "value": "33",
+     "label": "galibiyet üst üste",
+     "color": "orange"
+    },
+    {
+     "value": "0",
+     "label": "mağlubiyet",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "Bin dokuz yüz yetmiş bir, yetmiş iki Los Anceles Leykırs. Seri beş Kasım'da başladı ve yedi Ocak'a kadar hiç bozulmadı.",
+   "show": "1971-72 Los Angeles Lakers. Seri 5 Kasım'da başladı ve 7 Ocak'a kadar hiç bozulmadı."
+  },
+  {
+   "type": "player",
+   "chip": "KOÇ: BILL SHARMAN",
+   "name": "WILT CHAMBERLAIN",
+   "surname": "CHAMBERLAIN",
+   "number": 13,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "sub": "sayı değil, savunma ve pas",
+   "say": "Yıldızı Vilt Çembırlen'di. Ama bu sezon sayıdan çok savunmaya ve pasa odaklandı.",
+   "show": "Yıldızı Wilt Chamberlain'di. Ama bu sezon sayıdan çok savunmaya ve pasa odaklandı."
+  },
+  {
+   "type": "stat",
+   "chip": "9 OCAK 1972",
+   "name": "SERİYİ KİM BİTİRDİ?",
+   "sub": "Milwaukee Bucks · deplasman",
+   "items": [
+    {
+     "value": "16",
+     "label": "sayı farkla yenildiler",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "20",
+     "label": "eski rekor: Bucks",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Seriyi dokuz Ocak'ta Milvoki Baks bitirdi, yüz yirmiye yüz dört. Üstelik bir önceki rekor da yirmi maçla Baks'ındı.",
+   "show": "Seriyi 9 Ocak'ta Milwaukee Bucks bitirdi, 120'ye 104. Üstelik bir önceki rekor da 20 maçla Bucks'ındı."
+  },
+  {
+   "type": "title",
+   "chip": "SEZON SONU",
+   "big": "69-13",
+   "sub": "ve şampiyonluk",
+   "color": "yellow",
+   "say": "Leykırs sezonu altmış dokuz galibiyet, on üç mağlubiyetle bitirdi ve şampiyon oldu.",
+   "show": "Lakers sezonu 69 galibiyet, 13 mağlubiyetle bitirdi ve şampiyon oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "HÂLÂ REKOR",
+   "name": "EN YAKIN SERİLER",
+   "sub": "33'e kimse ulaşamadı",
+   "items": [
+    {
+     "value": "28",
+     "label": "Warriors · 2015",
+     "color": "blue"
+    },
+    {
+     "value": "27",
+     "label": "Heat · 2013",
+     "color": "pink"
+    },
+    {
+     "value": "33",
+     "label": "Lakers · 1972",
+     "color": "orange"
+    }
+   ],
+   "say": "Elli yılı aşkın süredir kimse yaklaşamadı. En yakını, Golden Steyt'in iki sezona yayılan yirmi sekiz maçlık serisi.",
+   "show": "Elli yılı aşkın süredir kimse yaklaşamadı. En yakını, Golden State'in iki sezona yayılan 28 maçlık serisi."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbol tarihini öğrenmek için abone ol."
+  }
+ ]
+}

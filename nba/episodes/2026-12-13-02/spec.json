@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-13-02",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "6 Faul Kuralı: Oyundan Çıkmayan Oyuncu",
+  "categoryId": "17",
+  "description": "NBA'de altıncı kişisel faulünü yapan oyuncu oyundan çıkar; FIBA'da sınır beş faul. Ama yedek oyuncu kalmazsa altı faullü oyuncu sahada kalır ve takımına teknik faul yazılır. 2014'te Lakers'ta Robert Sacre tam olarak bunu yaşadı.\n\n#nba #basketbol #shorts #kurallar #faul"
+ },
+ "highlight": [
+  "altıncı",
+  "altı",
+  "6",
+  "beş",
+  "5",
+  "teknik",
+  "faul",
+  "kalır",
+  "sakrey",
+  "sacre"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-3-players-substitutes-and-coaches",
+  "https://nba.com/news/international-basketball-101-olympic-vs-nba-rules",
+  "https://www.si.com/nba/2014/02/06/lakers-technical-foul-rule-cavaliers-injuries-disqualifications",
+  "https://www.cbsnews.com/amp/chicago/news/the-nba-rule-you-had-no-idea-about-you-can-play-with-6-fouls"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "6. FAUL · HÂLÂ SAHADA",
+   "label": "6. FAULÜNÜ YAPTI",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.42,
+     "team": "a",
+     "label": "6"
+    },
+    {
+     "x": 0.62,
+     "y": 0.6,
+     "team": "b",
+     "label": "3",
+     "ball": true
+    },
+    {
+     "x": 0.25,
+     "y": 0.3,
+     "team": "a",
+     "label": "1"
+    },
+    {
+     "x": 0.78,
+     "y": 0.3,
+     "team": "a",
+     "label": "2"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.46
+     ],
+     "to": [
+      0.6,
+      0.56
+     ],
+     "at": 0.1,
+     "color": "pink"
+    }
+   ],
+   "say": "Altıncı faulünü yaptı, ama oyundan çıkmadı. Hakem hata mı yaptı?"
+  },
+  {
+   "type": "title",
+   "chip": "NBA KURALI",
+   "big": "6 FAUL",
+   "sub": "maçın geri kalanında oynayamazsın",
+   "color": "pink",
+   "say": "Normalde En Bi Ey'de altıncı kişisel faulünü yapan oyuncu, maçın geri kalanında oynayamaz.",
+   "show": "Normalde NBA'de altıncı kişisel faulünü yapan oyuncu, maçın geri kalanında oynayamaz."
+  },
+  {
+   "type": "compare",
+   "chip": "NBA vs FIBA",
+   "left": {
+    "head": "NBA",
+    "big": "6",
+    "lines": [
+     "faulde çıkar",
+     "48 dakika"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "FIBA",
+    "big": "5",
+    "lines": [
+     "faulde çıkar",
+     "40 dakika"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.25
+   ],
+   "say": "Avrupa'da ve Fiba maçlarında sınır beş faul. Çünkü maç kırk dakika, En Bi Ey'de ise kırk sekiz.",
+   "show": "Avrupa'da ve FIBA maçlarında sınır beş faul. Çünkü maç 40 dakika, NBA'de ise 48."
+  },
+  {
+   "type": "court",
+   "chip": "YEDEK KALMAZSA",
+   "label": "OYUNCU KALIR · TAKIMA TEKNİK FAUL",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.42,
+     "team": "a",
+     "label": "6"
+    },
+    {
+     "x": 0.25,
+     "y": 0.3,
+     "team": "a",
+     "label": "1"
+    },
+    {
+     "x": 0.78,
+     "y": 0.3,
+     "team": "a",
+     "label": "2"
+    },
+    {
+     "x": 0.32,
+     "y": 0.72,
+     "team": "a",
+     "label": "4"
+    },
+    {
+     "x": 0.7,
+     "y": 0.72,
+     "team": "a",
+     "label": "5"
+    }
+   ],
+   "say": "Peki yedek oyuncu kalmazsa? O zaman altı faullü oyuncu sahada kalır, ama takımına teknik faul yazılır."
+  },
+  {
+   "type": "stat",
+   "chip": "5 ŞUBAT 2014",
+   "name": "ROBERT SACRE",
+   "sub": "Lakers · Cleveland deplasmanı",
+   "items": [
+    {
+     "value": "5",
+     "label": "sağlam oyuncu kaldı",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "6",
+     "label": "faulle sahada kaldı",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "11",
+     "label": "sayı farkla kazandılar",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "İki bin on dörtte Leykırs'ın sadece beş sağlam oyuncusu kaldı. Robert Sakrey altıncı faulünü yaptı, sahada kaldı, ve Leykırs maçı kazandı.",
+   "show": "2014'te Lakers'ın sadece beş sağlam oyuncusu kaldı. Robert Sacre altıncı faulünü yaptı, sahada kaldı, ve Lakers maçı kazandı."
+  },
+  {
+   "type": "cta",
+   "say": "Her maçta işine yarayacak kurallar için abone ol."
+  }
+ ]
+}

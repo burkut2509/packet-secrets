@@ -83,13 +83,30 @@
    "date": "2026-12-12",
    "id": "2026-12-12-03",
    "title": "Hedo Türkoğlu: Bir Sezonda 13'ten 19,5 Sayıya"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En uzun galibiyet serisi (Lakers, 33 maç)",
+   "date": "2026-12-13",
+   "id": "2026-12-13-01",
+   "title": "En Uzun Galibiyet Serisi: Lakers'ın 33 Maçı"
+  },
+  {
+   "format": "Kural",
+   "topic": "Faul limiti: 6 faulde oyundan çıkma",
+   "date": "2026-12-13",
+   "id": "2026-12-13-02",
+   "title": "6 Faul Kuralı: Oyundan Çıkmayan Oyuncu"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Alperen Şengün: iki kez All-Star seçilen ilk Türk",
+   "date": "2026-12-13",
+   "id": "2026-12-13-03",
+   "title": "Alperen Şengün: İki Kez All-Star Olan İlk Türk"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "Faul limiti: 6 faulde oyundan çıkma"
-  },
   {
    "format": "Kural",
    "topic": "Takım faulü ve bonus serbest atışlar"
@@ -99,16 +116,8 @@
    "topic": "8 saniye kuralı (geri alandan çıkış)"
   },
   {
-   "format": "Oyuncu",
-   "topic": "Alperen Şengün: All-Star seçilen ilk Türk"
-  },
-  {
    "format": "Kural",
    "topic": "Charge vs blocking faul ve yarım daire"
-  },
-  {
-   "format": "Rekor",
-   "topic": "En uzun galibiyet serisi (Lakers, 33 maç)"
   },
   {
    "format": "Neden?",

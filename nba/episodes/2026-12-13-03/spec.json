@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-13-03",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Alperen Şengün: İki Kez All-Star Olan İlk Türk",
+  "categoryId": "17",
+  "description": "Alperen Şengün, 18 yaşında Beşiktaş'la Basketbol Süper Ligi MVP'si oldu, 2021 draftında 16. sıradan seçildi ve Mart 2024'te 45 sayıyla bir Türk oyuncunun NBA'de tek maçta attığı en yüksek sayıya ulaştı. 2025 ve 2026'da All-Star seçildi: bunu iki kez başaran ilk Türk.\n\n#nba #basketbol #shorts #alperensengun #houstonrockets"
+ },
+ "highlight": [
+  "iki",
+  "kez",
+  "ilk",
+  "on",
+  "sekiz",
+  "18",
+  "45",
+  "kırk",
+  "beş",
+  "16.",
+  "okur",
+  "2025",
+  "2026"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alperen_%C5%9Eeng%C3%BCn",
+  "https://www.dailysabah.com/sports/basketball/sengun-makes-turkish-history-with-2nd-straight-nba-all-star-nod",
+  "https://www.anews.com.tr/sport/2025/01/31/alperen-sengun-makes-history-as-2nd-turkish-player-to-become-nba-all-star",
+  "https://eurohoops.net/en/tbl/1205414/alperen-sengun-named-turkish-bsl-2020-21-season-mvp",
+  "https://www.tsn.ca/nba/alperen-sengun-sets-career-mark-with-45-points-as-houston-rockets-down-san-antonio-spurs-1.2085374",
+  "https://tr.al-ain.com/article/alperen-sengun-nba-tarihine-gecti-rekor-kirdi",
+  "https://basketball.realgm.com/player/Alperen-Sengun/Bio/137853"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "2 KEZ ALL-STAR",
+   "name": "ALPEREN ŞENGÜN",
+   "surname": "ŞENGÜN",
+   "number": 28,
+   "skin": "light",
+   "team": {
+    "abbr": "HOU",
+    "c1": [
+     206,
+     17,
+     65
+    ],
+    "c2": [
+     196,
+     206,
+     211
+    ]
+   },
+   "sub": "bunu başaran ilk Türk",
+   "say": "Mehmet Okur bunu bir kez yaptı. Alperen Şengün ise iki kez yaptı. Peki nasıl?"
+  },
+  {
+   "type": "stat",
+   "chip": "2020-21 · BEŞİKTAŞ",
+   "name": "18 YAŞINDA MVP",
+   "sub": "Basketbol Süper Ligi",
+   "items": [
+    {
+     "value": "18",
+     "label": "yaşında lig MVP'si",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "16.",
+     "label": "sıra, 2021 draftı",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "On sekiz yaşında Beşiktaş'la Süper Lig'in en değerli oyuncusu seçildi. Aynı yaz En Bi Ey draftında on altıncı sıradan seçildi.",
+   "show": "18 yaşında Beşiktaş'la Süper Lig'in en değerli oyuncusu seçildi. Aynı yaz NBA draftında 16. sıradan seçildi."
+  },
+  {
+   "type": "stat",
+   "chip": "5 MART 2024",
+   "name": "45 SAYI",
+   "sub": "Houston · San Antonio'ya karşı",
+   "items": [
+    {
+     "value": "45",
+     "label": "sayı, tek maçta",
+     "color": "orange"
+    },
+    {
+     "value": "16",
+     "label": "ribaund",
+     "color": "blue"
+    },
+    {
+     "value": "43",
+     "label": "eski rekor: Okur",
+     "color": "dim",
+     "count": false
+    }
+   ],
+   "say": "İki bin yirmi dörtte San Antonyo'ya kırk beş sayı attı. Bu, bir Türk oyuncunun En Bi Ey'de tek maçta attığı en yüksek sayı.",
+   "show": "2024'te San Antonio'ya 45 sayı attı. Bu, bir Türk oyuncunun NBA'de tek maçta attığı en yüksek sayı."
+  },
+  {
+   "type": "title",
+   "chip": "ALL-STAR",
+   "big": "2025 · 2026",
+   "sub": "üst üste iki kez",
+   "color": "yellow",
+   "say": "İki bin yirmi beşte ilk kez Ol Star oldu. İki bin yirmi altıda yeniden seçildi.",
+   "show": "2025'te ilk kez All-Star oldu. 2026'da yeniden seçildi."
+  },
+  {
+   "type": "compare",
+   "chip": "TÜRK ALL-STAR'LAR",
+   "left": {
+    "head": "Mehmet Okur",
+    "big": "1",
+    "lines": [
+     "All-Star",
+     "2007"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "Alperen Şengün",
+    "big": "2",
+    "lines": [
+     "All-Star",
+     "2025, 2026"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Mehmet Okur iki bin yedide bir kez seçilmişti. Alperen, iki kez Ol Star olan ilk Türk oyuncu.",
+   "show": "Mehmet Okur 2007'de bir kez seçilmişti. Alperen, iki kez All-Star olan ilk Türk oyuncu."
+  },
+  {
+   "type": "cta",
+   "say": "Türk basketbolcuların En Bi Ey yolculuğu için abone ol.",
+   "show": "Türk basketbolcuların NBA yolculuğu için abone ol."
+  }
+ ]
+}
