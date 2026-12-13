@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-14-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA Draft Lotarisi Neden Değişti?",
+  "categoryId": "17",
+  "description": "2019'dan beri NBA'in en kötü 3 takımının 1 numaralı seçim şansı eşitti: %14. Takımların bilerek kaybetmesini (tanking) azaltmak için ligin yönetim kurulu Mayıs 2026'da 29'a 1 oyla '3-2-1' lotarisini kabul etti. 2027 draftından itibaren 16 takım lotaride, en kötü 3 takımın şansı %5,4'e iniyor ve hiçbir takım üst üste iki yıl 1 numarayı kazanamıyor.\n\n#nba #basketbol #shorts #nbadraft #draftlotarisi"
+ },
+ "highlight": [
+  "en",
+  "kötü",
+  "yüzde",
+  "on",
+  "dört",
+  "tanking",
+  "yirmi",
+  "dokuza",
+  "on",
+  "altı",
+  "beş",
+  "üst",
+  "üste",
+  "neden"
+ ],
+ "sources": [
+  "https://www.espn.com/nba/story/_/id/48560687/2026-nba-draft-lottery-date-odds-format-future-picks",
+  "https://www.nba.com/nba-draft-lottery-explainer",
+  "https://www.hoopsrumors.com/2026/05/nbas-board-of-governors-approves-3-2-1-lottery-reform-plan.html",
+  "https://www.espn.com/nba/story/_/id/48886245/the-pros-cons-new-nba-draft-lottery-reform",
+  "https://www.foxsports.com/articles/nba/a-history-of-the-nba-draft-lottery-and-its-changes-over-time"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NEDEN?",
+   "big": "EN KÖTÜ TAKIM",
+   "sub": "1 numarayı neden garanti alamıyor?",
+   "color": "pink",
+   "subColor": "yellow",
+   "say": "En Bi Ey'in en kötü takımı, draftta bir numarayı garanti alamıyor. Üstelik şansı daha da düşüyor. Neden?",
+   "show": "NBA'in en kötü takımı, draftta bir numarayı garanti alamıyor. Üstelik şansı daha da düşüyor. Neden?"
+  },
+  {
+   "type": "stat",
+   "chip": "2019-2026",
+   "name": "ESKİ SİSTEM",
+   "sub": "lotaride 14 takım",
+   "items": [
+    {
+     "value": "%14",
+     "label": "en kötü 3 takım",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1-4",
+     "label": "ilk 4 sıra kurayla",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "İki bin on dokuzdan beri en kötü üç takımın şansı eşitti: yüzde on dört. İlk dört sıra kurayla belirleniyordu."
+  },
+  {
+   "type": "title",
+   "chip": "SORUN",
+   "big": "TANKING",
+   "sub": "daha iyi seçim için kaybetmek",
+   "color": "yellow",
+   "say": "Ama lig, takımların daha iyi seçim için bilerek kaybetmesinden rahatsızdı. Buna tanking deniyor."
+  },
+  {
+   "type": "stat",
+   "chip": "MAYIS 2026",
+   "name": "3-2-1 LOTARİSİ",
+   "sub": "29'a 1 oyla kabul edildi",
+   "items": [
+    {
+     "value": "16",
+     "label": "takım lotaride",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "%5,4",
+     "label": "en kötü 3 takım",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "2027",
+     "label": "ilk draft",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Mayıs iki bin yirmi altıda yeni sistem kabul edildi. İki bin yirmi yedi draftından itibaren on altı takım lotaride, en kötü üç takımın şansı yüzde beş virgül dörde iniyor.",
+   "show": "Mayıs 2026'da yeni sistem kabul edildi. 2027 draftından itibaren 16 takım lotaride, en kötü üç takımın şansı %5,4'e iniyor."
+  },
+  {
+   "type": "compare",
+   "chip": "YENİ KURAL",
+   "left": {
+    "head": "Bu yıl",
+    "big": "1",
+    "lines": [
+     "numara"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "Ertesi yıl",
+    "big": "YOK",
+    "lines": [
+     "yine 1 numara"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Bir kural daha var: hiçbir takım üst üste iki yıl bir numarayı kazanamıyor."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun perde arkasını öğrenmek için abone ol."
+  }
+ ]
+}

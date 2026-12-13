@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-14-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Mehmet Okur: NBA Şampiyonu Olan İlk Türk",
+  "categoryId": "17",
+  "description": "Mehmet Okur 2001 draftında ikinci turda, 38. sıradan Detroit Pistons'a seçildi. 2004'te Pistons'la şampiyon olarak NBA şampiyonluğu kazanan ilk Türk oldu, 2007'de Utah Jazz formasıyla All-Star maçında oynayan ilk Türk oyuncu oldu. Pivot olmasına rağmen kariyerinde üçlüklerin %37,5'ini soktu.\n\n#nba #basketbol #shorts #mehmetokur #utahjazz"
+ },
+ "highlight": [
+  "ilk",
+  "şampiyon",
+  "şampiyonu",
+  "otuz",
+  "sekizinci",
+  "38.",
+  "2004",
+  "iki",
+  "yedi",
+  "2007",
+  "üçlük",
+  "on",
+  "yedi",
+  "17,6"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mehmet_Okur",
+  "https://www.landofbasketball.com/nba_players/mehmet_okur.htm",
+  "https://basketball.realgm.com/player/Mehmet-Okur/Bio/836",
+  "https://www.espn.com/nba/player/stats/_/id/1014"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "İLK TÜRK ŞAMPİYON",
+   "name": "MEHMET OKUR",
+   "surname": "OKUR",
+   "number": 13,
+   "skin": "light",
+   "team": {
+    "abbr": "DET",
+    "c1": [
+     29,
+     66,
+     138
+    ],
+    "c2": [
+     235,
+     235,
+     240
+    ]
+   },
+   "sub": "draftta 38. sıradan seçildi",
+   "say": "Draftta otuz yedi oyuncu ondan önce seçildi. Ama En Bi Ey şampiyonu olan ilk Türk o oldu.",
+   "show": "Draftta 37 oyuncu ondan önce seçildi. Ama NBA şampiyonu olan ilk Türk o oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "2001 → 2004",
+   "name": "DETROIT PISTONS",
+   "sub": "ikinci tur seçimi",
+   "items": [
+    {
+     "value": "38.",
+     "label": "sıradan seçildi",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2004",
+     "label": "NBA şampiyonu",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "İki bin birde Detroyt Pistıns onu otuz sekizinci sıradan seçti. İki bin dörtte Pistıns şampiyon oldu, Mehmet Okur da yüzüğü taktı.",
+   "show": "2001'de Detroit Pistons onu 38. sıradan seçti. 2004'te Pistons şampiyon oldu, Mehmet Okur da yüzüğü taktı."
+  },
+  {
+   "type": "player",
+   "chip": "UTAH JAZZ · 2004-2011",
+   "name": "7 SEZON UTAH",
+   "surname": "OKUR",
+   "number": 13,
+   "skin": "light",
+   "team": {
+    "abbr": "UTA",
+    "c1": [
+     0,
+     43,
+     92
+    ],
+    "c2": [
+     117,
+     190,
+     233
+    ]
+   },
+   "sub": "takımın pivotu oldu",
+   "say": "Sonra Yuta Caz'a geçti ve orada yedi sezon oynadı.",
+   "show": "Sonra Utah Jazz'a geçti ve orada yedi sezon oynadı."
+  },
+  {
+   "type": "stat",
+   "chip": "2006-07 SEZONU",
+   "name": "İLK TÜRK ALL-STAR",
+   "sub": "Utah Jazz · Batı Konferansı",
+   "items": [
+    {
+     "value": "17,6",
+     "label": "sayı / maç",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "7,2",
+     "label": "ribaund / maç",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2007",
+     "label": "All-Star maçı",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "İki bin altı-yedi sezonunda maç başına on yedi virgül altı sayı attı ve Ol Star maçında oynayan ilk Türk oldu.",
+   "show": "2006-07 sezonunda maç başına 17,6 sayı attı ve All-Star maçında oynayan ilk Türk oldu."
+  },
+  {
+   "type": "compare",
+   "chip": "PİVOT AMA ÜÇLÜKÇÜ",
+   "left": {
+    "head": "Kariyer",
+    "big": "%37,5",
+    "lines": [
+     "üçlük isabeti"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "2008-09",
+    "big": "%44,6",
+    "lines": [
+     "üçlük isabeti"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Üstelik iki metre on bir boyunda bir pivot olarak üçlük atıyordu. Kariyerinde yüzde otuz yedi buçuk, en iyi sezonunda yüzde kırk dört virgül altı.",
+   "show": "Üstelik 2,11'lik bir pivot olarak üçlük atıyordu. Kariyerinde %37,5, en iyi sezonunda %44,6."
+  },
+  {
+   "type": "cta",
+   "say": "Her gün bir basketbol hikâyesi için abone ol."
+  }
+ ]
+}

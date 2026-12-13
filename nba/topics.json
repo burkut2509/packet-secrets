@@ -104,13 +104,30 @@
    "date": "2026-12-13",
    "id": "2026-12-13-03",
    "title": "Alperen Şengün: İki Kez All-Star Olan İlk Türk"
+  },
+  {
+   "format": "Kural",
+   "topic": "Takım faulü ve bonus serbest atışlar",
+   "date": "2026-12-14",
+   "id": "2026-12-14-02",
+   "title": "Takım Faulü: Şut Yok, Ama Neden 2 Serbest Atış?"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Draft lotarisi nasıl çalışır?",
+   "date": "2026-12-14",
+   "id": "2026-12-14-03",
+   "title": "NBA Draft Lotarisi Neden Değişti?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Mehmet Okur: NBA şampiyonu ilk Türk oyuncu",
+   "date": "2026-12-14",
+   "id": "2026-12-14-01",
+   "title": "Mehmet Okur: NBA Şampiyonu Olan İlk Türk"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "Takım faulü ve bonus serbest atışlar"
-  },
   {
    "format": "Kural",
    "topic": "8 saniye kuralı (geri alandan çıkış)"
@@ -120,16 +137,13 @@
    "topic": "Charge vs blocking faul ve yarım daire"
   },
   {
-   "format": "Neden?",
-   "topic": "Draft lotarisi nasıl çalışır?"
-  },
-  {
    "format": "Kural",
    "topic": "Teknik faul nedir, kaç teknikte atılırsın?"
   },
   {
    "format": "Oyuncu",
-   "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı"
+   "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan"
   },
   {
    "format": "Kural",
@@ -158,10 +172,6 @@
   {
    "format": "Neden?",
    "topic": "Play-in turnuvası nedir?"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Mehmet Okur: NBA şampiyonu ilk Türk oyuncu"
   },
   {
    "format": "Kural",

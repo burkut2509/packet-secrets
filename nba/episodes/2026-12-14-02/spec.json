@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-14-02",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Takım Faulü: Şut Yok, Ama Neden 2 Serbest Atış?",
+  "categoryId": "17",
+  "description": "NBA'de her takımın bir çeyrekte 4 takım faulü hakkı var. Beşinci faulden itibaren takım bonusa girer: şut faulü olmasa bile rakip 2 serbest atış kullanır. Son 2 dakikaya 4 faulden az giren takımın sadece 1 cezasız faulü kalır; uzatmada sınır 3 faul.\n\n#nba #basketbol #shorts #kurallar #serbestatış"
+ },
+ "highlight": ["iki", "serbest", "atış", "dört", "beşinci", "bonus", "bonusa", "son", "dakika", "bir", "uzatmada", "üç"],
+ "sources": [
+  "https://official.nba.com/rule-no-12-fouls-and-penalties",
+  "https://en.wikipedia.org/wiki/Bonus_(basketball)"
+ ],
+ "scenes": [
+  {"type": "court", "chip": "ŞUT YOK · 2 SERBEST ATIŞ", "label": "BASİT FAUL, AMA 2 SERBEST ATIŞ", "labelColor": "yellow",
+   "players": [
+    {"x": 0.5, "y": 0.72, "team": "b", "label": "7", "ball": true},
+    {"x": 0.5, "y": 0.6, "team": "a", "label": "4"},
+    {"x": 0.25, "y": 0.35, "team": "a", "label": "1"},
+    {"x": 0.78, "y": 0.4, "team": "b", "label": "2"}],
+   "arrows": [{"from": [0.5, 0.62], "to": [0.5, 0.69], "at": 0.15, "color": "pink"}],
+   "say": "Şut atmıyordu, faul de basitti. Ama hakem iki serbest atış verdi. Neden?"},
+  {"type": "title", "chip": "TAKIM FAULÜ", "big": "4 FAUL", "sub": "her çeyrekte cezasız", "color": "blue",
+   "say": "En Bi Ey'de her takımın bir çeyrekte dört cezasız takım faulü hakkı var.",
+   "show": "NBA'de her takımın bir çeyrekte dört cezasız takım faulü hakkı var."},
+  {"type": "stat", "chip": "BONUS", "name": "5. FAULDEN İTİBAREN", "sub": "şut faulü olmasa bile", "items": [
+    {"value": "5.", "label": "takım faulü", "color": "pink", "count": false},
+    {"value": "2", "label": "serbest atış", "color": "green", "count": false}],
+   "say": "Beşinci faulden itibaren takım bonusa girer. Şut faulü olmasa bile rakip iki serbest atış kullanır."},
+  {"type": "title", "chip": "SON 2 DAKİKA", "big": "1 FAUL", "sub": "dört faulden az girdiysen", "color": "yellow",
+   "say": "Son iki dakikaya dört faulden az giren takımın ise sadece bir cezasız faulü kalır. İkincisi yine iki serbest atış."},
+  {"type": "compare", "chip": "ÇEYREK vs UZATMA", "left": {"head": "Çeyrek", "big": "4", "lines": ["cezasız faul", "5.'den bonus"], "color": "orange"},
+   "right": {"head": "Uzatma", "big": "3", "lines": ["cezasız faul", "4.'den bonus"], "color": "pink"}, "vs": false, "delays": [0, 0.3],
+   "say": "Uzatmada sayaç sıfırlanır, ama sınır üç faule iner. Dördüncü faulden itibaren bonus başlar."},
+  {"type": "cta", "say": "Maçta her düdüğü anlamak için abone ol."}
+ ]
+}
