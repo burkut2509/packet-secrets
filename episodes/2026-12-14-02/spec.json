@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-14-02",
+ "youtube": {
+  "title": "5G vs Wi-Fi: Why Your Phone Picks Wi-Fi",
+  "description": "Your phone has 5G, but at home it still switches to Wi-Fi. What really separates them: who owns the airwaves, how far each signal reaches (real wavelength math from my lab), why the fastest 5G is stopped by a wall, and what an engineer checks when a phone clings to weak Wi-Fi.\n\n#5g #wifi #5gvswifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "5g",
+  "wi-fi",
+  "wifi",
+  "licensed",
+  "free",
+  "carrier",
+  "router",
+  "wavelength",
+  "walls",
+  "kilometres",
+  "metres",
+  "dbm",
+  "weak"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "5G VS WI-FI",
+   "icon": "phone",
+   "big": "5G → Wi-Fi?",
+   "sub": "why does your phone switch?",
+   "subColor": "orange",
+   "say": "Your phone has 5G. So why does it jump to Wi-Fi the second you get home?",
+   "show": "Your phone has 5G. So why does it jump to Wi-Fi the second you get home?"
+  },
+  {
+   "type": "compare",
+   "chip": "WHO OWNS THE AIR",
+   "left": {
+    "head": "5G",
+    "lines": [
+     "licensed spectrum",
+     "carrier's towers",
+     "counts on your plan"
+    ],
+    "color": "orange",
+    "icon": "cloud"
+   },
+   "right": {
+    "head": "Wi-Fi",
+    "lines": [
+     "free, unlicensed",
+     "your own router",
+     "no data plan"
+    ],
+    "color": "cyan",
+    "icon": "ap"
+   },
+   "say": "Both are radio. 5G runs on airwaves your carrier paid for, from towers, and it counts against your plan. Wi-Fi uses free, unlicensed bands from a router you own, so phones prefer a saved Wi-Fi by default.",
+   "show": "Both are radio. 5G runs on airwaves your carrier paid for, from towers, and it counts against your plan. Wi-Fi uses free, unlicensed bands from a router you own, so phones prefer a saved Wi-Fi by default."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · wavelength = c / f",
+   "lines": [
+    "$ python3 wavelength.py",
+    "700 MHz 5G     42.8 cm",
+    "2.4 GHz Wi-Fi  12.5 cm",
+    "5 GHz Wi-Fi     6.0 cm",
+    "28 GHz 5G       1.1 cm"
+   ],
+   "highlightLines": [
+    "700 MHz",
+    "28 GHz"
+   ],
+   "typeUntil": 0.5,
+   "caption": "real output · speed of light ÷ frequency, on my machine",
+   "say": "In my lab I worked out the wavelengths. Low-band 5G waves are over forty centimetres long and reach kilometres. The fastest 5G, at twenty-eight gigahertz, is about one centimetre.",
+   "show": "In my lab I worked out the wavelengths. Low-band 5G waves are over 40 cm long and reach kilometres. The fastest 5G, at 28 GHz, is about 1 cm."
+  },
+  {
+   "type": "flow",
+   "chip": "THE CATCH",
+   "left": {
+    "icon": "phone",
+    "label": "Phone"
+   },
+   "right": {
+    "icon": "cloud",
+    "label": "28 GHz tower",
+    "color": "orange"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "SIGNAL",
+     "dir": "left",
+     "at": 0.1,
+     "color": "orange",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "blocked by a wall",
+    "at": 0.55,
+    "color": "pink"
+   },
+   "say": "The catch: the shorter the wave, the more it gets blocked. That super fast 5G barely gets through walls, so indoors, Wi-Fi usually wins."
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "ap",
+   "big": "-70 dBm",
+   "sub": "weak Wi-Fi? check it first",
+   "subColor": "yellow",
+   "say": "Engineer tip: when a phone says internet is slow, check its Wi-Fi signal first. Around minus seventy dBm or worse, it may be clinging to weak Wi-Fi while 5G would be faster.",
+   "show": "Engineer tip: when a phone says internet is slow, check its Wi-Fi signal first. Around -70 dBm or worse, it may be clinging to weak Wi-Fi while 5G would be faster."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe for a new network secret every day."
+  }
+ ]
+}

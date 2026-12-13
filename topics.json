@@ -105,21 +105,27 @@
    "id": "2026-12-13-03",
    "title": "DDoS Attack Explained: Myth vs Fact",
    "topic": "What is a DDoS attack"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "2026-12-14-01",
+   "title": "Phishing Attack: Can You Spot the Fake Link?",
+   "topic": "Phishing: how a fake login page steals passwords"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "2026-12-14-02",
+   "title": "5G vs Wi-Fi: Why Your Phone Picks Wi-Fi",
+   "topic": "What is 5G vs Wi-Fi"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "2026-12-14-03",
+   "title": "Mesh Wi-Fi Explained: When More Nodes Hurt",
+   "topic": "How a mesh Wi-Fi system works"
   }
  ],
  "backlog": [
-  {
-   "topic": "Phishing: how a fake login page steals passwords",
-   "keyword": "what is phishing"
-  },
-  {
-   "topic": "What is 5G vs Wi-Fi",
-   "keyword": "5g vs wifi"
-  },
-  {
-   "topic": "How a mesh Wi-Fi system works",
-   "keyword": "mesh wifi explained"
-  },
   {
    "topic": "What is a data center",
    "keyword": "data center"

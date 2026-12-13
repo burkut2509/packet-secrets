@@ -53,3 +53,10 @@ previous 24 h — the free-plan cap now behaves like 2 posts per rolling 24 h (B
 per day"). Keep producing and scheduling 3 per day anyway (a refused post costs nothing), but the daily review must
 move every refused post to Buffer drafts (reserve) and list it in its report. Reserve list grows in Buffer drafts.
 When Kutay moves Buffer to a paid plan, publish reserves into free slots and delete this update.
+
+### Update 2026-12-13 (Packet daily run)
+Buffer now refuses at scheduling time: "You have already scheduled the maximum number of posts YouTube allows in a
+day (2)". A 3rd post for the same calendar day cannot even be created — save it as a Buffer draft (reserve) instead.
+Found on 13 Dec: the 2026-12-13 Packet videos (made 12-12) had never been put into Buffer; this run scheduled
+MAC (14:47) + DHCP (20:09) for 12-13, saved DDoS 12-13-03 as a reserve draft, then made the 12-14 Shorts.
+Until Kutay upgrades Buffer or decides on 2 Shorts/day, each day's 3rd Short becomes a reserve draft.

@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-14-03",
+ "youtube": {
+  "title": "Mesh Wi-Fi Explained: When More Nodes Hurt",
+  "description": "Adding Wi-Fi access points can make your Wi-Fi slower. How a mesh system really works (the hidden backhaul), why 2.4 GHz has only 3 channels that don't overlap (worked out in my lab), a story from the field about a big Wi-Fi site, and where to put your mesh nodes.\n\n#meshwifi #wifi #networking #homenetwork #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": ["mesh", "slower", "backhaul", "cable", "twice", "channels", "overlap", "power", "automatically", "halfway", "1", "6", "11"],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "MESH WI-FI",
+   "icon": "ap",
+   "big": "More APs = slower?",
+   "sub": "yes, it can happen",
+   "subColor": "pink",
+   "say": "Adding more Wi-Fi access points can make your Wi-Fi slower. Here's how mesh Wi-Fi avoids that trap.",
+   "show": "Adding more Wi-Fi access points can make your Wi-Fi slower. Here's how mesh Wi-Fi avoids that trap."
+  },
+  {
+   "type": "flow",
+   "chip": "THE HIDDEN BACKHAUL",
+   "left": {"icon": "router", "label": "Main node"},
+   "right": {"icon": "ap", "label": "Satellite", "color": "orange"},
+   "wire": "dashed",
+   "packets": [
+    {"label": "BACKHAUL", "dir": "right", "at": 0.1, "color": "cyan", "travel": 1.0},
+    {"label": "BACKHAUL", "dir": "left", "at": 0.45, "color": "cyan", "travel": 1.0}
+   ],
+   "result": {"text": "cable = best backhaul", "at": 0.75, "color": "green"},
+   "say": "A mesh system is one main node at your router and satellites around the house, all with one network name. Each satellite has to send your traffic back to the main node. If that link shares the same radio, every packet crosses the air twice. A cable, or a dedicated backhaul band, fixes that."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · 2.4 GHz channels",
+   "lines": [
+    "$ python3 channels24.py",
+    "channels 1-11, 5 MHz apart",
+    "non-overlapping: [1, 6, 11]"
+   ],
+   "highlightLines": ["[1, 6, 11]"],
+   "typeUntil": 0.45,
+   "caption": "real output · channel math on my machine",
+   "say": "And the air is crowded. In my lab I checked the two point four gigahertz band: channels are five megahertz apart but over twenty wide, so only one, six and eleven don't overlap.",
+   "show": "And the air is crowded. In my lab I checked the 2.4 GHz band: channels are 5 MHz apart but over 20 wide, so only 1, 6 and 11 don't overlap."
+  },
+  {
+   "type": "chain",
+   "chip": "FROM THE FIELD",
+   "nodes": [
+    {"icon": "ap", "label": "Many APs", "color": "orange", "note": "large indoor site"},
+    {"icon": "server", "label": "Controller", "note": "watches the radio"},
+    {"icon": "switch", "label": "Auto channels", "color": "yellow", "note": "neighbours apart"},
+    {"icon": "ap", "label": "Lower power", "color": "green", "note": "smaller, cleaner cells"}
+   ],
+   "packet": {"label": "RF", "from": 0.1, "to": 0.85, "color": "orange"},
+   "say": "From the field: on a large indoor site with many access points, the controller assigns channels and transmit power automatically. Neighbouring APs get different channels and less power, so they stop shouting over each other."
+  },
+  {
+   "type": "compare",
+   "chip": "YOUR MESH AT HOME",
+   "left": {"head": "Bad spot", "lines": ["in the dead zone", "weak backhaul", "slow everywhere"], "color": "pink", "icon": "ap"},
+   "right": {"head": "Good spot", "lines": ["halfway there", "strong link back", "or use a cable"], "color": "green", "icon": "ap"},
+   "say": "At home, don't put the satellite in the dead zone. Put it halfway, where it still gets a strong signal from the main node. Which spot would you pick in your house?"
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe so tomorrow's network secret finds you."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-14-01",
+ "youtube": {
+  "title": "Phishing Attack: Can You Spot the Fake Link?",
+  "description": "Two login links that look identical, but one of them uses a single letter from another alphabet. The real punycode behind the fake domain from my lab, how a phishing page passes your password AND your 2FA code to the attacker live, and the three habits that actually stop it.\n\n#phishing #cybersecurity #phishingattack #infosec #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "phishing",
+  "fake",
+  "real",
+  "letter",
+  "cyrillic",
+  "password",
+  "code",
+  "attacker",
+  "passkeys",
+  "manager",
+  "lock",
+  "xn"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "SPOT THE FAKE",
+   "left": {
+    "head": "mybank.com",
+    "lines": [
+     "link A",
+     "log in here?"
+    ],
+    "color": "cyan",
+    "icon": "laptop"
+   },
+   "right": {
+    "head": "mybаnk.com",
+    "lines": [
+     "link B",
+     "log in here?"
+    ],
+    "color": "orange",
+    "icon": "laptop"
+   },
+   "say": "One of these login links is a phishing trap. They look identical. Can you spot the fake?"
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · python",
+   "lines": [
+    "$ python3 lookalike.py",
+    "link A -> mybank.com",
+    "link B -> xn--mybnk-6ve.com"
+   ],
+   "highlightLines": [
+    "xn--"
+   ],
+   "typeUntil": 0.45,
+   "caption": "real output · the real domain behind each link, on my machine",
+   "say": "In my lab, I asked Python for the real domain behind each link. Link B uses a Cyrillic a. To your computer, it's a completely different website.",
+   "show": "In my lab, I asked Python for the real domain behind each link. Link B uses a Cyrillic \"а\". To your computer, it's a completely different website."
+  },
+  {
+   "type": "flow",
+   "chip": "WHAT THE FAKE PAGE DOES",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "hacker",
+    "label": "Fake page",
+    "color": "pink"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "PASSWORD",
+     "dir": "right",
+     "at": 0.08,
+     "color": "orange",
+     "travel": 1.0
+    },
+    {
+     "label": "2FA CODE",
+     "dir": "right",
+     "at": 0.42,
+     "color": "yellow",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "attacker logs in",
+    "at": 0.74,
+    "color": "pink"
+   },
+   "say": "The fake page copies the real one. You type your password, then your one-time code, and the attacker passes both to the real bank in seconds and logs in as you."
+  },
+  {
+   "type": "compare",
+   "chip": "THE LOCK ICON",
+   "left": {
+    "head": "Lock icon",
+    "lines": [
+     "traffic is encrypted",
+     "fake sites have it too"
+    ],
+    "color": "pink",
+    "icon": "lock"
+   },
+   "right": {
+    "head": "Domain",
+    "lines": [
+     "who you talk to",
+     "check this instead"
+    ],
+    "color": "green",
+    "icon": "cloud"
+   },
+   "say": "And the lock icon won't save you. It only means the connection is encrypted. Phishing sites get certificates too, so check the domain, not the lock."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT ACTUALLY STOPS IT",
+   "items": [
+    {
+     "text": "Password manager",
+     "color": "green"
+    },
+    {
+     "text": "Passkeys or a security key",
+     "color": "green"
+    },
+    {
+     "text": "Open the site yourself",
+     "color": "cyan"
+    }
+   ],
+   "say": "What actually stops it: a password manager won't fill in on a lookalike domain. Passkeys and security keys only work on the real site. And type the address yourself instead of clicking.",
+   "show": "What actually stops it: a password manager won't fill in on a lookalike domain. Passkeys and security keys only work on the real site. And type the address yourself instead of clicking."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "icon": "server",
+   "big": "Report it",
+   "sub": "one report protects the whole team",
+   "subColor": "green",
+   "say": "On the job, report the email to your security team even if you didn't click. One report lets them block that domain for everyone."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and spot the next trap before it spots you."
+  }
+ ]
+}
