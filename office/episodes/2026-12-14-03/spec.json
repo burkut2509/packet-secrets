@@ -1,0 +1,262 @@
+{
+ "id": "2026-12-14-03",
+ "youtube": {
+  "title": "Signed My Own Birthday Card at Work",
+  "description": "He wrote himself a glowing card. The boss read it. Happy birthday, Dan.\n\n#officehumor #officebirthday #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "15:00",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SIGN",
+     "YOUR",
+     "OWN",
+     "CARD"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Sign the birthday card? It's for Dev."
+    },
+    {
+     "who": "dev",
+     "text": "I'm Dev."
+    },
+    {
+     "who": "coworker",
+     "text": "So write something nice."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "15:01",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "GREAT GUY.\nHARD WORKER.\nDESERVES\nA RAISE.",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DESERVES",
+     "A",
+     "RAISE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So he did."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:30",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "HAPPY BIRTHDAY",
+    "DAN!"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HAPPY",
+     "BIRTHDAY,",
+     "DAN!"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Happy birthday... Dan!"
+    },
+    {
+     "who": "dev",
+     "text": "It's Dev."
+    },
+    {
+     "who": "boss",
+     "text": "Close enough."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:31",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "HAPPY BIRTHDAY",
+    "DAN!",
+    "(cake: gone)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DEV",
+     "GOT",
+     "THE",
+     "PLATE"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The cake lasted forty seconds. Dev got the plate."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:33",
+   "board": [
+    "HAPPY BIRTHDAY",
+    "DAN!",
+    "(cake: gone)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "DESERVES",
+     "A",
+     "RAISE?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I read your card. Deserves a raise."
+    },
+    {
+     "who": "dev",
+     "text": "Really?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:33",
+   "sfx": [
+    "sad"
+   ],
+   "board": [
+    "HAPPY BIRTHDAY",
+    "DAN!",
+    "(cake: gone)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "APPROVED.",
+     "FOR",
+     "DAN."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Approved. For Dan."
+    },
+    {
+     "who": "coworker",
+     "text": "Who's Dan? Subscribe, for Dev."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-14-01",
+ "youtube": {
+  "title": "Performance Review: Meets Expectations",
+  "description": "He asked what the expectations were. Big mistake.\n\n#officehumor #performancereview #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "MEETS",
+     "EXPECTATIONS?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Your review, Dev: meets expectations."
+    },
+    {
+     "who": "dev",
+     "text": "What were the expectations?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "boss": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "THAT'S",
+     "A",
+     "CIRCLE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "That you'd meet them."
+    },
+    {
+     "who": "dev",
+     "text": "That's a circle."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "18:00",
+    "23:50"
+   ],
+   "coffee": [
+    1,
+    6
+   ],
+   "mess": [
+    0,
+    0.9
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "EXCEED",
+     "MODE:",
+     "ON"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So Dev decided to exceed them. Nights. Weekends."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.9,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "EXCEEDS",
+     "EXPECTATIONS!"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Incredible! Exceeds expectations!"
+    },
+    {
+     "who": "dev",
+     "text": "Yes! Finally!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "sad"
+   ],
+   "mess": 0.9,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "NEW",
+     "NORMAL"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So that's your new expectation. See you next year."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "coffee": 6,
+   "mess": 1,
+   "laptop": {
+    "mode": "text",
+    "text": "REVIEW 2027:\nMEETS\nEXPECTATIONS",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "YEAR",
+     "LATER"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "A year later: meets expectations. Subscribe if that's you."
+    }
+   ]
+  }
+ ]
+}

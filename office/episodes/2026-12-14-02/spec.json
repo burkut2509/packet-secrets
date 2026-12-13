@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-14-02",
+ "youtube": {"title": "Per My Last Email: The Sign-Off War", "description": "Kind regards. Regards. Thanks in advance. Then he typed the nuclear option.\n\n#officehumor #emailetiquette #shorts", "categoryId": "23"},
+ "beats": [
+  {"set": "desk", "sky": "day", "clock": "10:02", "coffee": 2, "sfx": ["typing", "ding"],
+   "laptop": {"mode": "text", "text": "PER MY\nLAST EMAIL...", "color": "red"},
+   "cast": {"dev": {"pose": "typing", "expr": "angry"}},
+   "caption": {"words": ["PER", "MY", "LAST", "EMAIL"], "hl": 3},
+   "lines": [{"who": "dev", "text": "Per my last email. Send."}]},
+  {"set": "desk", "sky": "day", "clock": "10:03", "coffee": 2, "sfx": ["ding"],
+   "laptop": {"mode": "text", "text": "RE: AS\nPREVIOUSLY\nSTATED", "color": "dark"},
+   "cast": {"dev": {"pose": "idle", "expr": "shocked"}},
+   "caption": {"words": ["AS", "PREVIOUSLY", "STATED"], "hl": 1},
+   "lines": [{"who": "narrator", "text": "Ops replied. As previously stated."}]},
+  {"set": "desk", "sky": "day", "clock": ["10:04", "11:30"], "coffee": [2, 5], "mess": [0.2, 0.8], "sfx": ["typing", "whoosh"],
+   "laptop": {"mode": "text", "text": "KIND REGARDS\nREGARDS\nTHANKS IN ADV.", "color": "blue"},
+   "cast": {"dev": {"pose": "typing", "expr": "angry"}},
+   "caption": {"words": ["THANKS", "IN", "ADVANCE"], "hl": 2},
+   "lines": [{"who": "narrator", "text": "Kind regards became regards. Regards became thanks in advance."}]},
+  {"set": "desk", "sky": "day", "clock": "11:31", "coffee": 5, "mess": 0.8, "flash": true, "sfx": ["alarm"],
+   "laptop": {"mode": "text", "text": "Best.", "color": "red"},
+   "cast": {"dev": {"pose": "point", "expr": "happy"}},
+   "caption": {"words": ["BEST.", "WITH", "A", "PERIOD"], "hl": 0},
+   "lines": [{"who": "dev", "text": "Nuclear option. Best. With a period."}]},
+  {"set": "talk", "sky": "day", "sfx": ["pop"], "mess": 0.8,
+   "cast": {"coworker": {"pose": "arms_up", "expr": "shocked"}, "dev": {"pose": "idle", "expr": "happy"}},
+   "caption": {"words": ["SHE", "SURRENDERED"], "hl": 1},
+   "lines": [{"who": "coworker", "text": "A period? Okay! Tuesday works! Tuesday's great!"},
+             {"who": "dev", "text": "Lovely. Subscribe. Best."}]}
+ ]
+}

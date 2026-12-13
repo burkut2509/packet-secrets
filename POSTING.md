@@ -60,3 +60,13 @@ day (2)". A 3rd post for the same calendar day cannot even be created — save i
 Found on 13 Dec: the 2026-12-13 Packet videos (made 12-12) had never been put into Buffer; this run scheduled
 MAC (14:47) + DHCP (20:09) for 12-13, saved DDoS 12-13-03 as a reserve draft, then made the 12-14 Shorts.
 Until Kutay upgrades Buffer or decides on 2 Shorts/day, each day's 3rd Short becomes a reserve draft.
+
+### Update 2026-12-13 (Just One Tiny Fix daily run)
+The JOTF 2026-12-13 Shorts had been saved only as Buffer drafts (never scheduled). This run scheduled 12-13-01
+"Forgot the Attachment" at 12-13 19:33 and 12-13-02 "The Printer Knows" at 12-14 00:51 (both after the 2-per-24 h
+limit from the 12-12 posts), and kept 12-13-03 "Fell Asleep in a Meeting" as a reserve draft. The 2026-12-14 JOTF
+Shorts (01 Performance Review, 02 Per My Last Email, 03 Birthday Card) are made and saved as Buffer DRAFTS with their
+planned times (01 → 12-14 19:49, 02 → 12-15 01:07; 03 reserve): the org's free plan holds at most 10 scheduled posts
+and the nba1o1 run still needs its 2 slots tonight. The next JOTF run must schedule the 12-14 drafts first (once the
+12-13 posts have been sent) instead of making new 12-14 episodes. JOTF slots now run ~20-50 min past windows 2 and 3;
+window 1 (13:00-14:20) is unreachable under 2 posts / 24 h until a reset day.
