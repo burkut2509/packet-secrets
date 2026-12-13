@@ -11,3 +11,7 @@
 
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
 **Quality: follow /QUALITY.md before scheduling.**
+
+**Length (daily review 2026-12-13, Buffer views 12-09…12-12):** Shorts of 28-36 s got ~1,000-1,200 views each
+(Jokić, köşe üçlük, LeBron 1,207); the 38-42 s ones got 380-745 (rekorlar 40 s 382, Hedo 38 s 510, 82 maç 40 s 745).
+Aim for 28-36 s: one idea, 4-6 scenes, cut the second supporting stat before cutting the hook or the payoff.

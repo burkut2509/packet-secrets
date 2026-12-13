@@ -29,7 +29,7 @@ and shift the windows ±1 h toward the slots that got the most views; note the c
 Buffer (free plan) refuses a YouTube post if the channel already has 3 posts in the previous 24 hours (rolling, not
 per calendar day). Error: "The daily posting limit for this channel has been reached!". Failed posts are NOT retried.
 Rule for every new post: list the channel's sent + scheduled posts; the new dueAt must be at least 24 h 15 min after
-the channel's post that is 3 places earlier (use its sentAt if sent, else its dueAt; 24 h 10 min for Packet Secrets and
+the channel's post that is 2 places earlier (was 3 until 2026-12-13, see update below) (use its sentAt if sent, else its dueAt; 24 h 10 min for Packet Secrets and
 nba1o1), and every later scheduled post
 must still satisfy the same rule. Pick the random minute inside the window but never earlier than that limit; if the
 limit falls after the window end, use limit + a few minutes anyway (slots may drift later — the daily review watches
@@ -77,3 +77,10 @@ from the 12-13 posts at 11:47 / 17:38, i.e. +19 and +22 min past windows 1-2). 0
 draft. 12-14 is Monday: the weekly review video (20:00 Belgrade) would be a 3rd YouTube post that day, which Buffer
 now refuses (max 2/day) and the org is at its 10 scheduled-post cap. The weekly task must swap it with 02 (move 02 to
 drafts) or move to Tuesday; Kutay to decide.
+
+### Update 2026-12-13 (daily review) — the cap rule above is now "2 places earlier"
+Both 12-13 morning posts failed again (Packet 12-13-01 MAC 14:47, nba1o1 12-13-01 Lakers 11:47: "daily posting limit
+reached") because they were scheduled with the old "3 places earlier" formula: each channel already had 2 sends in the
+previous 24 h. Rule from now on, for every channel: a new post's dueAt must be ≥ 24 h 10 min (JOTF 24 h 15 min) after the
+channel's SENT-or-scheduled post that is **2** places earlier (ignore posts with status error/draft). Check every
+later scheduled post against the same rule. A daily run that cannot meet it in a window uses the next window.

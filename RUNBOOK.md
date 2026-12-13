@@ -33,3 +33,6 @@ views). Prefer a concrete topic + curiosity; use "in N seconds" at most once a w
 **Hook readability (daily review 2026-12-12):** if a Short opens cold on a `terminal`, keep it to the 2–3 lines that
 carry the hook and make sure the clue is readable on a phone in the 0.3 s frame (12-13-01 opened on "02:fc:…" at ~20 px —
 nobody can "spot the clue" at that size). Otherwise open on a big compare/title visual and show the terminal later.
+**Lab scene position (daily review 2026-12-13):** all three 12-14 Shorts ran hook → diagram/compare → "IN MY LAB"
+terminal at scene 3-4. Per day, put the lab output in a different place in each Short (cold open with a big readable
+clue, middle, or as the payoff/reveal near the end) — do not use the same position twice in one day.
