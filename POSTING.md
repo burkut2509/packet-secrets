@@ -70,3 +70,10 @@ planned times (01 → 12-14 19:49, 02 → 12-15 01:07; 03 reserve): the org's fr
 and the nba1o1 run still needs its 2 slots tonight. The next JOTF run must schedule the 12-14 drafts first (once the
 12-13 posts have been sent) instead of making new 12-14 episodes. JOTF slots now run ~20-50 min past windows 2 and 3;
 window 1 (13:00-14:20) is unreachable under 2 posts / 24 h until a reset day.
+
+### Update 2026-12-13 (nba1o1 daily run)
+nba1o1 2026-12-14: 01 "Mehmet Okur" scheduled 11:59 and 02 "Takım Faulü" 17:52 (both just after the 24 h 10 min limit
+from the 12-13 posts at 11:47 / 17:38, i.e. +19 and +22 min past windows 1-2). 03 "Draft Lotarisi" saved as a reserve
+draft. 12-14 is Monday: the weekly review video (20:00 Belgrade) would be a 3rd YouTube post that day, which Buffer
+now refuses (max 2/day) and the org is at its 10 scheduled-post cap. The weekly task must swap it with 02 (move 02 to
+drafts) or move to Tuesday; Kutay to decide.
