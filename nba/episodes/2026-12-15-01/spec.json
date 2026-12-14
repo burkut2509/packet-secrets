@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-15-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Michael Jordan: 6 Finalde 6 Final MVP",
+  "categoryId": "17",
+  "description": "Michael Jordan Chicago Bulls'la 6 kez NBA finaline çıktı ve 6'sını da kazandı: 1991, 1992, 1993 ve 1996, 1997, 1998. Altı finalin altısında da Final MVP seçildi; bu, NBA tarihindeki rekor. 1993 finalinde Phoenix Suns'a karşı maç başına 41 sayı attı, bir final serisindeki en yüksek ortalama.\n\n#nba #basketbol #shorts #michaeljordan #chicagobulls"
+ },
+ "highlight": [
+  "altı",
+  "altısını",
+  "altısında",
+  "kırk",
+  "bir",
+  "doksan",
+  "üst",
+  "üste",
+  "rekor",
+  "MVP"
+ ],
+ "sources": [
+  "https://nba.com/news/players-with-multiple-nba-finals-mvps",
+  "https://www.guinnessworldrecords.com/world-records/81105-most-nba-finals-mvp-awards",
+  "https://bleacherreport.com/articles/637207-why-michael-jordan-is-a-six-time-finals-mvp-and-six-for-six-champion-and-goat",
+  "https://old.statmuse.com/nba/ask/highest-ppg-finals-series",
+  "https://sportskeeda.com/basketball/5-players-highest-points-per-game-ppg-nba-finals-series"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "6 FİNAL · 6 YÜZÜK",
+   "name": "MICHAEL JORDAN",
+   "surname": "JORDAN",
+   "number": 23,
+   "skin": "dark",
+   "team": {
+    "abbr": "CHI",
+    "c1": [
+     206,
+     17,
+     65
+    ],
+    "c2": [
+     20,
+     20,
+     20
+    ]
+   },
+   "sub": "6 finalde 6 Final MVP",
+   "say": "Altı kez finale çıktı. Altısını da kazandı, altısında da finalin en değerli oyuncusu seçildi.",
+   "show": "6 kez finale çıktı. 6'sını da kazandı, 6'sında da finalin en değerli oyuncusu seçildi."
+  },
+  {
+   "type": "stat",
+   "chip": "İLK ÜÇLEME",
+   "name": "CHICAGO BULLS",
+   "sub": "üst üste üç şampiyonluk",
+   "items": [
+    {
+     "value": "1991",
+     "label": "Final MVP",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1992",
+     "label": "Final MVP",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1993",
+     "label": "Final MVP",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Bin dokuz yüz doksan bir, doksan iki ve doksan üç. Şikago Buls üst üste üç kez şampiyon.",
+   "show": "1991, 92 ve 93. Chicago Bulls üst üste 3 kez şampiyon."
+  },
+  {
+   "type": "stat",
+   "chip": "1993 FİNALİ",
+   "name": "41,0 SAYI",
+   "sub": "maç başına · Phoenix Suns'a karşı",
+   "items": [
+    {
+     "value": "41,0",
+     "label": "sayı / maç",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "1.",
+     "label": "final serisi rekoru",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "Doksan üç finalinde maç başına kırk bir sayı attı. Bir final serisinde bundan yüksek ortalama yok.",
+   "show": "93 finalinde maç başına 41 sayı attı. Bir final serisinde bundan yüksek ortalama yok."
+  },
+  {
+   "type": "stat",
+   "chip": "İKİNCİ ÜÇLEME",
+   "name": "YİNE ÜST ÜSTE ÜÇ",
+   "sub": "1996 · 1997 · 1998",
+   "items": [
+    {
+     "value": "1996",
+     "label": "Final MVP",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1997",
+     "label": "Final MVP",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1998",
+     "label": "Final MVP",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Sonra doksan altı, doksan yedi ve doksan sekizde bir kez daha üst üste üç şampiyonluk.",
+   "show": "Sonra 96, 97 ve 98'de bir kez daha üst üste 3 şampiyonluk."
+  },
+  {
+   "type": "title",
+   "chip": "REKOR",
+   "big": "6 FİNAL MVP",
+   "sub": "tarihte en çok",
+   "color": "orange",
+   "subColor": "yellow",
+   "say": "Altı Final MVP ödülü, En Bi Ey tarihinin rekoru.",
+   "show": "6 Final MVP ödülü, NBA tarihinin rekoru."
+  },
+  {
+   "type": "cta",
+   "say": "Efsanelerin hikâyesi için abone ol."
+  }
+ ]
+}

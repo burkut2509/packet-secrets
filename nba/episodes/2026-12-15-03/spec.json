@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-15-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Play-In Nedir? 10. Sıradaki Takım Bile Girer",
+  "categoryId": "17",
+  "description": "NBA'de her konferansta 7. ile 10. sıra arasındaki takımlar son iki playoff bileti için play-in turnuvası oynar. 7-8 maçının kazananı 7. sıra olur; 9-10 maçının kaybedeni elenir; son maçta 7-8'in kaybedeni ile 9-10'un kazananı 8. sıra için karşılaşır. Bu format 2020-21 sezonunda başladı, 2022'de kalıcı oldu.\n\n#nba #basketbol #shorts #playin #playoff"
+ },
+ "highlight": [
+  "onuncu",
+  "yedinci",
+  "sekizinci",
+  "dört",
+  "elenir",
+  "kazanan",
+  "kalıcı",
+  "playoff"
+ ],
+ "sources": [
+  "https://www.nba.com/news/nba-adopts-play-in-tournament-on-full-time-basis",
+  "https://en.wikipedia.org/wiki/NBA_play-in_tournament",
+  "https://www.si.com/nba/nba-play-in-tournament-rules-format-explained"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NASIL?",
+   "big": "10. SIRA",
+   "sub": "playoff'a girebilir",
+   "color": "yellow",
+   "subColor": "orange",
+   "say": "Sezonu onuncu sırada bitiren takım bile playoff'a girebilir. Nasıl mı?",
+   "show": "Sezonu 10. sırada bitiren takım bile play-off'a girebilir. Nasıl mı?"
+  },
+  {
+   "type": "stat",
+   "chip": "PLAY-IN",
+   "name": "4 TAKIM · 2 BİLET",
+   "sub": "her konferansta",
+   "items": [
+    {
+     "value": "7.",
+     "label": "sıradaki takım",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "8.",
+     "label": "sıradaki takım",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "9.",
+     "label": "sıradaki takım",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "10.",
+     "label": "sıradaki takım",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Her konferansta yedinci ile onuncu sıra arasındaki dört takım, son iki playoff bileti için oynar.",
+   "show": "Her konferansta 7. ile 10. sıra arasındaki 4 takım, son 2 play-off bileti için oynar."
+  },
+  {
+   "type": "compare",
+   "chip": "İLK TUR",
+   "left": {
+    "head": "7 - 8",
+    "big": "7.",
+    "lines": [
+     "kazanan 7. sıra",
+     "kaybedene 2. şans"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "9 - 10",
+    "big": "X",
+    "lines": [
+     "kazanan devam",
+     "kaybeden elenir"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Yedi ile sekiz karşılaşır, kazanan yedinci sıra olur. Dokuz ile on oynar, kaybeden elenir.",
+   "show": "7 ile 8 karşılaşır, kazanan 7. sıra olur. 9 ile 10 oynar, kaybeden elenir."
+  },
+  {
+   "type": "title",
+   "chip": "SON MAÇ",
+   "big": "8. SIRA",
+   "sub": "son maçı kazanan alır",
+   "color": "green",
+   "subColor": "yellow",
+   "say": "Son maçta yedi-sekizin kaybedeni ile dokuz-onun kazananı oynar. Kazanan sekizinci sıra olur.",
+   "show": "Son maçta 7-8'in kaybedeni ile 9-10'un kazananı oynar. Kazanan 8. sıra olur."
+  },
+  {
+   "type": "title",
+   "chip": "2020-21",
+   "big": "KALICI",
+   "sub": "2022'den beri her sezon",
+   "color": "blue",
+   "subColor": "orange",
+   "say": "Bu format iki bin yirmi-yirmi bir sezonunda başladı, iki bin yirmi ikide kalıcı oldu.",
+   "show": "Bu format 2020-2021 sezonunda başladı, 2022'de kalıcı oldu."
+  },
+  {
+   "type": "cta",
+   "say": "Playoff yarışını anlamak için abone ol.",
+   "show": "Play-off yarışını anlamak için abone ol."
+  }
+ ]
+}

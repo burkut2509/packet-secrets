@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-15-02",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "8 Saniye Kuralı: Sayaç Ne Zaman Sıfırlanır?",
+  "categoryId": "17",
+  "description": "NBA'de hücum eden takım topu 8 saniye içinde geri alandan orta çizginin ötesine geçirmek zorunda; geçemezse top orta çizgiden rakibe verilir. Savunma topa ayakla ya da yumrukla vurursa, faul yaparsa veya oyunu geciktirme uyarısı alırsa yeni 8 saniye başlar. 2001-02 sezonuna kadar bu süre 10 saniyeydi.\n\n#nba #basketbol #shorts #kurallar #8saniye"
+ },
+ "highlight": [
+  "sekiz",
+  "saniye",
+  "sekizden",
+  "on",
+  "orta",
+  "çizgiyi",
+  "rakibe",
+  "ayakla",
+  "faul",
+  "baştan"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-10-violations-and-penalties",
+  "https://videorulebook.nba.com/archive/eight-second-violation",
+  "https://www.basketballforcoaches.com/8-second-violation/",
+  "https://www.espn.com/nba/news/2001/0412/1172176.html",
+  "https://www.tuftsdaily.com/article/2001/04/a-closer-look-at-the-nba-rule-changes"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "YENİ 8 SANİYE",
+   "label": "SAVUNMA TOPA AYAKLA VURDU",
+   "labelColor": "yellow",
+   "timer": {
+    "from": 8,
+    "to": 8,
+    "span": 1.0
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.95,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    },
+    {
+     "x": 0.64,
+     "y": 0.86,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.25,
+     "y": 0.6,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.75,
+     "y": 0.55,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.62,
+      0.88
+     ],
+     "to": [
+      0.55,
+      0.93
+     ],
+     "at": 0.1,
+     "color": "pink"
+    }
+   ],
+   "say": "Süre bitmek üzereydi, ama savunma topa ayakla vurdu. Sayaç yeniden sekizden başladı. Neden?"
+  },
+  {
+   "type": "court",
+   "chip": "KURAL",
+   "label": "8 SANİYEDE ORTA ÇİZGİYİ GEÇ",
+   "labelColor": "orange",
+   "timer": {
+    "from": 8,
+    "to": 0,
+    "span": 1.0
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 1.0,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.45,
+      0.78
+     ],
+     "at": 0.35,
+     "travel": 0.8
+    },
+    {
+     "x": 0.6,
+     "y": 0.85,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.62,
+      0.68
+     ],
+     "at": 0.35,
+     "travel": 0.8
+    },
+    {
+     "x": 0.25,
+     "y": 0.6,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.75,
+     "y": 0.55,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Kural şu: hücum eden takım topu sekiz saniye içinde geri alandan orta çizginin ötesine geçirmeli."
+  },
+  {
+   "type": "title",
+   "chip": "GEÇEMEZSEN",
+   "big": "TOP RAKİBE",
+   "sub": "orta çizgiden hücuma başlar",
+   "color": "pink",
+   "subColor": "yellow",
+   "say": "Geçemezsen top rakibe verilir ve rakip orta çizgiden oyuna başlar."
+  },
+  {
+   "type": "list",
+   "chip": "SAYAÇ BAŞA DÖNER",
+   "items": [
+    {
+     "text": "Topa ayakla / yumrukla vurursa",
+     "color": "yellow"
+    },
+    {
+     "text": "Savunma faul yaparsa",
+     "color": "pink"
+    },
+    {
+     "text": "Geciktirme uyarısı gelirse",
+     "color": "blue"
+    }
+   ],
+   "say": "Ama savunma topa ayakla ya da yumrukla vurursa, faul yaparsa ya da oyunu geciktirme uyarısı alırsa, sekiz saniye baştan başlar."
+  },
+  {
+   "type": "compare",
+   "chip": "ESKİDEN",
+   "left": {
+    "head": "2001'e kadar",
+    "big": "10 sn",
+    "lines": [
+     "geri alanda süre"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "2001-02'den beri",
+    "big": "8 sn",
+    "lines": [
+     "geri alanda süre"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Bu arada En Bi Ey'de bu süre, iki bin bir-iki sezonuna kadar on saniyeydi.",
+   "show": "Bu arada NBA'de bu süre, 2001-02 sezonuna kadar 10 saniyeydi."
+  },
+  {
+   "type": "cta",
+   "say": "Kuralları saniye saniye öğrenmek için abone ol."
+  }
+ ]
+}

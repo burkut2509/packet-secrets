@@ -125,13 +125,30 @@
    "date": "2026-12-14",
    "id": "2026-12-14-01",
    "title": "Mehmet Okur: NBA Şampiyonu Olan İlk Türk"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Michael Jordan'ın 6 final MVP'si",
+   "date": "2026-12-15",
+   "id": "2026-12-15-01",
+   "title": "Michael Jordan: 6 Finalde 6 Final MVP"
+  },
+  {
+   "format": "Kural",
+   "topic": "8 saniye kuralı (geri alandan çıkış)",
+   "date": "2026-12-15",
+   "id": "2026-12-15-02",
+   "title": "8 Saniye Kuralı: Sayaç Ne Zaman Sıfırlanır?"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Play-in turnuvası nedir?",
+   "date": "2026-12-15",
+   "id": "2026-12-15-03",
+   "title": "Play-In Nedir? 10. Sıradaki Takım Bile Girer"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "8 saniye kuralı (geri alandan çıkış)"
-  },
   {
    "format": "Kural",
    "topic": "Charge vs blocking faul ve yarım daire"
@@ -143,7 +160,7 @@
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed"
   },
   {
    "format": "Kural",
@@ -151,7 +168,8 @@
   },
   {
    "format": "Neden?",
-   "topic": "Maaş tavanı (salary cap) nedir?"
+   "topic": "Maaş tavanı (salary cap) nedir?",
+   "note": "2026-12-14: postponed, official 2026-27 cap figure not confirmed by 2 sources yet"
   },
   {
    "format": "Rekor",
@@ -162,20 +180,24 @@
    "topic": "Clear path faul"
   },
   {
-   "format": "Oyuncu",
-   "topic": "Michael Jordan'ın 6 final MVP'si"
-  },
-  {
    "format": "Kural",
    "topic": "Uzatma (overtime) kaç dakika?"
   },
   {
-   "format": "Neden?",
-   "topic": "Play-in turnuvası nedir?"
-  },
-  {
    "format": "Kural",
    "topic": "Coach's challenge: koç itirazı"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek sezonda en çok galibiyet (Warriors 73-9, 2015-16)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Shai Gilgeous-Alexander: MVP ve şampiyonluk aynı sezon (2024-25)"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?"
   }
  ]
 }
