@@ -36,3 +36,8 @@ nobody can "spot the clue" at that size). Otherwise open on a big compare/title 
 **Lab scene position (daily review 2026-12-13):** all three 12-14 Shorts ran hook → diagram/compare → "IN MY LAB"
 terminal at scene 3-4. Per day, put the lab output in a different place in each Short (cold open with a big readable
 clue, middle, or as the payoff/reveal near the end) — do not use the same position twice in one day.
+**Skeleton repeats (daily review 2026-12-14):** 12-15-02 ran title → compare → terminal → flow → … like 12-14-02, the lab
+scene sat in the middle of both 12-15-02 and 12-15-03 (the "different position per Short" rule above was missed), and all
+three 12-15 Shorts used a `list` as the last scene before `cta`. Before rendering, list the scene-type sequences of the
+day's 3 Shorts next to the previous 6 and check: no sequence shares its first 3 types with any of them, `terminal` is
+scene 3 in at most one Short per day, and the scene right before `cta` is a different type in each of the day's Shorts.

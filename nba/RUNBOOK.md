@@ -15,3 +15,6 @@
 **Length (daily review 2026-12-13, Buffer views 12-09…12-12):** Shorts of 28-36 s got ~1,000-1,200 views each
 (Jokić, köşe üçlük, LeBron 1,207); the 38-42 s ones got 380-745 (rekorlar 40 s 382, Hedo 38 s 510, 82 maç 40 s 745).
 Aim for 28-36 s: one idea, 4-6 scenes, cut the second supporting stat before cutting the hook or the payoff.
+**Text-only scenes (daily review 2026-12-14):** 12-15-03 (play-in) used 3 `title` scenes out of 5 — three big-text
+frames in a row read like a slideshow. Max 2 `title` scenes per Short; show brackets, seeds and rules with `court`,
+`compare` or `stat` visuals instead. Length check: all three 12-15 Shorts landed at 34.7-36.3 s — keep it there.
