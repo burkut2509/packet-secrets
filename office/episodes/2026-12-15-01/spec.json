@@ -1,0 +1,245 @@
+{
+ "id": "2026-12-15-01",
+ "youtube": {
+  "title": "Out of Office... and Nobody Is Covering",
+  "description": "Five minutes to vacation. Production had other plans. Then he asked who was covering.\n\n#officehumor #outofoffice #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "16:55",
+   "coffee": 1,
+   "mess": 0.1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "VACATION\nIN 5 MIN",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "5",
+     "MINUTES",
+     "TO",
+     "VACATION"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Five minutes to vacation. Nothing can go wrong."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "16:56",
+   "coffee": 1,
+   "mess": 0.2,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PROD\nIS DOWN",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "PROD",
+     "IS",
+     "DOWN"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Production is down. Of course it is."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "16:57",
+    "23:40"
+   ],
+   "coffee": [
+    1,
+    6
+   ],
+   "mess": [
+    0.2,
+    0.9
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "FIX",
+     "THE",
+     "FIX"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "He fixed it. Then the fix. Then the fix for the fix."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "23:41",
+   "coffee": 6,
+   "mess": 0.9,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "OUT OF\nOFFICE: ON",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUT",
+     "OF",
+     "OFFICE:",
+     "ON"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Out of office: on. Two whole weeks."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "23:42",
+   "coffee": 6,
+   "mess": 0.9,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "OOO:\nON",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHO'S",
+     "COVERING?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Nice. Who's covering for you?"
+    },
+    {
+     "who": "dev",
+     "text": "You are."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "23:42",
+   "coffee": 6,
+   "mess": 0.9,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "OPS:\nOOO",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "OPS",
+     "LEFT",
+     "FIRST"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "I set mine an hour ago. I'm not even here."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. Somebody has to stay."
+    }
+   ]
+  }
+ ]
+}

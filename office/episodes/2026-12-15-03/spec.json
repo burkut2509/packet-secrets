@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-15-03",
+ "youtube": {
+  "title": "Coffee Machine Fixed, Productivity Got Worse",
+  "description": "The coffee machine broke and output crashed. So the boss bought the fancy one. Big mistake.\n\n#officehumor #coffee #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:30",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "COFFEE MACHINE: BROKEN",
+    "MON 100%",
+    "TUE 61%",
+    "WED 12%"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUTPUT:",
+     "12%"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Since the coffee machine broke, output is down eighty-eight percent."
+    },
+    {
+     "who": "boss",
+     "text": "Coincidence."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:45",
+   "coffee": 0,
+   "mess": 0.6,
+   "laptop": {
+    "mode": "progress",
+    "text": "LOADING"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "SAME",
+     "EMAIL",
+     "SINCE",
+     "MONDAY"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Dev has been reading the same email since Monday."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "NEW MACHINE: APPROVED",
+    "12 FLAVORS"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BUY",
+     "THE",
+     "FANCY",
+     "ONE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Fine. Buy the fancy one."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:30",
+   "day": "FRIDAY",
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "OUTPUT: 0%",
+    "MON 100%",
+    "WED 12%",
+    "FRI 0%"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUTPUT:",
+     "0%"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Output is now zero."
+    },
+    {
+     "who": "boss",
+     "text": "Zero? We have coffee!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:31",
+   "day": "FRIDAY",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "OUTPUT: 0%",
+    "MON 100%",
+    "WED 12%",
+    "FRI 0%"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "I'M",
+     "NUMBER",
+     "43"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Twelve flavors. Four minutes a cup. I'm forty-third in line."
+    },
+    {
+     "who": "coworker",
+     "text": "Subscribe while you wait."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-15-02",
+ "youtube": {
+  "title": "\"We're a Family Here\" Backfired on My Boss",
+  "description": "He asked for Friday off. The boss said we're a family. So Dev started acting like family.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "CAN",
+     "I",
+     "HAVE",
+     "FRIDAY",
+     "OFF?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Can I have Friday off?"
+    },
+    {
+     "who": "boss",
+     "text": "Dev. We're a family here."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "boss": {
+     "pose": "point",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "WE'RE",
+     "A",
+     "FAMILY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "And family doesn't leave family on a Friday."
+    },
+    {
+     "who": "dev",
+     "text": "Okay. Family."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "THEN",
+     "LEND",
+     "ME",
+     "$200"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Great. Then can I borrow two hundred bucks?"
+    },
+    {
+     "who": "boss",
+     "text": "That's different."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SUNDAY",
+     "DINNER?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Is family dinner still Sunday? I'll bring my laundry."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "TAKE",
+     "FRIDAY",
+     "OFF"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Take Friday off. Take Monday too."
+    },
+    {
+     "who": "dev",
+     "text": "Thanks, Dad. Subscribe for more family time."
+    }
+   ]
+  }
+ ]
+}
