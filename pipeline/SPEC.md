@@ -27,7 +27,7 @@ Scene types (timing values `at`, `lockAt`, `from`, `to` are fractions 0-1 of the
 | `chain` | `nodes` (2-5, vertical path); `packet`: {`label`,`from`,`to`,`color`}; node `note` = small grey text |
 | `compare` | `left` / `right`: {`head`,`lines`[≤4],`color`,`icon`}; `vs` (bool) |
 | `list` | `items`: up to 5 strings or {`text`,`color`} |
-| `terminal` | REAL tool output: `lab`: one of ["dns",name,ip] / ["tls"] / ["syn"] / ["ip",addr] / ["subnet",cidr] (runs pipeline/lab.py at render time), or `lines` for text you produced by actually running a command; `highlightLines` (substrings), `title`, `typeUntil` (0-1; 0 = all lines shown at once), `caption`, `size` (optional mono font px, e.g. 80 for a 2-3 line cold-open hook that must be readable on a phone) |
+| `terminal` | REAL tool output: `lab`: one of ["dns",name,ip] / ["tls"] / ["syn"] / ["ip",addr] / ["subnet",cidr] (runs pipeline/lab.py at render time), or `lines` for text you produced by actually running a command; `highlightLines` (substrings), `title`, `typeUntil` (0-1; 0 = all lines shown at once), `caption`, `size` (optional mono font px, e.g. 80 for a 2-3 line cold-open hook that must be readable on a phone; default = biggest 72→46 px that fits without wrapping), `focus` (true = show only the `$`/`>>>` command lines and the highlighted lines — crop long real output to the 2-3 lines that matter) |
 | `cta` | end card with the mascot + signature chime; say a "subscribe" line, e.g. "Subscribe for one network secret every day." (vary the wording; always "subscribe", never "follow") |
 
 Node: `{"icon": "...", "label": "...", "color": "..."}`. Icons: laptop, phone, server, router, ap (Wi-Fi), cloud,

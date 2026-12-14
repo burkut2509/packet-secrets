@@ -120,12 +120,12 @@ def node(d, n, cx, cy, s=1.0):
     c = col(n.get("color"), "cyan")
     icon(d, n.get("icon"), cx, cy, c, s)
     if n.get("label"):
-        ctext(d, (cx, cy + 140*s), tr_upper(n["label"]), fit_font(d, tr_upper(n["label"]), "Inter-Bold.otf", 40*s, 300), WHITE)
+        ctext(d, (cx, cy + 135*s), tr_upper(n["label"]), fit_font(d, tr_upper(n["label"]), "Inter-Black.otf", 42*s, 400), WHITE)
 
 def packet(d, x, y, text, c):
-    f = font("mono", 40)
+    f = font("mono", 52)
     tw = d.textlength(text, font=f)
-    rr(d, (x - tw/2 - 26, y - 40, x + tw/2 + 26, y + 40), 20, fill=c)
+    rr(d, (x - tw/2 - 30, y - 48, x + tw/2 + 30, y + 48), 24, fill=c)
     ctext(d, (x, y), text, f, BG)
 
 def wire(d, x1, x2, y, style):
@@ -144,8 +144,46 @@ def badge(d, t, dur, spec, y):
     at = spec.get("at", 0.75) * dur
     if t < at: return
     a = ease((t - at) / 0.35)
-    f = fit_font(d, tr_upper(spec["text"]), "Inter-ExtraBold.otf", 64 * (0.8 + 0.2 * a), 980)
+    f = fit_font(d, tr_upper(spec["text"]), "Inter-ExtraBold.otf", 80 * (0.8 + 0.2 * a), 980)
     ctext(d, (W/2, y), tr_upper(spec["text"]), f, col(spec.get("color"), "green"))
+
+
+# ---------------------------------------------------------------- frame-filling layout (night studio 2026-12-14)
+# Visual band (pre-lift coordinates): BAND_TOP..BAND_BOT = final 320..1290 px, just above the caption (final y=1360).
+BAND_TOP, BAND_BOT, MIN_TXT = 450, 1420, 42  # MIN_TXT: smallest body text on screen (px at 1080 wide)
+def wrap_text(d, text, name, size, maxw, maxlines=2, minsize=MIN_TXT):
+    """Largest font (size..minsize) whose word-wrap fits maxw in <= maxlines lines. Returns (font, lines).
+    If even minsize needs more lines, keeps minsize and allows more lines (never shrinks below minsize)."""
+    words = str(text).split() or [""]
+    def lay(sz):
+        f = font(name, sz); out, cur = [], ""
+        for w in words:
+            tryl = (cur + " " + w).strip()
+            if cur and d.textlength(tryl, font=f) > maxw: out.append(cur); cur = w
+            else: cur = tryl
+        out.append(cur); return f, out
+    sz = int(size)
+    while sz > minsize:
+        f, ls = lay(sz)
+        if len(ls) <= maxlines and all(d.textlength(l, font=f) <= maxw for l in ls): return f, ls
+        sz -= 2
+    f, ls = lay(minsize)
+    if any(d.textlength(l, font=f) > maxw for l in ls):  # one unbreakable long word: shrink just enough
+        sz = minsize
+        while sz > 26 and any(d.textlength(l, font=font(name, sz)) > maxw for l in ls): sz -= 2
+        f = font(name, sz)
+    return f, ls
+
+def block_h(f, lines, gap=1.18):
+    return int(f.size * gap) * len(lines)
+
+def draw_block(d, cx, top, f, lines, fill, gap=1.18, anchor="mm", x=None):
+    lh = int(f.size * gap)
+    for i, l in enumerate(lines):
+        y = top + lh * i + lh / 2
+        if anchor == "lm": d.text((x, y), l, font=f, fill=fill, anchor="lm")
+        else: ctext(d, (cx, y), l, f, fill)
+    return top + lh * len(lines)
 
 # ---------------------------------------------------------------- scene types
 LX, RX, NY = 250, 830, 860
@@ -168,32 +206,39 @@ def scene_title(d, sc, t, dur):
 
 def scene_flow(d, sc, t, dur):
     L = sc.get("left", {"icon": "laptop", "label": "YOU"}); R = sc.get("right", {"icon": "server", "label": "SERVER"})
-    node(d, L, LX, NY); node(d, R, RX, NY)
+    s = 1.25  # nodes 1.25x (frame-filling pass); labels >= 50 px
+    node(d, L, LX, NY, s); node(d, R, RX, NY, s)
     wy = NY - 30
-    wire(d, LX + 170, RX - 140, wy, sc.get("wire", "dashed"))
+    wire(d, LX + 205, RX - 175, wy, sc.get("wire", "dashed"))
     for p in sc.get("packets", []):
         t0 = p.get("at", 0.3) * dur; t1 = t0 + p.get("travel", 0.9)
         if t0 <= t <= t1 + 0.15:
             k = ease((t - t0) / (t1 - t0))
             xa, xb = (LX, RX) if p.get("dir", "right") == "right" else (RX, LX)
-            packet(d, lerp(xa, xb, k), wy - 150, p["label"], col(p.get("color"), "cyan"))
+            packet(d, lerp(xa, xb, k), wy - 200, p["label"], col(p.get("color"), "cyan"))
     if "lockAt" in sc:
         closed = t > sc["lockAt"] * dur
         lock(d, W/2, wy + 150, closed, COLORS["green"] if closed else DIM)
-    badge(d, t, dur, sc.get("result"), NY + 300 if "lockAt" in sc else NY + 260)
+    badge(d, t, dur, sc.get("result"), NY + 360 if "lockAt" in sc else NY + 330)
 
 def scene_chain(d, sc, t, dur):
     nodes = sc["nodes"]; n = len(nodes)
-    ys = [560 + i * (760 / max(1, n - 1)) for i in range(n)] if n > 1 else [900]
-    x = W / 2 - 150
+    top, bot = BAND_TOP + 90, BAND_BOT - 110
+    ys = [top + i * ((bot - top) / max(1, n - 1)) for i in range(n)] if n > 1 else [(top + bot) / 2]
+    gap = (bot - top) / max(1, n - 1) if n > 1 else 400
+    s = max(0.55, min(0.9, gap / 260))
+    x = 290; tx = x + 150 * s + 40; tw = W - 40 - tx
     for i in range(n - 1):
-        d.line([(x, ys[i] + 90), (x, ys[i + 1] - 90)], fill=DIM, width=6)
+        d.line([(x, ys[i] + 120 * s), (x, ys[i + 1] - 120 * s)], fill=DIM, width=8)
     for i, nd in enumerate(nodes):
-        icon(d, nd.get("icon"), x, ys[i], col(nd.get("color"), "cyan"), 0.7)
-        if nd.get("label"):
-            d.text((x + 130, ys[i] - 10), tr_upper(nd["label"]), font=fit_font(d, tr_upper(nd["label"]), "Inter-Bold.otf", 46, 520), fill=WHITE, anchor="lm")
-        if nd.get("note"):
-            d.text((x + 130, ys[i] + 40), nd["note"], font=font("mono", 36), fill=DIM, anchor="lm")
+        icon(d, nd.get("icon"), x, ys[i], col(nd.get("color"), "cyan"), s)
+        lab = tr_upper(nd["label"]) if nd.get("label") else ""
+        fl, ll = wrap_text(d, lab, "Inter-Black.otf", 64, tw, 1, 46) if lab else (None, [])
+        fn, nl = wrap_text(d, nd["note"], "Inter-SemiBold.otf", 46, tw, 2, MIN_TXT) if nd.get("note") else (None, [])
+        h = (block_h(fl, ll, 1.1) if ll else 0) + (block_h(fn, nl, 1.15) if nl else 0)
+        y = ys[i] - h / 2
+        if ll: y = draw_block(d, 0, y, fl, ll, WHITE, 1.1, "lm", tx)
+        if nl: draw_block(d, 0, y, fn, nl, (170, 182, 214), 1.15, "lm", tx)
     p = sc.get("packet")
     if p:
         t0, t1 = p.get("from", 0.15) * dur, p.get("to", 0.85) * dur
@@ -201,44 +246,65 @@ def scene_chain(d, sc, t, dur):
             k = ease((t - t0) / (t1 - t0)) * (n - 1)
             i = min(int(k), n - 2); f = k - i
             y = lerp(ys[i], ys[i + 1], f)
-            r = 26
+            r = 32
             d.ellipse((x - r, y - r, x + r, y + r), fill=col(p.get("color"), "orange"))
             if p.get("label"):
-                d.text((x - 110, y), p["label"], font=font("mono", 34), fill=col(p.get("color"), "orange"), anchor="rm")
+                d.text((x - 150 * s - 10, y), p["label"], font=fit_font(d, p["label"], "mono", 44, x - 150 * s - 30), fill=col(p.get("color"), "orange"), anchor="rm")
 
 def scene_compare(d, sc, t, dur):
     dl = sc.get("delays", [0.15, 0.45])  # nba: [0, 0.05] when the compare is the hook (cards on screen at once)
-    for side, cx, delay in (("left", 290, 0.0), ("right", 790, dl[1])):
+    sides = (("left", 280, 0.0), ("right", 800, dl[1]))
+    hw, ch = 250, BAND_BOT - BAND_TOP - 60  # two cards fill the band (500 x ~910 px each)
+    for side, cx, delay in sides:
         b = sc.get(side)
         if not b: continue
         a = enter(t, delay * dur)
         if a <= 0: continue
         c = col(b.get("color"), "pink" if side == "left" else "green")
-        top = 560 + (1 - a) * 60
-        rr(d, (cx - 220, top, cx + 220, top + 700), 36, fill=(16, 26, 52), outline=c, width=6)
-        ctext(d, (cx, top + 90), tr_upper(b["head"]), fit_font(d, tr_upper(b["head"]), "Inter-Black.otf", 72, 400), c)
+        top = BAND_TOP + (1 - a) * 60
+        rr(d, (cx - hw, top, cx + hw, top + ch), 40, fill=(16, 26, 52), outline=c, width=7)
+        fh, hl_ = wrap_text(d, tr_upper(b["head"]), "Inter-Black.otf", 88, 2 * hw - 50, 2, 48)
+        y = draw_block(d, cx, top + 40, fh, hl_, c, 1.05)
+        mid = b.get("icon") or b.get("big")
         if b.get("icon"):
-            icon(d, b["icon"], cx, top + 300, c, 0.6)
+            icon(d, b["icon"], cx, y + 180, c, 0.95); y += 360
         elif b.get("big"):  # big number in the card's empty middle (nba)
-            ctext(d, (cx, top + 290), str(b["big"]), fit_font(d, str(b["big"]), "Inter-Black.otf", 210, 400), WHITE)
-        for i, line in enumerate(b.get("lines", [])[:4]):
-            ctext(d, (cx, top + 470 + i * 62), line, fit_font(d, line, "Inter-SemiBold.otf", 44, 400), WHITE)
+            by = max(top + 300, y + 130)  # never touches a 2-line header
+            ctext(d, (cx, by), str(b["big"]), fit_font(d, str(b["big"]), "Inter-Black.otf", 280, 440), WHITE)
+        if b.get("big") and not b.get("icon"): y = max(top + 300, y + 130) + 160
+        lines = b.get("lines", [])[:4]
+        avail = top + ch - 40 - (y if mid else y + 20)
+        size = 62
+        while True:
+            lay = [wrap_text(d, ln, "Inter-SemiBold.otf", size, 2 * hw - 56, 2, min(size, MIN_TXT)) for ln in lines]
+            tot = sum(block_h(f, ls, 1.15) + 22 for f, ls in lay)
+            if tot <= avail or size <= MIN_TXT: break
+            size -= 2
+        yy = (y if mid else y + 20) + max(0, (avail - tot) / 2)
+        for f, ls in lay:
+            yy = draw_block(d, cx, yy, f, ls, WHITE, 1.15) + 22
     if sc.get("vs", False):
-        ctext(d, (W/2, 910), "VS", font("Inter-Black.otf", 44), DIM)
+        vy = BAND_TOP + (BAND_BOT - BAND_TOP - 60) / 2
+        d.ellipse((W/2 - 46, vy - 46, W/2 + 46, vy + 46), fill=BG, outline=DIM, width=4)
+        ctext(d, (W/2, vy), "VS", font("Inter-Black.otf", 44), WHITE)
 
 def scene_list(d, sc, t, dur):
-    items = sc["items"][:5]
+    items = sc["items"][:5]; n = max(1, len(items))
+    gap = min(240, (BAND_BOT - BAND_TOP) / n); box = min(140, gap - 36)
+    y0 = BAND_TOP + ((BAND_BOT - BAND_TOP) - gap * n) / 2
     for i, it in enumerate(items):
         at = 0.0 if i == 0 else (0.1 + i * (0.75 / max(1, len(items)))) * dur
         if t < at: continue
         a = enter(t, at)
-        y = 560 + i * 170
-        x0 = 90 + (1 - a) * 80
+        yc = y0 + i * gap + gap / 2
+        x0 = 60 + (1 - a) * 80
         c = col(it.get("color") if isinstance(it, dict) else None, "cyan")
         label = it["text"] if isinstance(it, dict) else it
-        rr(d, (x0, y, x0 + 110, y + 110), 28, fill=c)
-        ctext(d, (x0 + 55, y + 55), str(i + 1), font("Inter-Black.otf", 64), BG)
-        d.text((x0 + 150, y + 55), label, font=fit_font(d, label, "Inter-ExtraBold.otf", 60, 760), fill=WHITE, anchor="lm")
+        rr(d, (x0, yc - box / 2, x0 + box, yc + box / 2), 32, fill=c)
+        ctext(d, (x0 + box / 2, yc), str(i + 1), font("Inter-Black.otf", int(box * 0.6)), BG)
+        tx = x0 + box + 40
+        f, ls = wrap_text(d, label, "Inter-ExtraBold.otf", 78, W - 50 - tx, 2, 46)
+        draw_block(d, 0, yc - block_h(f, ls, 1.12) / 2, f, ls, WHITE, 1.12, "lm", tx)
 
 def scene_cta(d, sc, t, dur):
     pulse = 1 + 0.06 * math.sin(t * 7)
@@ -329,44 +395,62 @@ def _packy_unused(d, cx, cy, s, t, talk):
 
 def scene_terminal(d, sc, t, dur):
     lines = sc.get("lines", [])
-    x0, y0, x1, y1 = 50, 500, 1030, 1330
+    if sc.get("focus"):  # keep only the command line(s) and the highlighted lines (still real output, just cropped)
+        hl0 = [h.lower() for h in sc.get("highlightLines", [])]
+        lines = [l for l in lines if l.startswith(("$", ">>>")) or any(h in l.lower() for h in hl0)] or lines
+    x0, y0, x1, y1 = 36, BAND_TOP, W - 36, BAND_BOT - 90
+    inner_w, inner_h = x1 - x0 - 64, y1 - y0 - 120
+    mw = lambda sz: d.textlength("M", font=font("mono", sz))
+    hl = [h.lower() for h in sc.get("highlightLines", [])]
+    hitset = set()  # indices of wrapped rows whose ORIGINAL line matches a highlight (continuations included)
+    def wrapped(sz):
+        maxc = max(8, int(inner_w // mw(sz))); out = []; hitset.clear()
+        for line in lines:
+            hit0 = any(h in line.lower() for h in hl); first = len(out)
+            while len(line) > maxc:
+                cut = line.rfind(" ", 0, maxc)
+                if cut <= maxc // 2:  # no space: break after _ - , : / . instead of mid-token
+                    cut = max(line.rfind(ch, 0, maxc - 1) for ch in "_-,:/.") + 1
+                    cut = cut if cut > maxc // 2 else maxc
+                out.append(line[:cut]); line = "   " + line[cut:].lstrip()
+            out.append(line)
+            if hit0: hitset.update(range(first, len(out)))
+        return out
+    if sc.get("size"):  # explicit size (e.g. 80 for a 2-3 line cold-open hook)
+        size = int(sc["size"])
+    else:  # biggest mono size (72 .. 42): first try without wrapping (>= 46 px), else wrapped without scrolling
+        fits = lambda sz, nowrap: len(wrapped(sz)) * int(sz * 1.4) <= inner_h and (not nowrap or len(wrapped(sz)) == len(lines))
+        size = next((sz for sz in range(72, 45, -2) if fits(sz, True)), None) or next((sz for sz in range(72, 41, -2) if fits(sz, False)), 42)
+    f = font("mono", size); lh = int(size * 1.4)
+    shown = wrapped(size); cap = max(1, int(inner_h // lh))
+    bh = min(y1 - y0, 120 + min(cap, len(shown)) * lh + 30)  # box hugs the output, centred in the band
+    y0 = BAND_TOP + ((y1 - BAND_TOP) - bh) // 2; y1 = y0 + bh
     rr(d, (x0, y0, x1, y1), 28, fill=(6, 9, 20), outline=(40, 56, 96), width=4)
-    rr(d, (x0, y0, x1, y0 + 70), 28, fill=(22, 32, 62))
-    d.rectangle((x0, y0 + 40, x1, y0 + 70), fill=(22, 32, 62))
+    rr(d, (x0, y0, x1, y0 + 76), 28, fill=(22, 32, 62))
+    d.rectangle((x0, y0 + 40, x1, y0 + 76), fill=(22, 32, 62))
     for i, cc in enumerate(("pink", "yellow", "green")):
-        d.ellipse((x0 + 30 + i*44, y0 + 22, x0 + 56 + i*44, y0 + 48), fill=COLORS[cc])
+        d.ellipse((x0 + 30 + i*46, y0 + 24, x0 + 58 + i*46, y0 + 52), fill=COLORS[cc])
     title = sc.get("title", "packet-secrets lab")
-    ctext(d, ((x0 + x1) / 2, y0 + 36), title, font("mono", 28), DIM)
-    longest = max((len(l) for l in lines), default=20)
-    size = 38 if len(lines) <= 6 else (34 if len(lines) <= 10 else 28)
-    while size > 28 and longest * d.textlength("M", font=font("mono", size)) > (x1 - x0 - 72) and len(lines) * 2 * size * 1.4 > (y1 - y0 - 140):
-        size -= 2
-    f = font("mono", size); lh = int(size * 1.42)
-    maxc = int((x1 - x0 - 72) // d.textlength("M", font=f))
-    shown = []
-    for line in lines:
-        while len(line) > maxc:
-            cut = line.rfind(" ", 0, maxc)
-            cut = cut if cut > maxc // 2 else maxc
-            shown.append(line[:cut]); line = "   " + line[cut:].lstrip()
-        shown.append(line)
-    shown = shown[:19]
+    ctext(d, ((x0 + x1) / 2 + 60, y0 + 38), title, fit_font(d, title, "mono", 34, x1 - x0 - 260), DIM)
     t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
     n = max(1, min(len(shown), int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + 1)))
-    hl = [h.lower() for h in sc.get("highlightLines", [])]
-    for i, line in enumerate(shown[:n]):
-        y = y0 + 110 + i * lh
-        txt = line
-        hit = any(h in line.lower() for h in hl)
+    if sc.get("typeUntil") == 0: n = len(shown)  # cold-open hook: whole clue on screen at frame 0
+    start = max(0, n - cap)  # long output scrolls like a real terminal instead of shrinking the font
+    if n == len(shown) and start > 0:
+        hits = sorted(hitset)
+        if hits and hits[0] < start: start = max(0, min(hits[0] - 1, len(shown) - cap))
+    for row, line in enumerate(shown[start:min(n, start + cap)]):
+        y = y0 + 110 + row * lh
+        hit = (start + row) in hitset
         if hit:
-            d.rectangle((x0 + 20, y - 6, x1 - 20, y + lh - 6), fill=(20, 60, 80))
-        cl = COLORS["green"] if line.startswith(("$", ">>>", "   ")) and (line.startswith(("$", ">>>"))) else (COLORS["cyan"] if hit else (205, 214, 240))
-        d.text((x0 + 36, y), txt, font=f, fill=cl)
+            d.rectangle((x0 + 16, y - 8, x1 - 16, y + lh - 8), fill=(20, 60, 80))
+        cl = COLORS["green"] if line.startswith(("$", ">>>")) else (COLORS["cyan"] if hit else (205, 214, 240))
+        d.text((x0 + 32, y), line, font=f, fill=cl)
     if n < len(shown) and int(t * 3) % 2 == 0:
-        y = y0 + 110 + n * lh
-        d.rectangle((x0 + 36, y, x0 + 36 + size * 0.6, y + size), fill=COLORS["green"])
+        y = y0 + 110 + min(n - start, cap - 1) * lh
+        d.rectangle((x0 + 32, y, x0 + 32 + size * 0.6, y + size), fill=COLORS["green"])
     if sc.get("caption"):
-        ctext(d, (W / 2, y1 + 70), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 40, 960), DIM)
+        ctext(d, (W / 2, y1 + 48), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 44, 1000), (150, 162, 196))
 
 def scene_cta2(d, sc, t, dur):
     s = 1.3 + 0.05 * math.sin(t * 5)
@@ -443,17 +527,21 @@ def scene_player(d, sc, t, dur):
 def lerp_c(a, b, t): return tuple(int(lerp(x, y, t)) for x, y in zip(a, b))
 
 def scene_stat(d, sc, t, dur):
+    y = BAND_TOP - 20
     if sc.get("name"):
-        ctext(d, (W / 2, 520), tr_upper(sc["name"]), fit_font(d, tr_upper(sc["name"]), "Inter-Black.otf", 88, 960), WHITE)
+        f, ls = wrap_text(d, tr_upper(sc["name"]), "Inter-Black.otf", 100, 980, 1, 60)
+        y = draw_block(d, W / 2, y, f, ls, WHITE, 1.05)
     if sc.get("sub"):
-        ctext(d, (W / 2, 610), sc["sub"], fit_font(d, sc["sub"], "Inter-SemiBold.otf", 42, 960), DIM)
-    items = sc.get("items", [])[:4]
+        f, ls = wrap_text(d, sc["sub"], "Inter-SemiBold.otf", 52, 960, 2, MIN_TXT)
+        y = draw_block(d, W / 2, y + 4, f, ls, (170, 182, 214), 1.15)
+    items = sc.get("items", [])[:4]; n = max(1, len(items))
+    top = y + 40; gap = min(280, (BAND_BOT - top) / n); h = gap - 34
     for i, it in enumerate(items):
         at = 0.0 if i == 0 else (0.08 + i * 0.12) * dur
         if t < at: continue
         k = ease((t - at) / 0.8)
-        y = 720 + i * 170
-        rr(d, (110, y, 970, y + 140), 30, fill=(34, 24, 20), outline=col(it.get("color"), "orange"), width=5)
+        yy = top + i * gap
+        rr(d, (60, yy, 1020, yy + h), 34, fill=(34, 24, 20), outline=col(it.get("color"), "orange"), width=6)
         v = it["value"]
         try:
             if it.get("count") is False: raise ValueError
@@ -461,8 +549,10 @@ def scene_stat(d, sc, t, dur):
             shown = f"{num * k:.{dec}f}"
         except ValueError:
             shown = str(v)
-        ctext(d, (300, y + 70), shown + it.get("unit", ""), font("Inter-Black.otf", 84), col(it.get("color"), "orange"))
-        d.text((480, y + 70), it["label"], font=fit_font(d, it["label"], "Inter-ExtraBold.otf", 50, 460), fill=WHITE, anchor="lm")
+        txt = shown + it.get("unit", "")
+        ctext(d, (250, yy + h / 2), txt, fit_font(d, str(v) + it.get("unit", ""), "Inter-Black.otf", min(110, h * 0.75), 340), col(it.get("color"), "orange"))
+        f, ls = wrap_text(d, it["label"], "Inter-ExtraBold.otf", 60, 1000 - 450, 2, MIN_TXT)
+        draw_block(d, 0, yy + h / 2 - block_h(f, ls, 1.12) / 2, f, ls, WHITE, 1.12, "lm", 450)
 
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
           "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player}
