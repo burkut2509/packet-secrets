@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-15-02",
+ "youtube": {
+  "title": "Quantum Computer vs Encryption: Myth vs Fact",
+  "description": "Will a quantum computer crack all encryption? Myth vs fact: Shor's algorithm breaks RSA and elliptic curves, but AES-256 survives. A real TLS 1.3 handshake from my lab shows both halves, why 'harvest now, decrypt later' makes it a problem today, and the post-quantum cryptography (ML-KEM) already in your browser.\n\n#quantumcomputing #encryption #postquantum #cybersecurity #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "quantum",
+  "myth",
+  "rsa",
+  "elliptic",
+  "aes",
+  "shor",
+  "grover",
+  "x25519",
+  "ecdsa",
+  "harvest",
+  "ml-kem",
+  "hybrid",
+  "nist",
+  "survives",
+  "breaks"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "MYTH VS FACT",
+   "icon": "lock",
+   "big": "Quantum vs HTTPS",
+   "sub": "myth: it breaks everything",
+   "subColor": "pink",
+   "say": "Myth: a quantum computer will crack all encryption. Fact: it breaks one half of HTTPS, and barely dents the other."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT BREAKS · WHAT SURVIVES",
+   "left": {
+    "head": "Breaks",
+    "lines": [
+     "RSA",
+     "elliptic curves",
+     "key exchange",
+     "signatures"
+    ],
+    "color": "pink",
+    "icon": "hacker"
+   },
+   "right": {
+    "head": "Survives",
+    "lines": [
+     "AES-256",
+     "your data cipher",
+     "256 → 128 bits"
+    ],
+    "color": "green",
+    "icon": "lock"
+   },
+   "say": "Shor's algorithm would break RSA and elliptic curves: the math HTTPS uses to agree on keys and prove who a site is. AES two fifty-six, which encrypts your data, survives. Grover's algorithm only cuts its strength in half.",
+   "show": "Shor's algorithm would break RSA and elliptic curves: the math HTTPS uses to agree on keys and prove who a site is. AES-256, which encrypts your data, survives. Grover's algorithm only cuts its strength in half."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · TLS 1.3 handshake",
+   "lines": [
+    "$ openssl s_client -connect 127.0.0.1:8443 -brief",
+    "Protocol version: TLSv1.3",
+    "Ciphersuite: TLS_AES_256_GCM_SHA384",
+    "Signature type: ECDSA",
+    "Server Temp Key: X25519, 253 bits"
+   ],
+   "highlightLines": [
+    "AES_256",
+    "ECDSA",
+    "X25519"
+   ],
+   "typeUntil": 0.45,
+   "caption": "real output · a TLS handshake on my own machine",
+   "say": "My lab's TLS one point three handshake shows both halves. AES two fifty-six for the data: safe. X twenty-five five-nineteen and E C D S A for keys and signatures: elliptic curves, Shor's target.",
+   "show": "My lab's TLS 1.3 handshake shows both halves. AES-256 for the data: safe. X25519 and ECDSA for keys and signatures: elliptic curves, Shor's target."
+  },
+  {
+   "type": "flow",
+   "chip": "MYTH 2 · \"IT'S A FUTURE PROBLEM\"",
+   "left": {
+    "icon": "server",
+    "label": "Your traffic"
+   },
+   "right": {
+    "icon": "hacker",
+    "label": "Attacker's disk",
+    "color": "pink"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "RECORDED",
+     "dir": "right",
+     "at": 0.2,
+     "color": "pink",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "harvest now · decrypt later",
+    "at": 0.55,
+    "color": "pink"
+   },
+   "say": "Myth two: it's a future problem. Attackers can record traffic today, and decrypt it once a big quantum computer exists. Harvest now, decrypt later."
+  },
+  {
+   "type": "list",
+   "chip": "THE FIX · ON THE JOB",
+   "items": [
+    {
+     "text": "NIST standards: 2024",
+     "color": "cyan"
+    },
+    {
+     "text": "ML-KEM key exchange",
+     "color": "green"
+    },
+    {
+     "text": "hybrid: X25519 + ML-KEM",
+     "color": "green"
+    },
+    {
+     "text": "check your TLS groups",
+     "color": "yellow"
+    }
+   ],
+   "say": "The fix: NIST's twenty twenty-four post-quantum standards, like M L KEM, which major browsers already mix with X twenty-five five-nineteen. On the job, check which key exchange your servers negotiate, and where you still rely on RSA.",
+   "show": "The fix: NIST's 2024 post-quantum standards, like ML-KEM, which major browsers already mix with X25519. On the job, check which key exchange your servers negotiate, and where you still rely on RSA."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe to keep your network knowledge quantum-safe."
+  }
+ ]
+}

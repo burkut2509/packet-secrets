@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-15-01",
+ "youtube": {
+  "title": "IPv4 vs IPv6: Why We Ran Out of IP Addresses",
+  "description": "IPv4 has exactly 4,294,967,296 possible addresses (real output from my lab), and the free pool ran out. IPv4 vs IPv6 explained: 32 bits vs 128 bits, how NAT kept IPv4 alive, why the two can't talk directly (dual stack), and how an engineer reads an IPv6 address like 2001:db8::1.\n\n#ipv6 #ipv4 #ipaddress #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "ipv4",
+  "ipv6",
+  "billion",
+  "undecillion",
+  "nat",
+  "dual",
+  "stack",
+  "fe80",
+  "bits",
+  "zeros",
+  "global"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · python3",
+   "size": 96,
+   "lines": [
+    ">>> 2**32",
+    "4,294,967,296"
+   ],
+   "highlightLines": [
+    "4,294"
+   ],
+   "typeUntil": 0,
+   "caption": "real output · every IPv4 address that can exist",
+   "say": "Four point three billion. That's every I P v four address that can ever exist, and the internet ran out.",
+   "show": "4.3 billion. That's every IPv4 address that can ever exist, and the internet ran out."
+  },
+  {
+   "type": "compare",
+   "chip": "32 BITS VS 128 BITS",
+   "vs": false,
+   "left": {
+    "head": "IPv4",
+    "lines": [
+     "32 bits",
+     "192.168.1.20",
+     "4.3 billion"
+    ],
+    "color": "orange",
+    "icon": "router"
+   },
+   "right": {
+    "head": "IPv6",
+    "lines": [
+     "128 bits",
+     "2001:db8::1",
+     "340 undecillion"
+    ],
+    "color": "cyan",
+    "icon": "cloud"
+   },
+   "say": "I P v four addresses are thirty-two bits, written as four numbers. I P v six uses a hundred and twenty-eight bits, written in hex. That's three hundred forty undecillion addresses.",
+   "show": "IPv4 addresses are 32 bits, written as four numbers. IPv6 uses 128 bits, written in hex. That's 340 undecillion addresses."
+  },
+  {
+   "type": "flow",
+   "chip": "HOW IPv4 SURVIVED",
+   "left": {
+    "icon": "router",
+    "label": "Home · 10 devices"
+   },
+   "right": {
+    "icon": "cloud",
+    "label": "1 public IPv4",
+    "color": "orange"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "NAT",
+     "dir": "right",
+     "at": 0.15,
+     "color": "orange",
+     "travel": 1.1
+    },
+    {
+     "label": "NAT",
+     "dir": "right",
+     "at": 0.45,
+     "color": "orange",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "many devices · one address",
+    "at": 0.6,
+    "color": "green"
+   },
+   "say": "So why does everything still work? NAT. Your whole house shares one public I P v four address, and many carriers even share one address between lots of customers.",
+   "show": "So why does everything still work? NAT. Your whole house shares one public IPv4 address, and many carriers even share one address between lots of customers."
+  },
+  {
+   "type": "title",
+   "chip": "THE CATCH",
+   "icon": "switch",
+   "big": "DUAL STACK",
+   "sub": "v4 and v6, side by side",
+   "subColor": "yellow",
+   "say": "The catch: I P v six is not backward compatible. An I P v six-only device can't talk to an I P v four-only one without a translator, so most networks run both side by side. That's called dual stack.",
+   "show": "The catch: IPv6 is not backward compatible. An IPv6-only device can't talk to an IPv4-only one without a translator, so most networks run both side by side. That's called dual stack."
+  },
+  {
+   "type": "list",
+   "chip": "ON THE JOB · READ IPv6",
+   "items": [
+    {
+     "text": "2001:db8::1",
+     "color": "cyan"
+    },
+    {
+     "text": ":: = a run of zero groups",
+     "color": "yellow"
+    },
+    {
+     "text": "fe80:: = this link only",
+     "color": "orange"
+    },
+    {
+     "text": "starts with 2 or 3 = global",
+     "color": "green"
+    }
+   ],
+   "say": "On the job, learn to read them. A double colon squeezes out zeros: in this address it hides five groups. Addresses starting with F E eighty only work on the local link. Ones starting with a two or a three are global, routed across the internet.",
+   "show": "On the job, learn to read them. A double colon squeezes out zeros: in this address it hides five groups. Addresses starting with fe80 only work on the local link. Ones starting with a 2 or a 3 are global, routed across the internet."
+  },
+  {
+   "type": "cta",
+   "say": "Hit subscribe for a new network secret every day.",
+   "show": "Hit subscribe for a new network secret every day."
+  }
+ ]
+}

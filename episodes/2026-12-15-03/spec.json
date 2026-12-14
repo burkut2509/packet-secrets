@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-15-03",
+ "youtube": {
+  "title": "Data Centers: Where Your Videos Actually Live",
+  "description": "Where does a video actually live? In a data center: a windowless building full of server racks. What happens when you press play, the three things a data center can't live without (power, cooling, fiber), real round-trip math from my lab showing why they're built close to you, and the rack habit engineers swear by.\n\n#datacenter #networking #cloud #servers #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "data",
+  "center",
+  "rack",
+  "server",
+  "power",
+  "cooling",
+  "fiber",
+  "millisecond",
+  "milliseconds",
+  "blanking",
+  "hot",
+  "cold"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "WHERE YOUR VIDEO LIVES",
+   "icon": "server",
+   "big": "No windows.",
+   "sub": "thousands of servers inside",
+   "subColor": "cyan",
+   "say": "Where does a video actually live? In a building with no windows, and thousands of servers inside."
+  },
+  {
+   "type": "chain",
+   "chip": "WHEN YOU PRESS PLAY",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "request"
+    },
+    {
+     "icon": "cable",
+     "label": "Fiber",
+     "note": "ISP into the building"
+    },
+    {
+     "icon": "switch",
+     "label": "Switches",
+     "note": "spine → leaf → rack"
+    },
+    {
+     "icon": "server",
+     "label": "One server",
+     "note": "reads the video"
+    }
+   ],
+   "packet": {
+    "label": "PLAY",
+    "from": 0,
+    "to": 3,
+    "color": "orange"
+   },
+   "say": "When you press play, your request rides fiber into a data center, through layers of switches, down to one server in one rack, which streams the video back."
+  },
+  {
+   "type": "list",
+   "chip": "3 THINGS IT CAN'T LIVE WITHOUT",
+   "items": [
+    {
+     "text": "Power: grid + batteries + diesel",
+     "color": "yellow"
+    },
+    {
+     "text": "Cooling: cold aisle, hot aisle",
+     "color": "cyan"
+    },
+    {
+     "text": "Fiber from several carriers",
+     "color": "green"
+    }
+   ],
+   "say": "Every data center needs three things. Power: grid, battery backup, and diesel generators for outages. Cooling: servers pull cold air in the front and push hot air out the back. And fiber from several carriers, so one cut cable can't take it offline."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · light in fiber",
+   "lines": [
+    "$ python3 fiber_rtt.py",
+    "  100 km   min RTT   1.0 ms",
+    " 1000 km   min RTT   9.8 ms",
+    " 6000 km   min RTT  58.8 ms"
+   ],
+   "highlightLines": [
+    "100 km",
+    "6000 km"
+   ],
+   "typeUntil": 0.45,
+   "caption": "real output · speed of light in glass, on my machine",
+   "say": "So why build them everywhere? Light in fiber is slower than in air. In my lab I worked out the minimum round trip: a data center a hundred kilometres away costs one millisecond. Across an ocean, almost sixty.",
+   "show": "So why build them everywhere? Light in fiber is slower than in air. In my lab I worked out the minimum round trip: a data center 100 km away costs 1 ms. Across an ocean, almost 60.",
+   "size": 54
+  },
+  {
+   "type": "title",
+   "chip": "ENGINEER TIP",
+   "icon": "server",
+   "big": "Blanking panels",
+   "sub": "fill every empty rack slot",
+   "subColor": "yellow",
+   "say": "Engineer tip: fill empty rack slots with blanking panels. An open gap lets hot exhaust loop back to the cold aisle, and the servers run hot."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe for one more network secret tomorrow."
+  }
+ ]
+}

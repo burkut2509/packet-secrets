@@ -84,3 +84,10 @@ reached") because they were scheduled with the old "3 places earlier" formula: e
 previous 24 h. Rule from now on, for every channel: a new post's dueAt must be ≥ 24 h 10 min (JOTF 24 h 15 min) after the
 channel's SENT-or-scheduled post that is **2** places earlier (ignore posts with status error/draft). Check every
 later scheduled post against the same rule. A daily run that cannot meet it in a window uses the next window.
+
+### Update 2026-12-15 (Packet daily run, Mon 12-14 01:15)
+- Weekly window review (Buffer metrics 12-08..12-13, avg views): W1 ~15:00 = 428 (n=2), W2 ~19:00 = 229 (n=5),
+  W3 ~23:00 = 359 (n=5). Older posts have had more days to collect views and topic mix dominates; no clear window
+  effect -> Packet windows UNCHANGED. Re-check next Monday.
+- 2026-12-15: 01 "IPv4 vs IPv6" 15:44 (limit 15:32 from 12-14 15:22) and 02 "Quantum Computer vs Encryption" 20:37
+  (limit 20:33 from 12-14 20:23; +47 min past window 2). 03 "Data Centers" saved as reserve draft (max 2/day).

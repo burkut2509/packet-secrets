@@ -123,21 +123,27 @@
    "id": "2026-12-14-03",
    "title": "Mesh Wi-Fi Explained: When More Nodes Hurt",
    "topic": "How a mesh Wi-Fi system works"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15-01",
+   "title": "IPv4 vs IPv6: Why We Ran Out of IP Addresses",
+   "topic": "What is IPv6 and why we ran out of IPv4"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15-02",
+   "title": "Quantum Computer vs Encryption: Myth vs Fact",
+   "topic": "Quantum computers vs encryption (what is quantum-safe crypto)"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15-03",
+   "title": "Data Centers: Where Your Videos Actually Live",
+   "topic": "What is a data center"
   }
  ],
  "backlog": [
-  {
-   "topic": "What is a data center",
-   "keyword": "data center"
-  },
-  {
-   "topic": "Quantum computers vs encryption (what is quantum-safe crypto)",
-   "keyword": "quantum cryptography"
-  },
-  {
-   "topic": "What is IPv6 and why we ran out of IPv4",
-   "keyword": "ipv4 vs ipv6"
-  },
   {
    "topic": "How a switch differs from a router",
    "keyword": "switch vs router"
@@ -173,6 +179,26 @@
   {
    "topic": "Why restarting your router actually works",
    "keyword": "restart router"
+  },
+  {
+   "topic": "ARP: how your PC finds a MAC address for an IP",
+   "keyword": "arp explained"
+  },
+  {
+   "topic": "What is a VLAN (one switch, separate networks)",
+   "keyword": "vlan explained"
+  },
+  {
+   "topic": "WPA2 vs WPA3: what changed in Wi-Fi security",
+   "keyword": "wpa2 vs wpa3"
+  },
+  {
+   "topic": "HTTP/3 and QUIC: why the web moved to UDP",
+   "keyword": "http3 quic"
+  },
+  {
+   "topic": "SSH explained: how engineers log into servers safely",
+   "keyword": "ssh explained"
   }
  ]
 }

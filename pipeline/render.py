@@ -272,7 +272,9 @@ def scene_terminal(d, sc, t, dur):
     ctext(d, ((x0 + x1) / 2, y0 + 36), title, font("mono", 28), DIM)
     longest = max((len(l) for l in lines), default=20)
     size = 38 if len(lines) <= 6 else (34 if len(lines) <= 10 else 28)
-    while size > 28 and longest * d.textlength("M", font=font("mono", size)) > (x1 - x0 - 72) and len(lines) * 2 * size * 1.4 > (y1 - y0 - 140):
+    if sc.get("size"):  # big, phone-readable cold-open terminals (2-3 short lines)
+        size = int(sc["size"])
+    while not sc.get("size") and size > 28 and longest * d.textlength("M", font=font("mono", size)) > (x1 - x0 - 72) and len(lines) * 2 * size * 1.4 > (y1 - y0 - 140):
         size -= 2
     f = font("mono", size); lh = int(size * 1.42)
     maxc = int((x1 - x0 - 72) // d.textlength("M", font=f))
@@ -286,6 +288,7 @@ def scene_terminal(d, sc, t, dur):
     shown = shown[:19]
     t0, t1 = 0.05 * dur, sc.get("typeUntil", 0.7) * dur
     n = max(1, min(len(shown), int(len(shown) * ease((t - t0) / max(0.1, t1 - t0)) + 1)))
+    if sc.get("typeUntil") == 0: n = len(shown)  # cold-open hook: whole clue on screen at frame 0
     hl = [h.lower() for h in sc.get("highlightLines", [])]
     for i, line in enumerate(shown[:n]):
         y = y0 + 110 + i * lh
