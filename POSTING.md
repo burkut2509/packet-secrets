@@ -104,3 +104,13 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
   slot; W1 looks best but is unreachable under 2 posts / 24 h. Windows UNCHANGED.
 - Drift: JOTF window-2 slot is now 20:11 (+71 min past 19:00) and window-3 slot 01:26 (+46 min past 00:40). Window 2 is
   over the 60-min threshold -> a JOTF reset day (skip one slot) is due; the daily review should decide when.
+
+### Update 2026-12-14 (nba1o1 daily run, Mon 04:30)
+- 2026-12-15: 01 "Michael Jordan: 6 Finalde 6 Final MVP" 16:34 (window 2) and 02 "8 Saniye Kuralı: Sayaç Ne Zaman
+  Sıfırlanır?" 19:46 (window 3). Window 1 was unreachable (limit 12:09 from 12-14 11:59), so per the "use the next
+  window" rule both slots moved one window later instead of drifting past window ends; this also clears the nba drift.
+  Next run: 01 ≥ 12-16 16:44, 02 ≥ 12-16 19:56 (both still inside windows 2-3). 03 "Play-In Nedir?" = reserve draft.
+- Weekly nba window review (Buffer views, posts 12-09..12-13): W1 ~11:13 = 1066 (n=1), W2 ~16:40-17:40 = 999 (n=5,
+  incl. 513 for a 40 s Short), W3 ~20:00-20:46 = 1167 (n=4). Length/topic explain most of the spread; no clear window
+  effect -> nba windows UNCHANGED. With 2 posts/day, windows 2+3 are now the working slots. Re-check next Monday.
+- No weekly review video was scheduled for Mon 12-14 (nba had 2 posts that day already).
