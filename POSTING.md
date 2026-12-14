@@ -91,3 +91,16 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
   effect -> Packet windows UNCHANGED. Re-check next Monday.
 - 2026-12-15: 01 "IPv4 vs IPv6" 15:44 (limit 15:32 from 12-14 15:22) and 02 "Quantum Computer vs Encryption" 20:37
   (limit 20:33 from 12-14 20:23; +47 min past window 2). 03 "Data Centers" saved as reserve draft (max 2/day).
+
+### Update 2026-12-14 (Just One Tiny Fix daily run, Mon 02:25)
+- Scheduled the 12-14 drafts: 01 "Performance Review" 12-14 19:49 and 02 "Per My Last Email" 12-15 01:07 (both meet
+  the 24 h 15 min rule from the 12-13 sends at 19:33 / 00:51). 12-14-03 "Birthday Card" stays a reserve draft.
+- Made the 2026-12-15 Shorts and saved them as Buffer DRAFTS with planned times (org cap: 8/10 scheduled after this run,
+  and nba1o1 still needs 2 slots tonight): 01 "Out of Office... and Nobody Is Covering" -> 12-15 20:11,
+  02 "We're a Family Here Backfired on My Boss" -> 12-16 01:26; 03 "Coffee Machine Fixed, Productivity Got Worse" =
+  reserve. The next JOTF run must schedule these 2 drafts first (after the 12-14 posts are sent), not remake 12-15.
+- Weekly JOTF window review (Buffer metrics 12-09..12-13, avg views): W1 ~13:45 = 1079 (n=2), W2 ~18:40 = 831 (n=5),
+  W3 ~00:00 = 717 (n=4, excluding the 12-14 00:51 post that was only 30 min old). Spread is driven by topic, not
+  slot; W1 looks best but is unreachable under 2 posts / 24 h. Windows UNCHANGED.
+- Drift: JOTF window-2 slot is now 20:11 (+71 min past 19:00) and window-3 slot 01:26 (+46 min past 00:40). Window 2 is
+  over the 60-min threshold -> a JOTF reset day (skip one slot) is due; the daily review should decide when.
