@@ -146,13 +146,30 @@
    "date": "2026-12-15",
    "id": "2026-12-15-03",
    "title": "Play-In Nedir? 10. Sıradaki Takım Bile Girer"
+  },
+  {
+   "format": "Kural",
+   "topic": "Charge vs blocking faul ve yarım daire",
+   "date": "2026-12-16",
+   "id": "2026-12-16-01",
+   "title": "Hücum Faulü mü, Savunma Faulü mü? Farkı Bu Yay"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Maaş tavanı (salary cap) nedir?",
+   "date": "2026-12-16",
+   "id": "2026-12-16-02",
+   "title": "NBA Maaş Tavanı Nedir? Neden Aşılabiliyor?"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Kariyerde en çok şampiyonluk (Bill Russell, 11)",
+   "date": "2026-12-16",
+   "id": "2026-12-16-03",
+   "title": "Bill Russell: 13 Sezonda 11 Şampiyonluk"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "Charge vs blocking faul ve yarım daire"
-  },
   {
    "format": "Kural",
    "topic": "Teknik faul nedir, kaç teknikte atılırsın?"
@@ -165,15 +182,6 @@
   {
    "format": "Kural",
    "topic": "Savunma 3 saniye kuralı"
-  },
-  {
-   "format": "Neden?",
-   "topic": "Maaş tavanı (salary cap) nedir?",
-   "note": "2026-12-14: postponed, official 2026-27 cap figure not confirmed by 2 sources yet"
-  },
-  {
-   "format": "Rekor",
-   "topic": "Kariyerde en çok şampiyonluk (Bill Russell, 11)"
   },
   {
    "format": "Kural",
@@ -198,6 +206,18 @@
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Hakeem Olajuwon: 'Dream Shake' ve üst üste iki şampiyonluk"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA topu neden turuncu?"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Russell Westbrook: kariyerde en çok triple-double"
   }
  ]
 }

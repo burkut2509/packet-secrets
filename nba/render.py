@@ -480,6 +480,12 @@ def scene_court(d, sc, t, dur):
     d.ellipse((440, ky1 - 100, 640, ky1 + 100), outline=LINEC, width=7)
     d.arc((x0 + 40, y0 - 380, x1 - 40, y0 + 480), 0, 180, fill=LINEC, width=7)
     d.line([(x0 + 40, y0), (x0 + 40, y0 + 50)], fill=LINEC, width=7); d.line([(x1 - 40, y0), (x1 - 40, y0 + 50)], fill=LINEC, width=7)
+    if sc.get("ra"):  # restricted area arc (charge/block); drawn a little larger than scale so it reads on a phone
+        r = 105; cx0, cy0 = 540, y0 + 86
+        f = lerp_c(WOOD, (90, 190, 120), 0.45 + 0.35 * flash) if sc["ra"] == "flash" else WOOD
+        d.pieslice((cx0 - r, cy0 - r, cx0 + r, cy0 + r), 0, 180, fill=f); d.rectangle((cx0 - r, y0 + 60, cx0 + r, cy0), fill=f)
+        d.arc((cx0 - r, cy0 - r, cx0 + r, cy0 + r), 0, 180, fill=(40, 120, 70), width=9)
+        for x in (cx0 - r, cx0 + r - 9): d.rectangle((x, y0 + 60, x + 8, cy0), fill=(40, 120, 70))
     d.line([(470, y0 + 60), (610, y0 + 60)], fill=LINEC, width=8)
     d.ellipse((520, y0 + 66, 560, y0 + 106), outline=(240, 90, 40), width=7)
     for a in sc.get("arrows", []):

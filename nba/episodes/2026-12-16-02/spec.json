@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-16-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA Maaş Tavanı Nedir? Neden Aşılabiliyor?",
+  "categoryId": "17",
+  "description": "NBA'de 2026-27 sezonunun maaş tavanı 164,961 milyon dolar. Ama bu yumuşak bir tavan: takımlar Larry Bird'ün adıyla anılan istisna sayesinde kendi oyuncularını tavanı aşarak elde tutabilir. Maaşlar 200,428 milyon doları geçerse lüks vergisi başlar.\n\n#nba #basketbol #shorts #maaştavanı #larrybird"
+ },
+ "highlight": [
+  "165",
+  "200",
+  "milyon",
+  "tavan",
+  "tavanı",
+  "yumuşak",
+  "bird",
+  "vergi",
+  "vergisi",
+  "üç",
+  "aşabilir"
+ ],
+ "sources": [
+  "https://pr.nba.com/2026-27-salary-cap/",
+  "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+  "https://www.gmanetwork.com/news/sports/basketball/993311/nba-salary-cap-2026/story/",
+  "https://en.wikipedia.org/wiki/NBA_salary_cap",
+  "https://cbssports.com/nba/news/nba-salary-cap-explained-glossary-for-the-terms-you-need-to-know-ahead-of-basketball-free-agency",
+  "https://www.vavel.com/en-us/nba/2026/12/03/1279879-nba-bird-rights-full-early-non-bird-free-agency-rules-explained.html",
+  "https://frontofficesports.com/article/how-does-the-nba-salary-cap-work/",
+  "https://ebsco.com/research-starters/sports-and-leisure/salary-caps-sports-overview"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "2026-27 SEZONU",
+   "name": "MAAŞ TAVANI",
+   "sub": "takım başına, yaklaşık",
+   "items": [
+    {
+     "value": "165",
+     "unit": "M$",
+     "label": "maaş tavanı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "?",
+     "label": "tavanı aşan takıma ne olur?",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "En Bi Ey'de maaş tavanı yüz altmış beş milyon dolar. Ama takımlar bu tavanı aşabiliyor. Nasıl?",
+   "show": "NBA'de maaş tavanı 165 milyon dolar. Ama takımlar bu tavanı aşabiliyor. Nasıl?"
+  },
+  {
+   "type": "compare",
+   "chip": "NEDEN VAR?",
+   "left": {
+    "head": "Maliyet",
+    "lines": [
+     "takım harcamaları",
+     "kontrol altında"
+    ],
+    "color": "blue",
+    "big": "$"
+   },
+   "right": {
+    "head": "Denge",
+    "lines": [
+     "güçler birbirine",
+     "yakın kalsın"
+    ],
+    "color": "green",
+    "big": "="
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Tavanın iki amacı var: harcamaları kontrol etmek ve takımlar arasındaki dengeyi korumak."
+  },
+  {
+   "type": "player",
+   "chip": "BIRD HAKKI",
+   "name": "LARRY BIRD",
+   "surname": "BIRD",
+   "number": 33,
+   "skin": "light",
+   "team": {
+    "abbr": "BOS",
+    "c1": [
+     0,
+     122,
+     51
+    ],
+    "c2": [
+     240,
+     240,
+     240
+    ]
+   },
+   "sub": "istisnaya adını verdi",
+   "say": "Ama bu yumuşak bir tavan. En ünlü istisna, Larri Böörd istisnası.",
+   "show": "Ama bu yumuşak bir tavan. En ünlü istisna, Larry BIRD istisnası."
+  },
+  {
+   "type": "stat",
+   "chip": "KENDİ OYUNCUN",
+   "name": "3 SEZON",
+   "sub": "aynı takımda kalan oyuncu",
+   "items": [
+    {
+     "value": "3",
+     "label": "sezon takım değiştirmedi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "✓",
+     "label": "tavan aşılarak yeni sözleşme",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Oyuncun üç sezondur takım değiştirmediyse, tavanı aşıp onunla yeniden anlaşabilirsin.",
+   "show": "Oyuncun üç sezondur takım değiştirmediyse, tavanı aşıp onunla yeniden anlaşabilirsin."
+  },
+  {
+   "type": "stat",
+   "chip": "BEDELİ",
+   "name": "LÜKS VERGİSİ",
+   "sub": "2026-27 sınırı, yaklaşık",
+   "items": [
+    {
+     "value": "165",
+     "unit": "M$",
+     "label": "maaş tavanı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "200",
+     "unit": "M$",
+     "label": "vergi burada başlar",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "Ama bedeli var. Maaşlar iki yüz milyon doları geçerse, takım lüks vergisi öder.",
+   "show": "Ama bedeli var. Maaşlar 200 milyon doları geçerse, takım lüks vergisi öder."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun perde arkası için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-16-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Bill Russell: 13 Sezonda 11 Şampiyonluk",
+  "categoryId": "17",
+  "description": "Bill Russell, Boston Celtics'te oynadığı 13 sezonda 11 kez NBA şampiyonu oldu: bu, bir oyuncunun kazandığı en çok şampiyonluk. 1959'dan 1966'ya üst üste 8 kez kazandı, oynadığı 10 yedinci maçın hepsinden galip çıktı, son iki yüzüğünü de oyuncu-koç olarak aldı.\n\n#nba #basketbol #shorts #billrussell #celtics"
+ },
+ "highlight": [
+  "11",
+  "on",
+  "bir",
+  "sekiz",
+  "8",
+  "10",
+  "yedinci",
+  "koç",
+  "koçu",
+  "rekor",
+  "parmak",
+  "yüzük"
+ ],
+ "sources": [
+  "https://guinnessworldrecords.com/world-records/732384-most-nba-championships-won-by-a-player",
+  "https://www.nba.com/history/legends/profiles/bill-russell",
+  "https://www.nba.com/news/facts-know-game-7-nba-history",
+  "https://www.cbssports.com/nba/news/bill-russell-dies-at-88-a-look-at-the-celtics-legends-illustrious-nba-career-by-the-numbers",
+  "https://www.biography.com/athletes/bill-russell"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "chip": "11 YÜZÜK · 10 PARMAK",
+   "name": "BILL RUSSELL",
+   "surname": "RUSSELL",
+   "number": 6,
+   "skin": "dark",
+   "team": {
+    "abbr": "BOS",
+    "c1": [
+     0,
+     122,
+     51
+    ],
+    "c2": [
+     240,
+     240,
+     240
+    ]
+   },
+   "sub": "11 şampiyonluk: NBA rekoru",
+   "say": "On parmağı vardı, ama on bir şampiyonluk yüzüğü. Bill Rassıl'ın rekoru hâlâ kırılamadı.",
+   "show": "On parmağı vardı, ama on bir şampiyonluk yüzüğü. BILL Russell'ın rekoru hâlâ kırılamadı."
+  },
+  {
+   "type": "stat",
+   "chip": "BOSTON CELTICS",
+   "name": "13 SEZON",
+   "sub": "1956-57 → 1968-69",
+   "items": [
+    {
+     "value": "13",
+     "label": "sezon oynadı",
+     "color": "blue"
+    },
+    {
+     "value": "11",
+     "label": "kez şampiyon oldu",
+     "color": "orange"
+    }
+   ],
+   "say": "Boston'da sadece on üç sezon oynadı ve on birinde şampiyon oldu. İlki, çaylak sezonunda geldi."
+  },
+  {
+   "type": "stat",
+   "chip": "ÜST ÜSTE 8",
+   "name": "8 YIL, 8 YÜZÜK",
+   "sub": "kesintisiz şampiyonluk",
+   "items": [
+    {
+     "value": "1959",
+     "label": "serinin ilki",
+     "color": "green",
+     "count": false
+    },
+    {
+     "value": "1966",
+     "label": "üst üste sekizinci",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Bin dokuz yüz elli dokuzdan altmış altıya kadar, tam sekiz yıl üst üste kazandı.",
+   "show": "1959'dan 66'ya kadar, tam sekiz yıl üst üste kazandı."
+  },
+  {
+   "type": "compare",
+   "chip": "7. MAÇLAR",
+   "left": {
+    "head": "Kazandı",
+    "big": "10",
+    "lines": [
+     "yedinci maç"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "Kaybetti",
+    "big": "0",
+    "lines": [
+     "yedinci maç"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Serinin kaderini belirleyen yedinci maçlarda on kez sahaya çıktı. Hiç kaybetmedi."
+  },
+  {
+   "type": "player",
+   "chip": "1968 · 1969",
+   "name": "OYUNCU + KOÇ",
+   "surname": "RUSSELL",
+   "number": 6,
+   "skin": "dark",
+   "team": {
+    "abbr": "BOS",
+    "c1": [
+     0,
+     122,
+     51
+    ],
+    "c2": [
+     240,
+     240,
+     240
+    ]
+   },
+   "sub": "son 2 yüzük, iki görevle",
+   "say": "Son iki yüzüğünü ise hem oyuncu hem de takımın koçu olarak kazandı."
+  },
+  {
+   "type": "cta",
+   "say": "Kırılması zor rekorlar için abone ol."
+  }
+ ]
+}

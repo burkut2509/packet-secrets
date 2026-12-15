@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-16-01",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Hücum Faulü mü, Savunma Faulü mü? Farkı Bu Yay",
+  "categoryId": "17",
+  "description": "Hücumcu ile savunmacı çarpıştı: faul kimin? Savunmacı, hücumcu şuta yükselmeden yerini aldıysa hücum faulü; geç kaldıysa savunma faulü. Yardıma gelen savunmacının ise iki ayağı da pota altındaki yarım dairenin dışında olmalı (dik sıçrama gibi istisnalar var). Bu yayın yarıçapı 4 feet, yani yaklaşık 1,22 metre.\n\n#nba #basketbol #shorts #kurallar #hücumfaulü"
+ },
+ "highlight": [
+  "hücum",
+  "hücumun",
+  "savunmanın",
+  "savunma",
+  "faul",
+  "faulü",
+  "yay",
+  "yayın",
+  "içindeyse",
+  "dışında",
+  "geç",
+  "yerini"
+ ],
+ "sources": [
+  "https://official.nba.com/comments-on-the-rules",
+  "https://official.nba.com/nba-rule-authority-restricted-area-and-verticality-plays/",
+  "https://videorulebook.nba.com/archive/blocking-ra-play-secondary-defender-positioned-inside-the-restricted-area-4",
+  "https://videorulebook.nba.com/archive/charging-secondary-defender-establishes-legal-position-out-of-the-restricted-area-4",
+  "https://sportsfanfocus.com/restricted-area-basketball/"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "FAUL KİMİN?",
+   "ra": "flash",
+   "label": "HÜCUM MU, SAVUNMA MI?",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.56,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.5,
+      0.43
+     ],
+     "at": 0.0,
+     "travel": 0.6
+    },
+    {
+     "x": 0.5,
+     "y": 0.34,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.12,
+     "y": 0.35,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Çarpıştılar! Faul hücumun mu, savunmanın mı? Cevap yerdeki bu küçük yayda."
+  },
+  {
+   "type": "court",
+   "chip": "ERKEN GELDİ",
+   "ra": true,
+   "label": "HÜCUM FAULÜ",
+   "labelColor": "orange",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.85,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.5,
+      0.5
+     ],
+     "at": 0.4,
+     "travel": 1.0
+    },
+    {
+     "x": 0.75,
+     "y": 0.45,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.5,
+      0.41
+     ],
+     "at": 0.03,
+     "travel": 0.8
+    },
+    {
+     "x": 0.12,
+     "y": 0.35,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Savunmacı, hücumcu şuta yükselmeden önce yerini aldıysa, bu hücum faulüdür."
+  },
+  {
+   "type": "court",
+   "chip": "GEÇ KALDI",
+   "ra": true,
+   "label": "SAVUNMA FAULÜ",
+   "labelColor": "blue",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.8,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.5,
+      0.42
+     ],
+     "at": 0.05,
+     "travel": 1.2
+    },
+    {
+     "x": 0.22,
+     "y": 0.42,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.425,
+      0.38
+     ],
+     "at": 0.4,
+     "travel": 0.6
+    },
+    {
+     "x": 0.12,
+     "y": 0.35,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Hücumcu şuta yükseldikten sonra önüne kaydıysa geç kalmıştır. Faul savunmanın."
+  },
+  {
+   "type": "court",
+   "chip": "YARIM DAİRE",
+   "ra": "flash",
+   "label": "AYAĞI YAYIN İÇİNDE = SAVUNMA FAULÜ",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.75,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.3,
+     "travel": 1.0
+    },
+    {
+     "x": 0.5,
+     "y": 0.19,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.12,
+     "y": 0.35,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.45,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Yardıma gelen savunmacının ayağı yayın içindeyse, kıpırdamadan dursa bile genelde hücum faulü alamaz."
+  },
+  {
+   "type": "compare",
+   "chip": "ÖZET",
+   "left": {
+    "head": "Hücum faulü",
+    "lines": [
+     "yerini aldı",
+     "iki ayak yayın dışında"
+    ],
+    "color": "orange",
+    "big": "ERKEN"
+   },
+   "right": {
+    "head": "Savunma faulü",
+    "lines": [
+     "kalan savunmacı",
+     "ya da ayağı yayın içinde"
+    ],
+    "color": "blue",
+    "big": "GEÇ"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Yani erken gel ve iki ayağın da yayın dışında olsun. Yoksa düdük sana çalar."
+  },
+  {
+   "type": "cta",
+   "say": "Bir sonraki düdüğü hakemden önce bilmek için abone ol."
+  }
+ ]
+}
