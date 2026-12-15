@@ -2,7 +2,7 @@
  "id": "2026-12-16-01",
  "youtube": {
   "title": "Switch vs Router: Which One Moves Your Packet?",
-  "description": "Switch vs router explained with one real line of Python from my lab: is the destination on my network? True means the switch delivers it by MAC address; False means it goes to the router (your default gateway), which forwards it by IP. Plus why your home Wi-Fi box is both, and the first thing a network engineer checks when the printer works but the internet doesn't.\n\n#networking #switch #router #ccna #shorts",
+  "description": "Switch vs router explained with a real Python check from my lab: is the destination on my network? True means the switch delivers it by MAC address; False means it goes to the router (your default gateway), which forwards it by IP. Plus why your home Wi-Fi box is both, and the first thing a network engineer checks when the printer works but the internet doesn't.\n\n#networking #switch #router #ccna #shorts",
   "categoryId": "28"
  },
  "voice": "packet",

@@ -114,3 +114,11 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
   incl. 513 for a 40 s Short), W3 ~20:00-20:46 = 1167 (n=4). Length/topic explain most of the spread; no clear window
   effect -> nba windows UNCHANGED. With 2 posts/day, windows 2+3 are now the working slots. Re-check next Monday.
 - No weekly review video was scheduled for Mon 12-14 (nba had 2 posts that day already).
+
+### Update 2026-12-15 (Packet daily run, Tue 12-15 01:13)
+- Target day 2026-12-16 (12-15 already had 2 Packet posts). Window 1 unreachable (limit 15:54 from 12-15 15:44 > 15:50),
+  so per "use the next window" both slots moved one window later (clears the Packet drift, like nba on 12-14):
+  01 "Switch vs Router: Which One Moves Your Packet?" 18:52 (W2; limit 15:54) and
+  03 "Man in the Middle Attack: What Can It See?" 22:38 (W3; limit 20:47 from 12-15 20:37).
+  02 "What Is a CDN? Why Netflix Loads So Fast" = reserve draft (max 2/day). Next run: ≥ 12-17 19:02 and ≥ 22:48.
+- Not Monday: no weekly window review.
