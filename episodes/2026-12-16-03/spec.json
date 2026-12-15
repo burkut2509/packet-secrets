@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-16-03",
+ "youtube": {
+  "title": "Man in the Middle Attack: What Can It See?",
+  "description": "From the field: why we moved switch monitoring from SNMPv2c to SNMPv3. A man-in-the-middle (fake Wi-Fi, ARP spoofing) sees only scrambled data with HTTPS, but plain-text protocols give everything away. In my lab I sent a real SNMPv2c request: the community string, basically the password, is readable on the wire.\n\n#cybersecurity #maninthemiddle #snmp #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "https",
+  "snmp",
+  "v2c",
+  "v3",
+  "community",
+  "plain",
+  "text",
+  "mys3cret",
+  "encryption"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "MAN IN THE MIDDLE",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "You",
+     "note": "thinks: straight to the router"
+    },
+    {
+     "icon": "hacker",
+     "label": "Attacker",
+     "note": "fake Wi-Fi or ARP spoofing",
+     "color": "pink"
+    },
+    {
+     "icon": "router",
+     "label": "Router"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet"
+    }
+   ],
+   "packet": {
+    "label": "DATA",
+    "from": 0.0,
+    "to": 0.8,
+    "color": "orange"
+   },
+   "say": "What can a man in the middle actually see? With a fake Wi-Fi hotspot or ARP spoofing, every packet you send passes through him first.",
+   "show": "What can a man in the middle actually see? With a fake Wi-Fi hotspot or ARP spoofing, every packet you send passes through him first."
+  },
+  {
+   "type": "flow",
+   "chip": "WITH HTTPS",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Bank"
+   },
+   "wire": "green",
+   "lockAt": 0.15,
+   "packets": [
+    {
+     "label": "x7#Qm!",
+     "dir": "right",
+     "at": 0.2,
+     "color": "green",
+     "travel": 1.4
+    }
+   ],
+   "result": {
+    "text": "he sees scrambled bytes",
+    "at": 0.5,
+    "color": "green"
+   },
+   "say": "With HTTPS, he only sees scrambled bytes. If he fakes the certificate, your browser shows a warning. Never click past it.",
+   "show": "With HTTPS, he only sees scrambled bytes. If he fakes the certificate, your browser shows a warning. Never click past it."
+  },
+  {
+   "type": "title",
+   "chip": "FROM THE FIELD",
+   "icon": "switch",
+   "color": "yellow",
+   "big": "SNMPv2c",
+   "sub": "switch monitoring in plain text",
+   "subColor": "pink",
+   "say": "But not everything is encrypted. From the field: on a real network job, we moved switch monitoring from S N M P version two C to version three. Here's why.",
+   "show": "But not everything is encrypted. From the field: on a real network job, we moved switch monitoring from SNMP v2c to v3. Here's why."
+  },
+  {
+   "type": "compare",
+   "chip": "v2c VS v3",
+   "vs": false,
+   "left": {
+    "head": "SNMPv2c",
+    "icon": "hacker",
+    "color": "pink",
+    "lines": [
+     "community string",
+     "= the password",
+     "sent in clear text"
+    ]
+   },
+   "right": {
+    "head": "SNMPv3",
+    "icon": "lock",
+    "color": "green",
+    "lines": [
+     "real usernames",
+     "authentication",
+     "AES encryption"
+    ]
+   },
+   "say": "Version two C authenticates with a community string, which is basically a password, and sends it in clear text. Version three adds real users, authentication, and encryption.",
+   "show": "v2c authenticates with a community string, which is basically a password, and sends it in clear text. v3 adds real users, authentication, and encryption."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB · THE PROOF",
+   "title": "packet-secrets lab · SNMPv2c on the wire",
+   "typeUntil": 0.5,
+   "lines": [
+    "$ python3 snmp_sniff.py",
+    "bytes on the wire: 30 28 02 01 01 04 08 4d 79 53 33 63 72 65 74 a0 ...",
+    "readable text: 0(.....MyS3cret...........0.0...+.........",
+    "community = MyS3cret"
+   ],
+   "highlightLines": [
+    "MyS3cret"
+   ],
+   "caption": "real output · one SNMPv2c GET sysName.0 on my machine",
+   "say": "In my lab I sent one real version two C request with the community, my secret. This is what anyone in the middle receives. The password, readable. On the job: use version three with encryption on, called auth priv.",
+   "show": "In my lab I sent one real v2c request with the community \"MyS3cret\". This is what anyone in the middle receives. The password, readable. On the job: use v3 with encryption on, called authPriv.",
+   "focus": true,
+   "size": 60
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, so the next secret finds you first.",
+   "show": "Subscribe, so the next secret finds you first."
+  }
+ ]
+}

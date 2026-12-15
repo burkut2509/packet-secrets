@@ -1,0 +1,5 @@
+>>> lan = ip_network('192.168.1.0/24')
+>>> ip('192.168.1.42') in lan
+True
+>>> ip('8.8.8.8') in lan
+False

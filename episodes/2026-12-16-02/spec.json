@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-16-02",
+ "youtube": {
+  "title": "What Is a CDN? Why Netflix Loads So Fast",
+  "description": "Why does a video start instantly when the company's servers are on another continent? A CDN (content delivery network) keeps copies on edge servers near you. In my lab I built a tiny CDN: the first request is a cache MISS, the second a HIT served from the edge. Plus the response headers an engineer checks (X-Cache, Age).\n\n#cdn #networking #netflix #webperformance #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "cdn",
+  "edge",
+  "miss",
+  "hit",
+  "origin",
+  "cache",
+  "x-cache",
+  "age"
+ ],
+ "scenes": [
+  {
+   "type": "flow",
+   "chip": "ANOTHER CONTINENT?",
+   "left": {
+    "icon": "phone",
+    "label": "You"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Origin · 8,000 km",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "PLAY",
+     "dir": "right",
+     "at": 0.05,
+     "color": "cyan",
+     "travel": 1.6
+    },
+    {
+     "label": "VIDEO",
+     "dir": "left",
+     "at": 0.5,
+     "color": "orange",
+     "travel": 1.6
+    }
+   ],
+   "result": {
+    "text": "so why is it instant?",
+    "at": 0.7,
+    "color": "yellow"
+   },
+   "say": "Why does a video start instantly when the company's servers are on another continent? Because you're probably not talking to those servers at all.",
+   "show": "Why does a video start instantly when the company's servers are on another continent? Because you're probably not talking to those servers at all."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB · A TINY CDN",
+   "title": "packet-secrets lab · edge cache",
+   "typeUntil": 0.55,
+   "lines": [
+    "$ curl -sI http://127.0.0.1:8081/seg1.ts",
+    "X-Cache: MISS",
+    "Age: 0",
+    "$ curl -sI http://127.0.0.1:8081/seg1.ts",
+    "X-Cache: HIT",
+    "Age: 2"
+   ],
+   "highlightLines": [
+    "MISS",
+    "HIT"
+   ],
+   "caption": "real output · origin + edge cache on my machine",
+   "say": "In my lab I built a tiny one. First request: a miss, so the edge server fetches the video piece from the origin. Second request: a hit. It comes straight from the edge's cache.",
+   "show": "In my lab I built a tiny one. First request: a MISS, so the edge server fetches the video piece from the origin. Second request: a HIT. It comes straight from the edge's cache."
+  },
+  {
+   "type": "chain",
+   "chip": "CONTENT DELIVERY NETWORK",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "press play"
+    },
+    {
+     "icon": "router",
+     "label": "Your ISP",
+     "note": "a few hops away"
+    },
+    {
+     "icon": "server",
+     "label": "Edge server",
+     "note": "cached copy · same city",
+     "color": "green"
+    },
+    {
+     "icon": "cloud",
+     "label": "Origin",
+     "note": "only asked on a miss",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "PLAY",
+    "from": 0.1,
+    "to": 0.5,
+    "color": "cyan"
+   },
+   "say": "That's a C D N, a content delivery network. Copies of popular files sit on edge servers near you, often in your city, sometimes inside your internet provider. Netflix even puts its own cache servers inside providers' networks.",
+   "show": "That's a CDN, a content delivery network. Copies of popular files sit on edge servers near you, often in your city, sometimes inside your internet provider. Netflix even puts its own cache servers inside providers' networks."
+  },
+  {
+   "type": "compare",
+   "chip": "WITHOUT VS WITH",
+   "vs": false,
+   "left": {
+    "head": "No CDN",
+    "icon": "server",
+    "color": "pink",
+    "lines": [
+     "one far server",
+     "long round trips",
+     "takes every viewer"
+    ]
+   },
+   "right": {
+    "head": "CDN",
+    "icon": "cloud",
+    "color": "green",
+    "lines": [
+     "edge near you",
+     "short round trips",
+     "load spread out"
+    ]
+   },
+   "say": "Without a C D N, every viewer crosses the ocean and one server takes all the load. With one, the round trips are short, the load is spread, and the origin stays calm, even during a traffic spike.",
+   "show": "Without a CDN, every viewer crosses the ocean and one server takes all the load. With one, the round trips are short, the load is spread, and the origin stays calm, even during a traffic spike."
+  },
+  {
+   "type": "list",
+   "chip": "ON THE JOB · SLOW SITE?",
+   "items": [
+    {
+     "text": "X-Cache: HIT or MISS",
+     "color": "green"
+    },
+    {
+     "text": "Age: seconds in cache",
+     "color": "cyan"
+    },
+    {
+     "text": "All MISS? Check cache rules",
+     "color": "yellow"
+    }
+   ],
+   "say": "On the job, when a site is slow, read the response headers. The X cache header says hit or miss; the name varies by C D N. Age says how long it sat in cache. Only misses? Check the cache rules before blaming the network.",
+   "show": "On the job, when a site is slow, read the response headers. The X-Cache header says HIT or MISS; the name varies by CDN. Age says how long it sat in cache. Only misses? Check the cache rules before blaming the network."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe. The next secret is already cached for you.",
+   "show": "Subscribe. The next secret is already cached for you."
+  }
+ ]
+}

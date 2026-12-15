@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-16-01",
+ "youtube": {
+  "title": "Switch vs Router: Which One Moves Your Packet?",
+  "description": "Switch vs router explained with one real line of Python from my lab: is the destination on my network? True means the switch delivers it by MAC address; False means it goes to the router (your default gateway), which forwards it by IP. Plus why your home Wi-Fi box is both, and the first thing a network engineer checks when the printer works but the internet doesn't.\n\n#networking #switch #router #ccna #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "true",
+  "false",
+  "switch",
+  "router",
+  "mac",
+  "gateway",
+  "routing",
+  "table"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB · GUESS FIRST",
+   "title": "packet-secrets lab · python3",
+   "size": 54,
+   "typeUntil": 0,
+   "lines": [
+    ">>> ip('192.168.1.42') in lan",
+    "True",
+    ">>> ip('8.8.8.8') in lan",
+    "False"
+   ],
+   "highlightLines": [
+    "True",
+    "False"
+   ],
+   "caption": "real output · lan = 192.168.1.0/24",
+   "say": "True or false. Your computer asks this before every packet, and the answer decides who moves it: the switch, or the router.",
+   "show": "True or False. Your computer asks this before every packet, and the answer decides who moves it: the switch, or the router."
+  },
+  {
+   "type": "flow",
+   "chip": "TRUE · SAME NETWORK",
+   "left": {
+    "icon": "laptop",
+    "label": "192.168.1.20"
+   },
+   "right": {
+    "icon": "server",
+    "label": "192.168.1.42",
+    "color": "green"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "MAC → MAC",
+     "dir": "right",
+     "at": 0.2,
+     "color": "cyan",
+     "travel": 1.3
+    }
+   ],
+   "result": {
+    "text": "switch only · router never sees it",
+    "at": 0.55,
+    "color": "green"
+   },
+   "say": "True means same network. The switch reads the destination MAC address, looks it up in its MAC table, and sends the frame out one port. The router never even sees it.",
+   "show": "True means same network. The switch reads the destination MAC address, looks it up in its MAC table, and sends the frame out one port. The router never even sees it."
+  },
+  {
+   "type": "chain",
+   "chip": "FALSE · ANOTHER NETWORK",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "note": "not my network → send to gateway"
+    },
+    {
+     "icon": "switch",
+     "label": "Switch",
+     "note": "delivers it to the router's MAC"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "reads the IP, checks its routing table",
+     "color": "orange"
+    },
+    {
+     "icon": "cloud",
+     "label": "8.8.8.8",
+     "note": "next network, next router"
+    }
+   ],
+   "packet": {
+    "label": "8.8.8.8",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "False means another network. Your laptop sends the frame to the default gateway's MAC address. The switch still carries it there, but now the router opens it, reads the destination I P, and picks the next hop from its routing table.",
+   "show": "False means another network. Your laptop sends the frame to the default gateway's MAC address. The switch still carries it there, but now the router opens it, reads the destination IP, and picks the next hop from its routing table."
+  },
+  {
+   "type": "compare",
+   "chip": "SWITCH VS ROUTER",
+   "vs": false,
+   "left": {
+    "head": "Switch",
+    "icon": "switch",
+    "color": "cyan",
+    "lines": [
+     "Layer 2",
+     "MAC addresses",
+     "inside one network"
+    ]
+   },
+   "right": {
+    "head": "Router",
+    "icon": "router",
+    "color": "orange",
+    "lines": [
+     "Layer 3",
+     "IP addresses",
+     "between networks"
+    ]
+   },
+   "say": "So: a switch works at layer two, with MAC addresses, inside one network. A router works at layer three, with I P addresses, between networks. And the box from your provider? Usually both, plus Wi-Fi, in one case.",
+   "show": "So: a switch works at layer 2, with MAC addresses, inside one network. A router works at layer 3, with IP addresses, between networks. And the box from your provider? Usually both, plus Wi-Fi, in one case."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB · QUIZ",
+   "icon": "router",
+   "color": "orange",
+   "big": "Ping the gateway",
+   "sub": "printer works, internet doesn't",
+   "subColor": "yellow",
+   "say": "Quiz: the printer works, but the internet doesn't. Switch or router? The local network is fine, so check the router side first. Ping your default gateway.",
+   "show": "Quiz: the printer works, but the internet doesn't. Switch or router? The local network is fine, so check the router side first. Ping your default gateway."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and tomorrow's packet takes another route.",
+   "show": "Subscribe, and tomorrow's packet takes another route."
+  }
+ ]
+}

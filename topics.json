@@ -141,21 +141,27 @@
    "id": "2026-12-15-03",
    "title": "Data Centers: Where Your Videos Actually Live",
    "topic": "What is a data center"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16-01",
+   "title": "Switch vs Router: Which One Moves Your Packet?",
+   "topic": "How a switch differs from a router"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16-02",
+   "title": "What Is a CDN? Why Netflix Loads So Fast",
+   "topic": "What is a CDN (why Netflix loads fast)"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16-03",
+   "title": "Man in the Middle Attack: What Can It See?",
+   "topic": "Man-in-the-middle attacks explained"
   }
  ],
  "backlog": [
-  {
-   "topic": "How a switch differs from a router",
-   "keyword": "switch vs router"
-  },
-  {
-   "topic": "What is a CDN (why Netflix loads fast)",
-   "keyword": "what is a cdn"
-  },
-  {
-   "topic": "Man-in-the-middle attacks explained",
-   "keyword": "man in the middle attack"
-  },
   {
    "topic": "What is a subnet mask",
    "keyword": "subnet mask explained"

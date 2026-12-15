@@ -1,0 +1,6 @@
+$ curl -sI http://127.0.0.1:8081/seg1.ts
+X-Cache: MISS
+Age: 0
+$ curl -sI http://127.0.0.1:8081/seg1.ts
+X-Cache: HIT
+Age: 2
