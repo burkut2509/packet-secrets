@@ -12,9 +12,13 @@
 **Posting times and titles: follow /POSTING.md (it overrides any fixed times written here).**
 **Quality: follow /QUALITY.md before scheduling.**
 
-**Length (daily review 2026-12-13, Buffer views 12-09…12-12):** Shorts of 28-36 s got ~1,000-1,200 views each
-(Jokić, köşe üçlük, LeBron 1,207); the 38-42 s ones got 380-745 (rekorlar 40 s 382, Hedo 38 s 510, 82 maç 40 s 745).
-Aim for 28-36 s: one idea, 4-6 scenes, cut the second supporting stat before cutting the hook or the payoff.
+**Length (updated by daily review 2026-12-15, Buffer views 12-09..12-14):** the earlier "long Shorts do worse" finding did
+not hold once views matured: 82 maç (40 s) reached 1,281 and Hedo (38 s) 1,265, and the average is about the same for
+<= 36 s (1,043, n=7) and > 36 s (1,008, n=5). Keep 28-36 s as the normal target because it keeps the script tight, but do not
+drop a needed fact to get there; up to 40 s is fine. One idea, 4-6 scenes. Judge a Short's views only after ~3 days.
 **Text-only scenes (daily review 2026-12-14):** 12-15-03 (play-in) used 3 `title` scenes out of 5 — three big-text
 frames in a row read like a slideshow. Max 2 `title` scenes per Short; show brackets, seeds and rules with `court`,
 `compare` or `stat` visuals instead. Length check: all three 12-15 Shorts landed at 34.7-36.3 s — keep it there.
+**Muted viewers (daily review 2026-12-15):** check the caption chunks of every rule sentence. If a chunk alone says the
+opposite of the rule (12-16-01: "GENELDE HÜCUM FAULÜ" before "alamaz"), rewrite the sentence positively, e.g.
+"genelde savunma faulü çalınır".

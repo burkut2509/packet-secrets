@@ -143,3 +143,12 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
 - Org is at 10/10 scheduled posts until the first 12-15 post goes out (15:44).
 - Buffer create_post now takes video assets by id: call upload_asset with the raw URL first, then attach {video: {id}}.
 - Not Monday: no weekly window review.
+
+
+### Observation 2026-12-15 (daily review): the cap now looks like 1 post per rolling 24 h
+Log entry only: windows, the cap rule and Buffer posts were NOT changed. Three posts failed today with "daily posting limit
+reached" although each channel had only 1 send in the previous 24 h (the 2-per-24 h rule was met):
+Packet 12-15-01 IPv4 vs IPv6 (15:44), nba1o1 12-15-01 Jordan (16:34), JOTF 12-15-01 Out of Office (20:11).
+nba1o1 12-15-02 (19:46) was sent; that channel had 0 sends in the previous 24 h. Last time 2 in 24 h worked: JOTF 12-15 01:07.
+If this holds, the earlier slot of each day fails and the later one goes out; on 12-16 that would hit nba1o1 17:07 and
+Packet 18:52. The three failed posts are still in Buffer with status error, videos are fine. Kutay to decide: paid plan or 1 a day.

@@ -41,3 +41,8 @@ scene sat in the middle of both 12-15-02 and 12-15-03 (the "different position p
 three 12-15 Shorts used a `list` as the last scene before `cta`. Before rendering, list the scene-type sequences of the
 day's 3 Shorts next to the previous 6 and check: no sequence shares its first 3 types with any of them, `terminal` is
 scene 3 in at most one Short per day, and the scene right before `cta` is a different type in each of the day's Shorts.
+**Compare scene (daily review 2026-12-15):** the 12-16 Shorts followed the lab-position and last-scene rules (good), but all
+three had a two-card `compare` as scene 4. Use `compare` in at most 2 of the day's 3 Shorts, never at the same position.
+**Topics (daily review 2026-12-15, Buffer views 12-08..12-14):** things people own or picture did best (public vs private IP
+720, undersea cables 634, ping 510, VPN 476, DHCP on your phone 422); abstract or generic ones did worst (DNS in 30 seconds 87,
+cloud storage 138). Phrase the hook around the viewer's own phone, Wi-Fi or home even for protocol topics.
