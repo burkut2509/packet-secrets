@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-16-02",
+ "youtube": {
+  "title": "7:30 AM Meeting Invite, No Agenda (We Panicked)",
+  "description": "A 7:30 AM invite from the boss. No agenda. Dev wrote fourteen resumes. The reason was worse.\n\n#officehumor #meetings #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "21:47",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "INVITE: BOSS\n7:30 AM\nNO AGENDA",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "7:30",
+     "AM.",
+     "NO",
+     "AGENDA."
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Seven thirty. No agenda. I'm getting fired."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": [
+    "21:48",
+    "23:59"
+   ],
+   "coffee": [
+    1,
+    6
+   ],
+   "mess": [
+    0.1,
+    1
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "RESUME_v14\nFINAL_FINAL",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "RESUME",
+     "V14"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "He updated his resume. Fourteen times."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "mess": 1,
+   "board": [
+    "7:30 AM",
+    "(no agenda)"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHATEVER",
+     "IT",
+     "IS..."
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Whatever it is, I'm sorry."
+    },
+    {
+     "who": "coworker",
+     "text": "Me too. So sorry."
+    },
+    {
+     "who": "boss",
+     "text": "Sorry for what?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "mess": 1,
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "7:30 AM",
+    "(no agenda)"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "JUST",
+     "A",
+     "TEST"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'm testing the new calendar app. Did the invite work?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "mess": 1,
+   "sfx": [
+    "sad"
+   ],
+   "board": [
+    "TEST #2:",
+    "TOMORROW 7:00 AM"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "TEST",
+     "#2:",
+     "7:00",
+     "AM"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Perfect. Test two is tomorrow at seven."
+    },
+    {
+     "who": "coworker",
+     "text": "Subscribe. We'll be here. Apparently."
+    }
+   ]
+  }
+ ]
+}

@@ -122,3 +122,16 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
   03 "Man in the Middle Attack: What Can It See?" 22:38 (W3; limit 20:47 from 12-15 20:37).
   02 "What Is a CDN? Why Netflix Loads So Fast" = reserve draft (max 2/day). Next run: ≥ 12-17 19:02 and ≥ 22:48.
 - Not Monday: no weekly window review.
+
+### Update 2026-12-15 (Just One Tiny Fix daily run, Tue 12-15 02:25)
+- Scheduled the 12-15 drafts as planned: 01 "Out of Office... and Nobody Is Covering" 12-15 20:11 and 02 "We're a Family
+  Here Backfired on My Boss" 12-16 01:26 (limits 20:04 / 01:22 from the 12-14 sends). 12-15-03 "Coffee Machine" stays a reserve draft.
+- Made the 2026-12-16 Shorts. JOTF reset (drift was +71 min on W2): W2 of 12-16 is unreachable (limit 20:26), so per
+  "use the next window" both slots move one window later and land back inside windows:
+  01 "Wi-Fi Dropped Right When My Boss Said "Raise"" -> 12-16 23:37 (W3; limit 20:26 from 12-15 20:11),
+  03 "Who Keeps Eating My Lunch? (Office Fridge Cam)" -> 12-17 13:52 (W1; limit 12-17 01:41 from 12-16 01:26).
+  02 "7:30 AM Meeting Invite, No Agenda (We Panicked)" = reserve draft (max 2 per calendar day).
+  01 and 03 are saved as Buffer DRAFTS with these planned times (org cap: 8/10 scheduled after this run, and nba1o1
+  still needs 2 slots tonight). The next JOTF run must schedule them first (after the 12-15 posts are sent).
+  Next JOTF limits after that: >= 12-17 23:52 and >= 12-18 14:07.
+- Not Monday: no weekly window review.

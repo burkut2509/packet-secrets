@@ -1,0 +1,216 @@
+{
+ "id": "2026-12-16-03",
+ "youtube": {
+  "title": "Who Keeps Eating My Lunch? (Office Fridge Cam)",
+  "description": "Day 1: lunch gone. Day 3: legal labels. Day 4: hidden camera. The thief was not who he expected.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHO",
+     "ATE",
+     "MY",
+     "LUNCH?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Someone ate my lunch. Again. It said do not eat!"
+    },
+    {
+     "who": "coworker",
+     "text": "Maybe they can't read."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "day": "DAY 2",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DO NOT EAT.\nTHIS MEANS\nYOU.",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "BIGGER",
+     "LABEL"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day two. Bigger label. Gone by noon."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:05",
+   "day": "DAY 3",
+   "coffee": 2,
+   "mess": 0.3,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PROPERTY OF DEV.\nVIOLATORS WILL\nBE PROSECUTED.",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "LEGAL",
+     "ACTION"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day three. Legal language. Gone by eleven."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:10",
+   "day": "DAY 4",
+   "coffee": 3,
+   "mess": 0.5,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "FRIDGE CAM:\nRECORDING",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FRIDGE",
+     "CAM:",
+     "ON"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Day four. Hidden camera. Gotcha."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "mess": 0.5,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "2:47",
+     "AM.",
+     "DEV."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Got the footage. Two forty-seven A.M. Deploy night."
+    },
+    {
+     "who": "dev",
+     "text": "That's... me."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "sad"
+   ],
+   "mess": 0.5,
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "CASE",
+     "CLOSED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "You labeled it, then you ate it. Subscribe before Dev sues Dev."
+    }
+   ]
+  }
+ ]
+}
