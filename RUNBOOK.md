@@ -46,3 +46,9 @@ three had a two-card `compare` as scene 4. Use `compare` in at most 2 of the day
 **Topics (daily review 2026-12-15, Buffer views 12-08..12-14):** things people own or picture did best (public vs private IP
 720, undersea cables 634, ping 510, VPN 476, DHCP on your phone 422); abstract or generic ones did worst (DNS in 30 seconds 87,
 cloud storage 138). Phrase the hook around the viewer's own phone, Wi-Fi or home even for protocol topics.
+
+**Topic weighting (Kutay, 2026-12-15 weekly review):** practical, viewer-side topics win clearly — "your phone / your
+home Wi-Fi / what happens when you…" (IP address 720, undersea cables 634, ping 510, VPN 476 views) vs abstract ones
+(phishing links 37, DNS 87, cloud 138). At least 2 of every 3 Shorts must be practical, framed from the viewer's own
+device or home network; frame any abstract topic through a situation the viewer recognizes ("why your video call
+stutters" rather than "TCP vs UDP"). When picking from topics.json, pick practical ones first; add new practical topics.

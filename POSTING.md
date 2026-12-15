@@ -5,7 +5,7 @@ Keep ≥ 3 h between a channel's posts; never reuse yesterday's exact minutes.
 
 | Channel | Audience | Window 1 | Window 2 | Window 3 |
 |---|---|---|---|---|
-| Packet Secrets | US/global tech (ET = Belgrade − 6 h) | 14:10–15:50 (ET morning) | 18:10–19:50 (ET lunch) | 22:10–23:50 (ET after work) |
+| Packet Secrets | US/global tech (ET = Belgrade − 6 h) | — (dropped 2026-12-15, Kutay) | 18:10–19:50 (ET lunch) | 22:10–23:50 (ET after work) |
 | Just One Tiny Fix | US office workers | 13:00–14:20 (ET commute) | 17:40–19:00 (ET lunch break) | 23:00–00:40 (ET after work) |
 | nba1o1 | Turkey (TR = Belgrade + 2 h) | 10:20–11:40 (TR lunch) | 16:00–17:30 (TR after school/work) | 19:20–20:50 (TR evening, before games) |
 
@@ -21,6 +21,11 @@ and shift the windows ±1 h toward the slots that got the most views; note the c
 - Use the 1 allowed vidIQ call per run to check demand for the day's best topic keyword (keyword_research, mode research);
   prefer the higher-volume phrasing in the title.
 - The first 1.5 seconds of the video must show the payoff/question (the hook). The title and the hook must match.
+
+## Decision 2026-12-15 (Kutay, weekly review)
+- Packet Secrets posts ONLY in the evening/night windows (W2 18:10–19:50, W3 22:10–23:50 Belgrade). Week 1: ~15:00
+  posts got 37–152 views, ~23:00 posts 310–510. Make 3 Shorts, schedule the best 2 in W2 + W3, save the 3rd as a
+  reserve draft. Do not use the old W1 even when a slot is free.
 
 ## Change log
 **Night studio:** a separate night task keeps each channel 1–2 days ahead and works through /IMPROVEMENTS.md.

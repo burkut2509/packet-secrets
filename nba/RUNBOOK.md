@@ -22,3 +22,10 @@ frames in a row read like a slideshow. Max 2 `title` scenes per Short; show brac
 **Muted viewers (daily review 2026-12-15):** check the caption chunks of every rule sentence. If a chunk alone says the
 opposite of the rule (12-16-01: "GENELDE HÜCUM FAULÜ" before "alamaz"), rewrite the sentence positively, e.g.
 "genelde savunma faulü çalınır".
+
+**Formats and closing question (Kutay, 2026-12-15 weekly review):** views are steady (~950/Short) but engagement is
+low (0.44%). (1) Weight the formats toward Oyuncu stories and "Neden?" (best: 82 maç 1,281, Hedo 1,265, LeBron 1,233):
+of every 3 Shorts at least 2 are Oyuncu or Neden?; Kural at most 1. (2) Every Short ends with a short question to the
+viewer, spoken and on screen, in the last scene before the cta, e.g. "Sence en iyi pivot kim? Yorumlara yaz." —
+a different, specific question each time (an opinion or a guess, never yes/no). Put the same question at the top of
+the description.
