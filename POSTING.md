@@ -135,3 +135,11 @@ later scheduled post against the same rule. A daily run that cannot meet it in a
   still needs 2 slots tonight). The next JOTF run must schedule them first (after the 12-15 posts are sent).
   Next JOTF limits after that: >= 12-17 23:52 and >= 12-18 14:07.
 - Not Monday: no weekly window review.
+
+### Update 2026-12-15 (nba1o1 daily run, Tue 12-15 04:15)
+- 2026-12-16: 01 "Hücum Faulü mü, Savunma Faulü mü? Farkı Bu Yay" 17:07 (W2; limit 16:44 from 12-15 16:34) and
+  03 "Bill Russell: 13 Sezonda 11 Şampiyonluk" 20:14 (W3; limit 19:56 from 12-15 19:46).
+  02 "NBA Maaş Tavanı Nedir?" = reserve draft (max 2/day). Next run: ≥ 12-17 17:17 and ≥ 20:24 (both still in windows).
+- Org is at 10/10 scheduled posts until the first 12-15 post goes out (15:44).
+- Buffer create_post now takes video assets by id: call upload_asset with the raw URL first, then attach {video: {id}}.
+- Not Monday: no weekly window review.
