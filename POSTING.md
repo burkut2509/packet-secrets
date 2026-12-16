@@ -157,3 +157,14 @@ Packet 12-15-01 IPv4 vs IPv6 (15:44), nba1o1 12-15-01 Jordan (16:34), JOTF 12-15
 nba1o1 12-15-02 (19:46) was sent; that channel had 0 sends in the previous 24 h. Last time 2 in 24 h worked: JOTF 12-15 01:07.
 If this holds, the earlier slot of each day fails and the later one goes out; on 12-16 that would hit nba1o1 17:07 and
 Packet 18:52. The three failed posts are still in Buffer with status error, videos are fine. Kutay to decide: paid plan or 1 a day.
+
+### Update 2026-12-16 (Packet daily run, Wed 12-16 01:22): Buffer now says max 1 YouTube post per day
+- Target day 2026-12-17. 02 "Two-Factor Authentication: Why SMS Is Weakest" scheduled 19:14 (W2; 24 h 22 min after 12-16 18:52).
+- 01 "Router Reset vs Restart: Why Rebooting Works" was planned for 23:06 (W3), but Buffer refused it at scheduling time:
+  "You have already scheduled the maximum number of posts YouTube allows in a day (1)". Saved as a Buffer draft instead.
+  This confirms the 2026-12-15 observation (1 post per day, it was 2 until 12-14).
+- 03 "Traceroute Explained: Every Stop to a Website" = reserve draft, as planned.
+- The 12-16 posts (18:52 and 22:38) were scheduled before this limit and were NOT changed; the 22:38 one will probably be refused.
+- Windows, the cap rule and the number of Shorts per day were NOT changed: Kutay to decide (paid plan, or 1 Short a day
+  fed from the reserve drafts). Next run: >= 12-18 19:24 under the 24 h 10 min margin.
+- Not Monday: no weekly window review.
