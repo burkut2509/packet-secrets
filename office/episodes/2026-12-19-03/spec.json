@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-19-03",
+ "youtube": {
+  "title": "A 5-Minute Change That Took 6 Weeks",
+  "description": "Make the button blue. How hard can it be? Nine meetings, one survey, and a winner nobody expected.\n\n#officehumor #developerlife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HOW",
+     "LONG?",
+     "5",
+     "MINUTES."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Make the gray button blue. How long?"
+    },
+    {
+     "who": "dev",
+     "text": "Five minutes."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "WEEK 1",
+    "WHICH BLUE?",
+    "47 OPTIONS"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHICH",
+     "BLUE?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Which blue? We have forty-seven."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "09:00",
+    "22:40"
+   ],
+   "day": "WEEK 4",
+   "coffee": [
+    1,
+    7
+   ],
+   "mess": [
+    0.2,
+    1
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BLUE_v31\nFINAL_FINAL",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "9",
+     "MEETINGS",
+     "LATER"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Nine meetings. One survey. Thirty-one blues."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "mess": 1,
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "WEEK 6",
+    "WINNER: GRAY"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "WINNER:",
+     "GRAY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "The survey is in. The winner is gray!"
+    },
+    {
+     "who": "dev",
+     "text": "It was already gray."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.2,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SIX",
+     "WEEKS."
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So how long to keep it gray?"
+    },
+    {
+     "who": "dev",
+     "text": "Six weeks. Subscribe, I'll be very busy."
+    }
+   ]
+  }
+ ]
+}

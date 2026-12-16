@@ -139,6 +139,21 @@
    "premise": "Printer-free 'paperless office' launch that prints the announcement",
    "date": "2026-12-18",
    "title": "Paperless Office Memo... Printed 400 Times"
+  },
+  {
+   "premise": "The security training email that looks exactly like phishing",
+   "date": "2026-12-19",
+   "title": "The Phishing Training Email Looked Like Phishing"
+  },
+  {
+   "premise": "Someone is typing... for ten minutes, then sends a thumbs up",
+   "date": "2026-12-19",
+   "title": "Boss Is Typing... (40 Minutes Later)"
+  },
+  {
+   "premise": "The estimate: 'two days' becomes two sprints because of one text color",
+   "date": "2026-12-19",
+   "title": "A 5-Minute Change That Took 6 Weeks"
   }
  ],
  "backlog": [
@@ -151,9 +166,6 @@
   "Badge doesn't open the door on your first day back",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "Keyboard shortcut that closes 40 tabs",
-  "The estimate: 'two days' becomes two sprints because of one text color",
-  "Someone is typing... for ten minutes, then sends a thumbs up",
-  "The security training email that looks exactly like phishing"
+  "Keyboard shortcut that closes 40 tabs"
  ]
 }

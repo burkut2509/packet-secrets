@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-19-01",
+ "youtube": {
+  "title": "The Phishing Training Email Looked Like Phishing",
+  "description": "Typos, a countdown, a suspicious link. Dev did the right thing. So did 212 other people. One person did not.\n\n#officehumor #phishing #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:02",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "URGNET!!\nCLICK HERE\nOR ELSE",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IS",
+     "THIS",
+     "PHISHING?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Urgent. Click here. Four typos. Who falls for this?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:03",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "THREAT\nREPORTED",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "REPORTED.",
+     "BLOCKED."
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Reported. Blocked. Deleted. You're welcome, company."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "THAT",
+     "WAS",
+     "THE",
+     "TRAINING"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Dev, that was the security training."
+    },
+    {
+     "who": "dev",
+     "text": "It had four typos!"
+    },
+    {
+     "who": "coworker",
+     "text": "The security team was in a hurry."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:00",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "TRAINING DONE: 0",
+    "REPORTED IT: 212"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "212",
+     "REPORTS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Nobody did the training. Everyone reported it."
+    },
+    {
+     "who": "coworker",
+     "text": "So... everyone passed?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:30",
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "REAL PHISHING:",
+    "1 CLICK (BOSS)"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HE",
+     "CLICKED",
+     "IT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Good. Then who do I ask about my free cruise?"
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. That button is safe."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-19-02",
+ "youtube": {
+  "title": "Boss Is Typing... (40 Minutes Later)",
+  "description": "One simple question. Forty minutes of typing. One thumb.\n\n#officehumor #worklife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:05",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BOSS IS\nTYPING...",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "IS",
+     "TYPING..."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I asked for Friday off. Why is he still typing?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "09:06",
+    "09:45"
+   ],
+   "coffee": [
+    1,
+    6
+   ],
+   "mess": [
+    0.1,
+    0.9
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BOSS IS STILL\nTYPING...",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "40",
+     "MINUTES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Nobody needs forty minutes to write yes."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:46",
+   "coffee": 6,
+   "mess": 0.9,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BOSS SENT:\n1 THUMBS UP",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "THUMBS",
+     "UP"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "A thumbs up? That's it? One thumb?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.9,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "3",
+     "PAGES.",
+     "DELETED."
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I wrote three pages. Then I deleted them."
+    },
+    {
+     "who": "dev",
+     "text": "What did they say?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.9,
+   "sfx": [
+    "sad"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO."
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "No."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I'll be here Friday."
+    }
+   ]
+  }
+ ]
+}
