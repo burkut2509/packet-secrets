@@ -194,3 +194,9 @@ Packet 18:52. The three failed posts are still in Buffer with status error, vide
   12-18 14:13). 02 "Boss Is Typing... (40 Minutes Later)" and 03 "A 5-Minute Change That Took 6 Weeks" = reserve drafts
   (max 1 post/day). JOTF now has 12 reserve drafts; org is at 9/10 scheduled posts.
 - Next JOTF run: target 12-20, >= 18:22 under the 24 h 15 min margin (still inside W2).
+
+### Observation 2026-12-16 (daily review)
+Log entry only: windows, the cap rule and Buffer posts were NOT changed. As predicted, the earlier slot of both channels was refused
+("daily posting limit reached"): nba1o1 12-16-01 Hücum/Savunma Faulü (17:07) and Packet 12-16-01 Switch vs Router (18:52).
+Both stay in Buffer with status error; the video files are fine. Reserve now: 34 drafts (Packet 11, nba1o1 11, JOTF 12) + these 2.
+Every channel posts 1 per day while 3 are made. From 12-17 on each channel has at most 1 scheduled post per day.

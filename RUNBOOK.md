@@ -56,3 +56,11 @@ stutters" rather than "TCP vs UDP"). When picking from topics.json, pick practic
 **End card (night studio 2026-12-16):** set `cta.layout` in every spec; the 3 Shorts of a day use 3 different layouts (classic /
 side / teaser / recap, see pipeline/SPEC.md). If the renderer prints "WARNING: end card", change the layout and re-render.
 Use `teaser` only for a topic that is already made or next in the backlog, and never promise a date.
+
+**Opening scene (daily review 2026-12-16):** until the renderer can show everything at once (PRIORITY in /IMPROVEMENTS.md), do
+not open a Short on `compare` or `list`: the 2nd card came at ~3.3 s in 12-17-01 and the 3rd row at ~3.8 s in 12-17-02. Open
+on `terminal`, `chain` or `title`. The 12-17 order rules (lab position, last scene before `cta`) were followed well: keep them.
+**Threat topics (daily review 2026-12-16, Buffer views):** attack/security-scare topics are the weakest so far (phishing links 48,
+quantum vs encryption 90 after one day), while home-network topics bring views and likes (public vs private IP 730, DHCP 452 with
+3.3% engagement, one public IP for the whole home 372 with 3.5%). Small sample: at most 1 threat topic per day, told as "what
+happens on your phone / Wi-Fi". Check 12-17-02 (2FA) and 12-16-03 (man in the middle) after ~3 days and adjust this rule.

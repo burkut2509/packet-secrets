@@ -43,3 +43,5 @@ Before scheduling, compare the 3 new Shorts with the channel's last 9 and change
 - Hook frame: at 0.0–1.0 s the main visual must already be on screen (not only a caption on an empty background), and
   the first line must be a question, a surprising number or a contradiction — not a definition ("X and Y are two
   different jobs" is weak; "Your 'modem' is probably also your router — here's why that matters" is better).
+  If the first line asks the viewer to choose ("X or Y?", "which of these…?"), every option is on screen by 1.0 s, and
+  the first option shown must not already be the answer (daily review 2026-12-16: packet 12-17-01 and 12-17-02).

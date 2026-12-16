@@ -19,3 +19,6 @@ meeting table; check in the preview that no arm or head overlaps a neighbour.
 
 **Continuity (daily review 2026-12-12):** the wall clock and any on-screen counters must never go backwards between
 beats (12-13-03 showed 10:01 → 10:00 → 10:01). Check the `clock` values in the spec before rendering.
+
+**Last beat (daily review 2026-12-16):** 12-18-01, 12-19-02 and 12-19-03 all end on boss + Dev standing side by side (`talk`).
+At most one Short per day ends that way; put the other punchlines at the desk, on the laptop screen or on the whiteboard.

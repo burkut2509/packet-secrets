@@ -33,3 +33,8 @@ the description.
 **End card (night studio 2026-12-16):** set `cta.layout` in every spec; the 3 Shorts of a day use 3 different layouts (classic /
 side / teaser / recap, see pipeline/SPEC.md). If the renderer prints "WARNING: end card", change the layout and re-render.
 Use `teaser` only for a topic that is already made or next in the backlog, and never promise a date.
+
+**Length with the closing question (daily review 2026-12-16):** the 12-17 Shorts follow the format and closing-question rules,
+but grew to 39.2 / 40.5 / 41.8 s. Plan the question inside the 40 s limit: drop one secondary fact, not the question.
+**Old games (daily review 2026-12-16):** for anything before 1979-80 do not show the modern `court` with its three-point line
+(12-17-03 did, for a 1951 game); use `stat`, `compare` or `balls` until the court has a period option.
