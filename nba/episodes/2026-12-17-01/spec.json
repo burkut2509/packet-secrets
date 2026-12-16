@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-17-01",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Basketbol Topu Neden Turuncu? 1958'de Değişti",
+  "categoryId": "17",
+  "description": "Sence en güzel top hangisi: kahverengi, turuncu, üç renkli? Yorumlara yaz.\n\nBasketbol topları 1950'lerin sonuna kadar koyu kahverengiydi ve zor görülüyordu. Butler Üniversitesi koçu Tony Hinkle, 1957'de Spalding'le birlikte turuncu topu geliştirdi. Top 1958'de NCAA finallerinde denendi ve resmen kabul edildi.\n\n#nba #basketbol #shorts #neden #basketboltarihi"
+ },
+ "highlight": [
+  "kahverengiydi",
+  "turuncu",
+  "turuncuya",
+  "zor",
+  "1957'de",
+  "1958'de",
+  "hangisi"
+ ],
+ "sources": [
+  "https://www.nba.com/news/hinkle-fieldhouse-will-host-emirates-nba-cup-championship",
+  "https://stories.butler.edu/the-history-of-hinkle-fieldhouse/",
+  "https://www.childrensmuseum.org/stories/why-basketballs-orange",
+  "https://www.sportskeeda.com/basketball/news-why-nba-basketballs-orange-unraveling-fascinating-reason-behind-color-choice"
+ ],
+ "scenes": [
+  {
+   "type": "balls",
+   "chip": "TOP NEDEN TURUNCU?",
+   "balls": [
+    {
+     "kind": "brown"
+    }
+   ],
+   "label": "ESKİ TOP: KOYU KAHVERENGİ",
+   "say": "Basketbol topu eskiden turuncu değildi. Koyu kahverengiydi, ve bu büyük bir sorundu."
+  },
+  {
+   "type": "balls",
+   "chip": "SORUN",
+   "fly": true,
+   "big": "TOP NEREDE?",
+   "balls": [
+    {
+     "kind": "brown"
+    }
+   ],
+   "label": "OYUNCU DA SEYİRCİ DE ZORLANIYORDU",
+   "labelColor": "yellow",
+   "say": "Çünkü topu görmek zordu. Hem sahadaki oyuncular için, hem tribündeki seyirciler için."
+  },
+  {
+   "type": "balls",
+   "chip": "TONY HINKLE · BUTLER",
+   "big": "1957",
+   "balls": [
+    {
+     "kind": "brown",
+     "label": "ESKİ"
+    },
+    {
+     "kind": "orange",
+     "label": "YENİ",
+     "at": 0.5
+    }
+   ],
+   "say": "Üniversite koçu Toni Hinkıl buna çare aradı. Bin dokuz yüz elli yedide, Spalding'le birlikte turuncu bir top geliştirdi.",
+   "show": "Üniversite koçu Tony Hinkle buna çare aradı. 1957'de, Spalding'le birlikte turuncu bir top geliştirdi."
+  },
+  {
+   "type": "stat",
+   "chip": "İLK SINAV",
+   "name": "1958 FİNALLERİ",
+   "sub": "ABD üniversite basketbolu (NCAA)",
+   "items": [
+    {
+     "value": "1958",
+     "label": "finallerde denendi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "NCAA",
+     "label": "resmen kabul etti",
+     "color": "green"
+    },
+    {
+     "value": "NBA",
+     "label": "o da turuncuya geçti",
+     "color": "blue"
+    }
+   ],
+   "say": "Yeni top ilk kez bin dokuz yüz elli sekiz üniversite finallerinde denendi. Önce üniversiteler, sonra En Bi Ey turuncuya geçti.",
+   "show": "Yeni top ilk kez 1958 üniversite finallerinde denendi. Önce üniversiteler, sonra NBA turuncuya geçti."
+  },
+  {
+   "type": "balls",
+   "chip": "SENCE HANGİSİ?",
+   "balls": [
+    {
+     "kind": "brown",
+     "label": "ESKİ"
+    },
+    {
+     "kind": "orange",
+     "label": "NBA"
+    },
+    {
+     "kind": "tricolor",
+     "label": "ABA"
+    }
+   ],
+   "label": "YORUMLARA YAZ",
+   "labelColor": "yellow",
+   "say": "Eski rakip lig ise üç renkli topla oynadı. Sence en güzeli hangisi? Yorumlara yaz.",
+   "show": "Eski rakip lig ise üç renkli topla oynadı. Sence en güzeli hangisi? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "say": "Basketbolun bilinmeyen hikâyeleri için abone ol."
+  }
+ ]
+}

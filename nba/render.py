@@ -560,7 +560,56 @@ def scene_stat(d, sc, t, dur):
         f, ls = wrap_text(d, it["label"], "Inter-ExtraBold.otf", 60, 1000 - 450, 2, MIN_TXT)
         draw_block(d, 0, yy + h / 2 - block_h(f, ls, 1.12) / 2, f, ls, WHITE, 1.12, "lm", 450)
 
-SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
+def ball(d, cx, cy, r, kind="orange", spin=0.0):
+    """Original basketball drawing. kind: brown | orange | tricolor (red/white/blue, ABA style colours)."""
+    ink = (30, 18, 12); lw = max(3, int(r * 0.055))
+    base = {"brown": (112, 66, 36), "orange": (255, 140, 40), "tricolor": (240, 240, 244)}[kind]
+    S = int(r * 2 + 12); im = Image.new("RGB", (S, S), base); b = ImageDraw.Draw(im); c = S / 2
+    if kind == "tricolor":
+        for k, f in enumerate(((200, 40, 50), (240, 240, 244), (40, 80, 180), (240, 240, 244))):
+            b.rectangle((k * S / 4, 0, (k + 1) * S / 4, c), fill=f)
+            b.rectangle((k * S / 4, c, (k + 1) * S / 4, S), fill=((40, 80, 180), (240, 240, 244), (200, 40, 50), (240, 240, 244))[k])
+    b.line([(c, 0), (c, S)], fill=ink, width=lw); b.line([(0, c), (S, c)], fill=ink, width=lw)
+    b.arc((c - r * 1.6, c - r, c - r * 0.35, c + r), -60, 60, fill=ink, width=lw)
+    b.arc((c + r * 0.35, c - r, c + r * 1.6, c + r), 120, 240, fill=ink, width=lw)
+    im = im.rotate(spin, resample=Image.BICUBIC, fillcolor=base)
+    m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).ellipse((c - r, c - r, c + r, c + r), fill=255)
+    d._image.paste(im, (int(cx - c), int(cy - c)), m)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=ink, width=lw)
+
+def scene_balls(d, sc, t, dur):
+    """1-3 bouncing balls on a parquet floor. balls: [{kind, label, at}], big = text above, label = text below."""
+    x0, y0, x1, y1 = 60, 620 if sc.get("big") else 470, 1020, 1300
+    d.rectangle((x0, y0, x1, y1), fill=(150, 100, 62))
+    for k, y in enumerate(range(y0, y1, 70)):
+        d.line([(x0, y), (x1, y)], fill=(130, 84, 50), width=4)
+        for x in range(x0 + (k % 2) * 120, x1, 240): d.line([(x, y), (x, min(y + 70, y1))], fill=(130, 84, 50), width=4)
+    d.rectangle((x0, y0, x1, y1), outline=(245, 235, 220), width=8)
+    if sc.get("big"): ctext(d, (W / 2, 520), sc["big"], fit_font(d, sc["big"], "Inter-Black.otf", 130, 940), WHITE)
+    if sc.get("fly"):  # small ball passed quickly across the floor (shows how hard/easy a colour is to follow)
+        r = 62; u = (t / 0.9) % 2; u = u if u <= 1 else 2 - u
+        cx = lerp(x0 + 130, x1 - 130, ease(u)); cy = lerp(y1 - 330, y0 + 200, math.sin(math.pi * u))
+        ball(d, cx, cy, r, sc["balls"][0].get("kind", "brown"), -t * 240)
+        for px, n_ in ((x0 + 100, "1"), (x1 - 100, "2")):
+            d.ellipse((px - 55, y1 - 270, px + 55, y1 - 160), fill=(220, 60, 50), outline=WHITE, width=6)
+            ctext(d, (px, y1 - 215), n_, font("Inter-Black.otf", 54), WHITE)
+        if sc.get("label"): ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))
+        return
+    bs = sc["balls"]; n = len(bs); r = {1: 210, 2: 175, 3: 130}[n]
+    for i, b in enumerate(bs):
+        at = b.get("at", 0) * dur
+        if t < at: continue
+        cx = x0 + (x1 - x0) * (i + 0.5) / n; floor = y1 - 150 - r
+        hop = abs(math.sin((t - at) * 3.4 + 1.2 + i * 0.5)) * max(60, floor - r - y0 - 50) * (1.0 if n == 1 else 0.8)
+        k = 1 - 0.6 * hop / max(1, floor - y0)
+        d.ellipse((cx - r * 0.8 * k, y1 - 150 - 16, cx + r * 0.8 * k, y1 - 150 + 16), fill=(104, 66, 40))
+        ball(d, cx, floor - hop, r * enter(t, at), b.get("kind", "orange"), -t * 60)
+        if b.get("label"):
+            ctext(d, (cx, y1 - 70), b["label"], fit_font(d, b["label"], "Inter-Black.otf", 64, (x1 - x0) / n - 24), WHITE, 6)
+    if sc.get("label"):
+        ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))
+
+SCENES = {"balls": scene_balls, "title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
           "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player}
 
 # ---------------------------------------------------------------- captions

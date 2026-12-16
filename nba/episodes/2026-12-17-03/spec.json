@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-17-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "NBA'de Uzatma Kaç Dakika? 6 Kez Uzayan Maç",
+  "categoryId": "17",
+  "description": "Sence bugün bir maç en fazla kaç uzatmaya gider? Tahminini yaz.\n\nNBA'de her uzatma 5 dakikadır ve beraberlik bozulana kadar yenisi oynanır; uzatma sayısında sınır yoktur. Rekor 6 Ocak 1951'de: Indianapolis Olympians, Rochester Royals'ı 6 uzatma ve 78 dakika sonunda 75-73 yendi. O zaman şut saati yoktu.\n\n#nba #basketbol #shorts #kurallar #uzatma"
+ },
+ "highlight": [
+  "altı",
+  "78",
+  "beş",
+  "65-65",
+  "18",
+  "yoktu",
+  "75-73",
+  "kaç",
+  "24"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-5-scoring-and-timing",
+  "https://www.guinnessworldrecords.com/world-records/428821-longest-nba-basketball-game",
+  "https://africa.espn.com/nba/story/_/id/46886289/what-longest-basketball-nba-games-history",
+  "https://nbahoopsonline.com/Articles/History/6Overtimegame.html",
+  "https://clutchpoints.com/nba-history-look-back-longest-nba-game-history-rochester-royals-indianapolis-olympians",
+  "https://statz.ai/nba/news/nba-overtime-rules"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "EN UZUN NBA MAÇI",
+   "name": "BİTMEYEN MAÇ",
+   "sub": "6 Ocak 1951",
+   "items": [
+    {
+     "value": "6",
+     "label": "kez uzadı",
+     "color": "orange"
+    },
+    {
+     "value": "78",
+     "label": "dakika sürdü",
+     "color": "yellow"
+    }
+   ],
+   "say": "Bu maç tam altı kez uzadı ve yetmiş sekiz dakika sürdü. Peki kural ne diyor?",
+   "show": "Bu maç tam altı kez uzadı ve 78 dakika sürdü. Peki kural ne diyor?"
+  },
+  {
+   "type": "court",
+   "chip": "UZATMA KURALI",
+   "label": "HER UZATMA 5 DAKİKA",
+   "labelColor": "yellow",
+   "timer": {
+    "from": 5,
+    "to": 0,
+    "span": 0.95
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.8,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.5,
+      0.5
+     ],
+     "at": 0.1,
+     "travel": 1.6
+    },
+    {
+     "x": 0.5,
+     "y": 0.36,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.12,
+     "y": 0.4,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.5,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "En Bi Ey'de her uzatma beş dakikadır. Yine berabere biterse, beş dakika daha oynanır. Sınır yok.",
+   "show": "NBA'de her uzatma beş dakikadır. Yine berabere biterse, beş dakika daha oynanır. Sınır yok."
+  },
+  {
+   "type": "compare",
+   "chip": "48 DAKİKA SONUNDA",
+   "left": {
+    "head": "Indianapolis",
+    "big": "65",
+    "lines": [
+     "altı uzatmada +10"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "Rochester",
+    "big": "65",
+    "lines": [
+     "altı uzatmada +8"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.1
+   ],
+   "say": "Bu iki takım altmış beş altmış beş berabere kaldı. Altı uzatmada ise toplam sadece on sekiz sayı atıldı.",
+   "show": "Bu iki takım 65-65 berabere kaldı. Altı uzatmada ise toplam sadece 18 sayı atıldı."
+  },
+  {
+   "type": "court",
+   "chip": "ŞUT SAATİ YOK",
+   "label": "TOPU TUT, SÜREYİ ERİT",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.3,
+     "y": 0.85,
+     "team": "a",
+     "label": "1",
+     "ball": true,
+     "to": [
+      0.7,
+      0.85
+     ],
+     "at": 0.05,
+     "travel": 3.5
+    },
+    {
+     "x": 0.4,
+     "y": 0.6,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.62,
+      0.6
+     ],
+     "at": 0.1,
+     "travel": 3.5
+    },
+    {
+     "x": 0.12,
+     "y": 0.4,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.5,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "say": "Çünkü o zaman şut saati yoktu. Takımlar son şut için topu elinde tutuyordu."
+  },
+  {
+   "type": "stat",
+   "chip": "6. UZATMA",
+   "name": "75-73",
+   "sub": "Indianapolis kazandı",
+   "items": [
+    {
+     "value": "1951",
+     "label": "6 uzatmalı maç",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1954",
+     "label": "24 saniye kuralı geldi",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Maçı son uzatmadaki tek basket bitirdi. Üç yıl sonra da yirmi dört saniye kuralı geldi.",
+   "show": "Maçı son uzatmadaki tek basket bitirdi. Üç yıl sonra da 24 saniye kuralı geldi."
+  },
+  {
+   "type": "title",
+   "chip": "TAHMİN ET",
+   "big": "KAÇ UZATMA?",
+   "sub": "Tahminini yaz",
+   "subColor": "yellow",
+   "say": "Sence bugün bir maç en fazla kaç kez uzar? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "say": "Kuralların arkasındaki hikâyeler için abone ol."
+  }
+ ]
+}

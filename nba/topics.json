@@ -167,6 +167,27 @@
    "date": "2026-12-16",
    "id": "2026-12-16-03",
    "title": "Bill Russell: 13 Sezonda 11 Şampiyonluk"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA topu neden turuncu?",
+   "date": "2026-12-17",
+   "id": "2026-12-17-01",
+   "title": "Basketbol Topu Neden Turuncu? 1958'de Değişti"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Hakeem Olajuwon: 'Dream Shake' ve üst üste iki şampiyonluk",
+   "date": "2026-12-17",
+   "id": "2026-12-17-02",
+   "title": "Hakeem Olajuwon: Futbol Kalecisinden MVP'ye"
+  },
+  {
+   "format": "Kural",
+   "topic": "Uzatma (overtime) kaç dakika?",
+   "date": "2026-12-17",
+   "id": "2026-12-17-03",
+   "title": "NBA'de Uzatma Kaç Dakika? 6 Kez Uzayan Maç"
   }
  ],
  "backlog": [
@@ -189,10 +210,6 @@
   },
   {
    "format": "Kural",
-   "topic": "Uzatma (overtime) kaç dakika?"
-  },
-  {
-   "format": "Kural",
    "topic": "Coach's challenge: koç itirazı"
   },
   {
@@ -208,16 +225,25 @@
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?"
   },
   {
-   "format": "Oyuncu",
-   "topic": "Hakeem Olajuwon: 'Dream Shake' ve üst üste iki şampiyonluk"
+   "format": "Rekor",
+   "topic": "Russell Westbrook: kariyerde en çok triple-double",
+   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day"
   },
   {
    "format": "Neden?",
-   "topic": "NBA topu neden turuncu?"
+   "topic": "NBA potası neden 3,05 metre? (Naismith ve şeftali sepeti)"
   },
   {
-   "format": "Rekor",
-   "topic": "Russell Westbrook: kariyerde en çok triple-double"
+   "format": "Oyuncu",
+   "topic": "Giannis Antetokounmpo: Atina sokaklarından MVP'ye"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Kobe Bryant: 81 sayılık maç (2006)"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Üçlük çizgisi NBA'ye neden 1979'da geldi?"
   }
  ]
 }

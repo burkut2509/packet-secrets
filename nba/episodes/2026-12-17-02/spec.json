@@ -1,0 +1,230 @@
+{
+ "id": "2026-12-17-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Hakeem Olajuwon: Futbol Kalecisinden MVP'ye",
+  "categoryId": "17",
+  "description": "Sence Hakeem'i bugün hangi pivot durdurabilir? Yorumlara yaz.\n\nHakeem Olajuwon basketbola 15 yaşında başladı; ondan önce futbol kalecisi ve hentbolcuydu. 1993-94'te MVP, Yılın Savunmacısı ve Final MVP ödüllerini aynı sezonda kazanan tek oyuncu oldu. 1995'te Rockets 6. sıradan şampiyon oldu. 3.830 blokla NBA rekoru hâlâ onun.\n\n#nba #basketbol #shorts #hakeemolajuwon #houstonrockets"
+ },
+ "highlight": [
+  "kaleciydi",
+  "15",
+  "tek",
+  "üç",
+  "altıncı",
+  "6.",
+  "birinci",
+  "1.",
+  "hangi",
+  "futbol"
+ ],
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/hakeem-olajuwon",
+  "https://en.wikipedia.org/wiki/Hakeem_Olajuwon",
+  "https://www.nba.com/news/legendary-moments-history-hakeem-olajuwon-dominates-game-7-1994-finals",
+  "https://www.airball.gg/blog/mvp-and-dpoy-same-season-nba",
+  "https://www.si.com/nba/rockets/onsi/the-knicks-just-joined-the-rockets-in-this-impressive-nba-finals-category",
+  "https://www.landofbasketball.com/yearbyyear/2025_2026_nba.htm"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "OLAJUWON",
+   "number": 34,
+   "skin": "dark",
+   "team": {
+    "abbr": "HOU",
+    "c1": [
+     206,
+     17,
+     38
+    ],
+    "c2": [
+     255,
+     200,
+     60
+    ]
+   },
+   "chip": "15 YAŞINDA BAŞLADI",
+   "name": "HAKEEM OLAJUWON",
+   "sub": "önce futbol kalecisiydi",
+   "say": "On beş yaşına kadar basketbol oynamadı. O bir futbol kalecisiydi.",
+   "show": "15 yaşına kadar basketbol oynamadı. O bir futbol kalecisiydi."
+  },
+  {
+   "type": "court",
+   "chip": "DREAM SHAKE",
+   "highlight": "paint",
+   "label": "SAĞA ALDAT, SOLA DÖN",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.42,
+     "team": "a",
+     "label": "34",
+     "ball": true,
+     "to": [
+      0.36,
+      0.2
+     ],
+     "at": 0.55,
+     "travel": 0.7
+    },
+    {
+     "x": 0.5,
+     "y": 0.28,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.68,
+      0.26
+     ],
+     "at": 0.3,
+     "travel": 0.5
+    },
+    {
+     "x": 0.12,
+     "y": 0.4,
+     "team": "a",
+     "label": "3"
+    },
+    {
+     "x": 0.88,
+     "y": 0.5,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.54,
+      0.42
+     ],
+     "to": [
+      0.7,
+      0.4
+     ],
+     "at": 0.22,
+     "color": "white"
+    },
+    {
+     "from": [
+      0.46,
+      0.4
+     ],
+     "to": [
+      0.36,
+      0.24
+     ],
+     "at": 0.5,
+     "color": "yellow"
+    }
+   ],
+   "say": "Rakibi bir yana aldatıp öbür yana dönen o meşhur hareketi, futboldan getirdiğini söyledi."
+  },
+  {
+   "type": "compare",
+   "chip": "1984 DRAFTI",
+   "left": {
+    "head": "Olajuwon",
+    "big": "1.",
+    "lines": [
+     "sıradan seçildi",
+     "Houston"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "Jordan",
+    "big": "3.",
+    "lines": [
+     "sıradan seçildi",
+     "Chicago"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Draftta Hyustın onu birinci sıradan seçti. Maykıl Cordın ise üçüncü sıradaydı.",
+   "show": "Draftta Houston onu birinci sıradan seçti. Michael Jordan ise üçüncü sıradaydı."
+  },
+  {
+   "type": "stat",
+   "chip": "1993-94 SEZONU",
+   "name": "TEK SEZON, 3 ÖDÜL",
+   "sub": "hepsi + şampiyonluk",
+   "items": [
+    {
+     "value": "MVP",
+     "label": "en değerli oyuncu",
+     "color": "orange"
+    },
+    {
+     "value": "DPOY",
+     "label": "yılın savunmacısı",
+     "color": "blue"
+    },
+    {
+     "value": "FMVP",
+     "label": "finallerin en değerlisi",
+     "color": "yellow"
+    }
+   ],
+   "say": "En değerli oyuncu, yılın savunmacısı ve finallerin en değerlisi: üçünü aynı sezonda kazanan tek oyuncu o."
+  },
+  {
+   "type": "stat",
+   "chip": "1994-95 SEZONU",
+   "name": "YİNE ŞAMPİYON",
+   "sub": "Houston Rockets",
+   "items": [
+    {
+     "value": "6.",
+     "label": "sıradan playoffa girdi",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "2",
+     "label": "üst üste şampiyonluk",
+     "color": "green"
+    }
+   ],
+   "say": "Ertesi yıl Hyustın playofflara altıncı sıradan girdi, ve yine şampiyon oldu. Daha gerilerden gelen bir şampiyon yok.",
+   "show": "Ertesi yıl Houston playofflara altıncı sıradan girdi, ve yine şampiyon oldu. Daha gerilerden gelen bir şampiyon yok."
+  },
+  {
+   "type": "player",
+   "surname": "OLAJUWON",
+   "number": 34,
+   "skin": "dark",
+   "team": {
+    "abbr": "HOU",
+    "c1": [
+     206,
+     17,
+     38
+    ],
+    "c2": [
+     255,
+     200,
+     60
+    ]
+   },
+   "chip": "3.830 BLOK · NBA REKORU",
+   "name": "KİM DURDURUR?",
+   "sub": "yorumlara yaz",
+   "say": "Sence onu bugün hangi pivot durdurabilir? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "say": "Bir efsaneyi daha tanımak için abone ol."
+  }
+ ]
+}

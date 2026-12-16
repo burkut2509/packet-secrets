@@ -8,6 +8,7 @@ Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
   - `court`: half-court seen from above (hoop at top). `highlight`: paint | three; `players`: [{x, y (0-1), team: a|b, label, ball, to:[x,y], at, travel}]; `arrows`: [{from:[x,y], to:[x,y], at, color}]; `timer`: {from, to, span} shot clock; `ra`: true | "flash" draws the restricted-area arc; `label`: text under the court.
   - `player`: `name` (big text above), `surname`, `number`, `skin` (light|medium|dark, match the real player), `team`: {abbr, c1:[r,g,b], c2:[r,g,b]} (team colours), `sub` (orange line under the figure).
   - `stat`: `name`, `sub`, `items`: up to 4 × {value, unit, label, color, count:false for years}.
+  - `balls`: 1-3 bouncing basketballs on parquet: `balls`: [{kind: brown|orange|tricolor, label, at}], `big` (text above), `label` (text below).
 
 ## Content rules (important)
 - Turkish language, correct spelling and diacritics (ç, ğ, ı, İ, ö, ş, ü).
