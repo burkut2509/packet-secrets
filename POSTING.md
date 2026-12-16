@@ -178,3 +178,12 @@ Packet 18:52. The three failed posts are still in Buffer with status error, vide
 - JOTF now has 10 reserve drafts in Buffer (incl. 12-15-01, which failed on the cap).
 - Next JOTF run: >= 12-19 14:28 under the 24 h 15 min margin (8 min past W1) or W2.
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-16 (nba1o1 daily run, Wed 12-16 04:16)
+- Target day 2026-12-17: 01 "Basketbol Topu Neden Turuncu? 1958'de Değişti" scheduled 20:33 (W3; 24 h 19 min after 12-16 20:14).
+- 02 "Hakeem Olajuwon: Futbol Kalecisinden MVP'ye" was planned for 17:24 (W2); Buffer refused it at scheduling time
+  ("maximum number of posts YouTube allows in a day (1)"), so it is a reserve draft. 03 "NBA'de Uzatma Kaç Dakika?" = reserve draft.
+- nba1o1 now has 11 reserve drafts in Buffer (incl. 12-15-01 Jordan, which failed on the cap).
+- The 12-16 posts (17:07 and 20:14) were scheduled before this limit and were NOT changed; one of them will probably be refused.
+- Next run: >= 12-18 20:43 under the 24 h 10 min margin (still inside W3).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
