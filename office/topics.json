@@ -124,6 +124,21 @@
    "premise": "The shared fridge label war ('DO NOT EAT' notes escalate)",
    "date": "2026-12-16",
    "title": "Who Keeps Eating My Lunch? (Office Fridge Cam)"
+  },
+  {
+   "premise": "The office plant nobody waters (until the boss notices)",
+   "date": "2026-12-18",
+   "title": "The Office Plant Everyone Secretly Replaced"
+  },
+  {
+   "premise": "Two people reply 'on it' to the same ticket",
+   "date": "2026-12-18",
+   "title": "We Both Said \"On It\" (Nobody Was on It)"
+  },
+  {
+   "premise": "Printer-free 'paperless office' launch that prints the announcement",
+   "date": "2026-12-18",
+   "title": "Paperless Office Memo... Printed 400 Times"
   }
  ],
  "backlog": [
@@ -134,11 +149,11 @@
   "'Let's circle back' (nobody ever circles back)",
   "Company 'pizza party' instead of a raise",
   "Badge doesn't open the door on your first day back",
-  "Printer-free 'paperless office' launch that prints the announcement",
-  "Two people reply 'on it' to the same ticket",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "The office plant nobody waters (until the boss notices)",
-  "Keyboard shortcut that closes 40 tabs"
+  "Keyboard shortcut that closes 40 tabs",
+  "The estimate: 'two days' becomes two sprints because of one text color",
+  "Someone is typing... for ten minutes, then sends a thumbs up",
+  "The security training email that looks exactly like phishing"
  ]
 }

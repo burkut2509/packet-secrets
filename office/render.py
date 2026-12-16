@@ -206,6 +206,23 @@ def caption(d, cap, t):
         d.text((x, y), w, font=f, fill=INK if i == hl else WHITE, anchor="lm", stroke_width=0 if i == hl else 10, stroke_fill=INK)
         x += ww + g
 
+def plant(d, x, y, t, dead=False):
+    """Potted office plant standing on (x, y); dead = brown, drooping."""
+    col, dk = ((168, 128, 70), (110, 80, 45)) if dead else ((92, 184, 100), (50, 120, 66))
+    sway = math.sin(t * 1.6) * (1 if dead else 5)
+    for ang, ln in ((-62, 150), (62, 150), (-32, 215), (32, 215), (0, 245)):
+        a = math.radians(ang * (1.5 if dead else 1)); ln = ln * (0.75 if dead else 1)
+        bx, by = x, y - 120
+        tx = bx + math.sin(a) * ln * 0.62 + sway + (14 if dead and ang == 0 else 0); ty = by - math.cos(a) * ln
+        nx, ny = math.cos(a) * 24, math.sin(a) * 24
+        mx, my = (bx + tx) / 2, (by + ty) / 2
+        pts = [(bx, by), (mx - nx, my - ny), (tx, ty), (mx + nx, my + ny)]
+        d.polygon(pts, fill=col); d.line(pts + [pts[0], pts[1]], fill=INK, width=7, joint="curve")
+        d.line([(bx, by), (tx, ty)], fill=dk, width=5)
+    d.polygon([(x - 62, y - 125), (x + 62, y - 125), (x + 44, y), (x - 44, y)], fill=(206, 104, 66))
+    d.line([(x - 62, y - 125), (x - 44, y), (x + 44, y), (x + 62, y - 125)], fill=INK, width=8, joint="curve")
+    orr(d, (x - 72, y - 150, x + 72, y - 112), (222, 124, 82), r=8, w=8)
+
 def draw(beat, t, dur, talks, mess_base):
     im = Image.new("RGB", (W, H)); d = ImageDraw.Draw(im)
     k = ease(t / max(0.1, dur * 0.9))
@@ -226,6 +243,7 @@ def draw(beat, t, dur, talks, mess_base):
         xs = {0: 290, 1: 790}
         for i, (who, cfg) in enumerate(list(cast.items())[:2]):
             character(d, who, xs[i], 720, t, cfg.get("pose", "idle"), cfg.get("expr", "neutral"), talks.get(who, 0), mess if who == "dev" else 0, False, flip=(i == 1))
+        if beat.get("plant"): plant(d, 540, 1500, t, beat["plant"] == "dead")
     else:  # meeting
         xs = [180, 540, 900] if len(cast) == 3 else ([300, 780] if len(cast) == 2 else [540])
         for x, (who, cfg) in zip(xs, cast.items()):

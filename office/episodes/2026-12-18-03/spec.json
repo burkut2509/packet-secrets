@@ -1,0 +1,194 @@
+{
+ "youtube": {
+  "title": "Paperless Office Memo... Printed 400 Times",
+  "description": "We are going paperless. Please see the attached stack of paper.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "WE ARE PAPERLESS!",
+    "(see 12-page handout)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "WE'RE",
+     "GOING",
+     "PAPERLESS"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "We are going paperless! Details are in the handout."
+    },
+    {
+     "who": "dev",
+     "text": "The what?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:15",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PRINTING\n400 COPIES",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "400",
+     "COPIES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Four hundred copies. Twelve pages each. Single sided."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "SIGN",
+     "THE",
+     "FORM"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Can I just get the PDF?"
+    },
+    {
+     "who": "boss",
+     "text": "Sure. Fill out the PDF request form. In pen."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "13:00",
+    "16:30"
+   ],
+   "coffee": [
+    1,
+    4
+   ],
+   "mess": [
+    0.1,
+    0.7
+   ],
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PRINTER:\nOUT OF PAPER",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUT",
+     "OF",
+     "PAPER"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "The whole building is out of paper!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "sfx": [
+    "ding"
+   ],
+   "mess": 0.7,
+   "board": [
+    "PAPER LEFT: 0",
+    "GOAL: ACHIEVED"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "OFFICIALLY",
+     "PAPERLESS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Zero paper. Goal achieved, one day early!"
+    },
+    {
+     "who": "dev",
+     "text": "I'd clap, but I have paper cuts. Subscribe."
+    }
+   ]
+  }
+ ]
+}

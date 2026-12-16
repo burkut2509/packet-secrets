@@ -16,6 +16,7 @@ A Short is a list of **beats** (4-7 beats, 12-25 s total). Each beat:
 | `laptop` | `{"mode": "code"}` / `{"mode": "text", "text": "TESTS\nPASSED", "color": "green|red|dark|blue"}` / `{"mode": "progress", "text": "DEPLOYING"}` |
 | `board` | whiteboard lines on the meeting set (first line red) |
 | `mess` | Dev's hair messiness 0-1 or `[from, to]` |
+| `plant` | `"alive"` / `"dead"`: potted plant on the floor between the two characters (`talk` set only) |
 | `sfx` | any of typing, ding, alarm, whoosh, phone, pop, sad |
 | `flash` | true = red alarm border |
 | `dur` | minimum seconds (beats grow to fit their lines) |

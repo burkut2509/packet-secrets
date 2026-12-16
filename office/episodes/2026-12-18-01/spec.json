@@ -1,0 +1,218 @@
+{
+ "youtube": {
+  "title": "The Office Plant Everyone Secretly Replaced",
+  "description": "The boss's favorite plant is ten years old. It has also died at least twice.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "I",
+     "KILLED",
+     "HIS",
+     "PLANT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I killed the boss's favorite plant. I'm so fired."
+    },
+    {
+     "who": "coworker",
+     "text": "Again?"
+    }
+   ],
+   "plant": "dead"
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "DIED",
+     "IN",
+     "MARCH"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "It died in March. I bought a new one."
+    },
+    {
+     "who": "dev",
+     "text": "So I killed a replacement?"
+    }
+   ],
+   "plant": "dead"
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "17:30",
+    "21:15"
+   ],
+   "coffee": [
+    1,
+    4
+   ],
+   "mess": [
+    0.1,
+    0.6
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SEARCH:\nSAME PLANT\nSAME POT",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "OPERATION:",
+     "NEW",
+     "PLANT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Four hours. Six plant stores. One perfect match."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.6,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "TEN",
+     "YEARS",
+     "OLD"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Ten years old, and I have never watered it."
+    }
+   ],
+   "plant": "alive"
+  },
+  {
+   "set": "talk",
+   "mess": 0.6,
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "THAT'S",
+     "LEADERSHIP"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Zero support, and it thrives. That's leadership."
+    }
+   ],
+   "plant": "alive"
+  },
+  {
+   "set": "talk",
+   "mess": 0.6,
+   "sfx": [
+    "sad"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "YOU'RE",
+     "NEXT,",
+     "DEV"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So I will manage you the same way."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. Please water me."
+    }
+   ],
+   "plant": "alive"
+  }
+ ]
+}

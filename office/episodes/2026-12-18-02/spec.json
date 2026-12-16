@@ -1,0 +1,252 @@
+{
+ "youtube": {
+  "title": "We Both Said \"On It\" (Nobody Was on It)",
+  "description": "One ticket. Two people on it. Zero people on it.\n\n#officehumor #techsupport #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "day": "MONDAY",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "TICKET #1\nSITE IS DOWN",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "\"ON",
+     "IT!\""
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Website's down? On it!"
+    },
+    {
+     "who": "coworker",
+     "text": "On it!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:01",
+   "day": "MONDAY",
+   "coffee": 1,
+   "laptop": {
+    "mode": "text",
+    "text": "2 PEOPLE\nARE ON IT",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SHE'S",
+     "GOT",
+     "IT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Oh, nice. She's got it."
+    },
+    {
+     "who": "coworker",
+     "text": "Oh, great. Dev's got it."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "day": "TUESDAY",
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "SITE: STILL DOWN",
+    "ON IT: 2",
+    "DOING IT: 0"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "DOING",
+     "IT:",
+     "0"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Two people were on it. Who was doing it?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:05",
+   "day": "TUESDAY",
+   "board": [
+    "NEW RULE:",
+    "ONE \"ON IT\"",
+    "PER TICKET"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONLY",
+     "ONE",
+     "PERSON"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "New rule. Only one person says on it. So, who's on it?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": [
+    "09:06",
+    "11:40"
+   ],
+   "day": "TUESDAY",
+   "dur": 2.6,
+   "board": [
+    "WHO'S ON IT?"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "2",
+     "HOURS",
+     "LATER"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Two and a half hours later."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "11:41",
+   "day": "TUESDAY",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "TICKET: CLOSED",
+    "BY: THE CUSTOMER"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "CUSTOMER",
+     "FIXED",
+     "IT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Ticket closed! The customer fixed it."
+    },
+    {
+     "who": "boss",
+     "text": "Hire the customer."
+    },
+    {
+     "who": "dev",
+     "text": "On it! Subscribe!"
+    }
+   ]
+  }
+ ]
+}
