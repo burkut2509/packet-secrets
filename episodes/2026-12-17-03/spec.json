@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-17-03",
+ "youtube": {
+  "title": "Traceroute Explained: Every Stop to a Website",
+  "description": "Traceroute shows every router between you and a website, using a counter that was never meant for it: TTL. Real output from a five-hop network in my lab, where one router stays silent on purpose. Does that star mean something is broken? Here's how a network engineer reads it. On Windows, the command is tracert.\n\n#traceroute #networking #ccna #ttl #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "ttl",
+  "star",
+  "traceroute",
+  "hop",
+  "zero",
+  "stars",
+  "tracert"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "GUESS FIRST",
+   "title": "packet-secrets lab",
+   "typeUntil": 0,
+   "size": 50,
+   "lines": [
+    "$ traceroute -n -q 1 192.0.2.1",
+    " 1  192.168.1.1  0.212 ms",
+    " 2  100.64.7.1  0.134 ms",
+    " 3  *",
+    " 4  203.0.113.1  0.010 ms",
+    " 5  192.0.2.1  0.129 ms"
+   ],
+   "highlightLines": [
+    "3  *"
+   ],
+   "caption": "real output · five-hop network in my lab",
+   "say": "Five stops between you and a website, and number three is just a star. Is something broken? Take a guess.",
+   "show": "Five stops between you and a website, and number three is just a star. Is something broken? Take a guess."
+  },
+  {
+   "type": "title",
+   "chip": "THE HIDDEN COUNTER",
+   "icon": "router",
+   "color": "orange",
+   "big": "TTL",
+   "sub": "minus 1 at every router",
+   "subColor": "yellow",
+   "say": "Every packet carries a counter, called time to live. Each router takes one off. At zero, the packet is dropped, and the router normally reports back, with its own address.",
+   "show": "Every packet carries a counter, called time to live. Each router takes one off. At zero, the packet is dropped, and the router normally reports back, with its own address."
+  },
+  {
+   "type": "flow",
+   "chip": "PROBE 1 · TTL 1",
+   "left": {
+    "icon": "laptop",
+    "label": "You"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Home router",
+    "color": "orange"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "TTL 1",
+     "dir": "right",
+     "at": 0.22,
+     "color": "cyan",
+     "travel": 1.3
+    },
+    {
+     "label": "time exceeded",
+     "dir": "left",
+     "at": 0.62,
+     "color": "pink",
+     "travel": 1.5
+    }
+   ],
+   "result": {
+    "text": "hop 1: 192.168.1.1",
+    "at": 0.82,
+    "color": "green"
+   },
+   "say": "Traceroute uses that on purpose. It sends a first packet with a TTL of one. It expires at your home router, which answers: time exceeded. That's hop one.",
+   "show": "Traceroute uses that on purpose. It sends a first packet with a TTL of one. It expires at your home router, which answers: time exceeded. That's hop one."
+  },
+  {
+   "type": "chain",
+   "chip": "TTL 2, 3, 4, 5",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Home router",
+     "note": "192.168.1.1"
+    },
+    {
+     "icon": "router",
+     "label": "Your provider",
+     "note": "100.64.7.1"
+    },
+    {
+     "icon": "router",
+     "label": "Silent router",
+     "note": "*",
+     "color": "pink"
+    },
+    {
+     "icon": "router",
+     "label": "Next network",
+     "note": "203.0.113.1"
+    },
+    {
+     "icon": "server",
+     "label": "Website",
+     "note": "192.0.2.1",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Then TTL two, three, four. Each packet gets one router further, so the path shows itself, stop by stop, until the website answers.",
+   "show": "Then TTL two, three, four. Each packet gets one router further, so the path shows itself, stop by stop, until the website answers."
+  },
+  {
+   "type": "list",
+   "chip": "HOW ENGINEERS READ IT",
+   "items": [
+    {
+     "text": "Star, then replies: OK",
+     "color": "green"
+    },
+    {
+     "text": "Stars to the end: firewall or a break",
+     "color": "pink"
+    },
+    {
+     "text": "On Windows: tracert",
+     "color": "cyan"
+    }
+   ],
+   "say": "So, the star. Stops four and five replied, so router three is passing traffic. It just keeps quiet. But stars all the way to the end mean a firewall, or a break after the last reply. Try it yourself: on Windows, it's trace R T.",
+   "show": "So, the star. Stops four and five replied, so router three is passing traffic. It just keeps quiet. But stars all the way to the end mean a firewall, or a break after the last reply. Try it yourself: on Windows, it's tracert."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, your next network secret is one hop away.",
+   "show": "Subscribe, your next network secret is one hop away."
+  }
+ ]
+}

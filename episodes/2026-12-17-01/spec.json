@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-17-01",
+ "youtube": {
+  "title": "Router Reset vs Restart: Why Rebooting Works",
+  "description": "Restart or reset? A restart clears your router's memory and keeps your settings. A reset wipes your Wi-Fi name and password. In my lab I filled a real NAT connection table until new connections failed, emptied it, and the ping came back. Plus what engineers save before they reboot anything.\n\n#router #wifi #networking #homenetwork #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "restart",
+  "reset",
+  "table",
+  "memory",
+  "logs",
+  "firmware",
+  "200"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "WHICH ONE DO YOU NEED?",
+   "vs": false,
+   "left": {
+    "head": "Restart",
+    "icon": "router",
+    "color": "green",
+    "lines": [
+     "off, then on",
+     "settings stay"
+    ]
+   },
+   "right": {
+    "head": "Reset",
+    "icon": "router",
+    "color": "pink",
+    "lines": [
+     "pinhole button",
+     "settings erased"
+    ]
+   },
+   "say": "Restart or reset? One can fix your internet in two minutes. The other wipes your Wi-Fi name and password.",
+   "show": "Restart or reset? One can fix your internet in two minutes. The other wipes your Wi-Fi name and password."
+  },
+  {
+   "type": "flow",
+   "chip": "WHY IT GETS STUCK",
+   "left": {
+    "icon": "phone",
+    "label": "Your home"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Router table",
+    "color": "orange"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "TV",
+     "dir": "right",
+     "at": 0.05,
+     "color": "cyan",
+     "travel": 1.1
+    },
+    {
+     "label": "phone",
+     "dir": "right",
+     "at": 0.2,
+     "color": "green",
+     "travel": 1.1
+    },
+    {
+     "label": "laptop",
+     "dir": "right",
+     "at": 0.35,
+     "color": "yellow",
+     "travel": 1.1
+    },
+    {
+     "label": "new",
+     "dir": "right",
+     "at": 0.62,
+     "color": "pink",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "new connection dropped",
+    "at": 0.75,
+    "color": "pink"
+   },
+   "say": "Your router keeps a table in memory, with a row for every connection from every device at home. The table has a limit. When it's full, new connections get dropped, even with full Wi-Fi bars.",
+   "show": "Your router keeps a table in memory, with a row for every connection from every device at home. The table has a limit. When it's full, new connections get dropped, even with full Wi-Fi bars."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · NAT router",
+   "typeUntil": 0.75,
+   "lines": [
+    "$ conntrack -C",
+    "200",
+    "$ ping -c 1 203.0.113.1",
+    "1 packets transmitted, 0 received, 100% packet loss, time 0ms",
+    "$ conntrack -F",
+    "conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.",
+    "$ ping -c 1 203.0.113.1",
+    "1 packets transmitted, 1 received, 0% packet loss, time 0ms"
+   ],
+   "highlightLines": [
+    "packet loss"
+   ],
+   "caption": "real output · table limited to 200 entries",
+   "say": "In my lab, I gave a router room for just 200 connections, and filled it. Ping: 100 percent lost. Then I emptied the table, which a restart also does. Same ping: it works.",
+   "show": "In my lab, I gave a router room for just 200 connections, and filled it. Ping: 100 percent lost. Then I emptied the table, which a restart also does. Same ping: it works."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT A RESTART DOES",
+   "items": [
+    "Empties the table",
+    {
+     "text": "Frees memory",
+     "color": "orange"
+    },
+    {
+     "text": "Kills stuck processes",
+     "color": "yellow"
+    },
+    {
+     "text": "Keeps your settings",
+     "color": "green"
+    }
+   ],
+   "say": "A restart also frees leaked memory, and kills stuck processes. Your settings survive, because they're saved in flash storage.",
+   "show": "A restart also frees leaked memory, and kills stuck processes. Your settings survive, because they're saved in flash storage."
+  },
+  {
+   "type": "chain",
+   "chip": "WHAT A RESET DOES",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Hold the pinhole",
+     "note": "often around 10 seconds",
+     "color": "orange"
+    },
+    {
+     "icon": "lock",
+     "label": "Config erased",
+     "note": "Wi-Fi name, password, port rules",
+     "color": "pink"
+    },
+    {
+     "icon": "router",
+     "label": "Factory settings",
+     "note": "you set it up again",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "from": 0.1,
+    "to": 0.8,
+    "color": "pink"
+   },
+   "say": "A reset goes much further. Hold that tiny pinhole button, and the router returns to factory settings. You set everything up again, so keep it as the last resort.",
+   "show": "A reset goes much further. Hold that tiny pinhole button, and the router returns to factory settings. You set everything up again, so keep it as the last resort."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "icon": "server",
+   "color": "cyan",
+   "big": "Logs first",
+   "sub": "then restart",
+   "subColor": "yellow",
+   "say": "On the job, we copy the logs first, because a restart can erase the evidence. And if your router needs one every week, check for a firmware update.",
+   "show": "On the job, we copy the logs first, because a restart can erase the evidence. And if your router needs one every week, check for a firmware update."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and restart your brain with one network secret a day.",
+   "show": "Subscribe, and restart your brain with one network secret a day."
+  }
+ ]
+}

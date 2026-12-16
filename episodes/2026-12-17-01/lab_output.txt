@@ -1,0 +1,18 @@
+# before: ping ok
+$ conntrack -C
+200
+$ ping -c 1 203.0.113.1
+PING 203.0.113.1 (203.0.113.1) 56(84) bytes of data.
+
+--- 203.0.113.1 ping statistics ---
+1 packets transmitted, 0 received, 100% packet loss, time 0ms
+
+$ conntrack -F
+conntrack v1.4.8 (conntrack-tools): connection tracking table has been emptied.
+$ ping -c 1 203.0.113.1
+PING 203.0.113.1 (203.0.113.1) 56(84) bytes of data.
+64 bytes from 203.0.113.1: icmp_seq=1 ttl=63 time=0.060 ms
+
+--- 203.0.113.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.060/0.060/0.060/0.000 ms

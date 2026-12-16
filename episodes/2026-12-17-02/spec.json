@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-17-02",
+ "youtube": {
+  "title": "Two-Factor Authentication: Why SMS Is Weakest",
+  "description": "SMS codes, authenticator apps and passkeys all count as two-factor or strong login, but they fail in different ways. How a SIM swap steals a text code, a real TOTP code calculated in my lab (RFC 6238) that never travels over the phone network, and why a fake page gets nothing from a passkey.\n\n#2fa #cybersecurity #passkeys #infosec #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "sms",
+  "passkey",
+  "sim",
+  "code",
+  "secret",
+  "clock",
+  "nist",
+  "domain"
+ ],
+ "scenes": [
+  {
+   "type": "list",
+   "chip": "RANKED · WEAK TO STRONG",
+   "items": [
+    {
+     "text": "SMS code",
+     "color": "pink"
+    },
+    {
+     "text": "Authenticator app",
+     "color": "orange"
+    },
+    {
+     "text": "Passkey",
+     "color": "green"
+    }
+   ],
+   "say": "Which of these login checks can be stolen while your phone sits in your pocket? Number one: the text message.",
+   "show": "Which of these login checks can be stolen while your phone sits in your pocket? Number one: the text message."
+  },
+  {
+   "type": "flow",
+   "chip": "SIM SWAP",
+   "left": {
+    "icon": "server",
+    "label": "Website"
+   },
+   "right": {
+    "icon": "hacker",
+    "label": "Attacker's SIM",
+    "color": "pink"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "SMS code",
+     "dir": "right",
+     "at": 0.6,
+     "color": "orange",
+     "travel": 1.5
+    }
+   ],
+   "result": {
+    "text": "your phone: no service",
+    "at": 0.8,
+    "color": "pink"
+   },
+   "say": "It's called a SIM swap. An attacker talks your carrier into moving your number to their SIM card. Your phone loses signal, and your login codes land on theirs.",
+   "show": "It's called a SIM swap. An attacker talks your carrier into moving your number to their SIM card. Your phone loses signal, and your login codes land on theirs."
+  },
+  {
+   "type": "title",
+   "chip": "SO IS SMS USELESS?",
+   "icon": "phone",
+   "color": "orange",
+   "big": "Better than none",
+   "sub": "but NIST: restricted",
+   "subColor": "yellow",
+   "say": "Is SMS useless? No. Any second step beats a password alone. But NIST, the U.S. standards body, puts codes sent over the phone network in a restricted category.",
+   "show": "Is SMS useless? No. Any second step beats a password alone. But NIST, the U.S. standards body, puts codes sent over the phone network in a restricted category."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB · APP CODE",
+   "title": "packet-secrets lab · python3",
+   "typeUntil": 0.6,
+   "lines": [
+    ">>> totp(key, t+0)",
+    "'461648'",
+    ">>> totp(key, t+29)",
+    "'461648'",
+    ">>> totp(key, t+30)",
+    "'862167'"
+   ],
+   "highlightLines": [
+    "'"
+   ],
+   "caption": "real output · RFC 6238 public test key",
+   "say": "An authenticator app gets no message at all. It calculates the code from a shared secret and the clock. In my lab: the same code for 30 seconds, then a new one. There's no text to intercept.",
+   "show": "An authenticator app gets no message at all. It calculates the code from a shared secret and the clock. In my lab: the same code for 30 seconds, then a new one. There's no text to intercept."
+  },
+  {
+   "type": "chain",
+   "chip": "THE REMAINING HOLE",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "You",
+     "note": "type the app code"
+    },
+    {
+     "icon": "hacker",
+     "label": "Fake login page",
+     "note": "passes it on in seconds",
+     "color": "pink"
+    },
+    {
+     "icon": "server",
+     "label": "Real website",
+     "note": "the attacker is in",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "code",
+    "from": 0.15,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "But a fake login page can still ask for that code, and pass it to the real site within seconds.",
+   "show": "But a fake login page can still ask for that code, and pass it to the real site within seconds."
+  },
+  {
+   "type": "compare",
+   "chip": "ON THE JOB",
+   "vs": false,
+   "left": {
+    "head": "App code",
+    "icon": "phone",
+    "color": "orange",
+    "lines": [
+     "you type it",
+     "can be phished"
+    ]
+   },
+   "right": {
+    "head": "Passkey",
+    "icon": "lock",
+    "color": "green",
+    "lines": [
+     "tied to the real domain",
+     "fake page gets nothing"
+    ]
+   },
+   "say": "A passkey closes that hole. It's tied to the real website's domain, so a fake page gets nothing. On the job, admin accounts get passkeys or hardware keys first. At home, start with your email: it can reset everything else.",
+   "show": "A passkey closes that hole. It's tied to the real website's domain, so a fake page gets nothing. On the job, admin accounts get passkeys or hardware keys first. At home, start with your email: it can reset everything else."
+  },
+  {
+   "type": "cta",
+   "say": "Subscribe, and lock in a new network secret every day.",
+   "show": "Subscribe, and lock in a new network secret every day."
+  }
+ ]
+}
