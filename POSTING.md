@@ -168,3 +168,13 @@ Packet 18:52. The three failed posts are still in Buffer with status error, vide
 - Windows, the cap rule and the number of Shorts per day were NOT changed: Kutay to decide (paid plan, or 1 Short a day
   fed from the reserve drafts). Next run: >= 12-18 19:24 under the 24 h 10 min margin.
 - Not Monday: no weekly window review.
+
+### Update 2026-12-16 (Just One Tiny Fix daily run, Wed 12-16 02:24)
+- 12-16 drafts: 03 "Who Keeps Eating My Lunch?" scheduled 12-17 13:52 as planned. 01 "Wi-Fi Dropped..." was refused for
+  12-16 23:37 ("maximum number of posts YouTube allows in a day (1)"; the channel already posted 12-16 01:26), so it stays
+  a draft (reserve). No further JOTF post on 12-16.
+- Target day 2026-12-18 (first day without a post): 01 "The Office Plant Everyone Secretly Replaced" scheduled 14:13
+  (W1; 24 h 21 min after 12-17 13:52). 02 "We Both Said "On It"" and 03 "Paperless Office Memo" = reserve drafts (max 1/day).
+- JOTF now has 10 reserve drafts in Buffer (incl. 12-15-01, which failed on the cap).
+- Next JOTF run: >= 12-19 14:28 under the 24 h 15 min margin (8 min past W1) or W2.
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
