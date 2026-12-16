@@ -52,3 +52,7 @@ home Wi-Fi / what happens when you…" (IP address 720, undersea cables 634, pin
 (phishing links 37, DNS 87, cloud 138). At least 2 of every 3 Shorts must be practical, framed from the viewer's own
 device or home network; frame any abstract topic through a situation the viewer recognizes ("why your video call
 stutters" rather than "TCP vs UDP"). When picking from topics.json, pick practical ones first; add new practical topics.
+
+**End card (night studio 2026-12-16):** set `cta.layout` in every spec; the 3 Shorts of a day use 3 different layouts (classic /
+side / teaser / recap, see pipeline/SPEC.md). If the renderer prints "WARNING: end card", change the layout and re-render.
+Use `teaser` only for a topic that is already made or next in the backlog, and never promise a date.

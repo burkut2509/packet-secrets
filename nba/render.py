@@ -9,6 +9,8 @@ import json, math, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import endcards
 
 ROOT = Path(__file__).resolve().parent
 MODELS = Path(os.environ.get("PS_MODELS", str(Path.home() / "ps-models")))
@@ -452,14 +454,10 @@ def scene_terminal(d, sc, t, dur):
     if sc.get("caption"):
         ctext(d, (W / 2, y1 + 48), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 44, 1000), (150, 162, 196))
 
-def scene_cta2(d, sc, t, dur):
-    s = 1.3 + 0.05 * math.sin(t * 5)
-    mascot(d, W/2, 720, s, t, 0)
-    pulse = 1 + 0.06 * math.sin(t * 7)
-    bw, bh = 560 * pulse, 160 * pulse
-    rr(d, (W/2 - bw/2, 1010 - bh/2, W/2 + bw/2, 1010 + bh/2), 80, fill=(220, 60, 50))
-    ctext(d, (W/2, 1010), "ABONE OL", font("Inter-Black.otf", int(76 * pulse)), WHITE)
-    ctext(d, (W/2, 1170), "@nba1o1tr", font("mono", 46), COLORS["orange"])
+# end cards: layouts live in pipeline/endcards.py (shared by both channels), chosen by cta.layout
+scene_cta2 = endcards.make({**{k: globals()[k] for k in ("W", "BG", "WHITE", "font", "rr", "ctext", "wrap_text", "block_h", "draw_block", "enter", "mascot")},
+    "accent": COLORS["orange"], "button": (220, 60, 50), "btn_text": "ABONE OL", "btn_size": 76, "handle": "@nba1o1tr",
+    "panel": (34, 24, 20), "check": COLORS["green"], "next_label": "SIRADAKİ", "recap_label": "AKLINDA KALSIN", "big": 1.75})
 
 WOOD, WOOD2, LINEC = (214, 160, 100), (200, 146, 88), (250, 245, 235)
 def court_xy(x, y):  # normalised 0-1 -> pixels on the half court (hoop at top)
@@ -718,6 +716,7 @@ def tts(spec, outdir):
 def render(spec_path, only_preview=False):
     spec_path = Path(spec_path); spec = json.loads(spec_path.read_text())
     outdir = spec_path.parent; work = outdir / ".work"; work.mkdir(exist_ok=True)
+    endcards.prepare(spec, spec_path)
     hl = {w.lower() for w in spec.get("highlight", [])}
     for sc in spec["scenes"]:
         if sc["type"] == "terminal" and sc.get("lab"):

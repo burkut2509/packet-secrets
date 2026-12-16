@@ -29,3 +29,7 @@ of every 3 Shorts at least 2 are Oyuncu or Neden?; Kural at most 1. (2) Every Sh
 viewer, spoken and on screen, in the last scene before the cta, e.g. "Sence en iyi pivot kim? Yorumlara yaz." —
 a different, specific question each time (an opinion or a guess, never yes/no). Put the same question at the top of
 the description.
+
+**End card (night studio 2026-12-16):** set `cta.layout` in every spec; the 3 Shorts of a day use 3 different layouts (classic /
+side / teaser / recap, see pipeline/SPEC.md). If the renderer prints "WARNING: end card", change the layout and re-render.
+Use `teaser` only for a topic that is already made or next in the backlog, and never promise a date.

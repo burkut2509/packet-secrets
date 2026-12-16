@@ -9,6 +9,7 @@ import json, math, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+import endcards
 
 ROOT = Path(__file__).resolve().parent
 MODELS = Path(os.environ.get("PS_MODELS", str(Path.home() / "ps-models")))
@@ -384,14 +385,10 @@ def scene_terminal(d, sc, t, dur):
     if sc.get("caption"):
         ctext(d, (W / 2, y1 + 48), sc["caption"], fit_font(d, sc["caption"], "Inter-Bold.otf", 44, 1000), (150, 162, 196))
 
-def scene_cta2(d, sc, t, dur):
-    s = 1.3 + 0.05 * math.sin(t * 5)
-    mascot(d, W/2, 720, s, t, 0)
-    pulse = 1 + 0.06 * math.sin(t * 7)
-    bw, bh = 560 * pulse, 160 * pulse
-    rr(d, (W/2 - bw/2, 1010 - bh/2, W/2 + bw/2, 1010 + bh/2), 80, fill=COLORS["pink"])
-    ctext(d, (W/2, 1010), "SUBSCRIBE", font("Inter-Black.otf", int(70 * pulse)), WHITE)
-    ctext(d, (W/2, 1170), "@packetsecrets", font("mono", 46), COLORS["cyan"])
+# end cards: layouts live in pipeline/endcards.py (shared by both channels), chosen by cta.layout
+scene_cta2 = endcards.make({**{k: globals()[k] for k in ("W", "BG", "WHITE", "font", "rr", "ctext", "wrap_text", "block_h", "draw_block", "enter", "mascot")},
+    "accent": COLORS["cyan"], "button": COLORS["pink"], "btn_text": "SUBSCRIBE", "btn_size": 70, "handle": "@packetsecrets",
+    "panel": (16, 26, 52), "check": COLORS["green"], "next_label": "COMING UP", "recap_label": "REMEMBER THIS", "big": 1.45})
 
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
           "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal}
@@ -476,6 +473,7 @@ def tts(spec, outdir):
 def render(spec_path, only_preview=False):
     spec_path = Path(spec_path); spec = json.loads(spec_path.read_text())
     outdir = spec_path.parent; work = outdir / ".work"; work.mkdir(exist_ok=True)
+    endcards.prepare(spec, spec_path)
     hl = {w.lower() for w in spec.get("highlight", [])}
     for sc in spec["scenes"]:
         if sc["type"] == "terminal" and sc.get("lab"):

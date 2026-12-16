@@ -3,6 +3,7 @@
 Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
 - `"lang": "tr"` — Turkish narrator: Chatterbox Multilingual (MIT) with our own reference clip `nba/voice_ref_tr.wav`, installed by `nba/setup_voice.sh`. Do NOT use the Piper tr_TR-dfki voice (CC-BY-NC-SA, no commercial use). Write `say` in natural spoken Turkish; write numbers as words ("üç", "yirmi dört").
 - Theme: warm dark background, orange accents, mascot "Topik" (a basketball with eyes). End card says "ABONE OL" + @nba1o1tr.
+- End card `cta.layout`: classic | side (`bubble`) | teaser (`next`) | recap (`recap`), same rules as in `pipeline/SPEC.md`: 3 different layouts per day, text in Turkish (e.g. the closing question as `bubble`).
 - `youtube.categoryId`: "17" (Sports).
 - Extra scene types:
   - `court`: half-court seen from above (hoop at top). `highlight`: paint | three; `players`: [{x, y (0-1), team: a|b, label, ball, to:[x,y], at, travel}]; `arrows`: [{from:[x,y], to:[x,y], at, color}]; `timer`: {from, to, span} shot clock; `ra`: true | "flash" draws the restricted-area arc; `label`: text under the court.

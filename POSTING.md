@@ -187,3 +187,10 @@ Packet 18:52. The three failed posts are still in Buffer with status error, vide
 - The 12-16 posts (17:07 and 20:14) were scheduled before this limit and were NOT changed; one of them will probably be refused.
 - Next run: >= 12-18 20:43 under the 24 h 10 min margin (still inside W3).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-16 (night studio, Wed 12-16 04:50): extra day for Just One Tiny Fix
+- Scheduled posts before this run: Packet 3, nba1o1 3, JOTF 2 -> extra day for JOTF, target day 2026-12-19.
+- 01 "The Phishing Training Email Looked Like Phishing" scheduled 12-19 18:07 (W2; W1 unreachable, limit 14:28 from
+  12-18 14:13). 02 "Boss Is Typing... (40 Minutes Later)" and 03 "A 5-Minute Change That Took 6 Weeks" = reserve drafts
+  (max 1 post/day). JOTF now has 12 reserve drafts; org is at 9/10 scheduled posts.
+- Next JOTF run: target 12-20, >= 18:22 under the 24 h 15 min margin (still inside W2).

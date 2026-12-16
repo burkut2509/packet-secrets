@@ -10,7 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY all: end card is identical on every Short (packet envelope + SUBSCRIBE + @packetsecrets; nba ball + ABONE OL + @nba1o1tr). 12-16 check: same last frame again on all six packet/nba Shorts, now 33 core-channel Shorts in a row (12-12..12-16). QUALITY.md requires it to vary (repetitive-content risk). Add 3 layouts per channel in the renderer, chosen by a spec field, e.g. `cta.layout`: (a) teaser card with tomorrow's topic, (b) mascot pose variant with the button in another place, (c) quiz-answer/recap card. Fail or warn when the field equals the previous Short's. Done = the three Shorts of one day end on three different frames.
 - [ ] PRIORITY packet: new scene type "packet journey" (packet moves hop-by-hop across a map of labelled routers, filling the 320-1290 band). Packet is still the weakest channel (12-09..12-14 posts: 37-720 views, vs nba 461-1,281 and JOTF mostly 764-1,367) and every Short of 12-13..12-16 is built from the same 5-6 scene types. 12-16: `flow` is still two icons joined by one short line in a mostly empty frame (16-01 at ~19 s, 16-02 hook, 16-03 HTTPS scene); the frame-fill fix did not change its height. First candidates: NAT, traceroute, CDN, man in the middle.
 - [ ] PRIORITY office: framing. (a) bottom ~30-35% is brick floor in every frame of all six 12-15 + 12-16 Shorts: zoom the camera so faces and laptop text are ~1.4x bigger. (b) a standing character covers the desk prop (12-12-03, 12-14-03, 12-15-01: ops hides the laptop edge and her ponytail is cut by the frame): place her beside the desk, fully in frame. (c) long static beats: 12-15-02 (talk set) and 12-16-01 (one desk shot for all 6 beats, 21 s) barely move; add small idle motion and one push-in per Short, on the punchline. (d) 12-16-02: the "Zzz" over Dev is cut at the right edge.
 - [ ] packet + nba: the wider cards put text under the Shorts right-side buttons. Measured on 12-16: compare text ends at x=1015 (16-02), 988 (16-01) and chain notes at x=1024 (16-01, y~1200), while the old cards ended at x~964. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider): shift the two cards left or wrap earlier.
@@ -25,6 +24,12 @@ long-term investments that are specific to it.
 Parked (lower value now): packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-16 (night studio) PRIORITY all: end card varies. New pipeline/endcards.py shared by packet + nba, chosen by
+  `cta.layout`: classic, side (button on top, big pointing mascot, optional speech bubble), teaser (upcoming topic), recap
+  (1-3 check-marked lines). Missing text stops the render; the same layout as the previous Short prints a WARNING. Without
+  the field, Short -02 gets `side`, the others `classic`. Checked: all layouts of both channels at 0.03 s and 1.5 s, packet
+  test preview old vs new, nba + office test previews, one full packet render. Already rendered videos (12-16, 12-17 and
+  the reserve drafts) keep the old card. Daily review: check that the next packet/nba day ends on 3 different frames.
 - [x] 2026-12-15 (verified by daily review) packet + nba frame fill: compare, list, terminal and stat scenes of the 12-16 Shorts fill the band and are clearly bigger than on 12-15. Left over: `flow` height (in the packet-journey item) and text too far right (own item).
 - [x] 2026-12-14 (night studio) PRIORITY packet + nba frame fill: shared layout band (pre-lift y=450-1420, i.e. final
   320-1290 right above the caption) + `wrap_text()` (word-wrap, never below 42 px body text) in pipeline/render.py and
