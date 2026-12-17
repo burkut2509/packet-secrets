@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-18-03",
+ "youtube": {
+  "title": "Change DNS to 1.1.1.1: What Really Changes",
+  "description": "Does changing your DNS to 1.1.1.1 or 8.8.8.8 make the internet faster? What really changes on your router (lookups, filters, who answers) and what stays the same (download speed). Why your browser or phone can ignore the router's DNS, and a real packet capture from my lab that shows plain DNS is still readable on the line.\n\n#dns #1111 #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "dns",
+  "faster",
+  "lookups",
+  "browser's",
+  "encrypted",
+  "speed",
+  "1.1.1.1",
+  "router"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "MYTH OR FACT?",
+   "icon": "router",
+   "color": "cyan",
+   "big": "DNS 1.1.1.1",
+   "sub": "= faster internet?",
+   "subColor": "yellow",
+   "say": "Does changing your DNS to one one one one make your internet faster? It can, but only for a split second.",
+   "show": "Does changing your DNS to 1.1.1.1 make your internet faster? It can, but only for a split second."
+  },
+  {
+   "type": "flow",
+   "chip": "WHAT YOUR ROUTER DOES",
+   "left": {
+    "icon": "router",
+    "label": "Your router"
+   },
+   "right": {
+    "icon": "server",
+    "label": "DNS server",
+    "color": "orange"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "address?",
+     "dir": "right",
+     "at": 0.08,
+     "color": "cyan",
+     "travel": 1.3
+    },
+    {
+     "label": "here it is",
+     "dir": "left",
+     "at": 0.36,
+     "color": "orange",
+     "travel": 1.3
+    }
+   ],
+   "result": {
+    "text": "video: same old line",
+    "at": 0.74,
+    "color": "yellow"
+   },
+   "say": "Before any site opens, a DNS server turns its name into an address. Change the setting, and your router asks a different server. The video itself still comes down the same line.",
+   "show": "Before any site opens, a DNS server turns its name into an address. Change the setting, and your router asks a different server. The video itself still comes down the same line."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT REALLY CHANGES",
+   "items": [
+    "Lookup time",
+    {
+     "text": "Which sites are filtered",
+     "color": "orange"
+    },
+    {
+     "text": "Who answers your lookups",
+     "color": "yellow"
+    },
+    {
+     "text": "Download speed: the same",
+     "color": "pink"
+    }
+   ],
+   "say": "So three things can change: how fast a name is found, which sites get filtered, and who answers your lookups. Your download speed stays the same.",
+   "show": "So three things can change: how fast a name is found, which sites get filtered, and who answers your lookups. Your download speed stays the same."
+  },
+  {
+   "type": "chain",
+   "chip": "CHANGED IT, NO EFFECT?",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "1. Browser",
+     "note": "its own secure DNS",
+     "color": "green"
+    },
+    {
+     "icon": "phone",
+     "label": "2. Phone",
+     "note": "private or manual DNS",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "3. Router",
+     "note": "last in line",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "from": 0.15,
+    "to": 0.85,
+    "color": "yellow"
+   },
+   "say": "Changed it, and nothing happened? Your browser's own secure DNS can win first. Then your phone's setting. The router's DNS is only used if neither is set.",
+   "show": "Changed it, and nothing happened? Your browser's own secure DNS can win first. Then your phone's setting. The router's DNS is only used if neither is set."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · on the line",
+   "typeUntil": 0.4,
+   "lines": [
+    "$ dig +short +noedns @203.0.113.53 clinic.example",
+    "203.0.113.80",
+    "$ tcpdump -nt port 53",
+    "IP 203.0.113.5.52163 > 203.0.113.53.53: 6183+ A? clinic.example. (32)"
+   ],
+   "highlightLines": [
+    "A? clinic"
+   ],
+   "caption": "real capture · my own lab DNS server",
+   "say": "And a new DNS server isn't private by itself. In my lab I looked up a clinic, and captured the line. The name is right there. Your provider can read it too, unless you use encrypted DNS. We use the same capture at work, to see which DNS server a device really asks.",
+   "show": "And a new DNS server isn't private by itself. In my lab I looked up a clinic, and captured the line. The name is right there. Your provider can read it too, unless you use encrypted DNS. We use the same capture at work, to see which DNS server a device really asks."
+  },
+  {
+   "type": "cta",
+   "layout": "teaser",
+   "next": "Can the Wi-Fi owner see your history?",
+   "say": "Subscribe. Coming up: can the Wi-Fi owner see your history?",
+   "show": "Subscribe. Coming up: can the Wi-Fi owner see your history?"
+  }
+ ]
+}

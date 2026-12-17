@@ -177,21 +177,27 @@
    "id": "2026-12-17-03",
    "title": "Traceroute Explained: Every Stop to a Website",
    "topic": "How traceroute shows every hop"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18-01",
+   "title": "Wi-Fi Connected but No Internet? Check This",
+   "topic": "Connected to Wi-Fi but no internet: what your phone actually checks"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18-02",
+   "title": "Why Video Calls Lag on Fast Internet",
+   "topic": "Why your video call stutters when the speed test looks fine (jitter, packet loss, bufferbloat)"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18-03",
+   "title": "Change DNS to 1.1.1.1: What Really Changes",
+   "topic": "What your home router does when you change DNS to 1.1.1.1 or 8.8.8.8"
   }
  ],
  "backlog": [
-  {
-   "topic": "Why your video call stutters when the speed test looks fine (jitter, packet loss, bufferbloat)",
-   "keyword": "bufferbloat"
-  },
-  {
-   "topic": "Connected to Wi-Fi but no internet: what your phone actually checks",
-   "keyword": "wifi connected but no internet"
-  },
-  {
-   "topic": "What your home router does when you change DNS to 1.1.1.1 or 8.8.8.8",
-   "keyword": "change dns"
-  },
   {
    "topic": "Can your Wi-Fi owner see your browsing history?",
    "keyword": "can wifi owner see my history"

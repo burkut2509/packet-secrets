@@ -1,0 +1,21 @@
+# idle
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=0.022 ms
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=0.019 ms
+# upload running, huge router queue (300 KB)
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=166 ms
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=157 ms
+qdisc tbf 800d: root refcnt 3 rate 5Mbit burst 5Kb lat 472ms 
+ Sent 5825548 bytes 3862 pkt (dropped 132, overlimits 11739 requeues 0) 
+ backlog 95382b 63p requeues 0
+# upload running, same 5 Mbit/s, short queue (15 KB)
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=16.2 ms
+$ ping -c1 203.0.113.1 | grep -o time=.*
+time=18.4 ms
+qdisc tbf 800e: root refcnt 3 rate 5Mbit burst 5Kb lat 15.8ms 
+ Sent 5643632 bytes 3740 pkt (dropped 1756, overlimits 12949 requeues 0) 
+ backlog 12112b 8p requeues 0

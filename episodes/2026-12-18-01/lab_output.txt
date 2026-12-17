@@ -1,0 +1,24 @@
+# 1 working
+$ curl -si check.lab
+HTTP/1.1 204 No Content
+Server: BaseHTTP/0.6 Python/3.13.18
+Date: Thu, 17 Dec 2026 00:14:35 GMT
+
+# 2 login portal: router redirects port 80 to its own page
+$ curl -si check.lab
+HTTP/1.1 302 Found
+Server: BaseHTTP/0.6 Python/3.13.18
+Date: Thu, 17 Dec 2026 00:14:35 GMT
+Location: http://login.hotel.lab
+Content-Length: 0
+
+# 3 provider line down (Wi-Fi side untouched)
+$ ping -c 1 192.168.1.1
+PING 192.168.1.1 (192.168.1.1) 56(84) bytes of data.
+64 bytes from 192.168.1.1: icmp_seq=1 ttl=64 time=0.263 ms
+
+--- 192.168.1.1 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.263/0.263/0.263/0.000 ms
+$ curl -sS -m 3 check.lab
+curl: (28) Connection timed out after 3002 milliseconds

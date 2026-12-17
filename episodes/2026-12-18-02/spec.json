@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-18-02",
+ "youtube": {
+  "title": "Why Video Calls Lag on Fast Internet",
+  "description": "Your speed test looks fine, but the call still freezes. The reason is often bufferbloat: one upload fills the queue in your router and your voice waits behind it. Measured in my lab: ping jumps from under 1 ms to 166 ms during an upload, and drops to 16 ms with a shorter queue on the same line. Plus the ping test engineers use.\n\n#bufferbloat #videocall #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "upload",
+  "queue",
+  "bufferbloat",
+  "jitter",
+  "ping",
+  "sqm",
+  "166",
+  "16"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "SAME LINE, SAME PING",
+   "title": "packet-secrets lab · ping",
+   "typeUntil": 0,
+   "size": 80,
+   "lines": [
+    "# line idle",
+    "time=0.022 ms",
+    "# upload running",
+    "time=166 ms"
+   ],
+   "highlightLines": [
+    "time=166 ms"
+   ],
+   "caption": "real ping output · 5 Mbit/s lab line",
+   "say": "Video call freezing, but the speed test looks fine? Watch my ping. Idle line: under one millisecond. One upload starts: 166.",
+   "show": "Video call freezing, but the speed test looks fine? Watch my ping. Idle line: under one millisecond. One upload starts: 166."
+  },
+  {
+   "type": "chain",
+   "chip": "WHAT HAPPENS AT HOME",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Photo backup",
+     "note": "fills the upload",
+     "color": "orange"
+    },
+    {
+     "icon": "laptop",
+     "label": "Your call",
+     "note": "same upload line",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router queue",
+     "note": "everyone waits here",
+     "color": "pink"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet"
+    }
+   ],
+   "packet": {
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "At home, it can be a phone backing up photos. Your call shares the same upload line. When that line is full, packets wait in a queue, inside your router.",
+   "show": "At home, it can be a phone backing up photos. Your call shares the same upload line. When that line is full, packets wait in a queue, inside your router."
+  },
+  {
+   "type": "flow",
+   "chip": "BUFFERBLOAT",
+   "left": {
+    "icon": "router",
+    "label": "Long queue",
+    "color": "pink"
+   },
+   "right": {
+    "icon": "laptop",
+    "label": "The call"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "photo",
+     "dir": "right",
+     "at": 0.03,
+     "color": "orange",
+     "travel": 1.0
+    },
+    {
+     "label": "photo",
+     "dir": "right",
+     "at": 0.2,
+     "color": "orange",
+     "travel": 1.0
+    },
+    {
+     "label": "photo",
+     "dir": "right",
+     "at": 0.37,
+     "color": "orange",
+     "travel": 1.0
+    },
+    {
+     "label": "voice",
+     "dir": "right",
+     "at": 0.58,
+     "color": "cyan",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "too late = skipped",
+    "at": 0.76,
+    "color": "pink"
+   },
+   "say": "A queue that's too long is called bufferbloat. Your voice arrives late, and unevenly: that's jitter. A live call can't wait long, so late sound is skipped.",
+   "show": "A queue that's too long is called bufferbloat. Your voice arrives late, and unevenly: that's jitter. A live call can't wait long, so late sound is skipped."
+  },
+  {
+   "type": "compare",
+   "chip": "WHY THE TEST LOOKS FINE",
+   "vs": false,
+   "left": {
+    "head": "Speed test",
+    "icon": "server",
+    "color": "orange",
+    "lines": [
+     "how much",
+     "per second"
+    ]
+   },
+   "right": {
+    "head": "Video call",
+    "icon": "laptop",
+    "color": "cyan",
+    "lines": [
+     "only a few megabits",
+     "but on time"
+    ]
+   },
+   "say": "A speed test mainly shows how much data fits per second. A call needs just a few megabits, but it needs them on time.",
+   "show": "A speed test mainly shows how much data fits per second. A call needs just a few megabits, but it needs them on time."
+  },
+  {
+   "type": "title",
+   "chip": "THE FIX",
+   "icon": "router",
+   "color": "green",
+   "big": "166 → 16 ms",
+   "sub": "same line, shorter queue",
+   "subColor": "green",
+   "say": "Same line, same upload, but a shorter queue: 16 milliseconds. On your router, look for S Q M, or smart queue. No such option? Pause big uploads during calls.",
+   "show": "Same line, same upload, but a shorter queue: 16 milliseconds. On your router, look for SQM, or smart queue. No such option? Pause big uploads during calls."
+  },
+  {
+   "type": "list",
+   "chip": "TEST IT LIKE AN ENGINEER",
+   "items": [
+    "Ping while idle",
+    {
+     "text": "Start a big upload",
+     "color": "orange"
+    },
+    {
+     "text": "Ping again",
+     "color": "yellow"
+    },
+    {
+     "text": "Big jump? It's the queue",
+     "color": "pink"
+    }
+   ],
+   "say": "On the job, we never trust an idle ping. Ping once, start a big upload, and ping again. If the number explodes, you found your problem.",
+   "show": "On the job, we never trust an idle ping. Ping once, start a big upload, and ping again. If the number explodes, you found your problem."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Full upload = long queue",
+    "Calls need on-time packets",
+    "Ping while the line is busy"
+   ],
+   "say": "Subscribe for tomorrow's network secret. It will arrive on time.",
+   "show": "Subscribe for tomorrow's network secret. It will arrive on time."
+  }
+ ]
+}

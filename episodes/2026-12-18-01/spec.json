@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-18-01",
+ "youtube": {
+  "title": "Wi-Fi Connected but No Internet? Check This",
+  "description": "Full Wi-Fi bars but no internet? The bars only show the link to your router. How your phone tests the rest with one tiny web request, rebuilt in my lab with its three real answers: working, login page in the way, or dead line. Then how to find the broken half at home, plus a case from the field.\n\n#wifi #nointernet #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "bars",
+  "internet",
+  "204",
+  "redirect",
+  "timeout",
+  "modem",
+  "router",
+  "working"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "FULL BARS, NO INTERNET",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "Wi-Fi bars end here",
+     "color": "green"
+    },
+    {
+     "icon": "server",
+     "label": "Provider",
+     "note": "no bars for this part",
+     "color": "pink"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "from": 0.1,
+    "to": 0.8,
+    "color": "orange"
+   },
+   "say": "Full Wi-Fi bars, but no internet? The bars only show the link to your router. Everything behind it can still be dead.",
+   "show": "Full Wi-Fi bars, but no internet? The bars only show the link to your router. Everything behind it can still be dead."
+  },
+  {
+   "type": "title",
+   "chip": "HOW YOUR PHONE KNOWS",
+   "icon": "phone",
+   "color": "cyan",
+   "big": "A secret test",
+   "sub": "one tiny web request",
+   "subColor": "yellow",
+   "say": "So when you join, your phone quietly asks a test server for one tiny page. Android, iPhone and Windows all do it.",
+   "show": "So when you join, your phone quietly asks a test server for one tiny page. Android, iPhone and Windows all do it."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · connectivity check",
+   "typeUntil": 0.72,
+   "lines": [
+    "# internet works",
+    "$ curl -si check.lab",
+    "HTTP/1.1 204 No Content",
+    "# login page in the way",
+    "$ curl -si check.lab",
+    "HTTP/1.1 302 Found",
+    "Location: http://login.hotel.lab",
+    "# provider line down",
+    "$ curl -sS -m 3 check.lab",
+    "curl: (28) Connection timed out after 3002 milliseconds"
+   ],
+   "highlightLines": [
+    "204",
+    "302",
+    "timed out"
+   ],
+   "caption": "real output · my own test server",
+   "say": "I rebuilt that test in my lab. An empty two oh four reply means the internet works. A redirect means a login page is in the way, like in a hotel. A timeout means nothing answered.",
+   "show": "I rebuilt that test in my lab. An empty 204 reply means the internet works. A redirect means a login page is in the way, like in a hotel. A timeout means nothing answered."
+  },
+  {
+   "type": "flow",
+   "chip": "FIND THE BROKEN HALF",
+   "left": {
+    "icon": "phone",
+    "label": "Phone"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Router page",
+    "color": "green"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "hello?",
+     "dir": "right",
+     "at": 0.1,
+     "color": "cyan",
+     "travel": 1.2
+    },
+    {
+     "label": "hello!",
+     "dir": "left",
+     "at": 0.42,
+     "color": "green",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "Wi-Fi side is fine",
+    "at": 0.68,
+    "color": "green"
+   },
+   "say": "Now find the broken half. If your router's own settings page still opens, your Wi-Fi is fine. The problem is behind the router.",
+   "show": "Now find the broken half. If your router's own settings page still opens, your Wi-Fi is fine. The problem is behind the router."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT TO DO",
+   "items": [
+    "One device: rejoin Wi-Fi",
+    {
+     "text": "All devices: restart modem",
+     "color": "orange"
+    },
+    {
+     "text": "Then the router",
+     "color": "yellow"
+    },
+    {
+     "text": "Still dead: call provider",
+     "color": "pink"
+    }
+   ],
+   "say": "Only one device is offline? Forget the network, and join again. All of them? Restart the modem, then the router. Still dead? Call your provider.",
+   "show": "Only one device is offline? Forget the network, and join again. All of them? Restart the modem, then the router. Still dead? Call your provider."
+  },
+  {
+   "type": "compare",
+   "chip": "FROM THE FIELD",
+   "vs": false,
+   "left": {
+    "head": "Port",
+    "icon": "switch",
+    "color": "green",
+    "lines": [
+     "shows: up",
+     "looks fine"
+    ]
+   },
+   "right": {
+    "head": "Power",
+    "icon": "ap",
+    "color": "pink",
+    "lines": [
+     "can be too low",
+     "access point reboots"
+    ]
+   },
+   "say": "Same trap at work: an access point kept rebooting on its switch port. A port can be up, while the power in the cable is too low. Connected doesn't mean working.",
+   "show": "Same trap at work: an access point kept rebooting on its switch port. A port can be up, while the power in the cable is too low. Connected doesn't mean working."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Connected ≠ working",
+   "say": "Subscribe, and get connected to one network secret a day.",
+   "show": "Subscribe, and get connected to one network secret a day."
+  }
+ ]
+}

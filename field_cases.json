@@ -53,7 +53,7 @@
    "id": "poe-ap",
    "situation": "An AP kept rebooting or never powered up properly on its switch port.",
    "lesson": "PoE budgets and classes: why a port can be 'up' but the AP still underpowered.",
-   "used": null
+   "used": "2026-12-18 · Wi-Fi Connected but No Internet? Check This"
   }
  ]
 }
