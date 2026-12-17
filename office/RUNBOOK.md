@@ -22,3 +22,7 @@ beats (12-13-03 showed 10:01 → 10:00 → 10:01). Check the `clock` values in t
 
 **Last beat (daily review 2026-12-16):** 12-18-01, 12-19-02 and 12-19-03 all end on boss + Dev standing side by side (`talk`).
 At most one Short per day ends that way; put the other punchlines at the desk, on the laptop screen or on the whiteboard.
+
+**First beat (daily review 2026-12-17):** 12-16-03 (posted 12-17), 12-18-01 and 12-20-01 all open on the same picture: Dev left and ops
+right, standing still on the blue `talk` set. At most one Short per day opens on `talk`, and never with the same line-up and
+sides as the last `talk` opening; prefer opening on the prop the joke is about (laptop text, whiteboard, plant).

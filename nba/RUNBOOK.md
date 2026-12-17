@@ -38,3 +38,6 @@ Use `teaser` only for a topic that is already made or next in the backlog, and n
 but grew to 39.2 / 40.5 / 41.8 s. Plan the question inside the 40 s limit: drop one secondary fact, not the question.
 **Old games (daily review 2026-12-16):** for anything before 1979-80 do not show the modern `court` with its three-point line
 (12-17-03 did, for a 1951 game); use `stat`, `compare` or `balls` until the court has a period option.
+**Opening scene (daily review 2026-12-17):** 12-18-01 and 12-18-03 both open on the same `player` layout (back of a jersey, big number title).
+At most one Short per day opens on `player`; open the others on `hoop`, `balls`, `court`, `stat` or `compare`. The `hoop` opening of
+12-18-02 (question + the measured height on screen at 0.3 s) is the model. Length is back on target (37.3-40.1 s): keep it.

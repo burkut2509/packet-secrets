@@ -64,3 +64,8 @@ on `terminal`, `chain` or `title`. The 12-17 order rules (lab position, last sce
 quantum vs encryption 90 after one day), while home-network topics bring views and likes (public vs private IP 730, DHCP 452 with
 3.3% engagement, one public IP for the whole home 372 with 3.5%). Small sample: at most 1 threat topic per day, told as "what
 happens on your phone / Wi-Fi". Check 12-17-02 (2FA) and 12-16-03 (man in the middle) after ~3 days and adjust this rule.
+**List scene (daily review 2026-12-17):** all six 12-18 and 12-19 Shorts contain a numbered `list`. Use `list` in at most 2 of the
+day's 3 Shorts; show the steps of the third on a `journey`, `chain` or `terminal`. The opening, lab-position and end-card rules were
+followed well on both days: keep them.
+**Wrapped commands (daily review 2026-12-17):** until the renderer colours them correctly (/IMPROVEMENTS.md), keep every on-screen
+command short enough for one line; 12-19-02 opens on a command whose second half looks like the reply.

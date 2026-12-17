@@ -237,3 +237,11 @@ Every channel posts 1 per day while 3 are made. From 12-17 on each channel has a
   change that end card and re-render before publishing the draft later.
 - Next Packet run: target 12-20, >= 19:59 under the 24 h 10 min margin (9 min past W2) or W3.
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide.
+
+### Observation 2026-12-17 (daily review)
+Log entry only: windows, the cap rule and Buffer posts were NOT changed. Packet 12-17-02 (Two-Factor Authentication, 19:14) was refused
+("daily posting limit reached"): the last Packet post went out on 12-16 at 22:38, only 20 h 36 min earlier. So the limit counts a
+rolling 24 h, not the calendar day, and Packet has no new Short on 12-17. The post stays in Buffer with status error; the video file is fine.
+It was a leftover of the old two-a-day plan. All posts now scheduled (12-17 20:33 to 12-20 18:52) are more than 24 h after the
+previous post of the same channel.
+When planning, count the 24 h margin from the LATEST post scheduled the day before, even if that one looks likely to be refused.
