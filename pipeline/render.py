@@ -101,6 +101,13 @@ def icon(d, kind, cx, cy, c, s=1.0):
         rr(d, (cx - 150*s, cy - 40*s, cx + 150*s, cy + 40*s), int(14*s), fill=(16, 26, 52), outline=c, width=6)
         for i in range(8):
             rr(d, (cx - 128*s + i*33*s, cy - 14*s, cx - 108*s + i*33*s, cy + 14*s), 3, fill=c)
+    elif k == "camera":  # home security camera on a wall arm
+        d.line([(cx + 20*s, cy + 10*s), (cx + 20*s, cy + 70*s)], fill=c, width=int(16*s))
+        rr(d, (cx - 40*s, cy + 56*s, cx + 80*s, cy + 76*s), int(8*s), fill=c)
+        rr(d, (cx - 120*s, cy - 70*s, cx + 110*s, cy + 20*s), int(24*s), fill=(16, 26, 52), outline=c, width=6)
+        d.ellipse((cx - 104*s, cy - 60*s, cx - 34*s, cy + 10*s), fill=(4, 6, 14), outline=c, width=6)
+        d.ellipse((cx - 80*s, cy - 36*s, cx - 58*s, cy - 14*s), fill=c)
+        d.ellipse((cx + 66*s, cy - 34*s, cx + 84*s, cy - 16*s), fill=COLORS["pink"])
     elif k == "cable":  # undersea cable cross-section
         for r, cc in ((110, c), (80, DIM), (50, COLORS["orange"]), (20, WHITE)):
             d.ellipse((cx - r*s, cy - r*s, cx + r*s, cy + r*s), outline=cc, width=10)
@@ -250,6 +257,78 @@ def scene_chain(d, sc, t, dur):
             if p.get("label"):
                 d.text((x - 150 * s - 10, y), p["label"], font=fit_font(d, p["label"], "mono", 44, x - 150 * s - 30), fill=col(p.get("color"), "orange"), anchor="rm")
 
+def scene_journey(d, sc, t, dur):
+    """Packet journey: the packet travels hop by hop along a cable that snakes over the whole band (3-6 labelled stops).
+    Every stop is on screen at t=0 (dim) and lights up when the packet arrives."""
+    nodes = sc["nodes"][:6]; n = len(nodes); pk = sc.get("packet", {})
+    XL, XR = 270, 740  # right stop + its label end at x <= 940: clear of the Shorts buttons
+    s = {3: 0.95, 4: 0.80, 5: 0.66}.get(n, 0.56 if n > 3 else 0.95)
+    top, bot = BAND_TOP + 120 * s, BAND_BOT - (80 * s + 120)
+    ys = [top + i * (bot - top) / max(1, n - 1) for i in range(n)]
+    xs = [XL if i % 2 == 0 else XR for i in range(n)]
+    cy = [y - 20 * s for y in ys]  # cable height (visual middle of the icons)
+    stop = pk.get("stop"); last = n - 1 if stop is None else max(1, min(int(stop), n - 1))
+    # timetable: `from`..`to` covers all hops (and the way back with `back`), with a short pause at every stop
+    legs = [(i, i + 1) for i in range(last)]
+    if pk.get("back"): legs += [(i + 1, i) for i in reversed(range(last))]
+    t0, t1 = pk.get("from", 0.08) * dur, pk.get("to", 0.85) * dur
+    step = (t1 - t0) / len(legs); move = step * 0.72
+    arrive = {0: -1.0}
+    for k, (a, b) in enumerate(legs): arrive.setdefault(b, t0 + k * step + move)
+    half = lambda i: {"phone": 64, "lock": 76, "laptop": 138, "switch": 154, "hacker": 114}.get(nodes[i].get("icon"), 130) * s  # icon half width
+    seg = lambda i: ((xs[i], cy[i]), (xs[i + 1], cy[i]), (xs[i + 1], cy[i + 1]))  # sideways, then down
+    labs = pk.get("labels") or [pk.get("label", "")]; fs = 46 if n < 5 else 40
+    pill = lambda lab: d.textlength(lab, font=font("mono", fs)) / 2 + 26 if lab else 30  # half width
+    def along(i, k, hw=0):  # point at 0..1 on cable i; with hw (packet half width) it rests beside / above the icons
+        a, b, c = seg(i); l1 = abs(b[0] - a[0]); l2 = c[1] - b[1]
+        q0 = min(l1 * 0.7, half(i) + hw + 6) if hw else 0; q1 = l1 + l2 - (112 * s if hw else 0); q = lerp(q0, q1, k)
+        return (a[0] + (q if b[0] > a[0] else -q), a[1]) if q <= l1 else (b[0], b[1] + q - l1)
+    def trail(i, k, c):
+        a, b, _ = seg(i); e = along(i, k); pts = [a, b, e] if e[1] > a[1] + 0.5 else [a, e]
+        d.line(pts, fill=c, width=14, joint="curve")
+    pc = col(pk.get("color"), "orange")
+    for i in range(n - 1): d.line(seg(i), fill=(52, 66, 108), width=14, joint="curve")
+    cur = None
+    for k, (a, b) in enumerate(legs):
+        ts = t0 + k * step; hw = pill(pk.get("backLabel", labs[-1]) if k >= last else labs[min(k, len(labs) - 1)])
+        if t < ts: break
+        f = ease((t - ts) / move)
+        if b > a: trail(a, f, pc)  # hidden under the packet
+        cur = (along(a, f, hw) if b > a else along(b, 1 - f, hw), k, b)
+    if cur is None: cur = (along(0, 0, pill(labs[0])), 0, 0)
+    for i, nd in enumerate(nodes):
+        on = t >= arrive.get(i, 1e9); blocked = stop is not None and i == last
+        c = col(nd.get("color"), "cyan"); c = c if on else tuple(int(lerp(BG[j], c[j], 0.45)) for j in range(3))
+        age = t - arrive.get(i, 1e9)
+        if 0 <= age < 0.5 and i > 0:  # arrival pulse
+            r = (95 + 110 * ease(age / 0.5)) * s; w = max(2, int(12 * (1 - age / 0.5)))
+            d.ellipse((xs[i] - r, cy[i] - r, xs[i] + r, cy[i] + r), outline=c, width=w)
+        d.rectangle((xs[i] - half(i) + 4, ys[i] - (24 if nd.get("icon") == "router" else 112) * s, xs[i] + half(i) - 4, ys[i] + 72 * s), fill=BG)  # cable ends at the icon
+        icon(d, nd.get("icon"), xs[i], ys[i], c, s * (1.0 + 0.12 * max(0, 1 - abs(age - 0.12) / 0.2)))
+        y = ys[i] + 84 * s; tc = WHITE if on else (150, 162, 196)
+        if nd.get("label"):
+            f, ls = wrap_text(d, nd["label"], "Inter-Black.otf", 56 if n < 5 else 50, 400, 1, 42)
+            y = draw_block(d, xs[i], y, f, ls, tc, 1.08)
+        if nd.get("note") and n < 6 and (not sc.get("reveal") or on):
+            room = 2 if n <= 3 or (n == 4 and i >= 2) else 1  # a 2nd line would touch the next cable
+            f, ls = wrap_text(d, nd["note"], "Inter-SemiBold.otf", 44, 400, room, 38 if room == 1 else MIN_TXT)
+            draw_block(d, xs[i], y, f, ls, c if on else (120, 134, 170), 1.08)
+        if blocked and on:  # the packet is dropped here
+            q = 46 * enter(t, arrive[i]); bx, by = xs[i] - 150 * s - 20, cy[i]
+            d.ellipse((bx - q, by - q, bx + q, by + q), fill=COLORS["pink"])
+            for e in (-1, 1): d.line([(bx - q * .45, by - e * q * .45), (bx + q * .45, by + e * q * .45)], fill=WHITE, width=12)
+    (px, py), leg, dest = cur
+    going_back = leg >= last; lost = stop is not None and not pk.get("back") and t >= arrive.get(last, 1e9)
+    if not lost:
+        lab = pk.get("backLabel", labs[-1]) if going_back else labs[min(leg, len(labs) - 1)]
+        c = col(pk.get("backColor"), "green") if going_back else pc
+        if lab:  # pill stays inside x 40..940
+            f = font("mono", fs); hw = pill(lab); ph = fs - 5
+            px = max(40 + hw, min(940 - hw, px))
+            rr(d, (px - hw, py - ph, px + hw, py + ph), 22, fill=c, outline=BG, width=6); ctext(d, (px, py), lab, f, BG)
+        else:
+            r = 30 + 3 * math.sin(t * 9); d.ellipse((px - r, py - r, px + r, py + r), fill=c, outline=BG, width=6)
+
 def scene_compare(d, sc, t, dur):
     sides = (("left", 280, 0.0), ("right", 800, 0.45))
     hw, ch = 250, BAND_BOT - BAND_TOP - 60  # two cards fill the band (500 x ~910 px each)
@@ -391,7 +470,7 @@ scene_cta2 = endcards.make({**{k: globals()[k] for k in ("W", "BG", "WHITE", "fo
     "panel": (16, 26, 52), "check": COLORS["green"], "next_label": "COMING UP", "recap_label": "REMEMBER THIS", "big": 1.45})
 
 SCENES = {"title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
-          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal}
+          "compare": scene_compare, "list": scene_list, "journey": scene_journey, "cta": scene_cta2, "terminal": scene_terminal}
 
 # ---------------------------------------------------------------- captions
 LIFT, CAP_Y, CAP_MAXW = 130, 1360, 900  # caption at ~71% height, away from the right-side buttons

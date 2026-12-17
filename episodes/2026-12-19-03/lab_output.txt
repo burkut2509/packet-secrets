@@ -1,0 +1,10 @@
+# stranger, before
+$ nc -zvw3 203.0.113.7 8080
+nc: connect to 203.0.113.7 port 8080 (tcp) timed out: Operation now in progress
+# router
+$ nft add rule ip home pre iifname wan0 tcp dport 8080 dnat to 192.168.1.50:80
+# stranger, after
+$ nc -zvw3 203.0.113.7 8080
+Connection to 203.0.113.7 8080 port [tcp/http-alt] succeeded!
+# camera log
+198.51.100.66 - - [17/Dec/2026 04:52:11] "GET / HTTP/1.1" 200 -

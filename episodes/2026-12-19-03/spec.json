@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-19-03",
+ "youtube": {
+  "title": "Port Forwarding: Who Can Reach Your Camera?",
+  "description": "Port forwarding lets you open your home camera from anywhere, and everyone else too. What the rule really does, tested from a stranger's side in my lab: the same check before and after one rule, and the camera's own log. Plus what network engineers use instead, and the UPnP setting worth checking.\n\n#portforwarding #homenetwork #router #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "port",
+  "stranger",
+  "camera",
+  "rule",
+  "vpn",
+  "upnp",
+  "anyone",
+  "8080",
+  "succeeded"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "YOUR HOME ROUTER",
+   "icon": "camera",
+   "color": "cyan",
+   "big": "Port 8080",
+   "sub": "open for whom?",
+   "subColor": "orange",
+   "say": "You open one port at home, to check your camera from work. Who else can use it now?",
+   "show": "You open one port at home, to check your camera from work. Who else can use it now?"
+  },
+  {
+   "type": "list",
+   "chip": "WITHOUT THE RULE",
+   "items": [
+    {
+     "text": "You start it: allowed",
+     "color": "green"
+    },
+    {
+     "text": "Stranger starts it: dropped",
+     "color": "pink"
+    },
+    {
+     "text": "Port forwarding = exception",
+     "color": "yellow"
+    }
+   ],
+   "say": "Normally, your router only lets in answers to something you started. If a stranger starts it, the packet is dropped. Port forwarding is an exception to that.",
+   "show": "Normally, your router only lets in answers to something you started. If a stranger starts it, the packet is dropped. Port forwarding is an exception to that."
+  },
+  {
+   "type": "journey",
+   "chip": "WITH THE RULE",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Anyone",
+     "color": "pink",
+     "note": "not only you"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "color": "orange",
+     "note": "8080 → camera"
+    },
+    {
+     "icon": "camera",
+     "label": "Your camera",
+     "color": "pink",
+     "note": "answers everyone"
+    }
+   ],
+   "packet": {
+    "label": ":8080",
+    "from": 0.05,
+    "to": 0.75,
+    "color": "yellow"
+   },
+   "say": "The rule says: whatever arrives on port eighty eighty goes to the camera. It doesn't ask who is knocking. The whole internet gets the same door.",
+   "show": "The rule says: whatever arrives on port 8080 goes to the camera. It doesn't ask who is knocking. The whole internet gets the same door."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · stranger's side",
+   "typeUntil": 0.72,
+   "lines": [
+    "# before the rule",
+    "$ nc -zvw3 203.0.113.7 8080",
+    "nc: connect to 203.0.113.7 port 8080 (tcp) timed out: Operation now in progress",
+    "# after the rule",
+    "$ nc -zvw3 203.0.113.7 8080",
+    "Connection to 203.0.113.7 8080 port [tcp/http-alt] succeeded!"
+   ],
+   "highlightLines": [
+    "timed out",
+    "succeeded"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, a stranger tries the port. Timed out. I add that one rule, and the stranger tries again. Succeeded. From here, the only thing left is the camera's password.",
+   "show": "In my lab, a stranger tries the port. Timed out. I add that one rule, and the stranger tries again. Succeeded. From here, the only thing left is the camera's password."
+  },
+  {
+   "type": "title",
+   "chip": "CHECK THIS AT HOME",
+   "icon": "router",
+   "color": "orange",
+   "big": "UPnP",
+   "sub": "ports open by themselves",
+   "subColor": "orange",
+   "say": "And you may have open ports without making a rule. If U P N P is on, devices can ask the router to open one. Look for it in your router's settings.",
+   "show": "And you may have open ports without making a rule. If UPnP is on, devices can ask the router to open one. Look for it in your router's settings."
+  },
+  {
+   "type": "compare",
+   "chip": "ON THE JOB",
+   "vs": false,
+   "left": {
+    "head": "Open port",
+    "icon": "camera",
+    "color": "pink",
+    "lines": [
+     "anyone can knock",
+     "old firmware = risk"
+    ]
+   },
+   "right": {
+    "head": "VPN home",
+    "icon": "lock",
+    "color": "green",
+    "lines": [
+     "only your devices",
+     "camera stays hidden"
+    ]
+   },
+   "say": "An open port means anyone can knock, and old camera software becomes a risk. On the job, we set up a VPN into the network instead, and open the camera through that. Many home routers can do it too.",
+   "show": "An open port means anyone can knock, and old camera software becomes a risk. On the job, we set up a VPN into the network instead, and open the camera through that. Many home routers can do it too."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe. That's one door worth opening.",
+   "show": "Subscribe. That's one door worth opening."
+  }
+ ]
+}

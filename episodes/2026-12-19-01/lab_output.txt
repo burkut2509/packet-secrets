@@ -1,0 +1,13 @@
+# phone
+$ curl https://shop.example/ring-for-anna
+<h1>gold ring</h1>
+# router: recorded the Wi-Fi side in visit.pcap
+$ grep -ac shop.example visit.pcap
+3
+$ grep -ac ring-for-anna visit.pcap
+0
+$ grep -ac "gold ring" visit.pcap
+0
+$ tcpdump -nr visit.pcap port 53
+IP 192.168.1.20.36890 > 192.168.1.1.53: 56500+ A? shop.example. (30)
+IP 192.168.1.1.53 > 192.168.1.20.36890: 56500* 1/0/0 A 203.0.113.80 (46)

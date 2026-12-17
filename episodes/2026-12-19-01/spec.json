@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-19-01",
+ "youtube": {
+  "title": "Can the Wi-Fi Owner See Your Browsing History?",
+  "description": "Can the Wi-Fi owner see your browsing history? Partly: your traffic goes through their router. On a secure (HTTPS) site they can see the site's name, but not the page or your password. Tested in my lab by recording one visit on the router. Plus what incognito, mobile data and a VPN really change, and the exception for company laptops.\n\n#wifi #privacy #incognito #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "history",
+  "router",
+  "name",
+  "incognito",
+  "vpn",
+  "encrypted",
+  "zero",
+  "three",
+  "certificate"
+ ],
+ "scenes": [
+  {
+   "type": "journey",
+   "chip": "WHO IS IN THE MIDDLE?",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Their router",
+     "color": "pink",
+     "note": "it all passes here"
+    },
+    {
+     "icon": "server",
+     "label": "Provider",
+     "color": "orange"
+    },
+    {
+     "icon": "cloud",
+     "label": "Website",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "visit",
+    "from": 0.03,
+    "to": 0.8
+   },
+   "say": "Can the Wi-Fi owner see your browsing history? Every page you open goes through their router first. So partly, yes.",
+   "show": "Can the Wi-Fi owner see your browsing history? Every page you open goes through their router first. So partly, yes."
+  },
+  {
+   "type": "compare",
+   "chip": "ON A SECURE SITE",
+   "vs": false,
+   "left": {
+    "head": "They see",
+    "icon": "router",
+    "color": "pink",
+    "lines": [
+     "the site's name",
+     "when you visit",
+     "how much data"
+    ]
+   },
+   "right": {
+    "head": "Sealed",
+    "icon": "lock",
+    "color": "green",
+    "lines": [
+     "the exact page",
+     "what you type",
+     "your password"
+    ]
+   },
+   "say": "On a normal secure site, they can see the site's name, the time, and how much data you use. The exact page, your searches and your passwords stay encrypted.",
+   "show": "On a normal secure site, they can see the site's name, the time, and how much data you use. The exact page, your searches and your passwords stay encrypted."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · on the router",
+   "typeUntil": 0.75,
+   "lines": [
+    "# phone opens one page",
+    "$ curl https://shop.example/ring-for-anna",
+    "# router recorded the visit",
+    "$ grep -ac shop.example visit.pcap",
+    "3",
+    "$ grep -ac ring-for-anna visit.pcap",
+    "0"
+   ],
+   "highlightLines": [
+    "3",
+    "0"
+   ],
+   "caption": "real output · my own test network",
+   "say": "I tested it in my lab. A phone opens one page in a shop, and the router records the whole visit. Search the recording for the shop's name: three hits. For the ring page: zero.",
+   "show": "I tested it in my lab. A phone opens one page in a shop, and the router records the whole visit. Search the recording for the shop's name: three hits. For the ring page: zero."
+  },
+  {
+   "type": "list",
+   "chip": "DOES THIS HIDE IT?",
+   "items": [
+    {
+     "text": "Incognito: no",
+     "color": "pink"
+    },
+    {
+     "text": "Deleting history: no",
+     "color": "pink"
+    },
+    {
+     "text": "Mobile data: yes",
+     "color": "green"
+    },
+    {
+     "text": "VPN: yes, but…",
+     "color": "yellow"
+    }
+   ],
+   "say": "Incognito won't hide it. Deleting your history won't either. Both only clean up your own phone. Mobile data skips their router completely. A VPN hides the site names, but now the VPN company is in the middle.",
+   "show": "Incognito won't hide it. Deleting your history won't either. Both only clean up your own phone. Mobile data skips their router completely. A VPN hides the site names, but now the VPN company is in the middle."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "icon": "laptop",
+   "color": "orange",
+   "big": "Work laptop?",
+   "sub": "different rules",
+   "subColor": "orange",
+   "say": "One exception from the job. On a company laptop, the firewall can be set up to open that encryption, using a certificate installed on the laptop. There, assume they can see the page too.",
+   "show": "One exception from the job. On a company laptop, the firewall can be set up to open that encryption, using a certificate installed on the laptop. There, assume they can see the page too."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Site names: visible",
+    "Pages, passwords: sealed",
+    "Incognito: only your phone"
+   ],
+   "say": "Subscribe for one network secret a day. The router will only see that you like YouTube.",
+   "show": "Subscribe for one network secret a day. The router will only see that you like YouTube."
+  }
+ ]
+}

@@ -10,7 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY packet: new scene type "packet journey" (packet moves hop-by-hop across a map of labelled routers, filling the 320-1290 band). Packet is still the weakest channel (12-09..12-15 posts: 48-730 views, vs nba 517-1,286 and JOTF mostly 896-1,367) and every Short of 12-13..12-17 is built from the same 6 scene types. `flow` is still two icons joined by one short line in a mostly empty frame (12-16-01 ~19 s, 12-17-01 12-18 s, 12-17-03 21-26 s: "hop 1" is shown as one line between two icons, although a hop map is the whole point of traceroute). First candidates: NAT, traceroute, CDN, man in the middle.
 - [ ] PRIORITY packet: half-empty hook frames. The 2nd `compare` card and the later `list` rows arrive too late when the scene is the opening: 12-17-01 asks "Restart or reset?" but the RESET card only appears at ~3.3 s, 12-17-02 asks "which of these…" with one row on screen (row 2 at ~2.3 s, row 3 at ~3.8 s) and that single row is already the answer. Add an optional `delays` field to packet compare + list (nba compare already has it) and make scene 1 default to everything on screen by 0.5 s.
 - [ ] PRIORITY office: framing. (a) bottom ~30-35% is brick floor in every frame of all twelve 12-15, 12-16, 12-18 and 12-19 Shorts: zoom the camera so faces and laptop text are ~1.4x bigger. (b) a standing character covers the desk prop (12-12-03, 12-14-03, 12-15-01: ops hides the laptop edge and her ponytail is cut by the frame): place her beside the desk, fully in frame. (c) long static beats: 12-15-02 (talk set) and 12-16-01 (one desk shot for all 6 beats, 21 s) barely move; add small idle motion and one push-in per Short, on the punchline. Same in 12-19-03 (opens with ~4 s of two standing people) and 12-18-03 (boss + Dev talk beat, ~5 s). (d) 3 people at the meeting table: the left ponytail and the outer hands are cut by the frame (12-18-02, 12-19-01), and "Zzz" is cut when Dev has the right seat (12-16-02; fine in the middle seat in 12-18-02).
 - [ ] packet + nba: the wider cards put text under the Shorts right-side buttons. Measured on 12-16: compare text ends at x=1015 (16-02), 988 (16-01) and chain notes at x=1024 (16-01, y~1200), while the old cards ended at x~964. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider): shift the two cards left or wrap earlier. Still there on 12-17: chain labels "FACTORY SETTINGS" (12-17-01) end at x~1030, y~1150.
@@ -25,6 +24,11 @@ long-term investments that are specific to it.
 Parked (lower value now): packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-17 (night studio) PRIORITY packet: new scene type `journey` in pipeline/render.py (fields in pipeline/SPEC.md):
+  3-6 labelled stops on a snaking cable that fills the 320-1290 band, lit up one by one as the packet arrives; per-hop labels
+  (NAT), way back, and a red X where a packet is dropped. New `camera` icon. First used in 12-19-01, -02 and -03. Checked: 4 demo
+  maps (NAT, 6-stop traceroute, firewall drop, man in the middle), 249 frames of the old scene types pixel-identical to the
+  previous renderer, test previews of all 3 channels. `flow` itself is unchanged: use `journey` when there are 3+ stops.
 - [x] 2026-12-16 (night studio) PRIORITY all: end card varies. New pipeline/endcards.py shared by packet + nba, chosen by
   `cta.layout`: classic, side (button on top, big pointing mascot, optional speech bubble), teaser (upcoming topic), recap
   (1-3 check-marked lines). Missing text stops the render; the same layout as the previous Short prints a WARNING. Without

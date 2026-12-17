@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-19-02",
+ "youtube": {
+  "title": "Hotel Wi-Fi Login Page Not Showing? Do This",
+  "description": "Hotel Wi-Fi connected, but the login page never appears and secure sites show a certificate warning? Why that happens, rebuilt in my lab with a real login gateway, and how to make the page show up. Never click past the warning. Plus how network engineers avoid the problem with DHCP option 114 (RFC 8910).\n\n#hotelwifi #captiveportal #travel #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "login",
+  "gateway",
+  "certificate",
+  "redirected",
+  "http",
+  "vpn",
+  "114",
+  "hotel",
+  "warning"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "HOTEL WI-FI",
+   "title": "packet-secrets lab · before login",
+   "typeUntil": 0,
+   "size": 66,
+   "lines": [
+    "$ curl -sS https://bank.example",
+    "curl: (60) SSL certificate problem: self-signed certificate"
+   ],
+   "highlightLines": [
+    "certificate"
+   ],
+   "caption": "real output · my own login gateway",
+   "say": "Hotel Wi-Fi, and your bank's site shows a certificate warning? Don't click past it. Most likely, the hotel's login page is in the way.",
+   "show": "Hotel Wi-Fi, and your bank's site shows a certificate warning? Don't click past it. Most likely, the hotel's login page is in the way."
+  },
+  {
+   "type": "journey",
+   "chip": "BEFORE YOU LOG IN",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Hotel gateway",
+     "color": "pink",
+     "note": "log in first"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "color": "green",
+     "note": "out of reach"
+    }
+   ],
+   "packet": {
+    "label": "bank?",
+    "from": 0.05,
+    "to": 0.5,
+    "stop": 1
+   },
+   "say": "Until you log in, the hotel's gateway stops your traffic. It wants to show you its own page instead.",
+   "show": "Until you log in, the hotel's gateway stops your traffic. It wants to show you its own page instead."
+  },
+  {
+   "type": "flow",
+   "chip": "WHY YOU NEVER SEE IT",
+   "left": {
+    "icon": "phone",
+    "label": "Browser"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Gateway",
+    "color": "pink"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "bank?",
+     "dir": "right",
+     "at": 0.12,
+     "color": "cyan",
+     "travel": 1.3
+    },
+    {
+     "label": "it's me",
+     "dir": "left",
+     "at": 0.42,
+     "color": "pink",
+     "travel": 1.4
+    }
+   ],
+   "result": {
+    "text": "prove it. blocked.",
+    "at": 0.68,
+    "color": "pink"
+   },
+   "say": "But your browser asked for a secure site. The gateway answers in the bank's place, and can't prove that it's the bank. So the browser blocks it, and the login page never appears.",
+   "show": "But your browser asked for a secure site. The gateway answers in the bank's place, and can't prove that it's the bank. So the browser blocks it, and the login page never appears."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE TRICK",
+   "title": "packet-secrets lab · before login",
+   "typeUntil": 0.5,
+   "lines": [
+    "$ curl -si http://plain.example",
+    "HTTP/1.1 302 Found",
+    "Location: http://login.hotel.example/"
+   ],
+   "highlightLines": [
+    "Location"
+   ],
+   "caption": "real output · my own login gateway",
+   "say": "The trick: open a page without the S. Plain H T T P has no identity check, so in my lab, the gateway redirects it straight to the login page.",
+   "show": "The trick: open a page without the S. Plain HTTP has no identity check, so in my lab, the gateway redirects it straight to the login page."
+  },
+  {
+   "type": "title",
+   "chip": "HOW ENGINEERS FIX IT",
+   "icon": "ap",
+   "color": "green",
+   "big": "Option 114",
+   "sub": "the Wi-Fi tells your phone",
+   "subColor": "green",
+   "say": "When we build these networks, there's a cleaner way. D H C P option one fourteen hands your phone the login address, the moment it joins.",
+   "show": "When we build these networks, there's a cleaner way. DHCP option 114 hands your phone the login address, the moment it joins."
+  },
+  {
+   "type": "list",
+   "chip": "NO LOGIN PAGE?",
+   "items": [
+    "Leave the Wi-Fi, rejoin",
+    {
+     "text": "Open neverssl.com",
+     "color": "green"
+    },
+    {
+     "text": "Pause your VPN",
+     "color": "orange"
+    },
+    {
+     "text": "Still nothing: front desk",
+     "color": "pink"
+    }
+   ],
+   "say": "So, no login page? Leave the Wi-Fi and join again. Then open never S S L dot com, a site that stays plain on purpose. Pause your VPN until you're in. Still nothing? Ask the front desk.",
+   "show": "So, no login page? Leave the Wi-Fi and join again. Then open neverssl.com, a site that stays plain on purpose. Pause your VPN until you're in. Still nothing? Ask the front desk."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "No login needed here",
+   "say": "Subscribe. One network secret a day, and no login page.",
+   "show": "Subscribe. One network secret a day, and no login page."
+  }
+ ]
+}

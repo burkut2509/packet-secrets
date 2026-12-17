@@ -195,21 +195,27 @@
    "id": "2026-12-18-03",
    "title": "Change DNS to 1.1.1.1: What Really Changes",
    "topic": "What your home router does when you change DNS to 1.1.1.1 or 8.8.8.8"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "2026-12-19-01",
+   "title": "Can the Wi-Fi Owner See Your Browsing History?",
+   "topic": "Can your Wi-Fi owner see your browsing history?"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "2026-12-19-02",
+   "title": "Hotel Wi-Fi Login Page Not Showing? Do This",
+   "topic": "Why hotel Wi-Fi makes you log in (captive portals)"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "2026-12-19-03",
+   "title": "Port Forwarding: Who Can Reach Your Camera?",
+   "topic": "Port forwarding: what opening a port at home really exposes"
   }
  ],
  "backlog": [
-  {
-   "topic": "Can your Wi-Fi owner see your browsing history?",
-   "keyword": "can wifi owner see my history"
-  },
-  {
-   "topic": "Why hotel Wi-Fi makes you log in (captive portals)",
-   "keyword": "captive portal"
-  },
-  {
-   "topic": "Port forwarding: what opening a port at home really exposes",
-   "keyword": "port forwarding"
-  },
   {
    "topic": "What is a subnet mask",
    "keyword": "subnet mask explained"
