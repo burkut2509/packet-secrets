@@ -1,0 +1,249 @@
+{
+ "id": "2026-12-18-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Kobe 81 Sayı Attı, Takımı 18 Sayı Gerideydi",
+  "categoryId": "17",
+  "description": "Sence 83 sayıyı ilk kim geçer? Yorumlara yaz.\n\nKobe Bryant, 22 Ocak 2006'da Toronto Raptors'a 81 sayı attı. Lakers 18 sayı geriden gelip maçı 122-104 kazandı; Kobe sadece ikinci yarıda 55 sayı buldu. 20 yıl boyunca tarihin en skorer 2. maçıydı, 2026'da Bam Adebayo 83 sayıyla onu geçti.\n\n#nba #basketbol #shorts #kobebryant #lakers"
+ },
+ "highlight": [
+  "81",
+  "18",
+  "55",
+  "41",
+  "28",
+  "83",
+  "100",
+  "kim",
+  "63-49"
+ ],
+ "sources": [
+  "https://www.nba.com/news/kobe-bryant-81-point-game-20th-anniversary",
+  "https://www.foxsports.com/stories/nba/7-notable-numbers-from-kobe-bryants-amazing-81-point-box-score",
+  "https://www.nba.com/news/most-points-scored-by-a-player-in-an-nba-game",
+  "https://www.espn.com/nba/story/_/id/39367091/who-scored-most-points-single-nba-game"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "BRYANT",
+   "number": 8,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "chip": "22 OCAK 2006",
+   "name": "81 SAYI",
+   "sub": "tek maçta, tek başına",
+   "say": "Takımı on sekiz sayı gerideydi. Kobi Brayınt tam seksen bir sayı attı.",
+   "show": "Takımı 18 sayı gerideydi. Kobe Bryant tam 81 sayı attı."
+  },
+  {
+   "type": "stat",
+   "chip": "DEVRE ARASI",
+   "name": "TORONTO ÖNDE",
+   "sub": "Lakers evinde oynuyor",
+   "items": [
+    {
+     "value": "63",
+     "label": "Toronto",
+     "color": "pink"
+    },
+    {
+     "value": "49",
+     "label": "Lakers",
+     "color": "yellow"
+    },
+    {
+     "value": "26",
+     "label": "Kobe'nin sayısı",
+     "color": "orange"
+    }
+   ],
+   "say": "Devre arasında Toronto altmış üç, kırk dokuz öndeydi. Kobi ise yirmi altı sayıdaydı.",
+   "show": "Devre arasında Toronto 63-49 öndeydi. Kobe ise 26 sayıdaydı."
+  },
+  {
+   "type": "compare",
+   "chip": "SADECE 2. YARI",
+   "left": {
+    "head": "Kobe",
+    "big": "55",
+    "lines": [
+     "sayı",
+     "tek kişi"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "Toronto",
+    "big": "41",
+    "lines": [
+     "sayı",
+     "bütün takım"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "İkinci yarıda Kobi tek başına elli beş sayı attı. Bütün Toronto takımı ise kırk bir.",
+   "show": "İkinci yarıda Kobe tek başına 55 sayı attı. Bütün Toronto takımı ise 41."
+  },
+  {
+   "type": "court",
+   "chip": "46 ŞUT, 28 İSABET",
+   "highlight": "three",
+   "label": "7 ÜÇLÜK + 18 SERBEST ATIŞ",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.72,
+     "team": "a",
+     "label": "8",
+     "ball": true,
+     "to": [
+      0.84,
+      0.5
+     ],
+     "at": 0.3,
+     "travel": 0.9
+    },
+    {
+     "x": 0.46,
+     "y": 0.58,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.72,
+      0.42
+     ],
+     "at": 0.35,
+     "travel": 1.0
+    },
+    {
+     "x": 0.12,
+     "y": 0.5,
+     "team": "a",
+     "label": "7"
+    },
+    {
+     "x": 0.3,
+     "y": 0.34,
+     "team": "b",
+     "label": "2"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.68
+     ],
+     "to": [
+      0.5,
+      0.14
+     ],
+     "at": 0.05,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.2,
+      0.58
+     ],
+     "to": [
+      0.47,
+      0.14
+     ],
+     "at": 0.3,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.82,
+      0.46
+     ],
+     "to": [
+      0.54,
+      0.14
+     ],
+     "at": 0.6,
+     "color": "yellow"
+    }
+   ],
+   "say": "Kobi kırk altı şut attı, yirmi sekizini soktu. Yedisi üçlüktü. Leykırs on sekiz sayı farkla kazandı.",
+   "show": "Kobe 46 şut attı, 28'ini soktu. Yedisi üçlüktü. Lakers 18 sayı farkla kazandı."
+  },
+  {
+   "type": "stat",
+   "chip": "TEK MAÇTA EN ÇOK SAYI",
+   "name": "İLK 3",
+   "sub": "NBA tarihi",
+   "items": [
+    {
+     "value": "100",
+     "label": "Wilt Chamberlain, 1962",
+     "color": "orange"
+    },
+    {
+     "value": "83",
+     "label": "Bam Adebayo, 2026",
+     "color": "blue"
+    },
+    {
+     "value": "81",
+     "label": "Kobe Bryant, 2006",
+     "color": "yellow"
+    }
+   ],
+   "say": "Yirmi yıl boyunca önünde sadece Vilt'in yüz sayısı vardı. İki bin yirmi altıda Bem Adebayo seksen üçle onu geçti.",
+   "show": "20 yıl boyunca önünde sadece Wilt'in 100 sayısı vardı. 2026'da Bam Adebayo 83'le onu geçti."
+  },
+  {
+   "type": "player",
+   "surname": "BRYANT",
+   "number": 8,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "chip": "SIRA SENDE",
+   "name": "83'Ü KİM GEÇER?",
+   "sub": "yorumlara yaz",
+   "say": "Sence seksen üç sayıyı ilk kim geçer? Yorumlara yaz.",
+   "show": "Sence 83 sayıyı ilk kim geçer? Yorumlara yaz.",
+   "take": 2
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "83'ü kim geçer?",
+   "say": "Böyle geceleri kaçırmamak için abone ol."
+  }
+ ]
+}

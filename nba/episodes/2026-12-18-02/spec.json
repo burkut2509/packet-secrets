@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-18-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Pota Neden 3,05 Metre? Sebebi Bir Balkon",
+  "categoryId": "17",
+  "description": "Sence pota yükselse en çok kim zorlanır? Yorumlara yaz.\n\nJames Naismith 1891'de iki şeftali sepetini salondaki balkonun alt korkuluğuna çiviledi. Korkuluk yerden 10 fit, yani 3,05 metre yüksekteydi ve pota hâlâ aynı yükseklikte. NBA 7 Mart 1954'te bir maçı 12 fitlik (3,66 m) potalarla oynattı; Lakers, Hawks'ı 65-63 yendi ama isabeti %28,6'da kaldı.\n\n#nba #basketbol #shorts #neden #basketboltarihi"
+ },
+ "highlight": [
+  "balkonun",
+  "korkuluğu",
+  "şeftali",
+  "1891'de",
+  "1954'te",
+  "3,66",
+  "kim",
+  "pota",
+  "10",
+  "kutu"
+ ],
+ "sources": [
+  "https://www.nationalgeographic.com/history/article/basketball-only-major-sport-invented-united-states-how-it-was-created",
+  "https://www.history.com/articles/how-a-canadian-invented-basketball",
+  "https://www.stewthornley.net/mplslakers_12foot.html",
+  "https://www.si.com/extra-mustard/2013/03/07/basketball-with-12-foot-rims-it-was-closer-to-happening-than-you-may-think"
+ ],
+ "scenes": [
+  {
+   "type": "hoop",
+   "kind": "basket",
+   "chip": "POTA NEDEN BU YÜKSEKLİKTE?",
+   "shot": "in",
+   "label": "BALKON KORKULUĞU",
+   "say": "Pota neden üç metre beş santim? Çünkü bir balkonun korkuluğu o yükseklikteydi.",
+   "show": "Pota neden 3 metre 5 santim? Çünkü bir balkonun korkuluğu o yükseklikteydi."
+  },
+  {
+   "type": "compare",
+   "chip": "1891 · JAMES NAISMITH",
+   "left": {
+    "head": "İstediği",
+    "icon": "box",
+    "lines": [
+     "iki kutu"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "Gelen",
+    "icon": "basket",
+    "lines": [
+     "iki şeftali sepeti"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.6
+   ],
+   "say": "Bin sekiz yüz doksan birde basketbolu icat eden Neysmit, görevliden iki kutu istedi. Görevli iki şeftali sepeti buldu.",
+   "show": "1891'de basketbolu icat eden Naismith, görevliden iki kutu istedi. Görevli iki şeftali sepeti buldu."
+  },
+  {
+   "type": "hoop",
+   "kind": "basket",
+   "chip": "10 FİT = 3,05 METRE",
+   "person": false,
+   "label": "SEPET KORKULUĞA ÇİVİLENDİ",
+   "say": "Sepetleri salonun balkonuna çiviledi. Yükseklik on fitti, bugün de aynı."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "chip": "7 MART 1954 · LAKERS - HAWKS",
+   "raise": {
+    "at": 0.45,
+    "to": 12
+   },
+   "label": "TEK MAÇLIK DENEY",
+   "labelColor": "yellow",
+   "say": "Bin dokuz yüz elli dörtte, bir En Bi Ey maçında pota üç metre altmış altıya çıkarıldı. Amaç, uzun pivotları zorlamaktı.",
+   "show": "1954'te, bir NBA maçında pota 3,66 metreye çıkarıldı. Amaç, uzun pivotları zorlamaktı."
+  },
+  {
+   "type": "stat",
+   "chip": "DENEYİN SONUCU",
+   "name": "HERKES ZORLANDI",
+   "sub": "Lakers 65 - 63 Hawks",
+   "items": [
+    {
+     "value": "2/14",
+     "label": "pivot George Mikan",
+     "color": "pink"
+    },
+    {
+     "value": "%28,6",
+     "label": "Lakers'ın şut isabeti",
+     "color": "yellow"
+    }
+   ],
+   "say": "Yıldız pivot Corç Maykın, on dört şutun sadece ikisini soktu. Deney tek maçta kaldı.",
+   "show": "Yıldız pivot George Mikan, 14 şutun sadece ikisini soktu. Deney tek maçta kaldı."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "ft": 12,
+   "chip": "SIRA SENDE",
+   "shot": "miss",
+   "label": "EN ÇOK KİM ZORLANIR?",
+   "labelColor": "yellow",
+   "say": "Sence pota yükselse en çok kim zorlanır? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "1891: balkon korkuluğu",
+    "10 fit = 3,05 metre",
+    "1954: 3,66 metre denendi"
+   ],
+   "say": "Böyle hikâyeler için abone ol."
+  }
+ ]
+}

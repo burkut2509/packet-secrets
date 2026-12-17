@@ -188,13 +188,30 @@
    "date": "2026-12-17",
    "id": "2026-12-17-03",
    "title": "NBA'de Uzatma Kaç Dakika? 6 Kez Uzayan Maç"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Kobe Bryant: 81 sayılık maç (2006)",
+   "date": "2026-12-18",
+   "id": "2026-12-18-01",
+   "title": "Kobe 81 Sayı Attı, Takımı 18 Sayı Gerideydi"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA potası neden 3,05 metre? (Naismith ve şeftali sepeti)",
+   "date": "2026-12-18",
+   "id": "2026-12-18-02",
+   "title": "Pota Neden 3,05 Metre? Sebebi Bir Balkon"
+  },
+  {
+   "format": "Kural",
+   "topic": "Teknik faul nedir, kaç teknikte atılırsın?",
+   "date": "2026-12-18",
+   "id": "2026-12-18-03",
+   "title": "Teknik Faul Nedir? Tek Sezonda 41 Kez Aldı"
   }
  ],
  "backlog": [
-  {
-   "format": "Kural",
-   "topic": "Teknik faul nedir, kaç teknikte atılırsın?"
-  },
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
@@ -230,20 +247,26 @@
    "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day"
   },
   {
-   "format": "Neden?",
-   "topic": "NBA potası neden 3,05 metre? (Naismith ve şeftali sepeti)"
-  },
-  {
    "format": "Oyuncu",
    "topic": "Giannis Antetokounmpo: Atina sokaklarından MVP'ye"
   },
   {
+   "format": "Neden?",
+   "topic": "Üçlük çizgisi NBA'ye neden 1979'da geldi?"
+  },
+  {
    "format": "Oyuncu",
-   "topic": "Kobe Bryant: 81 sayılık maç (2006)"
+   "topic": "Bam Adebayo: 83 sayılık maç (10 Mart 2026)",
+   "note": "natural follow-up to 2026-12-18-01 (Kobe 81)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Allen Iverson: 1,83 boyunda sayı kralı ve MVP",
+   "note": "check listed height and number of scoring titles"
   },
   {
    "format": "Neden?",
-   "topic": "Üçlük çizgisi NBA'ye neden 1979'da geldi?"
+   "topic": "Smaç neden bir dönem yasaktı? (NCAA 1967-76)"
   }
  ]
 }

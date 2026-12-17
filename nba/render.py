@@ -107,6 +107,15 @@ def icon(d, kind, cx, cy, c, s=1.0):
     elif k == "cable":  # undersea cable cross-section
         for r, cc in ((110, c), (80, DIM), (50, COLORS["orange"]), (20, WHITE)):
             d.ellipse((cx - r*s, cy - r*s, cx + r*s, cy + r*s), outline=cc, width=10)
+    elif k == "box":  # open wooden crate (nba)
+        for i in range(3): d.rectangle((cx - 110*s, cy - 70*s + i*52*s, cx + 110*s, cy - 24*s + i*52*s), fill=(176, 124, 80), outline=(30, 18, 12), width=5)
+        for x in (-110, 80): d.rectangle((cx + x*s, cy - 70*s, cx + (x + 30)*s, cy + 80*s), fill=(150, 100, 62), outline=(30, 18, 12), width=5)
+    elif k == "basket":  # peach basket (nba)
+        d.polygon([(cx - 115*s, cy - 60*s), (cx + 115*s, cy - 60*s), (cx + 80*s, cy + 85*s), (cx - 80*s, cy + 85*s)], fill=(222, 178, 104), outline=(30, 18, 12))
+        for i in range(-3, 4): d.line([(cx + i*34*s, cy - 60*s), (cx + i*24*s, cy + 85*s)], fill=(160, 116, 58), width=5)
+        for i in (1, 2, 3): d.line([(cx - (115 - 9*i)*s, cy + (i*36 - 60)*s), (cx + (115 - 9*i)*s, cy + (i*36 - 60)*s)], fill=(160, 116, 58), width=6)
+        for x in (-55, 5, 60): d.ellipse((cx + (x - 36)*s, cy - 112*s, cx + (x + 36)*s, cy - 42*s), fill=(255, 160, 96), outline=(30, 18, 12), width=4)
+        d.rectangle((cx - 118*s, cy - 68*s, cx + 118*s, cy - 44*s), fill=(190, 142, 76), outline=(30, 18, 12), width=4)
     else:
         rr(d, (cx - 100*s, cy - 80*s, cx + 100*s, cy + 80*s), int(20*s), fill=(16, 26, 52), outline=c, width=6)
 
@@ -607,7 +616,56 @@ def scene_balls(d, sc, t, dur):
     if sc.get("label"):
         ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))
 
-SCENES = {"balls": scene_balls, "title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
+def scene_hoop(d, sc, t, dur):
+    """Front view of a hoop with a height ruler. kind: basket (peach basket nailed to a balcony rail, 1891) | rim (plain board + rim).
+    ft: hoop height in feet (default 10); raise: {at, to} moves it; person: false hides the figure; shot: in | miss (looping ball); label."""
+    x0, x1, top, floor, u = 60, 1020, 460, 1300, 53  # u = px per foot
+    old = sc.get("kind", "basket") == "basket"
+    d.rectangle((x0, top, x1, floor), fill=(92, 58, 44) if old else (44, 52, 78))
+    if old:
+        for k, y in enumerate(range(top, floor - 60, 44)):
+            d.line([(x0, y), (x1, y)], fill=(76, 46, 35), width=4)
+            for x in range(x0 + (k % 2) * 50, x1, 100): d.line([(x, y), (x, min(y + 44, floor))], fill=(76, 46, 35), width=4)
+    d.rectangle((x0, floor - 60, x1, floor), fill=WOOD2)
+    base = floor - 30; ft = sc.get("ft", 10)
+    if sc.get("raise"):
+        r = sc["raise"]; ft = lerp(ft, r["to"], ease((t - r.get("at", 0.4) * dur) / 1.2))
+    hy = base - ft * u; hx = 540; ink = (30, 18, 12)
+    if old:  # balcony: lower rail at hoop height, balusters, top rail
+        for x in range(x0 + 20, x1, 60): d.rectangle((x, hy - 170, x + 14, hy), fill=(150, 104, 66))
+        d.rectangle((x0, hy - 190, x1, hy - 160), fill=(176, 124, 80), outline=ink, width=3)
+        d.rectangle((x0, hy - 14, x1, hy + 26), fill=(176, 124, 80), outline=ink, width=3)
+        d.polygon([(hx - 82, hy), (hx + 82, hy), (hx + 58, hy + 120), (hx - 58, hy + 120)], fill=(222, 178, 104), outline=ink)
+        for k in range(1, 5):
+            y = hy + k * 24; w = 82 - 24 * (k * 24 / 120); d.line([(hx - w, y), (hx + w, y)], fill=(160, 116, 58), width=5)
+        for k in range(-3, 4): d.line([(hx + k * 24, hy), (hx + k * 17, hy + 120)], fill=(160, 116, 58), width=4)
+        d.ellipse((hx - 86, hy - 18, hx + 86, hy + 18), fill=(120, 80, 40), outline=ink, width=6)
+    else:
+        d.rectangle((hx - 10, hy + 30, hx + 10, base), fill=(96, 106, 140))
+        rr(d, (hx - 168, hy - 168, hx + 168, hy + 28), 12, fill=(232, 236, 246), outline=ink, width=6)
+        d.rectangle((hx - 56, hy - 98, hx + 56, hy - 14), outline=(220, 60, 50), width=7)
+        for k in range(-3, 4): d.line([(hx + k * 22, hy + 8), (hx + k * 13, hy + 92)], fill=WHITE, width=4)
+        for k in (1, 2, 3): d.line([(hx - 66 + k * 9, hy + 8 + k * 26), (hx + 66 - k * 9, hy + 8 + k * 26)], fill=WHITE, width=4)
+        d.ellipse((hx - 72, hy - 12, hx + 72, hy + 16), outline=(240, 90, 40), width=10)
+    if sc.get("person", True):
+        player_back(d, 250, base - 345, 0.45, "", sc.get("number", ""), (236, 232, 220) if old else (70, 120, 220), (90, 90, 90) if old else WHITE, "light" if old else "medium")
+    if sc.get("shot"):
+        miss = sc["shot"] == "miss"; q = (t % 1.5) / 1.5
+        if q < 0.68: k = q / 0.68; bx, by = lerp(300, hx - (64 if miss else 0), k), lerp(base - 330, hy - 20, k) - 170 * math.sin(math.pi * k) * (1 if ft < 11 else 0.7)
+        else: k = (q - 0.68) / 0.32; bx, by = hx - (64 + 110 * k if miss else 0), hy - 20 + 230 * k * k
+        ball(d, bx, max(by, top + 46), 42, "brown" if old else "orange", -t * 240)
+    rx = 800; g = COLORS["yellow"]  # ruler
+    d.line([(rx, hy), (rx, base)], fill=g, width=10)
+    for y in (hy, base): d.line([(rx - 34, y), (rx + 34, y)], fill=g, width=10)
+    d.line([(hx + 96, hy), (rx - 44, hy)], fill=g, width=4)
+    txt = f"{ft * 0.3048:.2f}".replace(".", ",") + " m"; my = (hy + base) / 2
+    rr(d, (rx - 170, my - 70, rx + 170, my + 70), 30, fill=BG, outline=g, width=6)
+    ctext(d, (rx, my), txt, font("Inter-Black.otf", 84), g)
+    d.rectangle((x0, top, x1, floor), outline=(245, 235, 220), width=8)
+    if sc.get("label"):
+        ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))
+
+SCENES = {"hoop": scene_hoop, "balls": scene_balls, "title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
           "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player}
 
 # ---------------------------------------------------------------- captions

@@ -10,6 +10,8 @@ Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
   - `player`: `name` (big text above), `surname`, `number`, `skin` (light|medium|dark, match the real player), `team`: {abbr, c1:[r,g,b], c2:[r,g,b]} (team colours), `sub` (orange line under the figure).
   - `stat`: `name`, `sub`, `items`: up to 4 × {value, unit, label, color, count:false for years}.
   - `balls`: 1-3 bouncing basketballs on parquet: `balls`: [{kind: brown|orange|tricolor, label, at}], `big` (text above), `label` (text below).
+  - `hoop`: hoop seen from the front with a height ruler in metres. `kind`: basket (1891 peach basket on a balcony rail) | rim; `ft` (default 10), `raise`: {at, to} (feet), `shot`: in | miss, `person`: false hides the figure, `label`.
+- Extra `compare` icons: `box` (wooden crate), `basket` (peach basket).
 
 ## Content rules (important)
 - Turkish language, correct spelling and diacritics (ç, ğ, ı, İ, ö, ş, ü).

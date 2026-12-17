@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-18-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Teknik Faul Nedir? Tek Sezonda 41 Kez Aldı",
+  "categoryId": "17",
+  "description": "Sence bu sezon en çok teknik faulü kim alır? Tahminini yaz.\n\nNBA'de teknik faulün cezası bir serbest atıştır. Aynı maçta sportmenlik dışı iki teknik alan oyuncu oyundan atılır; savunmada 3 saniye veya oyunu geciktirme teknikleri buna sayılmaz. Normal sezonda 16. teknik bir maç ceza demektir. Rekor Rasheed Wallace'ta: 2000-01'de 41 teknik.\n\n#nba #basketbol #shorts #kurallar #teknikfaul"
+ },
+ "highlight": [
+  "41",
+  "ikinci",
+  "atılır",
+  "16.",
+  "2006'dan",
+  "kim",
+  "rekoru",
+  "serbest"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-12-fouls-and-penalties",
+  "https://www.espn.com/nba/story/_/id/39115062/who-most-nba-technical-fouls-last-50-years",
+  "https://www.nba.com/news/suns-brooks-suspended-1-game-after-16-techs",
+  "https://ripcityproject.com/posts/1-portland-trail-blazers-record-never-be-broken",
+  "https://en.wikipedia.org/wiki/Technical_foul"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "WALLACE",
+   "number": 30,
+   "skin": "dark",
+   "team": {
+    "abbr": "POR",
+    "c1": [
+     30,
+     30,
+     34
+    ],
+    "c2": [
+     224,
+     58,
+     62
+    ]
+   },
+   "chip": "2000-01 SEZONU",
+   "name": "41 TEKNİK FAUL",
+   "sub": "Rasheed Wallace · NBA rekoru",
+   "say": "Raşid Volıs tek sezonda kırk bir teknik faul aldı. Peki teknik faul tam olarak nedir?",
+   "show": "Rasheed Wallace tek sezonda 41 teknik faul aldı. Peki teknik faul tam olarak nedir?"
+  },
+  {
+   "type": "list",
+   "chip": "NEYE ÇALINIR?",
+   "items": [
+    {
+     "text": "Hakeme aşırı itiraz",
+     "color": "orange"
+    },
+    {
+     "text": "Rakiple alay etmek",
+     "color": "yellow"
+    },
+    {
+     "text": "Hakeme temas",
+     "color": "pink"
+    }
+   ],
+   "say": "Genelde kötü davranışa çalınır: hakeme aşırı itiraz, rakiple alay, ya da hakeme temas."
+  },
+  {
+   "type": "court",
+   "chip": "CEZASI",
+   "label": "1 SERBEST ATIŞ",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    },
+    {
+     "x": 0.3,
+     "y": 0.88,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.5,
+     "y": 0.92,
+     "team": "b",
+     "label": "2"
+    },
+    {
+     "x": 0.7,
+     "y": 0.88,
+     "team": "a",
+     "label": "3"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.42
+     ],
+     "to": [
+      0.5,
+      0.15
+     ],
+     "at": 0.15,
+     "color": "yellow"
+    }
+   ],
+   "say": "Cezası, bir serbest atış. Şutu kullanacak oyuncuyu rakip takım seçer."
+  },
+  {
+   "type": "compare",
+   "chip": "AYNI MAÇTA",
+   "left": {
+    "head": "1. teknik",
+    "big": "1",
+    "lines": [
+     "oyuna devam"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "2. teknik",
+    "big": "2",
+    "lines": [
+     "oyundan atılır"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.35
+   ],
+   "say": "Aynı maçta ikinci sportmenlik dışı tekniği alan oyuncu, oyundan atılır."
+  },
+  {
+   "type": "stat",
+   "chip": "NORMAL SEZON · 2006'DAN BERİ",
+   "name": "TEKNİKLER BİRİKİR",
+   "sub": "sonra her 2 teknikte 1 maç daha",
+   "items": [
+    {
+     "value": "16.",
+     "label": "teknik: 1 maç ceza",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "18.",
+     "label": "teknik: 1 maç daha",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "20.",
+     "label": "teknik: 1 maç daha",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "İki bin altıdan beri, sezondaki on altıncı teknik bir maç ceza demek. Sonraki her iki teknikte, bir maç daha.",
+   "show": "2006'dan beri, sezondaki on altıncı teknik bir maç ceza demek. Sonraki her iki teknikte, bir maç daha."
+  },
+  {
+   "type": "title",
+   "chip": "TAHMİN ET",
+   "big": "KİM ALIR?",
+   "sub": "bu sezon en çok teknik",
+   "subColor": "yellow",
+   "say": "Sence bu sezon en çok teknik faulü kim alır? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Hakem gibi izlemek için abone ol."
+  }
+ ]
+}
