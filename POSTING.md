@@ -226,3 +226,14 @@ Every channel posts 1 per day while 3 are made. From 12-17 on each channel has a
   number of posts YouTube allows in a day (1)"), so it is a reserve draft. 03 "Teknik Faul Nedir?" = reserve draft.
 - Next run: >= 12-19 20:56 under the 24 h 10 min margin (6 min past W3).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-17 (night studio, Thu 12-17 05:10): extra day for Packet Secrets
+- Scheduled posts before this run: Packet 2, nba1o1 2, JOTF 4 -> extra day for Packet (tie with nba; weakest channel), target day 2026-12-19.
+- 01 "Can the Wi-Fi Owner See Your Browsing History?" scheduled 12-19 19:49 (W2; 24 h 12 min after 12-18 19:37).
+  02 "Hotel Wi-Fi Login Page Not Showing? Do This" and 03 "Port Forwarding: Who Can Reach Your Camera?" = reserve drafts
+  (max 1 post/day). Org is at 9/10 scheduled posts.
+- vidIQ: "can wifi owner see my history" and its variants all < 750 searches/month; chosen for the topic, not for search volume.
+- Draft 12-18-03 (Change DNS) ends with "Coming up: can the Wi-Fi owner see your history?". That Short is now public on 12-19:
+  change that end card and re-render before publishing the draft later.
+- Next Packet run: target 12-20, >= 19:59 under the 24 h 10 min margin (9 min past W2) or W3.
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide.
