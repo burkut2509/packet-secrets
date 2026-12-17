@@ -4,6 +4,10 @@ Source: Kutay writes each week's team/player/fantasy analysis in the Claude doc
 "nba1o1 Haftalık Analiz" (https://claude.ai/artifact/3FA1VDb6hSZaaDHY9wX7rt), newest week on top, heading
 "## Hafta: GG.AA.YYYY". A week is ready when its heading contains [HAZIR] and not [İŞLENDİ].
 
+Kutay groups the week by day: "#### Pazartesi, 14.12 (4 maç)", "#### Salı, 15.12" … Under each day he writes one
+bullet per team; two consecutive bullets about teams that played each other are one game (e.g. Orlando bullet +
+Philadelphia bullet = ORL–PHI). The "Takımlar" and "Oyuncular" lists are only his index of who he covered. Keep the
+day order in the video and blog (day → game). A day heading with nothing under it is skipped.
 Kutay works game by game: a week is usually a set of notes per game (e.g. "Orlando – Philadelphia: ...", with
 team, player and fantasy remarks mixed in the same note), not separate team/player/fantasy sections. Accept any
 layout. Treat each game note as one unit: it becomes one chapter of the video and one section of the blog, in his
