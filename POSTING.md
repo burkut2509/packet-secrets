@@ -217,3 +217,12 @@ Every channel posts 1 per day while 3 are made. From 12-17 on each channel has a
   number of posts YouTube allows in a day (1)"), so it is a reserve draft. 02 "I Closed 40 Tabs by Accident" = reserve draft.
 - JOTF now has 14 reserve drafts in Buffer. Next JOTF run: >= 12-21 19:07 under the 24 h 15 min margin (7 min past W2) or W3.
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+
+### Update 2026-12-17 (nba1o1 daily run, Thu 12-17 04:15)
+- Target day 2026-12-18: 01 "Kobe 81 Sayı Attı, Takımı 18 Sayı Gerideydi" scheduled 20:46 (W3; 24 h 13 min after 12-17 20:33).
+  vidIQ: "kobe 81" ~53k searches/month, 18% from Turkey, so it got the one available slot.
+- 02 "Pota Neden 3,05 Metre? Sebebi Bir Balkon" was planned for 16:38 (W2); Buffer refused it at scheduling time ("maximum
+  number of posts YouTube allows in a day (1)"), so it is a reserve draft. 03 "Teknik Faul Nedir?" = reserve draft.
+- Next run: >= 12-19 20:56 under the 24 h 10 min margin (6 min past W3).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
