@@ -209,3 +209,11 @@ Every channel posts 1 per day while 3 are made. From 12-17 on each channel has a
 - 03's end card teases "Can the Wi-Fi owner see your history?" (next in the backlog): make that one before publishing 03.
 - Next run: >= 12-19 19:47 under the 24 h 10 min margin (end of W2).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-17 (Just One Tiny Fix daily run, Thu 12-17 02:24)
+- Target day 2026-12-20 (12-17, 12-18 and 12-19 already have a JOTF post). 03 "Let's Circle Back" scheduled 18:52
+  (W2; 24 h 45 min after 12-19 18:07).
+- 01 "Badge Denied: I'm a Visitor at My Own Job" was planned for 23:21 (W3); Buffer refused it at scheduling time ("maximum
+  number of posts YouTube allows in a day (1)"), so it is a reserve draft. 02 "I Closed 40 Tabs by Accident" = reserve draft.
+- JOTF now has 14 reserve drafts in Buffer. Next JOTF run: >= 12-21 19:07 under the 24 h 15 min margin (7 min past W2) or W3.
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
