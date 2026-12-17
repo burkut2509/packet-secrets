@@ -200,3 +200,12 @@ Log entry only: windows, the cap rule and Buffer posts were NOT changed. As pred
 ("daily posting limit reached"): nba1o1 12-16-01 Hücum/Savunma Faulü (17:07) and Packet 12-16-01 Switch vs Router (18:52).
 Both stay in Buffer with status error; the video files are fine. Reserve now: 34 drafts (Packet 11, nba1o1 11, JOTF 12) + these 2.
 Every channel posts 1 per day while 3 are made. From 12-17 on each channel has at most 1 scheduled post per day.
+
+### Update 2026-12-17 (Packet daily run, Thu 12-17 01:13)
+- Target day 2026-12-18. 01 "Wi-Fi Connected but No Internet? Check This" scheduled 19:37 (W2; 24 h 23 min after 12-17 19:14).
+  vidIQ: "wifi connected but no internet" ~56k searches/month, so it got the one available slot.
+- 02 "Why Video Calls Lag on Fast Internet" was planned for 22:53 (W3); Buffer refused it at scheduling time ("maximum number
+  of posts YouTube allows in a day (1)"), so it is a reserve draft. 03 "Change DNS to 1.1.1.1: What Really Changes" = reserve draft.
+- 03's end card teases "Can the Wi-Fi owner see your history?" (next in the backlog): make that one before publishing 03.
+- Next run: >= 12-19 19:47 under the 24 h 10 min margin (end of W2).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
