@@ -154,6 +154,21 @@
    "premise": "The estimate: 'two days' becomes two sprints because of one text color",
    "date": "2026-12-19",
    "title": "A 5-Minute Change That Took 6 Weeks"
+  },
+  {
+   "premise": "Badge doesn't open the door on your first day back",
+   "date": "2026-12-20",
+   "title": "Badge Denied: I'm a Visitor at My Own Job"
+  },
+  {
+   "premise": "Keyboard shortcut that closes 40 tabs",
+   "date": "2026-12-20",
+   "title": "I Closed 40 Tabs by Accident and Felt Free"
+  },
+  {
+   "premise": "'Let's circle back' (nobody ever circles back)",
+   "date": "2026-12-20",
+   "title": "\"Let's Circle Back\" (So We Actually Did)"
   }
  ],
  "backlog": [
@@ -161,11 +176,13 @@
   "Monday 9 AM vs Friday 5 PM energy",
   "Daily stand-up that is actually a sit-down for an hour",
   "The 'small favor' that becomes your whole week",
-  "'Let's circle back' (nobody ever circles back)",
   "Company 'pizza party' instead of a raise",
-  "Badge doesn't open the door on your first day back",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "Keyboard shortcut that closes 40 tabs"
+  "The emergency meeting about having too many meetings",
+  "The password written on a sticky note on the monitor of the security team",
+  "Dev's 'temporary' workaround turns five years old and gets a birthday party",
+  "The AI meeting notes that record what everyone muttered",
+  "The ergonomic chair that needs a 40-page manual and a certification"
  ]
 }

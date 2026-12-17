@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-20-03",
+ "youtube": {
+  "title": "\"Let's Circle Back\" (So We Actually Did)",
+  "description": "The boss said it 214 times. Dev kept a list. The last item was kind of urgent.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "214",
+     "TIMES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "My boss said let's circle back two hundred fourteen times. I counted."
+    }
+   ],
+   "sky": "day",
+   "clock": "08:55",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "CIRCLE BACK\nCOUNT: 214",
+    "color": "red"
+   }
+  },
+  {
+   "set": "meeting",
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ALL",
+     "OF",
+     "THEM"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "So today, we circle back. To all of them."
+    },
+    {
+     "who": "boss",
+     "text": "All of them?"
+    }
+   ],
+   "clock": "09:00",
+   "board": [
+    "CIRCLE BACK DAY",
+    "214 ITEMS"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "set": "meeting",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "8",
+     "HOURS",
+     "LATER"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Item two hundred thirteen. What does our company sell?"
+    },
+    {
+     "who": "boss",
+     "text": "Let's skip that one."
+    }
+   ],
+   "clock": [
+    "09:05",
+    "16:58"
+   ],
+   "board": [
+    "ITEM 213:",
+    "WHAT DO",
+    "WE SELL?"
+   ],
+   "mess": [
+    0.1,
+    0.7
+   ]
+  },
+  {
+   "set": "meeting",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "IS",
+     "THAT",
+     "SMOKE?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Last one. It's from this morning. Is that smoke?"
+    }
+   ],
+   "clock": "16:59",
+   "board": [
+    "ITEM 214:",
+    "\"IS THAT",
+    "SMOKE?\""
+   ],
+   "mess": 0.7,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "set": "meeting",
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "LET'S",
+     "CIRCLE",
+     "BACK"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Great question. Let's circle back."
+    },
+    {
+     "who": "dev",
+     "text": "Outside! Subscribe from outside!"
+    }
+   ],
+   "clock": "17:00",
+   "board": [
+    "FIRE ALARM",
+    "COUNT: 215"
+   ],
+   "mess": 0.7,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ]
+  }
+ ]
+}

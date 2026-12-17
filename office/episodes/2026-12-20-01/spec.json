@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-20-01",
+ "youtube": {
+  "title": "Badge Denied: I'm a Visitor at My Own Job",
+  "description": "His badge expired. The renewal form only works from inside the building. So Dev signed in as a visitor, and work has never been better.\n\n#officehumor #worklife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "BADGE:",
+     "DENIED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "My badge says I don't work here. Am I fired?"
+    },
+    {
+     "who": "coworker",
+     "text": "It expired. Just renew it online."
+    }
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONLY",
+     "FROM",
+     "INSIDE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Okay. And where do I do that?"
+    },
+    {
+     "who": "coworker",
+     "text": "On the office network. Inside."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ZERO",
+     "TICKETS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So he signed in as a visitor. Free coffee. Zero tickets."
+    }
+   ],
+   "sky": "day",
+   "clock": [
+    "09:20",
+    "11:30"
+   ],
+   "coffee": [
+    0,
+    5
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "WELCOME,\nVISITOR!",
+    "color": "green"
+   }
+  },
+  {
+   "set": "meeting",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUR",
+     "BEST",
+     "ENGINEER"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Welcome! Sadly, our best engineer is out today."
+    },
+    {
+     "who": "dev",
+     "text": "Please. Tell me more."
+    }
+   ],
+   "clock": "11:40",
+   "board": [
+    "VISITOR TOUR",
+    "STOP 1: THE TEAM"
+   ]
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHO",
+     "IS",
+     "DEV?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Dev! Your new badge is ready."
+    },
+    {
+     "who": "dev",
+     "text": "Who's Dev?"
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I'm just visiting."
+    }
+   ],
+   "sky": "sunset",
+   "clock": "16:55",
+   "coffee": 5,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "VISIT\nEXTENDED:\n30 DAYS",
+    "color": "blue"
+   }
+  }
+ ]
+}

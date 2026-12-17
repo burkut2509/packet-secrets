@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-20-02",
+ "youtube": {
+  "title": "I Closed 40 Tabs by Accident and Felt Free",
+  "description": "Forty tabs. One wrong shortcut. Two hours of grief. Then something beautiful happened, until a coworker helped.\n\n#officehumor #developerlife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "40",
+     "TABS",
+     "OPEN"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Forty tabs open. And I need every single one."
+    }
+   ],
+   "sky": "day",
+   "clock": "10:01",
+   "coffee": 2,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "40 TABS\nOPEN",
+    "color": "blue"
+   }
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "WRONG",
+     "SHORTCUT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "No. No! Wrong shortcut!"
+    }
+   ],
+   "sky": "day",
+   "clock": "10:02",
+   "coffee": 2,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "0 TABS\nOPEN",
+    "color": "red"
+   }
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "5",
+     "STAGES",
+     "OF",
+     "GRIEF"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "He went through all five stages of grief. Before lunch."
+    }
+   ],
+   "sky": "day",
+   "clock": [
+    "10:03",
+    "11:58"
+   ],
+   "coffee": [
+    2,
+    6
+   ],
+   "mess": [
+    0.1,
+    0.9
+   ],
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "0 TABS\nOPEN",
+    "color": "dark"
+   }
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "IS",
+     "THIS",
+     "FOCUS?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Wait. Just one tab. I feel calm. Is this focus?"
+    }
+   ],
+   "sky": "day",
+   "clock": "12:05",
+   "coffee": 6,
+   "mess": 0.2,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "1 TAB\nOPEN",
+    "color": "green"
+   }
+  },
+  {
+   "set": "talk",
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ALL",
+     "40",
+     "ARE",
+     "BACK"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Good news! I restored all your tabs."
+    },
+    {
+     "who": "dev",
+     "text": "You did what?"
+    }
+   ],
+   "mess": 0.2,
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "set": "desk",
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "\"HOW",
+     "TO",
+     "FOCUS\""
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Thirty-eight of them are, how to focus."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. That's tab forty-one."
+    }
+   ],
+   "sky": "day",
+   "clock": "12:10",
+   "coffee": 6,
+   "mess": 0.6,
+   "sfx": [
+    "whoosh"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "38 TABS:\n\"HOW TO\nFOCUS\"",
+    "color": "blue"
+   }
+  }
+ ]
+}
