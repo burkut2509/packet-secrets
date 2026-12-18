@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-20-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Giannis: Sokakta Gözlük Sattı, Finalde 50 Attı",
+  "categoryId": "17",
+  "description": "Sence draftın en büyük sürprizi kim? Yorumlara yaz.\n\nGiannis Antetokounmpo çocukken Atina sokaklarında gözlük ve CD satarak ailesine yardım etti. 2013'te 18 yaşında draftın 15. sırasından Milwaukee Bucks'a seçildi. 2019 ve 2020'de üst üste MVP oldu, 2020'de Yılın Savunma Oyuncusu ödülünü de aldı. 2021 Finali'nin 6. maçında Phoenix Suns'a karşı 50 sayı, 14 ribaund ve 5 blokla Bucks'ı 1971'den beri ilk şampiyonluğuna taşıdı ve Final MVP seçildi.\n\n#nba #basketbol #shorts #giannis #bucks"
+ },
+ "highlight": [
+  "elli",
+  "on",
+  "beşinci",
+  "iki",
+  "MVP",
+  "savunma",
+  "dört",
+  "beş",
+  "yetmiş",
+  "sürprizi"
+ ],
+ "sources": [
+  "https://thescore.com/nba/news/2186141",
+  "https://www.skysports.com/nba/news/36244/12360193/giannis-impossible-rise-to-nba-champion",
+  "https://africa.espn.com/nba/insider/story/_/id/31850895/nba-finals-2021-evolution-giannis-antetokounmpo-little-known-prospect-nba-champion",
+  "https://olympics.com/en/news/giannis-antetokounmpo-origin-story-basketball-legend",
+  "https://www.nba.com/bucks/news/giannis-antetokounmpo-named-2019-20-kia-nba-most-valuable-player",
+  "https://skysports.com/nba/news/36226/12075498/giannis-antetokounmpo-milwaukee-bucks-forward-wins-nba-mvp-for-second-consecutive-season",
+  "https://global.espn.com/nba/story/_/id/29740511/giannis-antetokounmpo-wins-defensive-player-year-landslide"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "ANTETOKOUNMPO",
+   "number": 34,
+   "skin": "dark",
+   "team": {
+    "abbr": "MIL",
+    "c1": [
+     0,
+     71,
+     27
+    ],
+    "c2": [
+     240,
+     235,
+     210
+    ]
+   },
+   "chip": "2021 FİNALİ",
+   "name": "50 SAYI, 1 YÜZÜK",
+   "sub": "sokakta gözlük satan çocuk",
+   "say": "Atina'da gözlük satan bir çocuk, finalde elli sayı atıp şampiyon oldu.",
+   "show": "Atina'da gözlük satan bir çocuk, finalde 50 sayı atıp şampiyon oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "2013 DRAFTI",
+   "name": "15. SIRA",
+   "sub": "Yunanistan'dan Milwaukee'ye",
+   "items": [
+    {
+     "value": "15.",
+     "label": "draft sırası",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "18",
+     "label": "yaşında",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "İki bin on üçte on sekiz yaşındayken, draftın on beşinci sırasından seçildi.",
+   "show": "2013'te 18 yaşındayken, draftın on beşinci sırasından seçildi."
+  },
+  {
+   "type": "stat",
+   "chip": "2019 · 2020",
+   "name": "ÜST ÜSTE 2 MVP",
+   "sub": "2020'de yılın savunma oyuncusu da",
+   "items": [
+    {
+     "value": "2019",
+     "label": "MVP",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "2020",
+     "label": "MVP + yılın savunma oyuncusu",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "İki bin on dokuz ve yirmide MVP oldu. İkinci yıl savunma ödülünü de kazandı.",
+   "show": "2019 ve 2020'de MVP oldu. İkinci yıl savunma ödülünü de kazandı."
+  },
+  {
+   "type": "stat",
+   "chip": "FİNAL · 6. MAÇ",
+   "name": "BUCKS 105 - 98 SUNS",
+   "sub": "20 Temmuz 2021",
+   "items": [
+    {
+     "value": "50",
+     "label": "sayı",
+     "color": "yellow"
+    },
+    {
+     "value": "14",
+     "label": "ribaund",
+     "color": "blue"
+    },
+    {
+     "value": "5",
+     "label": "blok",
+     "color": "green"
+    }
+   ],
+   "say": "Finalin altıncı maçında elli sayı, on dört ribaund ve beş blok yaptı.",
+   "show": "Finalin altıncı maçında 50 sayı, 14 ribaund ve 5 blok yaptı."
+  },
+  {
+   "type": "compare",
+   "chip": "50 YIL SONRA",
+   "left": {
+    "head": "1971",
+    "lines": [
+     "Kareem'li",
+     "takım",
+     "şampiyon"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "2021",
+    "lines": [
+     "Giannis'li",
+     "takım",
+     "şampiyon"
+    ],
+    "color": "green"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.12
+   ],
+   "say": "Milvoki elli yıl sonra şampiyon oldu. Final MVP de onun oldu.",
+   "show": "Milwaukee 50 yıl sonra şampiyon oldu. Final MVP de onun oldu."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "DRAFT SÜRPRİZİ?",
+   "sub": "en büyük sürpriz kim",
+   "subColor": "yellow",
+   "say": "Sence draftın en büyük sürprizi kim? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Oyuncu hikâyeleri için abone ol."
+  }
+ ]
+}

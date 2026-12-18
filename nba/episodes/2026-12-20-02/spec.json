@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-20-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Smaç Neden 9 Sezon Yasaktı? Lew Alcindor Kuralı",
+  "categoryId": "17",
+  "description": "Sence tarihin en iyi smaççısı kim? Yorumlara yaz.\n\nAmerikan üniversite basketbolunda (NCAA) smaç 1967-68 sezonundan önce yasaklandı ve ancak 1976-77 sezonunda geri geldi. Resmi gerekçe sakatlıklardı: bir önceki yıl pota çevresinde yaklaşık 1.500 sakatlık sayılmıştı. Ama basın buna 'Lew Alcindor kuralı' dedi: UCLA'nın dev pivotu, bugünkü adıyla Kareem Abdul-Jabbar. Koçu John Wooden ise sebebin o olmadığını söyledi.\n\n#nba #basketbol #shorts #smaç #basketboltarihi"
+ },
+ "highlight": [
+  "dokuz",
+  "sakatlık",
+  "bin",
+  "beş",
+  "yüz",
+  "Alcindor",
+  "kuralı",
+  "smaççısı",
+  "yasaktı"
+ ],
+ "sources": [
+  "https://ncaanewsarchive.s3.amazonaws.com/2007/Association-wide/chronicle-of-the-jam---07-30-07-ncaa-news.html",
+  "https://www.mentalfloss.com/sports/basketball/brief-history-slam-dunk",
+  "https://en.wikipedia.org/wiki/Slam_dunk"
+ ],
+ "scenes": [
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "shot": "in",
+   "chip": "NCAA · 1967",
+   "label": "SMAÇ YASAK!",
+   "labelColor": "pink",
+   "say": "Üniversite liginde smaç dokuz sezon yasaktı. Peki neden?"
+  },
+  {
+   "type": "stat",
+   "chip": "AMERİKAN ÜNİVERSİTE LİGİ",
+   "name": "9 SEZON SMAÇ YOK",
+   "sub": "NCAA",
+   "items": [
+    {
+     "value": "1967",
+     "label": "yasaklandı",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "1976",
+     "label": "geri geldi",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Yasak bin dokuz yüz altmış yedide geldi ve bin dokuz yüz yetmiş altıda kalktı.",
+   "show": "Yasak 1967'de geldi ve 1976'da kalktı."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "shot": "miss",
+   "chip": "RESMİ GEREKÇE: SAKATLIK",
+   "label": "BİR YILDA 1.500 SAKATLIK",
+   "labelColor": "yellow",
+   "say": "Resmi sebep sakatlıktı. Bir önceki yıl, pota çevresinde bin beş yüz sakatlık sayılmıştı.",
+   "show": "Resmi sebep sakatlıktı. Bir önceki yıl, pota çevresinde 1.500 sakatlık sayılmıştı."
+  },
+  {
+   "type": "player",
+   "surname": "ALCINDOR",
+   "number": 33,
+   "skin": "dark",
+   "team": {
+    "abbr": "UCLA",
+    "c1": [
+     39,
+     116,
+     174
+    ],
+    "c2": [
+     255,
+     209,
+     0
+    ]
+   },
+   "chip": "UCLA · 1967",
+   "name": "LEW ALCINDOR",
+   "sub": "bugünkü adıyla Kareem Abdul-Jabbar",
+   "say": "Ama herkes bir isim söyledi: Lu Alsindor. Bugünkü adı: Kerim Abdül Cabbar.",
+   "show": "Ama herkes bir isim söyledi: Lew Alcindor. Bugünkü adı: Kareem Abdul-Jabbar."
+  },
+  {
+   "type": "compare",
+   "chip": "LEW ALCINDOR KURALI",
+   "left": {
+    "head": "Basın",
+    "lines": [
+     "'Alcindor kuralı'"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "Koç Wooden",
+    "lines": [
+     "'sebep o değildi'"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Basın buna Alsindor kuralı dedi. Koçu ise sebebin o olmadığını söyledi.",
+   "show": "Basın buna Alcindor kuralı dedi. Koçu ise sebebin o olmadığını söyledi."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "EN İYİ SMAÇÇI?",
+   "sub": "tarihin en iyisi kim",
+   "subColor": "yellow",
+   "say": "Sence tarihin en iyi smaççısı kim? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "1967-76: NCAA'de smaç yasak",
+    "Resmi gerekçe: sakatlık",
+    "Basın: 'Alcindor kuralı'"
+   ],
+   "say": "Daha çok hikâye için abone ol."
+  }
+ ]
+}

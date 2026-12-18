@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-20-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Clear Path Faul: Neden 2 Atış Artı Top?",
+  "categoryId": "17",
+  "description": "Sence bu faul için adil ceza ne olmalı? Yorumlara yaz.\n\nNBA'de clear path faul, hızlı hücumda önünde hiçbir savunmacı olmayan oyuncuya yapılan ve onu sayı şansından eden kişisel fauldür. Top onda olmalı ya da pas ona atılmış olmalı. Ceza: 2 serbest atış ve top yine hücumdaki takımda, faulün olduğu yere en yakın yan çizgiden. Oyuncu şut atarken ya da savunmacı pası kesmeye çalışırken yapılan faul clear path sayılmaz. Kuralın bugünkü tanımı 2018-19 sezonunda geldi.\n\n#nba #basketbol #shorts #kurallar #clearpath"
+ },
+ "highlight": [
+  "iki",
+  "önünde",
+  "kimse",
+  "top",
+  "sayılmaz",
+  "adil",
+  "ceza"
+ ],
+ "sources": [
+  "https://www.nba.com/news/nba-board-governors-approves-rule-changes",
+  "https://official.nba.com/example-of-clear-path-rule-simplifications"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TAHMİN ET",
+   "label": "ÖNÜNDE KİMSE YOK",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.4,
+     "y": 0.95,
+     "team": "a",
+     "label": "7",
+     "ball": true,
+     "to": [
+      0.48,
+      0.42
+     ],
+     "at": 0.0,
+     "travel": 1.4
+    },
+    {
+     "x": 0.5,
+     "y": 1.0,
+     "team": "b",
+     "label": "3",
+     "to": [
+      0.52,
+      0.5
+     ],
+     "at": 0.0,
+     "travel": 1.4
+    },
+    {
+     "x": 0.15,
+     "y": 0.95,
+     "team": "b",
+     "label": "8"
+    }
+   ],
+   "say": "Hızlı hücumda önünde kimse yok. Savunmacı da arkadan faul yapıyor. Ceza ne olur?"
+  },
+  {
+   "type": "stat",
+   "chip": "CEZASI",
+   "name": "CLEAR PATH FAUL",
+   "sub": "faulü yiyen takım için",
+   "items": [
+    {
+     "value": "2",
+     "label": "serbest atış",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "+ TOP",
+     "label": "en yakın yan çizgiden",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Buna klir pat faul denir. Cezası iki serbest atış ve top yine onlarda kalır.",
+   "show": "Buna clear path faul denir. Cezası iki serbest atış ve top yine onlarda kalır."
+  },
+  {
+   "type": "court",
+   "chip": "ŞART 1",
+   "label": "ÖNÜNDE SAVUNMACI YOK",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.45,
+     "team": "a",
+     "label": "7",
+     "ball": true
+    },
+    {
+     "x": 0.42,
+     "y": 0.72,
+     "team": "b",
+     "label": "3"
+    },
+    {
+     "x": 0.7,
+     "y": 0.9,
+     "team": "b",
+     "label": "8"
+    },
+    {
+     "x": 0.25,
+     "y": 0.95,
+     "team": "b",
+     "label": "5"
+    }
+   ],
+   "say": "Birinci şart: önünde tek savunmacı bile olmamalı."
+  },
+  {
+   "type": "court",
+   "chip": "ŞART 2",
+   "label": "TOP ONDA YA DA PAS ONA",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.2,
+     "y": 0.95,
+     "team": "a",
+     "label": "1"
+    },
+    {
+     "x": 0.55,
+     "y": 0.55,
+     "team": "a",
+     "label": "7",
+     "to": [
+      0.52,
+      0.4
+     ],
+     "at": 0.2,
+     "travel": 1.0
+    },
+    {
+     "x": 0.7,
+     "y": 0.85,
+     "team": "b",
+     "label": "3"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.22,
+      0.92
+     ],
+     "to": [
+      0.52,
+      0.45
+     ],
+     "at": 0.15,
+     "color": "yellow"
+    }
+   ],
+   "say": "İkinci şart: top onda olmalı ya da pas ona atılmış olmalı."
+  },
+  {
+   "type": "compare",
+   "chip": "İSTİSNA",
+   "left": {
+    "head": "Şut anında",
+    "lines": [
+     "oyuncu şut atarken"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "Pas kesme",
+    "lines": [
+     "savunmacı pası",
+     "kesmeye çalışırken"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.35
+   ],
+   "say": "Şut anındaki faul ve pası kesmeye çalışırken yapılan faul bu kurala girmez."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "ADİL CEZA NE?",
+   "sub": "bu faule ne verilmeli",
+   "subColor": "yellow",
+   "say": "Sence bu faul için adil ceza ne olmalı? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Adil ceza ne?",
+   "say": "Yeni kurallar için abone ol."
+  }
+ ]
+}
