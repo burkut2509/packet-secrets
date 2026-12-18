@@ -264,3 +264,16 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: no credits left (call refused, nothing charged), so no keyword check this run.
 - Next JOTF run: target 12-22, >= 23:41 under the 24 h 15 min margin (inside W3).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-18 (nba1o1 daily run, Fri 12-18 03:37)
+- Target day 2026-12-19 (12-18 already has the Kobe post at 20:46). 01 "Shai Gilgeous-Alexander: Tek Sezonda 4 Zirve" scheduled
+  12-19 20:58 (W3 ends 20:50; limit 20:56 = 24 h 10 min after 12-18 20:46, so +8 min past W3).
+- 02 "Savunmada 3 Saniye: Kimseyi Tutmazsan Teknik" and 03 "Üçlük Çizgisi NBA'ye Neden 1979'da Geldi?" = reserve drafts
+  (max 1 post/day; W1/W2 of 12-19 are inside 24 h of the 12-18 post). nba1o1 03's end card teases "Clear path faul" (next Kural in backlog).
+- Picked SGA for the slot: Oyuncu format performs best (RUNBOOK 12-15) and he is a current star.
+- vidIQ: no credits left (call refused, nothing charged), so no keyword check this run.
+- Risk for Daily review: the weekly analysis video went out on nba1o1 at 12-18 01:33 (posted directly on YouTube, Buffer
+  shows it as sent "via network"). If Buffer counts it toward the rolling 24 h cap, the Kobe post at 12-18 20:46 (19 h later)
+  may be refused. Not changed by this run.
+- Next run: target 12-20, >= 21:08 under the 24 h 10 min margin (18 min past W3).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
