@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-20-01",
+ "youtube": {
+  "title": "Subnet Mask Explained: What 255.255.255.0 Means",
+  "description": "That 255.255.255.0 in your phone's Wi-Fi settings is the subnet mask. It splits your IP address into network and device, and decides what your phone sends straight to a device and what it hands to the router. Plus the wrong-mask mistake engineers see on the job, and the real numbers from my lab.\n\n#subnetmask #ipaddress #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "mask",
+  "255.255.255.0",
+  "network",
+  "device",
+  "router",
+  "254",
+  "/24",
+  "255.255.0.0"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "YOUR WI-FI SETTINGS",
+   "icon": "phone",
+   "color": "cyan",
+   "big": "255.255.255.0",
+   "sub": "the subnet mask",
+   "subColor": "yellow",
+   "say": "Your phone's Wi-Fi settings hide this number: two fifty-five, two fifty-five, two fifty-five, zero. It decides who your phone can talk to directly.",
+   "show": "Your phone's Wi-Fi settings hide this number: 255.255.255.0. It decides who your phone can talk to directly."
+  },
+  {
+   "type": "compare",
+   "chip": "192.168.1.23 / 255.255.255.0",
+   "vs": false,
+   "left": {
+    "head": "192.168.1",
+    "icon": "router",
+    "color": "cyan",
+    "lines": [
+     "the network",
+     "mask 255 = fixed",
+     "same on every device"
+    ]
+   },
+   "right": {
+    "head": ".23",
+    "icon": "phone",
+    "color": "orange",
+    "lines": [
+     "your device",
+     "mask 0 = free",
+     "different per device"
+    ]
+   },
+   "say": "It splits your address in two. Where the mask says two fifty-five, the number is fixed: your home network, one ninety-two, one sixty-eight, one. Where it says zero, it's free: your device, like dot twenty-three.",
+   "show": "It splits your address in two. Where the mask says 255, the number is fixed: your home network, 192.168.1. Where it says 0, it's free: your device, like .23."
+  },
+  {
+   "type": "journey",
+   "chip": "SAME NETWORK OR NOT?",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan",
+     "note": "192.168.1.23"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "color": "orange",
+     "note": "gateway .1"
+    },
+    {
+     "icon": "server",
+     "label": "Provider",
+     "color": "dim"
+    },
+    {
+     "icon": "cloud",
+     "label": "Website",
+     "color": "green",
+     "note": "no match"
+    }
+   ],
+   "packet": {
+    "label": "website",
+    "from": 0.42,
+    "to": 0.92,
+    "color": "yellow"
+   },
+   "say": "Before every packet, your phone compares. Your printer at dot fifty matches: straight there over Wi-Fi. A website doesn't, so it goes to the router, the gateway, and out.",
+   "show": "Before every packet, your phone compares. Your printer at .50 matches: straight there over Wi-Fi. A website doesn't, so it goes to the router, the gateway, and out."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "icon": "laptop",
+   "color": "pink",
+   "big": "Wrong mask",
+   "sub": "255.255.0.0 = trouble",
+   "subColor": "pink",
+   "say": "On the job, a wrong mask is a classic. Set a laptop to two fifty-five, two fifty-five, zero, zero, and it thinks one ninety-two, one sixty-eight, two is local. It asks around, nobody answers, and it never tries the router.",
+   "show": "On the job, a wrong mask is a classic. Set a laptop to 255.255.0.0, and it thinks 192.168.2 is local. It asks around, nobody answers, and it never tries the router."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · subnet",
+   "highlightLines": [
+    "mask",
+    "/24",
+    "usable"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · my lab machine",
+   "say": "In my lab, the numbers for a home network: mask two fifty-five, two fifty-five, two fifty-five, zero, also written slash twenty-four. That's two hundred fifty-four usable addresses.",
+   "show": "In my lab, the numbers for a home network: mask 255.255.255.0, also written /24. That's 254 usable addresses.",
+   "lines": [
+    "$ ./sub 192.168.1.0/24",
+    "mask   255.255.255.0",
+    "prefix /24",
+    "first  192.168.1.1",
+    "last   192.168.1.254",
+    "usable 254"
+   ]
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "/24 = 254 devices",
+   "say": "Subscribe, and your network gets a little less mysterious every day.",
+   "show": "Subscribe, and your network gets a little less mysterious every day."
+  }
+ ]
+}

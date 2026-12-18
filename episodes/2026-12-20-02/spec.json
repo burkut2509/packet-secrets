@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-20-02",
+ "youtube": {
+  "title": "WPA2 vs WPA3: Can Your Wi-Fi Password Be Cracked?",
+  "description": "A thousand Wi-Fi password guesses in about a second, and the router never sees one. Why WPA2 lets anyone who recorded the join handshake keep guessing offline, what WPA3 (SAE) changes, and which router setting to check at home. Real output from my lab.\n\n#wifi #wpa3 #wifisecurity #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "wpa2",
+  "wpa3",
+  "handshake",
+  "offline",
+  "password",
+  "live",
+  "sae",
+  "1.1"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "YOUR WI-FI PASSWORD",
+   "title": "packet-secrets lab · WPA2 key test",
+   "typeUntil": 0,
+   "lines": [
+    "$ ./wpa2 guess 1000",
+    "1000 guesses in 1.1 s"
+   ],
+   "highlightLines": [
+    "1.1 s"
+   ],
+   "caption": "real output · my lab machine",
+   "say": "A thousand guesses at a Wi-Fi password, in about one second. And the router never sees a single one.",
+   "show": "A thousand guesses at a Wi-Fi password, in about one second. And the router never sees a single one.",
+   "size": 72
+  },
+  {
+   "type": "flow",
+   "chip": "WPA2 · JOINING",
+   "left": {
+    "icon": "phone",
+    "label": "Your phone"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Your router",
+    "color": "orange"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "handshake",
+     "dir": "right",
+     "at": 0.08,
+     "color": "cyan",
+     "travel": 1.1
+    },
+    {
+     "label": "handshake",
+     "dir": "left",
+     "at": 0.3,
+     "color": "cyan",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "recorded from outside",
+    "at": 0.52,
+    "color": "pink"
+   },
+   "say": "With W P A 2, when your phone joins, it and the router trade a short handshake. Anyone in range can record it. And the key is built only from your password and the Wi-Fi name.",
+   "show": "With WPA2, when your phone joins, it and the router trade a short handshake. Anyone in range can record it. And the key is built only from your password and the Wi-Fi name."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT WPA3 CHANGES",
+   "vs": true,
+   "left": {
+    "head": "WPA2",
+    "icon": "hacker",
+    "color": "pink",
+    "lines": [
+     "record once",
+     "guess offline",
+     "no limit"
+    ]
+   },
+   "right": {
+    "head": "WPA3",
+    "icon": "lock",
+    "color": "green",
+    "lines": [
+     "no offline guessing",
+     "live try per guess",
+     "old traffic safe"
+    ]
+   },
+   "say": "So with that recording, guesses can be tested at home, as fast as the computer goes. W P A 3 uses a new handshake, called S A E. A recording doesn't help, so every guess needs a live try with your router. And old traffic stays locked, even if the password leaks later.",
+   "show": "So with that recording, guesses can be tested at home, as fast as the computer goes. WPA3 uses a new handshake, called SAE. A recording doesn't help, so every guess needs a live try with your router. And old traffic stays locked, even if the password leaks later."
+  },
+  {
+   "type": "list",
+   "chip": "CHECK AT HOME",
+   "items": [
+    {
+     "text": "WPA3, or WPA2/WPA3 mode",
+     "color": "green"
+    },
+    {
+     "text": "Old devices still use WPA2",
+     "color": "yellow"
+    },
+    {
+     "text": "Long: 4-5 random words",
+     "color": "cyan"
+    }
+   ],
+   "say": "At home, open your router's Wi-Fi security. Pick W P A 3, or the W P A 2 slash 3 mode if old devices must still join. Those still use W P A 2, so on the job we treat that password as guessable: make it long, like four or five random words.",
+   "show": "At home, open your router's Wi-Fi security. Pick WPA3, or the WPA2/WPA3 mode if old devices must still join. Those still use WPA2, so on the job we treat that password as guessable: make it long, like 4 or 5 random words."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "WPA2: guessed offline",
+    "WPA3: every guess is live",
+    "Long password still matters"
+   ],
+   "say": "Subscribe, then go check that one Wi-Fi setting.",
+   "show": "Subscribe, then go check that one Wi-Fi setting."
+  }
+ ]
+}

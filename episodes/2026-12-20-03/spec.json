@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-20-03",
+ "youtube": {
+  "title": "ARP Explained: How Your Phone Finds Your Router",
+  "description": "Your phone knows the router's IP address, but Wi-Fi delivers by MAC address. How ARP asks \"who has 192.168.1.1?\" before the first packet, captured for real in my lab, and the ARP-table check engineers use when two devices fight over one IP.\n\n#arp #macaddress #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "arp",
+  "mac",
+  "who",
+  "is-at",
+  "table",
+  "duplicate",
+  "192.168.1.1"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "BEFORE THE FIRST PACKET",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan",
+     "note": "knows 192.168.1.1"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi",
+     "color": "yellow",
+     "note": "delivers by MAC"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "color": "pink",
+     "note": "MAC = ?"
+    }
+   ],
+   "packet": {
+    "label": "?",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Your phone knows your router's IP address. But Wi-Fi doesn't deliver by IP. It needs a hardware address. So how does the very first packet get there?",
+   "show": "Your phone knows your router's IP address. But Wi-Fi doesn't deliver by IP. It needs a hardware address. So how does the very first packet get there?"
+  },
+  {
+   "type": "flow",
+   "chip": "ARP",
+   "left": {
+    "icon": "phone",
+    "label": "Phone .23"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Router .1",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "who has .1?",
+     "dir": "right",
+     "at": 0.05,
+     "color": "yellow",
+     "travel": 1.2
+    },
+    {
+     "label": "me! MAC",
+     "dir": "left",
+     "at": 0.36,
+     "color": "green",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "saved in the ARP table",
+    "at": 0.62,
+    "color": "green"
+   },
+   "say": "It shouts to everyone on the network: who has one ninety-two, one sixty-eight, one, one? Only the router answers, with its MAC address. Your phone saves it, so it doesn't ask again for a while. That's A R P.",
+   "show": "It shouts to everyone on the network: who has 192.168.1.1? Only the router answers, with its MAC address. Your phone saves it, so it doesn't ask again for a while. That's ARP."
+  },
+  {
+   "type": "terminal",
+   "chip": "IN MY LAB",
+   "title": "packet-secrets lab · phone + router",
+   "typeUntil": 0.8,
+   "lines": [
+    "$ ping -c1 192.168.1.1",
+    "# heard on the link:",
+    "ARP, Request who-has 192.168.1.1 tell 192.168.1.23, length 28",
+    "ARP, Reply 192.168.1.1 is-at 02:52:74:72:30:01, length 28",
+    "$ ip neigh",
+    "192.168.1.1 lladdr 02:52:74:72:30:01 REACHABLE"
+   ],
+   "highlightLines": [
+    "who-has",
+    "is-at",
+    "REACHABLE"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, a phone pings its router for the first time. Before that ping, the link carries one question, who has dot one, and one answer, is at, with the MAC. Now the phone's table holds it.",
+   "show": "In my lab, a phone pings its router for the first time. Before that ping, the link carries one question, who-has .1, and one answer, is-at, with the MAC. Now the phone's table holds it."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "icon": "switch",
+   "color": "orange",
+   "big": "One IP, two MACs",
+   "sub": "the duplicate IP",
+   "subColor": "pink",
+   "say": "On the job, this table solves a classic. When two devices use the same IP, the MAC for that address keeps flipping, and connections drop on and off. Check it with ip neigh, or A R P, dash A, on Windows.",
+   "show": "On the job, this table solves a classic. When two devices use the same IP, the MAC for that address keeps flipping, and connections drop on and off. Check it with ip neigh, or arp -a on Windows."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for one network secret every day.",
+   "show": "Subscribe for one network secret every day."
+  }
+ ]
+}

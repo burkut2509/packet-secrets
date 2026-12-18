@@ -1,0 +1,6 @@
+$ ./wpa2 key sunflower99
+PMK b2f3e08fe355050cdac50648480222e7...
+$ ./wpa2 key sunflower98
+PMK 691daf10e08d62648e5750ea2f4d8cd3...
+$ ./wpa2 guess 1000
+1000 guesses in 1.1 s

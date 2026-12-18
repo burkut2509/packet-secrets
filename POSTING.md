@@ -245,3 +245,13 @@ rolling 24 h, not the calendar day, and Packet has no new Short on 12-17. The po
 It was a leftover of the old two-a-day plan. All posts now scheduled (12-17 20:33 to 12-20 18:52) are more than 24 h after the
 previous post of the same channel.
 When planning, count the 24 h margin from the LATEST post scheduled the day before, even if that one looks likely to be refused.
+
+### Update 2026-12-18 (Packet daily run, Fri 12-18 01:13)
+- Target day 2026-12-20 (12-18 and 12-19 already have a Packet post). W2 unreachable (limit 19:59 from 12-19 19:49, W2 ends 19:50),
+  so per "use the next window" the slot moves to W3: 01 "Subnet Mask Explained: What 255.255.255.0 Means" 22:41 (W3).
+- 02 "WPA2 vs WPA3: Can Your Wi-Fi Password Be Cracked?" and 03 "ARP Explained: How Your Phone Finds Your Router" = reserve
+  drafts (max 1 post/day). Picked subnet mask for the slot: home-device framing and a classic search keyword; WPA is a threat topic.
+- vidIQ: no credits left (call refused, nothing charged), so no keyword check this run.
+- No "From the field" case fitted today's three topics (unused cases are controller/AAA/SNMP/TLS); next run should use one.
+- Next Packet run: target 12-21, >= 22:51 under the 24 h 10 min margin (inside W3).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.

@@ -213,13 +213,27 @@
    "id": "2026-12-19-03",
    "title": "Port Forwarding: Who Can Reach Your Camera?",
    "topic": "Port forwarding: what opening a port at home really exposes"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "2026-12-20-01",
+   "title": "Subnet Mask Explained: What 255.255.255.0 Means",
+   "topic": "What is a subnet mask"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "2026-12-20-02",
+   "title": "WPA2 vs WPA3: Can Your Wi-Fi Password Be Cracked?",
+   "topic": "WPA2 vs WPA3: what changed in Wi-Fi security"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "2026-12-20-03",
+   "title": "ARP Explained: How Your Phone Finds Your Router",
+   "topic": "ARP: how your PC finds a MAC address for an IP"
   }
  ],
  "backlog": [
-  {
-   "topic": "What is a subnet mask",
-   "keyword": "subnet mask explained"
-  },
   {
    "topic": "What is BGP (how the internet routes between countries)",
    "keyword": "bgp explained"
@@ -229,16 +243,8 @@
    "keyword": "what is an api"
   },
   {
-   "topic": "ARP: how your PC finds a MAC address for an IP",
-   "keyword": "arp explained"
-  },
-  {
    "topic": "What is a VLAN (one switch, separate networks)",
    "keyword": "vlan explained"
-  },
-  {
-   "topic": "WPA2 vs WPA3: what changed in Wi-Fi security",
-   "keyword": "wpa2 vs wpa3"
   },
   {
    "topic": "HTTP/3 and QUIC: why the web moved to UDP",
@@ -247,6 +253,30 @@
   {
    "topic": "SSH explained: how engineers log into servers safely",
    "keyword": "ssh explained"
+  },
+  {
+   "topic": "Guest Wi-Fi: what it really separates from your devices",
+   "keyword": "guest wifi network"
+  },
+  {
+   "topic": "Why your phone uses a random MAC address on each Wi-Fi (private Wi-Fi address)",
+   "keyword": "private wifi address"
+  },
+  {
+   "topic": "What 'DNS server not responding' really means on your laptop",
+   "keyword": "dns server not responding"
+  },
+  {
+   "topic": "Why ethernet beats Wi-Fi for gaming (latency and jitter, not speed)",
+   "keyword": "ethernet vs wifi"
+  },
+  {
+   "topic": "What your router's admin page warning 'Not secure' means (self-signed certs)",
+   "keyword": "router login not secure"
+  },
+  {
+   "topic": "Why your smart TV / IoT devices should be on a separate network",
+   "keyword": "iot network separate"
   }
  ]
 }

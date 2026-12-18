@@ -1,0 +1,10 @@
+$ ip neigh
+(empty)
+$ ping -c1 192.168.1.1
+64 bytes from 192.168.1.1: icmp_seq=1 ttl=64 time=0.066 ms
+# heard on the link:
+ARP, Request who-has 192.168.1.1 tell 192.168.1.23, length 28
+ARP, Reply 192.168.1.1 is-at 02:52:74:72:30:01, length 28
+
+$ ip neigh
+192.168.1.1 lladdr 02:52:74:72:30:01 REACHABLE 
