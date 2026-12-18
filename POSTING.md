@@ -255,3 +255,12 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - No "From the field" case fitted today's three topics (unused cases are controller/AAA/SNMP/TLS); next run should use one.
 - Next Packet run: target 12-21, >= 22:51 under the 24 h 10 min margin (inside W3).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-18 (Just One Tiny Fix daily run, Fri 12-18 02:24)
+- Target day 2026-12-21 (12-18, 12-19 and 12-20 already have a JOTF post). W2 unreachable (limit 19:07 from 12-20 18:52, W2 ends 19:00),
+  so per "use the next window" the slot moves to W3: 02 "AI Meeting Notes Wrote Down What We Muttered" 23:26 (W3).
+- 01 "My Temporary Fix Just Turned 5 Years Old" and 03 "One Quick Favor Took My Whole Week" = reserve drafts (max 1 post/day).
+  JOTF now has 16 reserve drafts in Buffer.
+- vidIQ: no credits left (call refused, nothing charged), so no keyword check this run.
+- Next JOTF run: target 12-22, >= 23:41 under the 24 h 15 min margin (inside W3).
+- Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
