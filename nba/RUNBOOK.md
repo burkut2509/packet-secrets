@@ -41,3 +41,7 @@ but grew to 39.2 / 40.5 / 41.8 s. Plan the question inside the 40 s limit: drop 
 **Opening scene (daily review 2026-12-17):** 12-18-01 and 12-18-03 both open on the same `player` layout (back of a jersey, big number title).
 At most one Short per day opens on `player`; open the others on `hoop`, `balls`, `court`, `stat` or `compare`. The `hoop` opening of
 12-18-02 (question + the measured height on screen at 0.3 s) is the model. Length is back on target (37.3-40.1 s): keep it.
+**Closing question (daily review 2026-12-18, Buffer):** the question rule has brought 0 comments on every post since 12-15, and the
+"SIRA SENDE" scene is the same empty text frame in all six 12-19/12-20 Shorts. Keep the question but make it easy to answer: give 2-3
+named options on screen ("Kobe mi, Luka mı, Wemby mi?"), keep the scene <= 3.5 s, and pin the same options in the first line of
+the description. Facts: the 12-18 Kobe Short's "Adebayo 83 (2026)" line was re-checked and is correct.

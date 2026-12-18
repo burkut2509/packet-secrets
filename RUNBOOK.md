@@ -69,3 +69,11 @@ day's 3 Shorts; show the steps of the third on a `journey`, `chain` or `terminal
 followed well on both days: keep them.
 **Wrapped commands (daily review 2026-12-17):** until the renderer colours them correctly (/IMPROVEMENTS.md), keep every on-screen
 command short enough for one line; 12-19-02 opens on a command whose second half looks like the reply.
+**Labels and job cards (daily review 2026-12-18):** "IN MY LAB" is the chip of the lab scene in 14 of the last 18 Shorts and a
+`title` chip "ON THE JOB" appeared 5 times in 6 days (twice on 12-20), always icon + 2 lines while the voice talks for 6-8 s.
+Vary the chip wording (e.g. "TRY IT", "WHAT I SAW", "REAL OUTPUT", "YOUR TURN") and use a `title` job card at most once per day.
+When the job tip describes something that happens step by step (a wrong mask, a duplicate IP), show it on `journey`, `flow` or
+`terminal` instead, and keep any `title` scene to <= 4 s of voice.
+**From the field (daily review 2026-12-18, Buffer views):** the enterprise-only case (SNMPv2c→v3, 12-16) got 91 views after 2 days
+while home topics get 280-460. Use a field case only when it can be told through something the viewer has at home or on the phone;
+the enterprise-only cases (controller, AAA, SNMP) at most once a week, not every second day.

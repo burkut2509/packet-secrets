@@ -26,3 +26,7 @@ At most one Short per day ends that way; put the other punchlines at the desk, o
 **First beat (daily review 2026-12-17):** 12-16-03 (posted 12-17), 12-18-01 and 12-20-01 all open on the same picture: Dev left and ops
 right, standing still on the blue `talk` set. At most one Short per day opens on `talk`, and never with the same line-up and
 sides as the last `talk` opening; prefer opening on the prop the joke is about (laptop text, whiteboard, plant).
+**Desk openings and static endings (daily review 2026-12-18):** 12-20-02, 12-21-01 and 12-21-03 all open on the same frame: Dev alone
+at the desk, window + clock left, laptop right. At most one Short per day opens on that picture; open the others on a close prop, a
+meeting or a different character. Never hold the same two-person shot for more than ~6 s at the end (12-21-03 ends on ~13.6 s of ops +
+Dev standing): cut to the prop/laptop for the punchline, or end sooner. Laptop text that carries the joke must be short (<= 5 words).
