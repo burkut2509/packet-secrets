@@ -262,16 +262,34 @@ def scene_chain(d, sc, t, dur):
             if p.get("label"):
                 d.text((x - 150 * s - 10, y), p["label"], font=fit_font(d, p["label"], "mono", 44, x - 150 * s - 30), fill=col(p.get("color"), "orange"), anchor="rm")
 
+def dim_c(c, k=0.4):  # colour faded toward the background (k=1: full colour)
+    return tuple(int(lerp(BG[j], c[j], k)) for j in range(3))
+FIRST_ALL_BY = 0.25  # s; in a Short's first scene every card/row starts by then, so all is fully on screen by ~0.5 s
+
+def reveal_at(sc, dur, i, n, default):
+    """Start time (s) of card/row i: spec `delays` (fractions of the scene) or the default; capped in scene 1."""
+    dl = sc.get("delays") or []
+    at = (dl[i] if i < len(dl) else default) * dur
+    if i == 0 and sc.get("type") == "compare": at = 0.0  # first card always on screen at t=0
+    if sc.get("_first"): at = min(at, FIRST_ALL_BY * i / max(1, n - 1))
+    return max(0.0, at)
+
 def scene_compare(d, sc, t, dur):
-    dl = sc.get("delays", [0.15, 0.45])  # nba: [0, 0.05] when the compare is the hook (cards on screen at once)
-    sides = (("left", 280, 0.0), ("right", 800, dl[1]))
+    """Two cards. `delays`: [left, right] (fractions of the scene; left is always 0). A card not on yet is drawn as a
+    dim outline with its head readable (body hidden), so the band is never half empty; scene 1 shows both by ~0.5 s."""
+    sides = (("left", 280, 0.0), ("right", 800, 0.45))
     hw, ch = 250, BAND_BOT - BAND_TOP - 60  # two cards fill the band (500 x ~910 px each)
-    for side, cx, delay in sides:
+    for k, (side, cx, default) in enumerate(sides):
         b = sc.get(side)
         if not b: continue
-        a = enter(t, delay * dur)
-        if a <= 0: continue
+        at = reveal_at(sc, dur, k, 2, default)
         c = col(b.get("color"), "pink" if side == "left" else "green")
+        if t < at:  # ghost: outline + head, lights up when spoken
+            rr(d, (cx - hw, BAND_TOP, cx + hw, BAND_TOP + ch), 40, fill=(26, 18, 15), outline=dim_c(c, 0.45), width=5)
+            fh, hl_ = wrap_text(d, tr_upper(b["head"]), "Inter-Black.otf", 88, 2 * hw - 50, 2, 48)
+            draw_block(d, cx, BAND_TOP + 40, fh, hl_, dim_c(c, 0.55), 1.05)
+            continue
+        a = enter(t, at)
         top = BAND_TOP + (1 - a) * 60
         rr(d, (cx - hw, top, cx + hw, top + ch), 40, fill=(16, 26, 52), outline=c, width=7)
         fh, hl_ = wrap_text(d, tr_upper(b["head"]), "Inter-Black.otf", 88, 2 * hw - 50, 2, 48)
@@ -300,16 +318,21 @@ def scene_compare(d, sc, t, dur):
         ctext(d, (W/2, vy), "VS", font("Inter-Black.otf", 44), WHITE)
 
 def scene_list(d, sc, t, dur):
+    """Numbered rows. `delays`: per-row start (fraction of the scene). Rows not spoken yet show as dim numbered outlines."""
     items = sc["items"][:5]; n = max(1, len(items))
     gap = min(240, (BAND_BOT - BAND_TOP) / n); box = min(140, gap - 36)
     y0 = BAND_TOP + ((BAND_BOT - BAND_TOP) - gap * n) / 2
     for i, it in enumerate(items):
-        at = 0.0 if i == 0 else (0.1 + i * (0.75 / max(1, len(items)))) * dur
-        if t < at: continue
-        a = enter(t, at)
+        at = reveal_at(sc, dur, i, n, 0.0 if i == 0 else 0.1 + i * (0.75 / n))
         yc = y0 + i * gap + gap / 2
-        x0 = 60 + (1 - a) * 80
         c = col(it.get("color") if isinstance(it, dict) else None, "cyan")
+        if t < at:  # ghost row: numbered outline, text hidden until it is spoken
+            rr(d, (60, yc - box / 2, 60 + box, yc + box / 2), 32, outline=dim_c(c, 0.5), width=5)
+            ctext(d, (60 + box / 2, yc), str(i + 1), font("Inter-Black.otf", int(box * 0.6)), dim_c(c, 0.5))
+            d.line([(60 + box + 40, yc), (W - 160, yc)], fill=dim_c(DIM, 0.35), width=4)
+            continue
+        a = enter(t, at)
+        x0 = 60 + (1 - a) * 80
         label = it["text"] if isinstance(it, dict) else it
         rr(d, (x0, yc - box / 2, x0 + box, yc + box / 2), 32, fill=c)
         ctext(d, (x0 + box / 2, yc), str(i + 1), font("Inter-Black.otf", int(box * 0.6)), BG)
@@ -773,6 +796,7 @@ def tts(spec, outdir):
 
 def render(spec_path, only_preview=False):
     spec_path = Path(spec_path); spec = json.loads(spec_path.read_text())
+    if spec["scenes"]: spec["scenes"][0]["_first"] = True  # hook scene: everything on screen by ~0.5 s
     outdir = spec_path.parent; work = outdir / ".work"; work.mkdir(exist_ok=True)
     endcards.prepare(spec, spec_path)
     hl = {w.lower() for w in spec.get("highlight", [])}

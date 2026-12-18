@@ -298,21 +298,22 @@ def scene_journey(d, sc, t, dur):
     if cur is None: cur = (along(0, 0, pill(labs[0])), 0, 0)
     for i, nd in enumerate(nodes):
         on = t >= arrive.get(i, 1e9); blocked = stop is not None and i == last
-        c = col(nd.get("color"), "cyan"); c = c if on else tuple(int(lerp(BG[j], c[j], 0.45)) for j in range(3))
+        off = 0.72 if sc.get("_first") else 0.45  # scene 1: waiting stops must already read clearly
+        c = col(nd.get("color"), "cyan"); c = c if on else tuple(int(lerp(BG[j], c[j], off)) for j in range(3))
         age = t - arrive.get(i, 1e9)
         if 0 <= age < 0.5 and i > 0:  # arrival pulse
             r = (95 + 110 * ease(age / 0.5)) * s; w = max(2, int(12 * (1 - age / 0.5)))
             d.ellipse((xs[i] - r, cy[i] - r, xs[i] + r, cy[i] + r), outline=c, width=w)
         d.rectangle((xs[i] - half(i) + 4, ys[i] - (24 if nd.get("icon") == "router" else 112) * s, xs[i] + half(i) - 4, ys[i] + 72 * s), fill=BG)  # cable ends at the icon
         icon(d, nd.get("icon"), xs[i], ys[i], c, s * (1.0 + 0.12 * max(0, 1 - abs(age - 0.12) / 0.2)))
-        y = ys[i] + 84 * s; tc = WHITE if on else (150, 162, 196)
+        y = ys[i] + 84 * s; tc = WHITE if on else ((205, 213, 236) if sc.get("_first") else (150, 162, 196))
         if nd.get("label"):
             f, ls = wrap_text(d, nd["label"], "Inter-Black.otf", 56 if n < 5 else 50, 400, 1, 42)
             y = draw_block(d, xs[i], y, f, ls, tc, 1.08)
         if nd.get("note") and n < 6 and (not sc.get("reveal") or on):
             room = 2 if n <= 3 or (n == 4 and i >= 2) else 1  # a 2nd line would touch the next cable
             f, ls = wrap_text(d, nd["note"], "Inter-SemiBold.otf", 44, 400, room, 38 if room == 1 else MIN_TXT)
-            draw_block(d, xs[i], y, f, ls, c if on else (120, 134, 170), 1.08)
+            draw_block(d, xs[i], y, f, ls, c if on or sc.get("_first") else (120, 134, 170), 1.08)
         if blocked and on:  # the packet is dropped here
             q = 46 * enter(t, arrive[i]); bx, by = xs[i] - 150 * s - 20, cy[i]
             d.ellipse((bx - q, by - q, bx + q, by + q), fill=COLORS["pink"])
@@ -329,15 +330,33 @@ def scene_journey(d, sc, t, dur):
         else:
             r = 30 + 3 * math.sin(t * 9); d.ellipse((px - r, py - r, px + r, py + r), fill=c, outline=BG, width=6)
 
+def dim_c(c, k=0.4):  # colour faded toward the background (k=1: full colour)
+    return tuple(int(lerp(BG[j], c[j], k)) for j in range(3))
+FIRST_ALL_BY = 0.25  # s; in a Short's first scene every card/row starts by then, so all is fully on screen by ~0.5 s
+
+def reveal_at(sc, dur, i, n, default):
+    """Start time (s) of card/row i: spec `delays` (fractions of the scene) or the default; capped in scene 1."""
+    dl = sc.get("delays") or []
+    at = (dl[i] if i < len(dl) else default) * dur
+    if sc.get("_first"): at = min(at, FIRST_ALL_BY * i / max(1, n - 1))
+    return max(0.0, at)
+
 def scene_compare(d, sc, t, dur):
+    """Two cards. `delays`: [left, right] start (fraction of the scene, default [0, 0.45]). A card that is not on yet is
+    drawn as a dim outline with its head readable (body hidden), so the band is never half empty."""
     sides = (("left", 280, 0.0), ("right", 800, 0.45))
     hw, ch = 250, BAND_BOT - BAND_TOP - 60  # two cards fill the band (500 x ~910 px each)
-    for side, cx, delay in sides:
+    for k, (side, cx, default) in enumerate(sides):
         b = sc.get(side)
         if not b: continue
-        a = enter(t, delay * dur)
-        if a <= 0: continue
+        at = reveal_at(sc, dur, k, 2, default)
         c = col(b.get("color"), "pink" if side == "left" else "green")
+        if t < at:  # ghost: outline + head, lights up when spoken
+            rr(d, (cx - hw, BAND_TOP, cx + hw, BAND_TOP + ch), 40, fill=(13, 19, 40), outline=dim_c(c, 0.45), width=5)
+            fh, hl_ = wrap_text(d, str(b["head"]).upper(), "Inter-Black.otf", 88, 2 * hw - 50, 2, 48)
+            draw_block(d, cx, BAND_TOP + 40, fh, hl_, dim_c(c, 0.55), 1.05)
+            continue
+        a = enter(t, at)
         top = BAND_TOP + (1 - a) * 60
         rr(d, (cx - hw, top, cx + hw, top + ch), 40, fill=(16, 26, 52), outline=c, width=7)
         fh, hl_ = wrap_text(d, str(b["head"]).upper(), "Inter-Black.otf", 88, 2 * hw - 50, 2, 48)
@@ -363,16 +382,21 @@ def scene_compare(d, sc, t, dur):
         ctext(d, (W/2, vy), "VS", font("Inter-Black.otf", 44), WHITE)
 
 def scene_list(d, sc, t, dur):
+    """Numbered rows. `delays`: per-row start (fraction of the scene). Rows not spoken yet show as dim numbered outlines."""
     items = sc["items"][:5]; n = max(1, len(items))
     gap = min(240, (BAND_BOT - BAND_TOP) / n); box = min(140, gap - 36)
     y0 = BAND_TOP + ((BAND_BOT - BAND_TOP) - gap * n) / 2
     for i, it in enumerate(items):
-        at = 0.0 if i == 0 else (0.1 + i * (0.75 / max(1, len(items)))) * dur
-        if t < at: continue
-        a = enter(t, at)
+        at = reveal_at(sc, dur, i, n, 0.0 if i == 0 else 0.1 + i * (0.75 / n))
         yc = y0 + i * gap + gap / 2
-        x0 = 60 + (1 - a) * 80
         c = col(it.get("color") if isinstance(it, dict) else None, "cyan")
+        if t < at:  # ghost row: numbered outline, text hidden until it is spoken
+            rr(d, (60, yc - box / 2, 60 + box, yc + box / 2), 32, outline=dim_c(c, 0.5), width=5)
+            ctext(d, (60 + box / 2, yc), str(i + 1), font("Inter-Black.otf", int(box * 0.6)), dim_c(c, 0.5))
+            d.line([(60 + box + 40, yc), (W - 160, yc)], fill=dim_c(DIM, 0.35), width=4)
+            continue
+        a = enter(t, at)
+        x0 = 60 + (1 - a) * 80
         label = it["text"] if isinstance(it, dict) else it
         rr(d, (x0, yc - box / 2, x0 + box, yc + box / 2), 32, fill=c)
         ctext(d, (x0 + box / 2, yc), str(i + 1), font("Inter-Black.otf", int(box * 0.6)), BG)
@@ -551,6 +575,7 @@ def tts(spec, outdir):
 
 def render(spec_path, only_preview=False):
     spec_path = Path(spec_path); spec = json.loads(spec_path.read_text())
+    if spec["scenes"]: spec["scenes"][0]["_first"] = True  # hook scene: everything on screen by ~0.5 s
     outdir = spec_path.parent; work = outdir / ".work"; work.mkdir(exist_ok=True)
     endcards.prepare(spec, spec_path)
     hl = {w.lower() for w in spec.get("highlight", [])}

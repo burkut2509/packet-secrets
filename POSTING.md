@@ -277,3 +277,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   may be refused. Not changed by this run.
 - Next run: target 12-20, >= 21:08 under the 24 h 10 min margin (18 min past W3).
 - Windows, the cap rule and Shorts per day NOT changed: Kutay to decide. Not Monday: no weekly window review.
+
+### Update 2026-12-18 (night studio, Fri 12-18 05:45): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 -> extra day for nba1o1, target day 2026-12-20 (first day without an nba post).
+- Org already had 9/10 scheduled posts ("never queue more than 9"), so all three are Buffer DRAFTS, not scheduled:
+  01 "Giannis: Sokakta Gözlük Sattı, Finalde 50 Attı" -> planned 12-20 21:13 (W3 ends 20:50; limit 21:08 = 24 h 10 min after 12-19 20:58;
+  W1/W2 of 12-20 are inside 24 h of the 12-19 post). The draft already carries this dueAt.
+  02 "Smaç Neden 9 Sezon Yasaktı? Lew Alcindor Kuralı" and 03 "Clear Path Faul: Neden 2 Atış Artı Top?" = reserve drafts (max 1 post/day).
+- The next nba1o1 daily run (12-19 03:36) must schedule draft 01 for 12-20 21:13 FIRST (the 12-18 posts will have gone out by then,
+  freeing org slots) and then target 12-21 (>= 21:23 under the 24 h 10 min margin).
+- vidIQ: not used (no credits left in earlier runs). Windows, the cap rule and Shorts per day NOT changed.
