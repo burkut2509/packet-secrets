@@ -169,20 +169,37 @@
    "premise": "'Let's circle back' (nobody ever circles back)",
    "date": "2026-12-20",
    "title": "\"Let's Circle Back\" (So We Actually Did)"
+  },
+  {
+   "premise": "Dev's 'temporary' workaround turns five years old and gets a birthday party",
+   "date": "2026-12-21",
+   "title": "My Temporary Fix Just Turned 5 Years Old"
+  },
+  {
+   "premise": "The AI meeting notes that record what everyone muttered",
+   "date": "2026-12-21",
+   "title": "AI Meeting Notes Wrote Down What We Muttered"
+  },
+  {
+   "premise": "The 'small favor' that becomes your whole week",
+   "date": "2026-12-21",
+   "title": "One Quick Favor Took My Whole Week"
   }
  ],
  "backlog": [
   "The coworker who microwaves fish",
   "Monday 9 AM vs Friday 5 PM energy",
   "Daily stand-up that is actually a sit-down for an hour",
-  "The 'small favor' that becomes your whole week",
   "Company 'pizza party' instead of a raise",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
   "The emergency meeting about having too many meetings",
   "The password written on a sticky note on the monitor of the security team",
-  "Dev's 'temporary' workaround turns five years old and gets a birthday party",
-  "The AI meeting notes that record what everyone muttered",
-  "The ergonomic chair that needs a 40-page manual and a certification"
+  "The ergonomic chair that needs a 40-page manual and a certification",
+  "The out-of-office auto-reply that replies to itself all weekend",
+  "Dev's code review comment 'nit:' that becomes a 300-comment thread",
+  "The standing desk stuck at the highest setting during an all-day call",
+  "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
+  "The calendar shows Dev free, so he gets booked for lunch with himself"
  ]
 }

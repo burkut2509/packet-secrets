@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-21-01",
+ "youtube": {
+  "title": "My Temporary Fix Just Turned 5 Years Old",
+  "description": "\"Delete by Friday,\" said the comment. Five years ago. The boss finally ordered it gone, and found out what it was holding up.\n\n#officehumor #developerlife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "TEMP FIX\nDELETE BY\nFRIDAY (2021)",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "DELETE",
+     "BY",
+     "FRIDAY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Delete by Friday, it says. I wrote that five years ago."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "HAPPY",
+     "5TH",
+     "BIRTHDAY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Happy fifth birthday to your temporary fix!"
+    },
+    {
+     "who": "dev",
+     "text": "Please don't sing."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:30",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "TODAY: DELETE",
+    "THE TEMPORARY FIX"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "DELETE",
+     "IT",
+     "TODAY"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Five years? Delete it today. That's an order."
+    },
+    {
+     "who": "dev",
+     "text": "Okay. But nobody knows what it holds up."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:41",
+   "coffee": 1,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PAYROLL: DOWN\nLOGIN: DOWN\nCOFFEE: DOWN",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "COFFEE:",
+     "DOWN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Payroll. Logins. And somehow, the coffee machine."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:45",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PERMANENT\nFIX (2026)",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BY",
+     "FRIDAY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Put it back. And call it permanent."
+    },
+    {
+     "who": "dev",
+     "text": "Sure. I'll clean it up by Friday."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe before Friday."
+    }
+   ]
+  }
+ ]
+}

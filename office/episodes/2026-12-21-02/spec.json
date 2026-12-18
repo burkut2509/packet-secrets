@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-21-02",
+ "youtube": {
+  "title": "AI Meeting Notes Wrote Down What We Muttered",
+  "description": "The new AI note-taker writes down every word. Even the quiet ones. Then it emailed the whole company.\n\n#officehumor #ai #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "AI NOTES: ON",
+    "RECORDING EVERY WORD"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "EVEN",
+     "WHISPERS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Our new AI writes down every word. Even whispers!"
+    },
+    {
+     "who": "dev",
+     "text": "This could have been an email."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 2,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "AI NOTES:\nDEV: \"COULD HAVE\nBEEN AN EMAIL\"",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "SENT",
+     "TO",
+     "EVERYONE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It sent the notes. To the whole company."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:02",
+   "coffee": 2,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PAGE 2:\nBOSS (QUIET):\n\"I'LL TAKE CREDIT\"",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "PAGE",
+     "TWO"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Wait. Page two. The boss muttered as well."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "11:00",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "AI NOTES: OFF",
+    "(FOREVER)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "AI:",
+     "OFF"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Effective now, the AI is off. Forever."
+    },
+    {
+     "who": "dev",
+     "text": "Did it write that down?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "11:01",
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "BACKUP AI NOTES:",
+    "BOSS: \"TURN IT OFF",
+    "BEFORE IT HEARS ME\""
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BACKUP",
+     "AI"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The AI was off. The backup AI was not."
+    },
+    {
+     "who": "boss",
+     "text": "There's a backup?"
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. It's taking notes."
+    }
+   ]
+  }
+ ]
+}

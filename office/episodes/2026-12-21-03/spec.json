@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-21-03",
+ "youtube": {
+  "title": "One Quick Favor Took My Whole Week",
+  "description": "\"Quick favor? Two minutes.\" Twenty-three tickets later, somebody won employee of the month. It wasn't Dev.\n\n#officehumor #worklife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:10",
+   "day": "MONDAY",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "OPS: QUICK\nFAVOR? 2 MIN",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "2",
+     "MINUTES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "A quick favor? Two minutes? Sure, why not."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "11:00",
+    "19:40"
+   ],
+   "day": "TUESDAY",
+   "coffee": [
+    1,
+    6
+   ],
+   "mess": [
+    0.1,
+    0.8
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "FAVORS\nFROM OPS: 23",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "23",
+     "FAVORS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then her VPN. Her printer. Her mom's laptop."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "20:15",
+   "day": "THURSDAY",
+   "coffee": 6,
+   "mess": 0.8,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "NEW JOB TITLE:\nOPS PERSONAL\nIT SUPPORT",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "NEW",
+     "TITLE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Somebody changed my job title. In the company directory."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.8,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "EMPLOYEE",
+     "AWARD"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Great news! I'm employee of the month. For fixing everything!"
+    },
+    {
+     "who": "dev",
+     "text": "You fixed everything?"
+    },
+    {
+     "who": "coworker",
+     "text": "Well. I asked."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "mess": 0.8,
+   "sfx": [
+    "sad"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "PRIZE:",
+     "YOU"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "And the prize is a personal IT helper!"
+    },
+    {
+     "who": "dev",
+     "text": "Nice. Who?"
+    },
+    {
+     "who": "coworker",
+     "text": "You."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I have twenty-three tickets."
+    }
+   ]
+  }
+ ]
+}
