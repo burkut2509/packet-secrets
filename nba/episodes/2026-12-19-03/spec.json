@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-19-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Üçlük Çizgisi NBA'ye Neden 1979'da Geldi?",
+  "categoryId": "17",
+  "description": "Sence tarihin en iyi üçlük atıcısı kim? Yorumlara yaz.\n\nRakip lig ABA üçlük çizgisini 1967'de getirdi: amaç kısa oyunculara şans vermek ve seyirciyi heyecanlandırmaktı. ABA ile NBA 1976'da birleşti ve NBA çizgiyi 1979-80 sezonunda bir yıllık deneme olarak kabul etti. İlk üçlüğü 12 Ekim 1979'da Boston Celtics'ten Chris Ford attı.\n\n#nba #basketbol #shorts #neden #basketboltarihi"
+ },
+ "highlight": [
+  "bin",
+  "on",
+  "iki",
+  "ABA",
+  "deneme",
+  "Ford",
+  "numara",
+  "kim"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Three-point_field_goal",
+  "https://www.nba.com/article/2017/02/21/history-3-pointer-evolution-nba-game-larry-bird-stephen-curry-james-harden",
+  "https://www.nba.com/news/this-day-in-history-oct-12-the-first-3-point-field-goal",
+  "https://finance.yahoo.com/news/hit-first-three-pointer-nba-150453501.html"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "NEDEN BU KADAR GEÇ?",
+   "name": "12 YIL GECİKME",
+   "sub": "üçlük çizgisi",
+   "items": [
+    {
+     "value": "1967",
+     "label": "ABA'da",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1979",
+     "label": "NBA'de",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Üçlük çizgisi En Bi Ey'e ancak bin dokuz yüz yetmiş dokuzda geldi. Oysa başka bir ligde on iki yıldır vardı.",
+   "show": "Üçlük çizgisi NBA'ye ancak 1979'da geldi. Oysa başka bir ligde 12 yıldır vardı."
+  },
+  {
+   "type": "compare",
+   "chip": "1967 · ABA",
+   "left": {
+    "head": "ABA",
+    "big": "3",
+    "lines": [
+     "üçlük var"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "NBA",
+    "big": "2",
+    "lines": [
+     "üçlük yok"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "O lig Ey Bi Ey'di. Amaç, kısa oyunculara şans vermekti.",
+   "show": "O lig ABA'ydı. Amaç, kısa oyunculara şans vermekti."
+  },
+  {
+   "type": "stat",
+   "chip": "1976 · BİRLEŞME",
+   "name": "ABA + NBA",
+   "sub": "iki lig tek lig oldu",
+   "items": [
+    {
+     "value": "1976",
+     "label": "birleşme",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1979",
+     "label": "bir yıllık deneme",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Bu iki lig yetmiş altıda birleşti. Üç yıl sonra En Bi Ey, çizgiyi bir yıllık deneme olarak kabul etti.",
+   "show": "Bu iki lig 1976'da birleşti. 3 yıl sonra NBA, çizgiyi bir yıllık deneme olarak kabul etti."
+  },
+  {
+   "type": "court",
+   "chip": "12 EKİM 1979",
+   "highlight": "three",
+   "label": "İLK ÜÇLÜK: CHRIS FORD",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.86,
+     "y": 0.5,
+     "team": "a",
+     "label": "42",
+     "ball": true
+    },
+    {
+     "x": 0.72,
+     "y": 0.42,
+     "team": "b",
+     "label": "3"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.84,
+      0.48
+     ],
+     "to": [
+      0.52,
+      0.14
+     ],
+     "at": 0.3,
+     "color": "yellow"
+    }
+   ],
+   "say": "İlk üçlüğü yetmiş dokuzda, Boston'dan Kris Ford attı.",
+   "show": "İlk üçlüğü 1979'da, Boston'dan Ford attı."
+  },
+  {
+   "type": "compare",
+   "chip": "İLK YILLAR",
+   "left": {
+    "head": "1979",
+    "lines": [
+     "deneme",
+     "'numara' dendi"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "80'lerin sonu",
+    "lines": [
+     "önemli bir koz"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Çoğu kişi bunu bir numara sandı. Ama seksenlerin sonunda takımların önemli bir kozu oldu.",
+   "show": "Çoğu kişi bunu bir numara sandı. Ama 80'lerin sonunda takımların önemli bir kozu oldu."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "EN İYİ ÜÇLÜK ATICISI?",
+   "sub": "tarihin en iyisi kim",
+   "subColor": "yellow",
+   "say": "Sence tarihin en iyi üçlük atıcısı kim? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "teaser",
+   "next": "Clear path faul nedir?",
+   "say": "Sıradaki kural için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-19-02",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Savunmada 3 Saniye: Kimseyi Tutmazsan Teknik",
+  "categoryId": "17",
+  "description": "Sence bu kural en çok hangi pivotu zorladı? Yorumlara yaz.\n\nNBA'de bir savunma oyuncusu, bir kol mesafesindeki rakibi tutmuyorsa boyalı alanda en fazla 3 saniye kalabilir. Cezası teknik faul: rakip 1 serbest atış kullanır ve top yine onda kalır. Kural 2001-02 sezonunda, alan savunması serbest bırakıldığında geldi.\n\n#nba #basketbol #shorts #kurallar #3saniye"
+ },
+ "highlight": [
+  "teknik",
+  "üç",
+  "kol",
+  "bir",
+  "iki",
+  "pivotu",
+  "serbest"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-10-violations-and-penalties",
+  "https://en.wikipedia.org/wiki/Defensive_three-second_violation",
+  "https://www.espn.com/nba/news/2001/0412/1172176.html",
+  "https://official.nba.com/rule-no-12-fouls-and-penalties"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TAHMİN ET",
+   "highlight": "paint",
+   "label": "KİMSEYİ TUTMUYOR",
+   "labelColor": "yellow",
+   "timer": {
+    "from": 3,
+    "to": 0,
+    "span": 0.9
+   },
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.3,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.15,
+     "y": 0.62,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    },
+    {
+     "x": 0.85,
+     "y": 0.55,
+     "team": "a",
+     "label": "4"
+    },
+    {
+     "x": 0.8,
+     "y": 0.62,
+     "team": "b",
+     "label": "4"
+    }
+   ],
+   "say": "Bu savunmacı boyalı alanda kimseyi tutmadan bekliyor. Üç saniye dolunca ne olur?"
+  },
+  {
+   "type": "court",
+   "chip": "KURAL",
+   "highlight": "paint",
+   "label": "TEKNİK FAUL",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.3,
+     "team": "b",
+     "label": "5"
+    },
+    {
+     "x": 0.15,
+     "y": 0.62,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    }
+   ],
+   "say": "Teknik faul. Savunmacı, birini yakından tutmuyorsa boyalı alanda en fazla üç saniye kalabilir."
+  },
+  {
+   "type": "court",
+   "chip": "SAYIM DURUR",
+   "highlight": "paint",
+   "label": "KOL MESAFESİNDE TUT",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.62,
+     "y": 0.62,
+     "team": "a",
+     "label": "5",
+     "to": [
+      0.55,
+      0.32
+     ],
+     "at": 0.05,
+     "travel": 1.0
+    },
+    {
+     "x": 0.45,
+     "y": 0.3,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.1,
+     "travel": 0.8
+    },
+    {
+     "x": 0.15,
+     "y": 0.62,
+     "team": "a",
+     "label": "1",
+     "ball": true
+    }
+   ],
+   "say": "Kol mesafesindeki bir rakibi tutarsa sayım durur. Alandan tamamen çıkınca da sayım yeniden başlar."
+  },
+  {
+   "type": "stat",
+   "chip": "CEZASI",
+   "name": "TEKNİK FAUL",
+   "sub": "hücum eden takım için",
+   "items": [
+    {
+     "value": "1",
+     "label": "serbest atış",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "TOP",
+     "label": "yine hücumda",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Rakip bir serbest atış kullanır ve top yine hücum eden takımda kalır."
+  },
+  {
+   "type": "compare",
+   "chip": "2001-02 SEZONU",
+   "left": {
+    "head": "Önce",
+    "lines": [
+     "alan savunması",
+     "yasak"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "Sonra",
+    "lines": [
+     "alan savunması serbest",
+     "savunmada 3 saniye"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Kural iki bin birde geldi. Alan savunması serbest olunca, uzunlar potanın altına park etmesin diye.",
+   "show": "Kural 2001'de geldi. Alan savunması serbest olunca, uzunlar potanın altına park etmesin diye."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "HANGİ PİVOT?",
+   "sub": "bu kural en çok kimi zorladı",
+   "subColor": "yellow",
+   "say": "Sence bu kural en çok hangi pivotu zorladı? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Hangi pivot?",
+   "say": "Kuralları öğrenmek için abone ol."
+  }
+ ]
+}

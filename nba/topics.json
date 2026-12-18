@@ -209,6 +209,27 @@
    "date": "2026-12-18",
    "id": "2026-12-18-03",
    "title": "Teknik Faul Nedir? Tek Sezonda 41 Kez Aldı"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Shai Gilgeous-Alexander: MVP ve şampiyonluk aynı sezon (2024-25)",
+   "date": "2026-12-19",
+   "id": "2026-12-19-01",
+   "title": "Shai Gilgeous-Alexander: Tek Sezonda 4 Zirve"
+  },
+  {
+   "format": "Kural",
+   "topic": "Savunma 3 saniye kuralı",
+   "date": "2026-12-19",
+   "id": "2026-12-19-02",
+   "title": "Savunmada 3 Saniye: Kimseyi Tutmazsan Teknik"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Üçlük çizgisi NBA'ye neden 1979'da geldi?",
+   "date": "2026-12-19",
+   "id": "2026-12-19-03",
+   "title": "Üçlük Çizgisi NBA'ye Neden 1979'da Geldi?"
   }
  ],
  "backlog": [
@@ -216,10 +237,6 @@
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
    "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed"
-  },
-  {
-   "format": "Kural",
-   "topic": "Savunma 3 saniye kuralı"
   },
   {
    "format": "Kural",
@@ -234,12 +251,9 @@
    "topic": "Tek sezonda en çok galibiyet (Warriors 73-9, 2015-16)"
   },
   {
-   "format": "Oyuncu",
-   "topic": "Shai Gilgeous-Alexander: MVP ve şampiyonluk aynı sezon (2024-25)"
-  },
-  {
    "format": "Neden?",
-   "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?"
+   "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use"
   },
   {
    "format": "Rekor",
@@ -249,10 +263,6 @@
   {
    "format": "Oyuncu",
    "topic": "Giannis Antetokounmpo: Atina sokaklarından MVP'ye"
-  },
-  {
-   "format": "Neden?",
-   "topic": "Üçlük çizgisi NBA'ye neden 1979'da geldi?"
   },
   {
    "format": "Oyuncu",
@@ -267,6 +277,18 @@
   {
    "format": "Neden?",
    "topic": "Smaç neden bir dönem yasaktı? (NCAA 1967-76)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dirk Nowitzki: 21 sezon aynı takım ve 2011 şampiyonluğu"
+  },
+  {
+   "format": "Kural",
+   "topic": "Flagrant faul 1 ve 2: fark ne?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Kareem Abdul-Jabbar: skyhook ve 6 MVP"
   }
  ]
 }

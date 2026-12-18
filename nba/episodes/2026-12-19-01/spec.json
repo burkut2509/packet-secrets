@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-19-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Shai Gilgeous-Alexander: Tek Sezonda 4 Zirve",
+  "categoryId": "17",
+  "description": "Sence bu dörtlüyü yapacak sıradaki oyuncu kim? Yorumlara yaz.\n\nShai Gilgeous-Alexander 2018 draftında 11. sıradan seçildi ve aynı gece takas edildi. 2024-25'te maç başına 32,7 sayıyla sayı kralı ve MVP oldu, Oklahoma City Thunder'la şampiyonluğu ve Final MVP ödülünü de aldı. Bunu aynı sezonda ondan önce sadece Kareem Abdul-Jabbar, Michael Jordan ve Shaquille O'Neal yapmıştı.\n\n#nba #basketbol #shorts #sga #okcthunder"
+ },
+ "highlight": [
+  "dört",
+  "on",
+  "birinci",
+  "otuz",
+  "yedinci",
+  "yirmi",
+  "kim",
+  "MVP"
+ ],
+ "sources": [
+  "https://www.nba.com/news/kia-nba-most-valuable-player-award-2024-25-shai-gilgeous-alexander",
+  "https://www.nba.com/news/2024-25-nba-scoring-champion-shai-gilgeous-alexander",
+  "https://www.espn.ph/nba/story/_/id/45568616/nba-championship-mvp-scoring-champions-list",
+  "https://www.si.com/nba/sga-fourth-nba-player-sweep-season-finals-mvps-scoring-title",
+  "https://www.nba.com/clippers/la-clippers-acquire-draft-rights-shai-gilgeous-alexander",
+  "https://abc7.com/post/clippers-trade-miles-bridges-to-hornets-for-shai-gilgeous-alexander/3634295/",
+  "https://www.nba.com/thunder/news/acquisitions-190710"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "GILGEOUS-ALEXANDER",
+   "number": 2,
+   "skin": "dark",
+   "team": {
+    "abbr": "OKC",
+    "c1": [
+     0,
+     125,
+     195
+    ],
+    "c2": [
+     239,
+     59,
+     36
+    ]
+   },
+   "chip": "2024-25 SEZONU",
+   "name": "4 ZİRVE, 1 SEZON",
+   "sub": "MVP · sayı kralı · şampiyon · Final MVP",
+   "say": "Aynı sezonda MVP, sayı kralı, şampiyon ve Final MVP. Bunu sadece dört oyuncu yaptı."
+  },
+  {
+   "type": "stat",
+   "chip": "2018 DRAFTI",
+   "name": "11. SIRA",
+   "sub": "aynı gece takas edildi",
+   "items": [
+    {
+     "value": "11.",
+     "label": "draft sırası",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2019",
+     "label": "Thunder'a takas",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Draftta on birinci sıradan seçildi, aynı gece takas edildi.",
+   "show": "Draftta 11. sıradan seçildi, aynı gece takas edildi."
+  },
+  {
+   "type": "stat",
+   "chip": "2024-25 NORMAL SEZON",
+   "name": "SAYI KRALI + MVP",
+   "sub": "Oklahoma City Thunder",
+   "items": [
+    {
+     "value": "32,7",
+     "label": "sayı / maç",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "MVP",
+     "label": "sezonun en değerlisi",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "İki bin yirmi beşte maç başına otuz iki virgül yedi sayıyla sayı kralı ve MVP oldu.",
+   "show": "2025'te maç başına 32,7 sayıyla sayı kralı ve MVP oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "FİNAL · 7. MAÇ",
+   "name": "THUNDER 103 - 91 PACERS",
+   "sub": "ilk şampiyonluk, Final MVP",
+   "items": [
+    {
+     "value": "29",
+     "label": "sayı",
+     "color": "yellow"
+    },
+    {
+     "value": "12",
+     "label": "asist",
+     "color": "blue"
+    }
+   ],
+   "say": "Finalin yedinci maçında yirmi dokuz sayı, on iki asist. Şampiyonluk da Final MVP de onun.",
+   "show": "Finalin 7. maçında 29 sayı, 12 asist. Şampiyonluk da Final MVP de onun."
+  },
+  {
+   "type": "stat",
+   "chip": "AYNI SEZONDA 4'Ü BİRDEN",
+   "name": "SADECE 4 OYUNCU",
+   "sub": "MVP · sayı kralı · şampiyon · Final MVP",
+   "items": [
+    {
+     "value": "1971",
+     "label": "Kareem Abdul-Jabbar",
+     "color": "green",
+     "count": false
+    },
+    {
+     "value": "4 kez",
+     "label": "Michael Jordan",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "2000",
+     "label": "Shaquille O'Neal",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "2025",
+     "label": "Gilgeous-Alexander",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Önceki üç isim: Kerim Abdül Cabbar, Maykıl Cordın ve Şakil O Nil.",
+   "show": "Önceki üç isim: Kareem Abdul-Jabbar, Michael Jordan ve Shaquille O'Neal."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "SIRADAKİ KİM?",
+   "sub": "bu dörtlüyü yapacak oyuncu",
+   "subColor": "yellow",
+   "say": "Sence bunu yapacak sıradaki oyuncu kim? Yorumlara yaz."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "2018: 11. sıradan seçildi",
+    "2024-25: 32,7 sayı, MVP",
+    "Aynı yıl şampiyon ve Final MVP"
+   ],
+   "say": "Basketbol hikâyeleri için abone ol."
+  }
+ ]
+}
