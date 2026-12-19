@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-21-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Lakers Adı Neden Lakers? Cevap Minnesota'da",
+  "categoryId": "17",
+  "description": "En garip takım adı hangisi: Lakers mı, Jazz mı, Knicks mi? Yorumlara yaz.\n\nLakers 'göllüler' demek. Takım 1947'de Detroit'ten Minneapolis'e taşındı ve adını Minnesota'nın lakabı '10.000 Göl Diyarı'ndan aldı. 1960'ta Los Angeles'a taşındı ama adı değişmedi. Utah Jazz da benzer: takım 1974'te caz şehri New Orleans'ta kuruldu, 1979'da Salt Lake City'ye taşındı ve adını korudu.\n\n#nba #basketbol #shorts #lakers #nbatarihi"
+ },
+ "highlight": [
+  "göllüler",
+  "on",
+  "bin",
+  "göl",
+  "minnesota",
+  "değiştirmedi",
+  "caz",
+  "garip"
+ ],
+ "sources": [
+  "https://www.mentalfloss.com/sports/basketball/origins-all-30-nba-team-names",
+  "https://www.startribune.com/article/600363490",
+  "https://historytogo.utah.gov/utah-jazz"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NEDEN?",
+   "left": {
+    "head": "LAKERS",
+    "big": "=",
+    "lines": [
+     "göllüler"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "LOS ANGELES",
+    "lines": [
+     "okyanus kıyısı",
+     "göl şehri değil"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.05
+   ],
+   "say": "Lakers, göllüler demek. Peki Los Angeles'ın takımı bu adı nereden aldı?"
+  },
+  {
+   "type": "stat",
+   "chip": "1947",
+   "name": "DETROIT → MINNEAPOLIS",
+   "sub": "takımın ilk durağı",
+   "items": [
+    {
+     "value": "1947",
+     "label": "Minneapolis'e taşındı",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Takım bin dokuz yüz kırk yedide Detroit'ten Minneapolis şehrine taşındı.",
+   "show": "Takım 1947'de Detroit'ten Minneapolis şehrine taşındı."
+  },
+  {
+   "type": "stat",
+   "chip": "MİNNESOTA'NIN LAKABI",
+   "name": "10.000 GÖL",
+   "sub": "\"10.000 Göl Diyarı\"",
+   "items": [
+    {
+     "value": "10.000",
+     "label": "göl diyarı",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "LAKERS",
+     "label": "adı buradan",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Minnesota'nın lakabı: on bin göl diyarı. Lakers adı buradan geldi.",
+   "show": "Minnesota'nın lakabı: 10.000 göl diyarı. Lakers adı buradan geldi."
+  },
+  {
+   "type": "compare",
+   "chip": "1960",
+   "left": {
+    "head": "MINNEAPOLIS",
+    "lines": [
+     "1947-1960",
+     "göller diyarı"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "LOS ANGELES",
+    "lines": [
+     "1960'tan beri",
+     "ad aynı kaldı"
+    ],
+    "color": "yellow"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Bin dokuz yüz altmışta takım Los Angeles'a taşındı ama adını değiştirmedi.",
+   "show": "1960'ta takım Los Angeles'a taşındı ama adını değiştirmedi."
+  },
+  {
+   "type": "compare",
+   "chip": "AYNI HİKÂYE",
+   "left": {
+    "head": "NEW ORLEANS",
+    "lines": [
+     "1974",
+     "caz şehri"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "UTAH",
+    "lines": [
+     "1979'dan beri",
+     "ad yine Jazz"
+    ],
+    "color": "green"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Utah Jazz da öyle. Caz şehri New Orleans'ta kuruldu, sonra Utah'a taşındı.",
+   "show": "Utah Jazz da öyle. Caz şehri New Orleans'ta kuruldu, sonra Utah'a taşındı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "LAKERS? JAZZ? KNICKS?",
+   "sub": "en garip takım adı",
+   "subColor": "yellow",
+   "say": "Sence en garip ad hangisi? Lakers mı, Jazz mı, Knicks mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolun neden'leri için abone ol."
+  }
+ ]
+}

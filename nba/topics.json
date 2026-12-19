@@ -251,6 +251,27 @@
    "date": "2026-12-20",
    "id": "2026-12-20-03",
    "title": "Clear Path Faul: Neden 2 Atış Artı Top?"
+  },
+  {
+   "format": "Kural",
+   "topic": "Coach's challenge: koç itirazı",
+   "date": "2026-12-21",
+   "id": "2026-12-21-03",
+   "title": "Koç İtirazı: NBA'de Hakem Kararı Nasıl Bozulur?"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Lakers adı neden Lakers? (Minnesota, 10.000 göl; Jazz da New Orleans'tan)",
+   "date": "2026-12-21",
+   "id": "2026-12-21-02",
+   "title": "Lakers Adı Neden Lakers? Cevap Minnesota'da"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Bam Adebayo: 83 sayılık maç (10 Mart 2026)",
+   "date": "2026-12-21",
+   "id": "2026-12-21-01",
+   "title": "Bam Adebayo 83 Sayı Attı: Kobe'nin 81'ini Geçti"
   }
  ],
  "backlog": [
@@ -260,27 +281,18 @@
    "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed"
   },
   {
-   "format": "Kural",
-   "topic": "Coach's challenge: koç itirazı"
-  },
-  {
    "format": "Rekor",
    "topic": "Tek sezonda en çok galibiyet (Warriors 73-9, 2015-16)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league')"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
    "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Bam Adebayo: 83 sayılık maç (10 Mart 2026)",
-   "note": "natural follow-up to 2026-12-18-01 (Kobe 81)"
   },
   {
    "format": "Oyuncu",
@@ -298,6 +310,21 @@
   {
    "format": "Oyuncu",
    "topic": "Kareem Abdul-Jabbar: skyhook ve 6 MVP"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Knicks adı nereden geliyor? (Knickerbockers)",
+   "note": "added 2026-12-19; needs 2 sources"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
+   "note": "added 2026-12-19"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Neden NBA'de 6 faulde oyundan atılırsın, FIBA'da 5'te?",
+   "note": "added 2026-12-19; needs a historical source for the WHY"
   }
  ]
 }

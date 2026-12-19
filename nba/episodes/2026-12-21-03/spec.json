@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-21-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Koç İtirazı: NBA'de Hakem Kararı Nasıl Bozulur?",
+  "categoryId": "17",
+  "description": "Hangi karar en çok itiraz edilmeli: faul mü, aut mu, goaltending mi? Yorumlara yaz.\n\nNBA'de koç itirazı (coach's challenge) 2019-20 sezonunda geldi. Koç hemen mola alır, parmağını havada çevirir ve neye itiraz ettiğini söyler. Kendi oyuncusuna çalınan faule, aut kararına ve goaltending ya da basket interference kararına itiraz edilebilir; adım, teknik faul veya rakibe çalınan faul itiraz edilemez. İtiraz tutarsa mola geri verilir ve ikinci itiraz hakkı kazanılır; tutmazsa mola gider.\n\n#nba #basketbol #shorts #kurallar #koçitirazı"
+ },
+ "highlight": [
+  "bozulabilir",
+  "bir",
+  "mola",
+  "itiraz",
+  "ikinci",
+  "gider",
+  "hangi"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-14-coachs-challenge/",
+  "https://www.nba.com/article/2019/07/09/nba-board-governors-approves-coachs-challenge",
+  "https://pr.nba.com/nba-board-of-governors-in-game-flopping-penalty-expanded-coachs-challenge"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "KARAR BOZULUR MU?",
+   "label": "HAKEM FAUL ÇALDI",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.55,
+     "team": "a",
+     "label": "7",
+     "ball": true,
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.0,
+     "travel": 0.8
+    },
+    {
+     "x": 0.42,
+     "y": 0.35,
+     "team": "b",
+     "label": "4"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.55
+     ],
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.0,
+     "color": "yellow"
+    }
+   ],
+   "say": "Hakem faul çaldı. Koç parmağını havada çevirdi. Karar bozulabilir mi?"
+  },
+  {
+   "type": "stat",
+   "chip": "2019-20'DEN BERİ",
+   "name": "KOÇ İTİRAZI",
+   "sub": "coach's challenge",
+   "items": [
+    {
+     "value": "1",
+     "label": "itiraz hakkı, her maç",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "+1",
+     "label": "ilki tutarsa",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Buna koç itirazı denir. Her takımın maçta bir itiraz hakkı var.",
+   "show": "Buna koç itirazı denir. Her takımın maçta 1 itiraz hakkı var."
+  },
+  {
+   "type": "court",
+   "chip": "ŞART",
+   "label": "HEMEN MOLA + NEYE İTİRAZ?",
+   "labelColor": "green",
+   "players": [
+    {
+     "x": 0.3,
+     "y": 0.6,
+     "team": "a",
+     "label": "7"
+    },
+    {
+     "x": 0.62,
+     "y": 0.5,
+     "team": "b",
+     "label": "4"
+    },
+    {
+     "x": 0.5,
+     "y": 0.8,
+     "team": "a",
+     "label": "2"
+    }
+   ],
+   "say": "Koç hemen mola almalı ve neye itiraz ettiğini söylemeli."
+  },
+  {
+   "type": "compare",
+   "chip": "NEYE İTİRAZ EDİLİR?",
+   "left": {
+    "head": "OLUR",
+    "lines": [
+     "kendi oyuncuna faul",
+     "aut kararı",
+     "goaltending"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "OLMAZ",
+    "lines": [
+     "rakibe faul",
+     "adım",
+     "teknik faul"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Kendi oyuncuna çalınan faule, aut kararına ve goltendinge itiraz edebilir. Adıma ve teknik faule edemez.",
+   "show": "Kendi oyuncuna çalınan faule, aut kararına ve goaltendinge itiraz edebilir. Adıma ve teknik faule edemez."
+  },
+  {
+   "type": "compare",
+   "chip": "SONUÇ",
+   "left": {
+    "head": "TUTARSA",
+    "lines": [
+     "mola geri verilir",
+     "+1 itiraz hakkı"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "TUTMAZSA",
+    "lines": [
+     "mola gider"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.6
+   ],
+   "say": "İtiraz tutarsa mola geri verilir ve ikinci hak gelir. Tutmazsa mola gider."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "FAUL? AUT? GOALTENDING?",
+   "sub": "en çok hangisi itiraz edilmeli",
+   "subColor": "yellow",
+   "say": "Sence en çok hangisi itiraz edilmeli? Faul mü, aut mu, goltending mi?",
+   "show": "Sence en çok hangisi itiraz edilmeli? Faul mü, aut mu, goaltending mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Her gün bir kural",
+   "say": "Her gün bir kural için abone ol."
+  }
+ ]
+}

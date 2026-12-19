@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-21-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Bam Adebayo 83 Sayı Attı: Kobe'nin 81'ini Geçti",
+  "categoryId": "17",
+  "description": "Sıradaki 80 sayıyı kim atar: Wemby mi, Shai mi, Luka mı? Yorumlara yaz.\n\nBam Adebayo 10 Mart 2026'da Miami Heat'in Washington Wizards'ı 150-129 yendiği maçta 83 sayı attı. Daha önceki kariyer rekoru 41 sayıydı. İlk yarıda 43 sayıya ulaştı; serbest atışta 36 isabet ve 43 deneme ile iki NBA rekoru kırdı. Böylece Kobe Bryant'ın 2006'daki 81 sayısını geçti; NBA tarihinde ondan fazlasını sadece Wilt Chamberlain attı (1962'de 100 sayı).\n\n#nba #basketbol #shorts #bamadebayo #miamiheat"
+ },
+ "highlight": [
+  "seksen",
+  "üç",
+  "kırk",
+  "bir",
+  "rekor",
+  "yüz",
+  "sıradaki"
+ ],
+ "sources": [
+  "https://www.cbssports.com/nba/news/bam-adebayo-83-points-nba-history-modern-record-kobe-bryant/",
+  "https://www.espn.com/nba/story/_/id/48168945"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "ADEBAYO",
+   "number": 13,
+   "skin": "dark",
+   "team": {
+    "abbr": "MIA",
+    "c1": [
+     152,
+     0,
+     46
+    ],
+    "c2": [
+     249,
+     160,
+     27
+    ]
+   },
+   "chip": "10 MART 2026",
+   "name": "83 SAYI",
+   "sub": "kariyer rekoru 41'di",
+   "say": "Kariyer rekoru kırk bir sayı olan bir pivot, tek maçta seksen üç sayı attı.",
+   "show": "Kariyer rekoru 41 sayı olan bir pivot, tek maçta 83 sayı attı."
+  },
+  {
+   "type": "stat",
+   "chip": "HEAT 150 - 129 WIZARDS",
+   "name": "BAM ADEBAYO",
+   "sub": "Miami Heat'in pivotu",
+   "items": [
+    {
+     "value": "43",
+     "label": "sayı, sadece ilk yarıda",
+     "color": "orange"
+    },
+    {
+     "value": "83",
+     "label": "sayı, maç sonunda",
+     "color": "yellow"
+    }
+   ],
+   "say": "Bam Adebayo, Vaşington'a karşı daha ilk yarıda kırk üç sayıya ulaştı.",
+   "show": "Bam Adebayo, Washington'a karşı daha ilk yarıda 43 sayıya ulaştı."
+  },
+  {
+   "type": "stat",
+   "chip": "İKİ NBA REKORU",
+   "name": "SERBEST ATIŞ",
+   "sub": "tek maçta",
+   "items": [
+    {
+     "value": "36",
+     "label": "isabet",
+     "color": "green"
+    },
+    {
+     "value": "43",
+     "label": "deneme",
+     "color": "blue"
+    }
+   ],
+   "say": "Serbest atışta otuz altı isabet ve kırk üç deneme. İkisi de NBA rekoru.",
+   "show": "Serbest atışta 36 isabet ve 43 deneme. İkisi de NBA rekoru."
+  },
+  {
+   "type": "stat",
+   "chip": "TEK MAÇTA EN ÇOK SAYI",
+   "name": "TARİHTE 2.",
+   "items": [
+    {
+     "value": "100",
+     "label": "Wilt Chamberlain, 1962",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "83",
+     "label": "Bam Adebayo, 2026",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "81",
+     "label": "Kobe Bryant, 2006",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Böylece Kobe'nin seksen birini geçti. Önünde sadece Wilt Chamberlain'in yüz sayısı var.",
+   "show": "Böylece Kobe'nin 81'ini geçti. Önünde sadece Wilt Chamberlain'in 100 sayısı var."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "WEMBY? SHAI? LUKA?",
+   "sub": "sıradaki 80 sayı kimden",
+   "subColor": "yellow",
+   "say": "Sıradaki seksen sayıyı kim atar? Wemby mi, Shai mi, Luka mı?",
+   "show": "Sıradaki 80 sayıyı kim atar? Wemby mi, Shai mi, Luka mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "83 sayı: tarihte 2.",
+    "36 serbest atış: rekor",
+    "Kobe'nin 81'i geçildi"
+   ],
+   "say": "Rekor hikâyeleri için abone ol."
+  }
+ ]
+}
