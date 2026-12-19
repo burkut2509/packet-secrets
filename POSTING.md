@@ -287,3 +287,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - The next nba1o1 daily run (12-19 03:36) must schedule draft 01 for 12-20 21:13 FIRST (the 12-18 posts will have gone out by then,
   freeing org slots) and then target 12-21 (>= 21:23 under the 24 h 10 min margin).
 - vidIQ: not used (no credits left in earlier runs). Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-19 (Packet daily run, Sat 12-19 01:13)
+- Target day 2026-12-21 (12-19 and 12-20 already have a Packet post). W2 unreachable (limit 22:51 = 24 h 10 min after 12-20 22:41),
+  so the slot is W3: 01 "DNS Server Not Responding? What It Really Means" 23:14.
+- 02 "Ethernet vs Wi-Fi for Gaming: It's Not Speed" and 03 "Router Login Says Not Secure? Here's Why" = reserve drafts (max 1 post/day).
+  03 uses field case gui-tls-error (told generally, marked used). Picked from the practical backlog items, skipping BGP/API/VLAN
+  (RUNBOOK topic weighting: at least 2 of 3 practical).
+- vidIQ: the one call was refused (0 credits; the daily credits were unclaimed, but claiming would have been a 2nd call). No keyword check.
+- Next Packet run: target 12-22, >= 23:24 under the 24 h 10 min margin (inside W3).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
