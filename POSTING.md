@@ -306,3 +306,15 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Org: 8/10 scheduled posts after this run. Next JOTF run: target 12-23, >= 12-24 00:08 under the 24 h 15 min margin (inside W3, which ends 00:40).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-19 (nba1o1 daily run, Sat 12-19 03:36)
+- The night studio asked this run to schedule draft 2026-12-20-01 "Giannis" for 12-20 21:13 first. Auto mode blocked editing
+  that existing draft, so it stays a reserve draft (not changed). Per the daily task, the target day is the first day with no
+  SCHEDULED nba post = 2026-12-20.
+- New Shorts (made in nba/episodes/2026-12-21-0x, because the 2026-12-20-0x ids were taken): 01 "Bam Adebayo 83 Sayı Attı:
+  Kobe'nin 81'ini Geçti" scheduled 12-20 21:14 (W3 ends 20:50; limit 21:08 = 24 h 10 min after 12-19 20:58; W1/W2 inside 24 h).
+  02 "Lakers Adı Neden Lakers? Cevap Minnesota'da" and 03 "Koç İtirazı: NBA'de Hakem Kararı Nasıl Bozulur?" = reserve drafts
+  (max 1 post/day; org now 9/10 scheduled).
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Next run: target 12-21, >= 21:24 under the 24 h 10 min margin (34 min past W3). 12-21 is Monday (weekly video day): check it.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
