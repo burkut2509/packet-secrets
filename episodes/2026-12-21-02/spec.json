@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-21-02",
+ "youtube": {
+  "title": "Ethernet vs Wi-Fi for Gaming: It's Not Speed",
+  "description": "Why does your game lag on fast Wi-Fi? Most online games need less than 1 Mbps. What hurts is jitter: Wi-Fi is shared air, so packets wait their turn or get resent. A side-by-side ping test in my lab (Wi-Fi delays simulated), the myth vs the fact, and what to do when you can't run a cable.\n\n#ethernet #wifi #gaming #lag #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "cable",
+  "wi-fi",
+  "jitter",
+  "milliseconds",
+  "ping"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "SAME GAME, TWO LINKS",
+   "title": "packet-secrets lab · PC + server",
+   "typeUntil": 0,
+   "lines": [
+    "$ ping10 cable",
+    "3 3 3 3 3 3 3 3 3 3 ms",
+    "$ ping10 wifi",
+    "27 3 8 16 3 3 30 3 28 3 ms"
+   ],
+   "highlightLines": [
+    "27 3 8"
+   ],
+   "caption": "my lab · Wi-Fi delays simulated",
+   "say": "Same game, same server, same internet. Over a cable, every ping takes three milliseconds. Over Wi-Fi, it keeps jumping to thirty. Those jumps are your lag.",
+   "show": "Same game, same server, same internet. Over a cable, every ping takes 3 milliseconds. Over Wi-Fi, it keeps jumping to 30. Those jumps are your lag.",
+   "size": 58
+  },
+  {
+   "type": "journey",
+   "chip": "WHY WI-FI WAITS",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Gaming PC",
+     "color": "cyan"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi air",
+     "color": "yellow",
+     "note": "shared: take turns"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "color": "pink"
+    },
+    {
+     "icon": "server",
+     "label": "Game server",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "move",
+    "from": 0.05,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Wi-Fi is shared air. Your gaming PC has to wait while a phone, the TV, or a neighbour on the same channel is sending. And a lost frame gets sent again. Every wait adds milliseconds, at random."
+  },
+  {
+   "type": "compare",
+   "chip": "MYTH VS FACT",
+   "vs": true,
+   "left": {
+    "head": "Myth",
+    "icon": "cloud",
+    "color": "pink",
+    "lines": [
+     "faster plan = less lag",
+     "more Mbps fixes it"
+    ]
+   },
+   "right": {
+    "head": "Fact",
+    "icon": "cable",
+    "color": "green",
+    "lines": [
+     "games use under 1 Mbps",
+     "lag = jumps in ms",
+     "a cable never waits"
+    ]
+   },
+   "say": "The myth: a faster plan fixes lag. The fact: most online games use less than one megabit per second. What hurts is the delay jumping around, called jitter. A cable has its own wire. No turns, no waiting.",
+   "show": "The myth: a faster plan fixes lag. The fact: most online games use less than 1 megabit per second. What hurts is the delay jumping around, called jitter. A cable has its own wire. No turns, no waiting."
+  },
+  {
+   "type": "list",
+   "chip": "NO CABLE? TRY THIS",
+   "items": [
+    {
+     "text": "5 GHz, close to the router",
+     "color": "green"
+    },
+    {
+     "text": "Pause big downloads",
+     "color": "yellow"
+    },
+    {
+     "text": "Test spikes, not Mbps",
+     "color": "cyan"
+    }
+   ],
+   "say": "No cable? Use five gigahertz Wi-Fi, close to the router, and pause big downloads while you play. On the job, we test a link with a long ping and look at the spikes, not the speed test.",
+   "show": "No cable? Use 5 GHz Wi-Fi, close to the router, and pause big downloads while you play. On the job, we test a link with a long ping and look at the spikes, not the speed test."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Cable wins.",
+   "say": "Subscribe for one network secret every day. Your teammates will thank you."
+  }
+ ]
+}

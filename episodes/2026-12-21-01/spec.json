@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-21-01",
+ "youtube": {
+  "title": "DNS Server Not Responding? What It Really Means",
+  "description": "\"DNS server not responding\" while your Wi-Fi says connected? Your internet is usually fine: the DNS server that turns names into addresses stopped answering. Reproduced for real in my lab, plus the usual causes and the one test engineers run first.\n\n#dns #wifi #internet #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "dns",
+  "name",
+  "number",
+  "timed out",
+  "ping"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "WI-FI: CONNECTED",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "color": "cyan",
+     "note": "Wi-Fi connected"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "color": "yellow",
+     "note": "internet OK"
+    },
+    {
+     "icon": "server",
+     "label": "DNS server",
+     "color": "pink",
+     "note": "no answer"
+    }
+   ],
+   "packet": {
+    "label": "name?",
+    "from": 0.1,
+    "to": 0.9,
+    "color": "orange"
+   },
+   "say": "Wi-Fi says connected, but every site fails with: DNS server not responding. Your internet is probably fine. What broke is the phone book."
+  },
+  {
+   "type": "terminal",
+   "chip": "REAL OUTPUT",
+   "title": "packet-secrets lab · laptop + router",
+   "typeUntil": 0.85,
+   "lines": [
+    "$ ping -c1 203.0.113.10",
+    "64 bytes from 203.0.113.10: icmp_seq=1 ttl=64 time=0.049 ms",
+    "$ dig example.com @router",
+    ";; communications error to 192.168.1.1#53: timed out",
+    ";; no servers could be reached",
+    "$ dig +short example.com @dns2",
+    "203.0.113.10"
+   ],
+   "highlightLines": [
+    "64 bytes",
+    "timed out",
+    "no servers"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, I made the router's DNS stop answering. A server pinged by its number replies at once. Ask the router for a name, and it times out: no servers could be reached. Ask a second DNS server, and the name works again.",
+   "show": "In my lab, I made the router's DNS stop answering. A server pinged by its number replies at once. Ask the router for a name, and it times out: no servers could be reached. Ask a second DNS server, and the name works again."
+  },
+  {
+   "type": "list",
+   "chip": "USUAL SUSPECTS",
+   "items": [
+    {
+     "text": "Router's DNS relay stuck",
+     "color": "yellow"
+    },
+    {
+     "text": "Provider's DNS down",
+     "color": "orange"
+    },
+    {
+     "text": "Old VPN or DNS setting",
+     "color": "pink"
+    },
+    {
+     "text": "Security app blocking it",
+     "color": "cyan"
+    }
+   ],
+   "say": "The usual suspects: the router's DNS relay is stuck, your provider's DNS is down, an old V P N or manual DNS setting was left behind, or a security app is blocking it.",
+   "show": "The usual suspects: the router's DNS relay is stuck, your provider's DNS is down, an old VPN or manual DNS setting was left behind, or a security app is blocking it."
+  },
+  {
+   "type": "flow",
+   "chip": "THE FIRST TEST",
+   "left": {
+    "icon": "laptop",
+    "label": "Your laptop",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "cloud",
+    "label": "Second DNS",
+    "color": "green"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "name?",
+     "dir": "right",
+     "at": 0.3,
+     "color": "yellow",
+     "travel": 1.1
+    },
+    {
+     "label": "IP!",
+     "dir": "left",
+     "at": 0.5,
+     "color": "green",
+     "travel": 1.1
+    }
+   ],
+   "result": {
+    "text": "names work again",
+    "at": 0.72,
+    "color": "green"
+   },
+   "say": "On the job, the first test is simple: ping an address by its number. If numbers work but names fail, it's DNS. Restart the router, or add a second DNS server, like one dot one dot one dot one, in your network settings.",
+   "show": "On the job, the first test is simple: ping an address by its number. If numbers work but names fail, it's DNS. Restart the router, or add a second DNS server, like 1.1.1.1, in your network settings."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Numbers work, names fail: DNS",
+    "Restart the router first",
+    "Or add a second DNS server"
+   ],
+   "say": "Subscribe, and next time you'll know: it's just DNS."
+  }
+ ]
+}

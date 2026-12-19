@@ -231,6 +231,24 @@
    "id": "2026-12-20-03",
    "title": "ARP Explained: How Your Phone Finds Your Router",
    "topic": "ARP: how your PC finds a MAC address for an IP"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "2026-12-21-01",
+   "title": "DNS Server Not Responding? What It Really Means",
+   "topic": "What 'DNS server not responding' really means on your laptop"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "2026-12-21-02",
+   "title": "Ethernet vs Wi-Fi for Gaming: It's Not Speed",
+   "topic": "Why ethernet beats Wi-Fi for gaming (latency and jitter, not speed)"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "2026-12-21-03",
+   "title": "Router Login Says Not Secure? Here's Why",
+   "topic": "What your router's admin page warning 'Not secure' means (self-signed certs)"
   }
  ],
  "backlog": [
@@ -263,20 +281,24 @@
    "keyword": "private wifi address"
   },
   {
-   "topic": "What 'DNS server not responding' really means on your laptop",
-   "keyword": "dns server not responding"
-  },
-  {
-   "topic": "Why ethernet beats Wi-Fi for gaming (latency and jitter, not speed)",
-   "keyword": "ethernet vs wifi"
-  },
-  {
-   "topic": "What your router's admin page warning 'Not secure' means (self-signed certs)",
-   "keyword": "router login not secure"
-  },
-  {
    "topic": "Why your smart TV / IoT devices should be on a separate network",
    "keyword": "iot network separate"
+  },
+  {
+   "topic": "Why Wi-Fi is slow in one room (2.4 vs 5 GHz, walls, distance)",
+   "keyword": "wifi slow in one room"
+  },
+  {
+   "topic": "'IP address conflict' on your laptop: what two devices are fighting over",
+   "keyword": "ip address conflict"
+  },
+  {
+   "topic": "What happens when you type a website and press Enter (DNS, TCP, TLS, HTTP in order)",
+   "keyword": "what happens when you type a url"
+  },
+  {
+   "topic": "Why your phone switches from Wi-Fi to mobile data on its own (Wi-Fi Assist / adaptive Wi-Fi)",
+   "keyword": "wifi assist"
   }
  ]
 }

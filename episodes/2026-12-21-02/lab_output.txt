@@ -1,0 +1,4 @@
+$ ping10 cable
+3 3 3 3 3 3 3 3 3 3 ms
+$ ping10 wifi
+27 3 8 16 3 3 30 3 28 3 ms

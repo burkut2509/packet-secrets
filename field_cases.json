@@ -47,7 +47,7 @@
    "id": "gui-tls-error",
    "situation": "A controller's web GUI refused to open in a modern browser with a TLS error.",
    "lesson": "TLS version/cipher mismatch between old devices and new browsers, and the safe fix (update, not downgrade).",
-   "used": null
+   "used": "2026-12-21 · Router Login Says Not Secure? Here's Why"
   },
   {
    "id": "poe-ap",

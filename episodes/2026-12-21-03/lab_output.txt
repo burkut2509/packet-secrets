@@ -1,0 +1,6 @@
+$ openssl s_client router:443
+verify error:num=18:self-signed certificate
+Verification error: self-signed certificate
+Verify return code: 18 (self-signed certificate)
+$ openssl s_client old-ap:443
+40D71582337F0000:error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version:../ssl/record/rec_layer_s3.c:1599:SSL alert number 70

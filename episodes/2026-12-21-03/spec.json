@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-21-03",
+ "youtube": {
+  "title": "Router Login Says Not Secure? Here's Why",
+  "description": "Why does your router's login page at 192.168.1.1 say \"Not secure\"? Either it uses plain HTTP, or it signed its own certificate, which no public authority will vouch for on a private address. Plus a case from the field: an old device's page that a modern browser refused to open, both errors reproduced in my lab, and the safe fix.\n\n#router #https #tls #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "not secure",
+  "http",
+  "certificate",
+  "tls",
+  "firmware"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "192.168.1.1",
+   "icon": "router",
+   "color": "pink",
+   "big": "Not secure?",
+   "sub": "on your own router",
+   "subColor": "yellow",
+   "say": "Your router's own login page says not secure. Is someone spying on your Wi-Fi? Usually, no. Here's what it means."
+  },
+  {
+   "type": "compare",
+   "chip": "TWO KINDS OF WARNING",
+   "vs": false,
+   "left": {
+    "head": "http://",
+    "icon": "laptop",
+    "color": "pink",
+    "lines": [
+     "no encryption",
+     "password crosses Wi-Fi readable"
+    ]
+   },
+   "right": {
+    "head": "Self-signed",
+    "icon": "lock",
+    "color": "yellow",
+    "lines": [
+     "encrypted",
+     "but nobody vouched for it"
+    ]
+   },
+   "say": "Either the page uses plain H T T P, with no encryption at all. Or it is encrypted, but the router signed its own certificate. No public authority will vouch for a private address like one ninety-two, one sixty-eight, one, one.",
+   "show": "Either the page uses plain HTTP, with no encryption at all. Or it is encrypted, but the router signed its own certificate. No public authority will vouch for a private address like 192.168.1.1."
+  },
+  {
+   "type": "flow",
+   "chip": "FROM THE FIELD",
+   "left": {
+    "icon": "laptop",
+    "label": "New browser",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Old controller",
+    "color": "orange"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "TLS 1.2/1.3?",
+     "dir": "right",
+     "at": 0.05,
+     "color": "cyan",
+     "travel": 1.3
+    },
+    {
+     "label": "old TLS only",
+     "dir": "left",
+     "at": 0.4,
+     "color": "pink",
+     "travel": 1.3
+    }
+   ],
+   "result": {
+    "text": "TLS error",
+    "at": 0.68,
+    "color": "pink"
+   },
+   "say": "From the field: a wireless controller's web page wouldn't open in a modern browser. Just a T L S error. Old devices often speak only old T L S versions, which browsers dropped around 2020.",
+   "show": "From the field: a wireless controller's web page wouldn't open in a modern browser. Just a TLS error. Old devices often speak only old TLS versions, which browsers dropped around 2020."
+  },
+  {
+   "type": "terminal",
+   "chip": "BOTH, FOR REAL",
+   "title": "packet-secrets lab · router + old device",
+   "typeUntil": 0.75,
+   "lines": [
+    "$ openssl s_client router:443",
+    "verify error:num=18:self-signed certificate",
+    "Verify return code: 18 (self-signed certificate)",
+    "$ openssl s_client old-ap:443",
+    "40D71582337F0000:error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version:../ssl/record/rec_layer_s3.c:1599:SSL alert number 70"
+   ],
+   "highlightLines": [
+    "num=18",
+    "protocol version"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, both cases. The router's certificate is self-signed, so there is no one to check it with. The old device answers with a protocol version alert, and the connection stops. The safe fix is updating the firmware, never downgrading the browser.",
+   "show": "In my lab, both cases. The router's certificate is self-signed, so there is no one to check it with. The old device answers with a protocol version alert, and the connection stops. The safe fix is updating the firmware, never downgrading the browser."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for a new network secret every day. And on any other site, that warning means stop."
+  }
+ ]
+}
