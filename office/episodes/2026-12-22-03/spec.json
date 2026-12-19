@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-22-03",
+ "youtube": {
+  "title": "Reply-All Storm? I Ended It in 6 Words",
+  "description": "Four thousand emails asking to be removed. Dev sent one more. Silence. Then everyone went to the kitchen.\n\n#officehumor #email #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "14:00",
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "4,000",
+     "EMAILS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Why do I have four thousand new emails?"
+    },
+    {
+     "who": "dev",
+     "text": "Someone hit reply all. To ask to be removed."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "14:02",
+    "14:40"
+   ],
+   "coffee": [
+    2,
+    3
+   ],
+   "mess": [
+    0,
+    0.5
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "RE: RE: RE:\nSTOP!",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "STOP",
+     "REPLYING",
+     "ALL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then everyone replied all. To say stop replying all."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "14:45",
+   "coffee": 3,
+   "mess": 0.5,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "TO: EVERYONE\n6 WORDS",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "EMAIL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One tiny fix. One email. Six words."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "14:47",
+   "coffee": 3,
+   "mess": 0.5,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "NEW EMAILS: 0",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "0",
+     "EMAILS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Silence. Total silence."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "14:50",
+   "sfx": [
+    "whoosh"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FREE",
+     "PIZZA"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "How did you stop it?"
+    },
+    {
+     "who": "dev",
+     "text": "Free pizza in the kitchen. Now."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "14:52",
+   "coffee": 3,
+   "mess": 0.5,
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "KITCHEN:\n0 PIZZA",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "0",
+     "PIZZA"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "There is no pizza."
+    },
+    {
+     "who": "dev",
+     "text": "I know. Subscribe before they come back."
+    }
+   ]
+  }
+ ]
+}

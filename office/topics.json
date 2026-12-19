@@ -184,6 +184,21 @@
    "premise": "The 'small favor' that becomes your whole week",
    "date": "2026-12-21",
    "title": "One Quick Favor Took My Whole Week"
+  },
+  {
+   "premise": "The emergency meeting about having too many meetings",
+   "date": "2026-12-22",
+   "title": "Emergency Meeting About Too Many Meetings"
+  },
+  {
+   "premise": "The calendar shows Dev free, so he gets booked for lunch with himself",
+   "date": "2026-12-22",
+   "title": "My Calendar Booked Me a Lunch With Myself"
+  },
+  {
+   "premise": "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
+   "date": "2026-12-22",
+   "title": "Reply-All Storm? I Ended It in 6 Words"
   }
  ],
  "backlog": [
@@ -193,13 +208,10 @@
   "Company 'pizza party' instead of a raise",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "The emergency meeting about having too many meetings",
   "The password written on a sticky note on the monitor of the security team",
   "The ergonomic chair that needs a 40-page manual and a certification",
   "The out-of-office auto-reply that replies to itself all weekend",
   "Dev's code review comment 'nit:' that becomes a 300-comment thread",
-  "The standing desk stuck at the highest setting during an all-day call",
-  "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
-  "The calendar shows Dev free, so he gets booked for lunch with himself"
+  "The standing desk stuck at the highest setting during an all-day call"
  ]
 }

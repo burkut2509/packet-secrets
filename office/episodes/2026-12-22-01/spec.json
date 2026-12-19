@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-22-01",
+ "youtube": {
+  "title": "Emergency Meeting About Too Many Meetings",
+  "description": "Thirty-one meetings a week. The boss called an emergency meeting to fix it. Dev found one tiny fix.\n\n#officehumor #meetings #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "flash": true,
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "EMERGENCY MEETING:",
+    "TOO MANY MEETINGS"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "31",
+     "MEETINGS",
+     "A",
+     "WEEK"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Thirty-one meetings a week! This ends today."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:20",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "STEP 1:",
+    "A WEEKLY MEETING",
+    "TO PLAN FEWER MEETINGS"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "A",
+     "WEEKLY",
+     "MEETING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Step one. A weekly meeting to plan fewer meetings."
+    },
+    {
+     "who": "dev",
+     "text": "Weekly?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "09:30",
+    "17:40"
+   ],
+   "coffee": [
+    1,
+    5
+   ],
+   "mess": [
+    0,
+    0.7
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "MEETINGS:\n38",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "38",
+     "MEETINGS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By Friday, the meeting about meetings had three sub-meetings."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:45",
+   "coffee": 5,
+   "mess": 0.7,
+   "sfx": [
+    "whoosh"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DECLINE\nALL",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DECLINE",
+     "ALL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One tiny fix. Decline all."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:55",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "DEV: 0 MEETINGS",
+    "SHIPPED: EVERYTHING"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "0",
+     "MEETINGS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Zero meetings, and you shipped everything?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "18:00",
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "NEW: DEV TEACHES",
+    "HOW TO SKIP MEETINGS",
+    "EVERY MONDAY, 1 HOUR"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "EVERY",
+     "MONDAY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Great. Teach us. Every Monday."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I'll decline it."
+    }
+   ]
+  }
+ ]
+}

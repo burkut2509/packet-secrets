@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-22-02",
+ "youtube": {
+  "title": "My Calendar Booked Me a Lunch With Myself",
+  "description": "The scheduling bot saw a free hour and fixed it. Dev's lunch date was Dev. The review was harsh.\n\n#officehumor #calendar #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "11:40",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "LUNCH\nWITH DEV",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "LUNCH",
+     "WITH",
+     "ME?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Someone booked me for lunch. With me?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "11:45",
+   "plant": "alive",
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "BOT",
+     "FIXED",
+     "IT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Your calendar said free. The new scheduling bot fixed that."
+    },
+    {
+     "who": "dev",
+     "text": "Free means free!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "11:50",
+    "12:40"
+   ],
+   "coffee": [
+    1,
+    2
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "MOVED:\n11 TIMES",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "11",
+     "TIMES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "He declined. The bot rescheduled. Eleven times."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "12:45",
+   "coffee": 2,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "ACCEPTED",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BEST",
+     "MEETING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine! One hour, just me. Best meeting all week."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "13:50",
+   "coffee": 2,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "RATE YOUR\nLUNCH",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "RATE",
+     "DEV"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Rate my lunch with me? Two stars. He kept checking his phone."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "13:51",
+   "coffee": 2,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DEV: 2 STARS",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "2",
+     "STARS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Subscribe. He'll do better."
+    }
+   ]
+  }
+ ]
+}
