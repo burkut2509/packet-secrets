@@ -18,7 +18,10 @@
    - Watch 2 → same checklist → fix → re-render.
    - Watch 3 → final check. If something still needs fixing, fix it and re-render once more, then verify that
      fix with a quick frame/audio check. If nothing needs fixing, the Short is done; 3 watches are enough.
-   Note in the episode folder (review.md) what each watch found and changed.
+   Note in the episode folder (review.md) what each watch found and changed, as separate "Watch 1/2/3" lines with the
+   timestamps checked (daily review 2026-12-19: the nba 12-21 and office 12-22 review.md files are 4-line summaries
+   without any watch, so it cannot be seen whether the loop ran; the static office hooks and the nba one-row frames
+   it should have caught went through).
 5. Facts: Packet Secrets — technically exact; nba1o1 — every number/date confirmed by two independent sources.
 6. Audio: nba1o1 runs nba/check_audio.py (must pass). English channels: listen-check by transcribing one Short with
    faster-whisper if it is installed; otherwise skip.

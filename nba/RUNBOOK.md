@@ -45,3 +45,8 @@ At most one Short per day opens on `player`; open the others on `hoop`, `balls`,
 "SIRA SENDE" scene is the same empty text frame in all six 12-19/12-20 Shorts. Keep the question but make it easy to answer: give 2-3
 named options on screen ("Kobe mi, Luka mı, Wemby mi?"), keep the scene <= 3.5 s, and pin the same options in the first line of
 the description. Facts: the 12-18 Kobe Short's "Adebayo 83 (2026)" line was re-checked and is correct.
+**Repeats across days (daily review 2026-12-19):** the Kobe 81 Short (posted 12-18, question "83 sayıyı ilk kim geçer?") and the
+Adebayo 83 Short (12-20, "Sıradaki 80 sayıyı kim atar?") show the same 100 / 83 / 81 ranking and almost the same question two days
+apart. The same player, record or ranking may lead a Short at most once in 7 days (check the last 9 specs and Buffer), and the
+closing question must not repeat the idea of any question from the last 9 Shorts. The 12-21 Shorts named 2-3 options in the
+question (good): keep that.

@@ -77,3 +77,6 @@ When the job tip describes something that happens step by step (a wrong mask, a 
 **From the field (daily review 2026-12-18, Buffer views):** the enterprise-only case (SNMPv2c→v3, 12-16) got 91 views after 2 days
 while home topics get 280-460. Use a field case only when it can be told through something the viewer has at home or on the phone;
 the enterprise-only cases (controller, AAA, SNMP) at most once a week, not every second day.
+**Two-node flow (daily review 2026-12-19):** a `flow` with only 2 nodes fills only the middle of the band; 12-21-01 held one for
+~12 s and 12-21-03 for ~11 s. Keep a 2-node `flow` to <= 5 s of voice; when the voice explains more, split the beat (`journey`,
+`terminal` or `list` on the next words) until the renderer has flow steps (/IMPROVEMENTS.md).

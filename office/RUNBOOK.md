@@ -30,3 +30,6 @@ sides as the last `talk` opening; prefer opening on the prop the joke is about (
 at the desk, window + clock left, laptop right. At most one Short per day opens on that picture; open the others on a close prop, a
 meeting or a different character. Never hold the same two-person shot for more than ~6 s at the end (12-21-03 ends on ~13.6 s of ops +
 Dev standing): cut to the prop/laptop for the punchline, or end sooner. Laptop text that carries the joke must be short (<= 5 words).
+**Moving hook (daily review 2026-12-19):** 12-22-03 opens on one identical standing frame for ~5 s and 12-22-01 repeats its first
+frame for ~2.3 s. The first beat lasts <= 2.5 s and the picture must change within 1.5 s (a new beat, a laptop/whiteboard text
+change, a pose change or a cut), so the viewer sees something happen before deciding to swipe.
