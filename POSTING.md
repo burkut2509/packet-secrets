@@ -297,3 +297,12 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; the daily credits were unclaimed, but claiming would have been a 2nd call). No keyword check.
 - Next Packet run: target 12-22, >= 23:24 under the 24 h 10 min margin (inside W3).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-19 (Just One Tiny Fix daily run, Sat 12-19 02:24)
+- Target day 2026-12-22 (12-19, 12-20 and 12-21 already have a JOTF post). W1/W2 of 12-22 are inside 24 h of 12-21 23:26, so the slot is W3:
+  03 "Reply-All Storm? I Ended It in 6 Words" 23:53 (limit 23:41 = 24 h 15 min after 12-21 23:26).
+- 01 "Emergency Meeting About Too Many Meetings" and 02 "My Calendar Booked Me a Lunch With Myself" = reserve drafts (max 1 post/day).
+  Gave the slot to the reply-all Short: the last 6 episodes had several meeting-set sketches. JOTF now has 18 reserve drafts in Buffer.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 8/10 scheduled posts after this run. Next JOTF run: target 12-23, >= 12-24 00:08 under the 24 h 15 min margin (inside W3, which ends 00:40).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
