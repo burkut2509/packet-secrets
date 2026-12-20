@@ -80,3 +80,7 @@ the enterprise-only cases (controller, AAA, SNMP) at most once a week, not every
 **Two-node flow (daily review 2026-12-19):** a `flow` with only 2 nodes fills only the middle of the band; 12-21-01 held one for
 ~12 s and 12-21-03 for ~11 s. Keep a 2-node `flow` to <= 5 s of voice; when the voice explains more, split the beat (`journey`,
 `terminal` or `list` on the next words) until the renderer has flow steps (/IMPROVEMENTS.md).
+**Cold-open terminal (daily review 2026-12-20):** 12-22-02 opened on a 9-row terminal with both runs already visible and held the same
+frame for ~14 s. A cold-open terminal shows only the hook lines (<= 4 rows) and lasts <= 6 s; reveal the second run on its words as a
+new scene or cut to the next visual. Buffer (12-13..12-19): engagement is the best of the 3 channels (1.8-3.3%), views still low
+(DHCP 462, 5G vs Wi-Fi 284, Wi-Fi bars 190, quantum 146, SNMPv3 147): keep the practical-topic weighting.

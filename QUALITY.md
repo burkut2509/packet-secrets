@@ -24,7 +24,8 @@
    it should have caught went through).
 5. Facts: Packet Secrets — technically exact; nba1o1 — every number/date confirmed by two independent sources.
 6. Audio: nba1o1 runs nba/check_audio.py (must pass). English channels: listen-check by transcribing one Short with
-   faster-whisper if it is installed; otherwise skip.
+   faster-whisper; if it is missing, install it first (`pip install --break-system-packages faster-whisper`, the Packet run does
+   this) — all three office 12-23 review.md files skipped the transcript because it was not installed (daily review 2026-12-20).
 7. Budget: the watch loop above is the limit (at most 3 watches + one final fix per Short). Keep every earlier
    step of this file and the runbooks; do not cut them to save time. Never skip the schedule.
 

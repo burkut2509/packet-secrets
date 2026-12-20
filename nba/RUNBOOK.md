@@ -50,3 +50,6 @@ Adebayo 83 Short (12-20, "Sıradaki 80 sayıyı kim atar?") show the same 100 / 
 apart. The same player, record or ranking may lead a Short at most once in 7 days (check the last 9 specs and Buffer), and the
 closing question must not repeat the idea of any question from the last 9 Shorts. The 12-21 Shorts named 2-3 options in the
 question (good): keep that.
+**Same-type repeats and 2-row stats (daily review 2026-12-20):** 12-21-02 (Lakers adı) and 12-22-03 (Knicks adı) are both team-name
+origin stories made one day apart: a sub-format like "takım adı nereden geliyor" at most once in 7 days. A `stat` scene with only 2
+rows leaves the lower half of the band empty (12-22-01, ~11 s): use 3 rows, or show 2 numbers as a `compare`.
