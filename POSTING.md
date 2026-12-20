@@ -337,3 +337,15 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 8/10 scheduled posts after this run. Next JOTF run: target 12-24, >= 12-25 00:38 under the 24 h 15 min margin (2 min before W3 ends);
   the run after that falls past W3, so a JOTF reset (skip to the next day's W1 or W2) will be due soon.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-20 (nba1o1 daily run, Sun 12-20 03:36)
+- Target day 2026-12-21 (12-20 already has the Bam Adebayo post at 21:14). New Shorts in nba/episodes/2026-12-22-0x (the 2026-12-21-0x ids were taken).
+- 01 "Allen Iverson: 1,83 Boyla 4 Kez Sayı Kralı" scheduled 12-21 21:33 (W3 ends 20:50; limit 21:24 = 24 h 10 min after 12-20 21:14;
+  W1/W2 inside 24 h). Drift is now +43 min past W3.
+- 02 "Warriors 73-9: En İyi Sezon Neden Kupasız Bitti?" and 03 "Knicks Adı Nereden Geliyor? Sahte Bir Yazardan" = reserve drafts (max 1 post/day).
+  Gave the slot to Iverson: Oyuncu format performs best. 02's end card teases the Westbrook/Jokić triple-double Short (next Rekor in backlog).
+- Risk: 12-21 is Monday (weekly video day, 20:00 Belgrade). If the weekly task schedules the weekly video at 20:00, it and the Iverson post
+  fall in the same 24 h and one of them will be refused (max 1/day). Not changed by this run.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 9/10 scheduled posts after this run. Next run: target 12-22, >= 21:43 under the 24 h 10 min margin (53 min past W3).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
