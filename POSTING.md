@@ -318,3 +318,12 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Next run: target 12-21, >= 21:24 under the 24 h 10 min margin (34 min past W3). 12-21 is Monday (weekly video day): check it.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-20 (Packet daily run, Sun 12-20 01:13)
+- Target day 2026-12-22 (12-20 22:41 and 12-21 23:14 already scheduled). W2 unreachable (limit 23:24 = 24 h 10 min after 12-21 23:14),
+  so the slot is W3: 02 "Phone Using Mobile Data on Wi-Fi? Here's Why" 23:37.
+- 01 "What Happens When You Type a URL? 4 Steps" and 03 "Guest Wi-Fi Network: Can Guests See Your Devices?" = reserve drafts (max 1 post/day).
+  Gave the slot to 02: the viewer's own phone framing (RUNBOOK topic weighting). Picked three practical backlog items, skipping BGP/API/VLAN again.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 7/10 scheduled posts after this run. Next Packet run: target 12-23, >= 23:47 under the 24 h 10 min margin (inside W3, which ends 23:50).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
