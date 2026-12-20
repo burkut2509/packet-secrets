@@ -249,6 +249,24 @@
    "id": "2026-12-21-03",
    "title": "Router Login Says Not Secure? Here's Why",
    "topic": "What your router's admin page warning 'Not secure' means (self-signed certs)"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2026-12-22-01",
+   "title": "What Happens When You Type a URL? 4 Steps",
+   "topic": "What happens when you type a website and press Enter (DNS, TCP, TLS, HTTP in order)"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2026-12-22-02",
+   "title": "Phone Using Mobile Data on Wi-Fi? Here's Why",
+   "topic": "Why your phone switches from Wi-Fi to mobile data on its own (Wi-Fi Assist / adaptive Wi-Fi)"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2026-12-22-03",
+   "title": "Guest Wi-Fi Network: Can Guests See Your Devices?",
+   "topic": "Guest Wi-Fi: what it really separates from your devices"
   }
  ],
  "backlog": [
@@ -273,10 +291,6 @@
    "keyword": "ssh explained"
   },
   {
-   "topic": "Guest Wi-Fi: what it really separates from your devices",
-   "keyword": "guest wifi network"
-  },
-  {
    "topic": "Why your phone uses a random MAC address on each Wi-Fi (private Wi-Fi address)",
    "keyword": "private wifi address"
   },
@@ -293,12 +307,16 @@
    "keyword": "ip address conflict"
   },
   {
-   "topic": "What happens when you type a website and press Enter (DNS, TCP, TLS, HTTP in order)",
-   "keyword": "what happens when you type a url"
+   "topic": "Why your Wi-Fi drops when the microwave is on (2.4 GHz interference)",
+   "keyword": "microwave wifi interference"
   },
   {
-   "topic": "Why your phone switches from Wi-Fi to mobile data on its own (Wi-Fi Assist / adaptive Wi-Fi)",
-   "keyword": "wifi assist"
+   "topic": "What 'Weak Security' on your iPhone Wi-Fi means (WPA/TKIP warning)",
+   "keyword": "weak security wifi iphone"
+  },
+  {
+   "topic": "Why your smart plug only works on 2.4 GHz Wi-Fi",
+   "keyword": "smart plug 2.4ghz"
   }
  ]
 }

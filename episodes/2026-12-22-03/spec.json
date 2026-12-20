@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-22-03",
+ "youtube": {
+  "title": "Guest Wi-Fi Network: Can Guests See Your Devices?",
+  "description": "What does guest Wi-Fi really separate? On most routers, guests get their own network and can't reach your laptop, printer or camera. But they still share your internet speed, your router and your public IP. Tested for real in my lab, plus how engineers set it up and check it.\n\n#guestwifi #wifi #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "guest",
+  "printer",
+  "public ip",
+  "shared"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "YOUR GUEST WI-FI",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Guest phone",
+     "color": "pink",
+     "note": "joined guest Wi-Fi"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "color": "yellow"
+    },
+    {
+     "icon": "camera",
+     "label": "Your camera",
+     "color": "cyan",
+     "note": "and laptop, printer"
+    }
+   ],
+   "packet": {
+    "label": "hi?",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "pink"
+   },
+   "say": "A friend joins your guest Wi-Fi. Can their phone reach your camera, your laptop, your printer? Here's what guest Wi-Fi really separates, and what it doesn't."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT IT SEPARATES",
+   "delays": [
+    0,
+    0.33,
+    0.66
+   ],
+   "items": [
+    {
+     "text": "Its own name and password",
+     "color": "cyan"
+    },
+    {
+     "text": "No way into your home devices",
+     "color": "green"
+    },
+    {
+     "text": "Often: guests can't see each other",
+     "color": "yellow"
+    }
+   ],
+   "say": "On most routers, guest Wi-Fi gets its own name, its own password, and its own network. Guests can't reach your home devices, unless you switch that on. Many routers also stop guests from seeing each other."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT STAYS SHARED",
+   "delays": [
+    0,
+    0.3
+   ],
+   "left": {
+    "head": "Separate",
+    "color": "green",
+    "icon": "lock",
+    "lines": [
+     "Your laptop",
+     "Your camera",
+     "Your files"
+    ]
+   },
+   "right": {
+    "head": "Shared",
+    "color": "orange",
+    "icon": "router",
+    "lines": [
+     "Internet speed",
+     "The router",
+     "Your public IP"
+    ]
+   },
+   "say": "But some things stay shared: the same internet speed, the same router, and the same public IP address. Anything a guest does online comes from your address."
+  },
+  {
+   "type": "terminal",
+   "chip": "TRY IT",
+   "title": "packet-secrets lab · guest + home network",
+   "typeUntil": 0.42,
+   "lines": [
+    "# guest phone (guest Wi-Fi)",
+    "$ ping -c 1 -W 1 printer",
+    "1 packets transmitted, 0 received, 100% packet loss, time 0ms",
+    "$ curl ip.example",
+    "198.51.100.2",
+    "# your laptop (home Wi-Fi)",
+    "$ ping -c 1 -W 1 printer",
+    "1 packets transmitted, 1 received, 0% packet loss, time 0ms",
+    "$ curl ip.example",
+    "198.51.100.2"
+   ],
+   "highlightLines": [
+    "100% packet loss",
+    " 0% packet loss",
+    "198.51.100.2"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, I built both networks. From the guest phone, the printer never answers. From your laptop, it does. But both reach the internet from the same address. On the job, guest Wi-Fi is its own network with one firewall rule: internet yes, home devices no. Then we test it, exactly like this.",
+   "show": "In my lab, I built both networks. From the guest phone, the printer never answers. From your laptop, it does. But both reach the internet from the same address. On the job, guest Wi-Fi is its own network with one firewall rule: internet yes, home devices no. Then we test it, exactly like this."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe, and share your Wi-Fi without sharing your stuff."
+  }
+ ]
+}

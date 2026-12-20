@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-22-02",
+ "youtube": {
+  "title": "Phone Using Mobile Data on Wi-Fi? Here's Why",
+  "description": "Your phone is joined to Wi-Fi, but it still uses mobile data. When the Wi-Fi gets poor, features like Wi-Fi Assist on iPhone or Switch to mobile data on Samsung move app traffic to mobile data. Real packet loss from my lab, and where to find the setting.\n\n#wifi #mobiledata #iphone #android #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "mobile data",
+  "wi-fi assist",
+  "lost",
+  "loss"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "SAME WI-FI · 45% LOST",
+   "title": "packet-secrets lab · phone + Wi-Fi router",
+   "typeUntil": 0,
+   "size": 52,
+   "lines": [
+    "# Wi-Fi router: normal",
+    "$ ping -q -c 20 check.example",
+    "20 packets transmitted, 20 received, 0% packet loss, time 19443ms",
+    "# same router, random-drop rule on",
+    "$ ping -q -c 20 check.example",
+    "20 packets transmitted, 11 received, 45% packet loss, time 19448ms"
+   ],
+   "highlightLines": [
+    "45% packet loss"
+   ],
+   "caption": "real output · loss made by a lab firewall rule",
+   "say": "Your phone is on Wi-Fi, and it's still using mobile data. Here's why. In my lab, the same Wi-Fi link first loses nothing, then forty-five percent of its packets. Your phone notices that. On the job, we judge Wi-Fi by lost packets, not by bars.",
+   "show": "Your phone is on Wi-Fi, and it's still using mobile data. Here's why. In my lab, the same Wi-Fi link first loses nothing, then 45% of its packets. Your phone notices that. On the job, we judge Wi-Fi by lost packets, not by bars."
+  },
+  {
+   "type": "compare",
+   "chip": "MYTH VS FACT",
+   "vs": true,
+   "delays": [
+    0,
+    0.42
+   ],
+   "left": {
+    "head": "Myth",
+    "color": "pink",
+    "icon": "ap",
+    "lines": [
+     "Wi-Fi on means no mobile data"
+    ]
+   },
+   "right": {
+    "head": "Fact",
+    "color": "green",
+    "icon": "phone",
+    "lines": [
+     "Poor Wi-Fi? It can switch",
+     "Still joined to Wi-Fi",
+     "Uses your data plan"
+    ]
+   },
+   "say": "The myth: if you're on Wi-Fi, your phone can't use mobile data. The fact: when the Wi-Fi gets poor, your phone can move app traffic to mobile data, while it stays joined to the Wi-Fi. That uses your data plan."
+  },
+  {
+   "type": "flow",
+   "chip": "IT KEEPS CHECKING",
+   "left": {
+    "icon": "phone",
+    "label": "Your phone",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "ap",
+    "label": "Wi-Fi",
+    "color": "yellow"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "ok?",
+     "dir": "right",
+     "at": 0.15,
+     "color": "yellow",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "too poor → mobile data",
+    "at": 0.55,
+    "color": "orange"
+   },
+   "say": "It keeps checking: weak signal? Lost replies? Then it switches."
+  },
+  {
+   "type": "list",
+   "chip": "WHERE TO FIND IT",
+   "delays": [
+    0,
+    0.3,
+    0.62
+   ],
+   "items": [
+    {
+     "text": "iPhone: Cellular › Wi-Fi Assist",
+     "color": "cyan"
+    },
+    {
+     "text": "Samsung: Intelligent Wi-Fi › Switch to mobile data",
+     "color": "green"
+    },
+    {
+     "text": "Low data plan? Turn it off",
+     "color": "orange"
+    }
+   ],
+   "say": "On iPhone, it's called Wi-Fi Assist, at the bottom of the Cellular settings. It even shows how much data it used. On Samsung, look under Intelligent Wi-Fi, Switch to mobile data. On a small data plan? Turn it off.",
+   "show": "On iPhone, it's called Wi-Fi Assist, at the bottom of the Cellular settings. It even shows how much data it used. On Samsung, look under Intelligent Wi-Fi, Switch to mobile data. On a small data plan? Turn it off."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Bars lie. Loss doesn't.",
+   "say": "Subscribe for one network secret every day, and keep an eye on that data plan."
+  }
+ ]
+}

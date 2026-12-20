@@ -1,0 +1,7 @@
+$ dig +short shop.example
+203.0.113.10
+$ curl https://shop.example
+dns   0.001171 s
+tcp   0.001298 s
+tls   0.004565 s
+page  0.005231 s  200

@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-22-01",
+ "youtube": {
+  "title": "What Happens When You Type a URL? 4 Steps",
+  "description": "You type a website and press Enter. Before one pixel loads, your phone runs four steps in order: DNS finds the address, TCP says hello, TLS sets up encryption, and HTTP asks for the page. Real timings of all four from my lab, and why engineers time each step when a page is slow.\n\n#networking #dns #https #howtheinternetworks #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "dns",
+  "tcp",
+  "tls",
+  "http",
+  "enter"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "YOU PRESS ENTER",
+   "icon": "phone",
+   "big": "4 STEPS",
+   "sub": "before one pixel loads",
+   "color": "cyan",
+   "say": "You type a website and press Enter. Before a single pixel shows up, your phone runs four steps. Always in this order."
+  },
+  {
+   "type": "chain",
+   "chip": "IN THIS ORDER",
+   "nodes": [
+    {
+     "icon": "cloud",
+     "label": "1 · DNS",
+     "color": "yellow",
+     "note": "name → IP address"
+    },
+    {
+     "icon": "server",
+     "label": "2 · TCP",
+     "color": "cyan",
+     "note": "say hello to the server"
+    },
+    {
+     "icon": "lock",
+     "label": "3 · TLS",
+     "color": "green",
+     "note": "agree on secret keys"
+    },
+    {
+     "icon": "phone",
+     "label": "4 · HTTP",
+     "color": "orange",
+     "note": "ask for the page"
+    }
+   ],
+   "packet": {
+    "label": "go",
+    "from": 0.08,
+    "to": 0.9,
+    "color": "orange"
+   },
+   "say": "One, DNS: turn the name into a number, an IP address. Two, TCP: a quick hello with that server. Three, TLS: agree on secret keys, so nobody in between can read it. Four, HTTP: ask for the page.",
+   "show": "One, DNS: turn the name into a number, an IP address. Two, TCP: a quick hello with that server. Three, TLS: agree on secret keys, so nobody in between can read it. Four, HTTP: ask for the page."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHAT CURL SAW",
+   "title": "packet-secrets lab · phone + router + server",
+   "typeUntil": 0.6,
+   "lines": [
+    "$ dig +short shop.example",
+    "203.0.113.10",
+    "$ curl https://shop.example",
+    "dns   0.001171 s",
+    "tcp   0.001298 s",
+    "tls   0.004565 s",
+    "page  0.005231 s  200"
+   ],
+   "highlightLines": [
+    "dns ",
+    "tls ",
+    "200"
+   ],
+   "caption": "real output · my own test network",
+   "say": "In my lab, curl times every step. The name is found after one millisecond. Connected. Encrypted before five. And the page answers: two hundred, OK.",
+   "show": "In my lab, curl times every step. The name is found after 1 millisecond. Connected. Encrypted before 5. And the page answers: 200 OK."
+  },
+  {
+   "type": "journey",
+   "chip": "WHY REAL SITES TAKE LONGER",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Home router",
+     "color": "yellow"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "color": "pink",
+     "note": "many hops"
+    },
+    {
+     "icon": "server",
+     "label": "Web server",
+     "color": "green",
+     "note": "maybe far away"
+    }
+   ],
+   "packet": {
+    "label": "step",
+    "from": 0.06,
+    "to": 0.8,
+    "color": "orange",
+    "back": true,
+    "backLabel": "reply",
+    "backColor": "green"
+   },
+   "say": "My server sits right next to the phone. On the real internet, each step is a trip to the server and back, so a far away server makes every step slower. On the job, when a page is slow, we time each step like this, to see which one is the problem.",
+   "show": "My server sits right next to the phone. On the real internet, each step is a trip to the server and back, so a far-away server makes every step slower. On the job, when a page is slow, we time each step like this, to see which one is the problem."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "DNS · TCP · TLS · HTTP",
+    "Each step = a round trip",
+    "Slow? Time each step"
+   ],
+   "say": "Subscribe, and next time you press Enter, you'll know all four steps."
+  }
+ ]
+}
