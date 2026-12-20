@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-23-02",
+ "youtube": {
+  "title": "Password on a Sticky Note? It Was a Trap",
+  "description": "The head of security training kept her password on a sticky note. Dev tried it. For science. Security was ready.\n\n#officehumor #cybersecurity #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:00",
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "YOUR",
+     "PASSWORD?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Your password?"
+    }
+   ],
+   "lineStart": 0.1
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:00",
+   "sfx": [
+    "ding"
+   ],
+   "dur": 1.0,
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "ON",
+     "A",
+     "NOTE?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "On a sticky note?"
+    }
+   ],
+   "lineStart": 0.1
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:01",
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SECURITY",
+     "TRAINING"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "I run security training. Rule one: never write passwords down."
+    },
+    {
+     "who": "dev",
+     "text": "Then what is on your monitor?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:05",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "USER: OPS\nPW: Summer2026!",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FOR",
+     "SCIENCE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Dev tried it. For science."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:05",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "GOTCHA, DEV",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT'S",
+     "A",
+     "TRAP"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Oh no."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:07",
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FAKE",
+     "PASSWORD"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Fake password! Whoever tries it takes the training. Again."
+    },
+    {
+     "who": "dev",
+     "text": "How long is it?"
+    },
+    {
+     "who": "coworker",
+     "text": "Forty slides. Starting now."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "10:10",
+    "17:30"
+   ],
+   "coffee": [
+    1,
+    5
+   ],
+   "mess": [
+    0,
+    0.8
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SLIDE 2 OF 40",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "SLIDE",
+     "2/40"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Seven hours later. Slide two."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. Send coffee."
+    }
+   ]
+  }
+ ]
+}

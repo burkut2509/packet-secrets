@@ -1,0 +1,295 @@
+{
+ "id": "2026-12-23-03",
+ "youtube": {
+  "title": "Code Review Nitpick: 1 Comment, 312 Replies",
+  "description": "Dev left one tiny nit on a pull request. By Friday it had 312 replies, a poll and a meeting. Then he found another one.\n\n#programmerhumor #codereview #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "dur": 1.0,
+   "laptop": {
+    "mode": "text",
+    "text": "nit: rename x?",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "1",
+     "COMMENT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One comment."
+    }
+   ],
+   "lineStart": 0.1
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "laptop": {
+    "mode": "text",
+    "text": "REPLIES: 1",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "EASY",
+     "FIX"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "What could go wrong?"
+    }
+   ],
+   "lineStart": 0.1
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "09:05",
+    "12:30"
+   ],
+   "coffee": [
+    1,
+    2
+   ],
+   "mess": [
+    0,
+    0.3
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "REPLIES: 47",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "47",
+     "REPLIES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By lunch: forty-seven replies."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "12:30",
+    "17:00"
+   ],
+   "day": "FRIDAY",
+   "coffee": [
+    2,
+    5
+   ],
+   "mess": [
+    0.3,
+    0.8
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "REPLIES: 312\n+ 1 POLL",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "312",
+     "REPLIES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By Friday: three hundred twelve. And a poll."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:05",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "NAMING SUMMIT",
+    "x? data? thing?"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "NAMING",
+     "SUMMIT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "It has always been x. It will always be x."
+    },
+    {
+     "who": "boss",
+     "text": "Enough. Final decision."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:10",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "DECISION:",
+    "x  ->  y"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "x",
+     "BECOMES",
+     "y"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "We rename x to y."
+    },
+    {
+     "who": "dev",
+     "text": "That's one letter."
+    },
+    {
+     "who": "coworker",
+     "text": "It's progress."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "17:20",
+   "coffee": 5,
+   "mess": 0.8,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "nit: rename y?",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HERE",
+     "WE",
+     "GO"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Hmm. Tiny thought about y."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe before I hit send."
+    }
+   ]
+  }
+ ]
+}

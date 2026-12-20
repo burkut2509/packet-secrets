@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-23-01",
+ "youtube": {
+  "title": "Pizza Party Instead of a Raise? I Countered",
+  "description": "No raises this year, but pizza Friday. Dev did the math and made a counter-offer. It worked. That was the problem.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "sfx": [
+    "ding"
+   ],
+   "dur": 1.0,
+   "board": [
+    "NO RAISES",
+    ""
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO",
+     "RAISE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "No raises.",
+     "speed": 1.35
+    }
+   ],
+   "lineStart": 0.05
+  },
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "board": [
+    "NO RAISES",
+    "PIZZA FRIDAY!"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "BUT",
+     "PIZZA!"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "But pizza Friday!"
+    }
+   ],
+   "lineStart": 0.1
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:10",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "1 SLICE = $12",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "SLICE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One slice, once a year. Twelve dollars."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:30",
+   "board": [
+    "PIZZA = $12",
+    "OR... $12?"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "COUNTER",
+     "OFFER"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Counter-offer. Skip my pizza. Give me the twelve dollars."
+    },
+    {
+     "who": "boss",
+     "text": "Fair. Approved."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:35",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "RAISE: +$12",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "+$12",
+     "RAISE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I negotiated a raise!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "12:00",
+   "coffee": 2,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "PIZZA FRIDAY:\nCANCELLED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "PIZZA",
+     "CANCELLED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then everyone asked for their twelve dollars."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "12:05",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "WANTED:",
+    "THE PIZZA GUY"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "TEAM",
+     "IS",
+     "ANGRY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Pizza is cancelled. Forever. Thanks to you."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I need somewhere to hide."
+    }
+   ]
+  }
+ ]
+}

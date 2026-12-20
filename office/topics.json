@@ -199,19 +199,36 @@
    "premise": "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
    "date": "2026-12-22",
    "title": "Reply-All Storm? I Ended It in 6 Words"
+  },
+  {
+   "premise": "Company 'pizza party' instead of a raise",
+   "date": "2026-12-23",
+   "title": "Pizza Party Instead of a Raise? I Countered"
+  },
+  {
+   "premise": "The password written on a sticky note on the monitor of the security team",
+   "date": "2026-12-23",
+   "title": "Password on a Sticky Note? It Was a Trap"
+  },
+  {
+   "premise": "Dev's code review comment 'nit:' that becomes a 300-comment thread",
+   "date": "2026-12-23",
+   "title": "Code Review Nitpick: 1 Comment, 312 Replies"
   }
  ],
  "backlog": [
   "The coworker who microwaves fish",
   "Monday 9 AM vs Friday 5 PM energy",
   "Daily stand-up that is actually a sit-down for an hour",
-  "Company 'pizza party' instead of a raise",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "The password written on a sticky note on the monitor of the security team",
   "The ergonomic chair that needs a 40-page manual and a certification",
   "The out-of-office auto-reply that replies to itself all weekend",
-  "Dev's code review comment 'nit:' that becomes a 300-comment thread",
-  "The standing desk stuck at the highest setting during an all-day call"
+  "The standing desk stuck at the highest setting during an all-day call",
+  "The 'mandatory optional' holiday party RSVP that HR keeps chasing",
+  "Dev's laptop restarts for updates two minutes before the big demo",
+  "The office thermostat lock box and the person who has the key",
+  "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
+  "The team-wide 'quick survey' that turns out to be 87 questions"
  ]
 }
