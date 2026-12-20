@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-22-02",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Warriors 73-9: En İyi Sezon Neden Kupasız Bitti?",
+  "categoryId": "17",
+  "description": "Hangisi daha iyi takım: 73-9 Warriors mı, 72-10 Bulls mu? Yorumlara yaz.\n\nGolden State Warriors 2015-16'da 73 galibiyet, 9 yenilgiyle NBA'in normal sezon rekorunu kırdı; eski rekor 1995-96 Bulls'un 72-10'uydu. Sezona 24-0 başladılar, Stephen Curry 402 üçlükle rekor kırdı ve oy birliğiyle seçilen ilk MVP oldu. Ama finalde 3-1 öndeyken Cleveland Cavaliers'a kaybettiler: finallerde 3-1 geriden dönen ilk takım Cavaliers oldu.\n\n#nba #basketbol #shorts #warriors #stephcurry"
+ },
+ "highlight": [
+  "yetmiş",
+  "üç",
+  "rekor",
+  "dört",
+  "yüz",
+  "iki",
+  "kupayı",
+  "yirmi"
+ ],
+ "sources": [
+  "https://www.nba.com/warriors/news-blogs/breaking-down-73-win-season-20200616",
+  "https://www.nba.com/warriors/news-blogs/warriors-73-wins-20210413",
+  "https://thescore.com/nba/news/1007228",
+  "https://sportskeeda.com/basketball/5-year-anniversary-2015-16-golden-state-warriors-bring-nba-best-73-9-record",
+  "https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+  "https://www.nba.com/news/nba-finals-file-2016-cavaliers-vs-warriors"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NBA REKORU · 2015-16",
+   "left": {
+    "head": "WARRIORS",
+    "big": "73-9",
+    "lines": [
+     "galibiyet-yenilgi",
+     "tarihin en iyisi"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "KUPA",
+    "big": "0",
+    "lines": [
+     "şampiyonluk yok"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.05
+   ],
+   "say": "Yetmiş üç galibiyet, sadece dokuz yenilgi. Tarihin en iyi sezonu, kupasız bitti.",
+   "show": "73 galibiyet, sadece 9 yenilgi. Tarihin en iyi sezonu, kupasız bitti."
+  },
+  {
+   "type": "stat",
+   "chip": "SEZON BAŞLANGICI",
+   "name": "GOLDEN STATE",
+   "sub": "Warriors, 2015-16",
+   "items": [
+    {
+     "value": "24",
+     "label": "maç üst üste galibiyet",
+     "color": "green"
+    },
+    {
+     "value": "0",
+     "label": "yenilgi",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "Golden Steyt Vorriırs sezona üst üste yirmi dört galibiyetle başladı.",
+   "show": "Golden State Warriors sezona üst üste 24 galibiyetle başladı."
+  },
+  {
+   "type": "stat",
+   "chip": "2015-16",
+   "name": "STEPHEN CURRY",
+   "sub": "sezonun yıldızı",
+   "items": [
+    {
+     "value": "402",
+     "label": "üçlük, tek sezon rekoru",
+     "color": "yellow"
+    },
+    {
+     "value": "1.",
+     "label": "oy birliğiyle seçilen MVP",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Stefın Kari dört yüz iki üçlükle rekor kırdı ve oy birliğiyle seçilen ilk MVP oldu.",
+   "show": "Stephen Curry 402 üçlükle rekor kırdı ve oy birliğiyle seçilen ilk MVP oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "ESKİ REKOR DÜŞTÜ",
+   "name": "EN ÇOK GALİBİYET",
+   "sub": "tek normal sezonda",
+   "items": [
+    {
+     "value": "73",
+     "label": "Warriors, 2015-16",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "72",
+     "label": "Bulls, 1995-96 (Jordan)",
+     "color": "pink",
+     "count": false
+    }
+   ],
+   "say": "Böylece Cordın'lı Buls'un yetmiş iki galibiyetlik rekorunu geçtiler.",
+   "show": "Böylece Jordan'lı Bulls'un 72 galibiyetlik rekorunu geçtiler."
+  },
+  {
+   "type": "compare",
+   "chip": "2016 FİNALİ",
+   "left": {
+    "head": "WARRIORS",
+    "big": "3-1",
+    "lines": [
+     "öndeydi"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "CAVALIERS",
+    "big": "4-3",
+    "lines": [
+     "kupayı aldı",
+     "finalde bir ilk"
+    ],
+    "color": "pink"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Ama finalde üç-bir öndeyken kupayı Kevalırs'a kaptırdılar. Final tarihinde bir ilkti.",
+   "show": "Ama finalde 3-1 öndeyken kupayı Cavaliers'a kaptırdılar. Final tarihinde bir ilkti."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "WARRIORS? BULLS?",
+   "sub": "hangisi daha iyi takım",
+   "subColor": "yellow",
+   "say": "Sence hangisi daha iyi takım? Vorriırs mı, Buls mu?",
+   "show": "Sence hangisi daha iyi takım? Warriors mı, Bulls mu?"
+  },
+  {
+   "type": "cta",
+   "layout": "teaser",
+   "next": "Triple-double rekoru: Westbrook ve Jokić",
+   "say": "Sıradaki rekor için abone ol."
+  }
+ ]
+}

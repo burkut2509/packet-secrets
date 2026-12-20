@@ -272,32 +272,44 @@
    "date": "2026-12-21",
    "id": "2026-12-21-01",
    "title": "Bam Adebayo 83 Sayı Attı: Kobe'nin 81'ini Geçti"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek sezonda en çok galibiyet (Warriors 73-9, 2015-16)",
+   "date": "2026-12-21",
+   "id": "2026-12-22-02",
+   "title": "Warriors 73-9: En İyi Sezon Neden Kupasız Bitti?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Allen Iverson: 1,83 boyunda sayı kralı ve MVP",
+   "date": "2026-12-21",
+   "id": "2026-12-22-01",
+   "title": "Allen Iverson: 1,83 Boyla 4 Kez Sayı Kralı"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Knicks adı nereden geliyor? (Knickerbockers)",
+   "date": "2026-12-21",
+   "id": "2026-12-22-03",
+   "title": "Knicks Adı Nereden Geliyor? Sahte Bir Yazardan"
   }
  ],
  "backlog": [
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed"
-  },
-  {
-   "format": "Rekor",
-   "topic": "Tek sezonda en çok galibiyet (Warriors 73-9, 2015-16)"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league')"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source)"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
    "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Allen Iverson: 1,83 boyunda sayı kralı ve MVP",
-   "note": "check listed height and number of scoring titles"
   },
   {
    "format": "Oyuncu",
@@ -312,11 +324,6 @@
    "topic": "Kareem Abdul-Jabbar: skyhook ve 6 MVP"
   },
   {
-   "format": "Neden?",
-   "topic": "Knicks adı nereden geliyor? (Knickerbockers)",
-   "note": "added 2026-12-19; needs 2 sources"
-  },
-  {
    "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
    "note": "added 2026-12-19"
@@ -325,6 +332,21 @@
    "format": "Neden?",
    "topic": "Neden NBA'de 6 faulde oyundan atılırsın, FIBA'da 5'te?",
    "note": "added 2026-12-19; needs a historical source for the WHY"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dennis Rodman: üst üste 7 sezon ribaund kralı",
+   "note": "added 2026-12-20; verify count and seasons"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Magic Johnson: çaylakken finalde pivot oynadı, Final MVP (1980)",
+   "note": "added 2026-12-20; verify Game 6 stats"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok üçlük (Klay Thompson 14, 2018)",
+   "note": "added 2026-12-20; re-check if broken since"
   }
  ]
 }

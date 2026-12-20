@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-22-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Knicks Adı Nereden Geliyor? Sahte Bir Yazardan",
+  "categoryId": "17",
+  "description": "Knicks'in en büyük yıldızı kim: Ewing mi, Melo mu, Brunson mu? Yorumlara yaz.\n\nWashington Irving 1809'da New York tarihi üzerine hiciv kitabını Diedrich Knickerbocker takma adıyla yayımladı. Kitap tutunca 'knickerbocker', Hollandalı göçmenlerin soyundan gelen New Yorklu demek oldu ve Father Knickerbocker şehrin sembolü oldu. 1946'da takım kurulunca yöneticiler önerdikleri adları bir şapkaya attı; çoğu kâğıtta Knickerbockers yazıyordu. Ad kısa sürede Knicks'e kısaldı.\n\n#nba #basketbol #shorts #knicks #nbatarihi"
+ },
+ "highlight": [
+  "sahte",
+  "yazardan",
+  "şapkaya",
+  "kısaldı",
+  "yıldızı"
+ ],
+ "sources": [
+  "https://www.nba.com/knicks/history/knickerbocker",
+  "https://www.mentalfloss.com/literature/authors/washington-irving-knickerbocker-hoax-named-new-york-knicks",
+  "https://www.history.com/articles/knickerbocker-knicks-fashion-new-york"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NEDEN?",
+   "left": {
+    "head": "PANTOLON?",
+    "lines": [
+     "dizde biten",
+     "eski pantolon"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "SAHTE YAZAR?",
+    "lines": [
+     "1809",
+     "takma ad"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.05
+   ],
+   "say": "Niks adı nereden geliyor? Bir pantolondan mı, sahte bir yazardan mı?",
+   "show": "Knicks adı nereden geliyor? Bir pantolondan mı, sahte bir yazardan mı?"
+  },
+  {
+   "type": "stat",
+   "chip": "1809 · NEW YORK",
+   "name": "WASHINGTON IRVING",
+   "sub": "kitabını takma adla yayımladı",
+   "items": [
+    {
+     "value": "1809",
+     "label": "New York tarihi kitabı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "D.K.",
+     "label": "takma ad: Diedrich Knickerbocker",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Bin sekiz yüz dokuzda Vaşington İrving, bir New York tarihi kitabını takma adla yayımladı: Didrik Nikırbokır.",
+   "show": "1809'da Washington Irving, bir New York tarihi kitabını takma adla yayımladı: Diedrich Knickerbocker."
+  },
+  {
+   "type": "compare",
+   "chip": "KİTAP TUTUNCA",
+   "left": {
+    "head": "HOLLANDALI GÖÇMENLER",
+    "lines": [
+     "1600'ler",
+     "New York'un ilk sakinleri"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "KNICKER­BOCKER",
+    "lines": [
+     "onların soyundan",
+     "gelen New Yorklu"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.35
+   ],
+   "say": "Kitap tutunca bu ad, Hollandalı göçmenlerin soyundan gelen New Yorklu demek oldu.",
+   "show": "Kitap tutunca bu ad, Hollandalı göçmenlerin soyundan gelen New Yorklu demek oldu."
+  },
+  {
+   "type": "list",
+   "chip": "1946 · TAKIM KURULUYOR",
+   "items": [
+    {
+     "text": "Herkes bir ad yazdı",
+     "color": "blue"
+    },
+    {
+     "text": "Kâğıtlar şapkaya",
+     "color": "yellow"
+    },
+    {
+     "text": "Çoğu: Knickerbockers",
+     "color": "orange"
+    },
+    {
+     "text": "Sonra kısaldı: Knicks",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0,
+    0.25,
+    0.5,
+    0.78
+   ],
+   "say": "Bin dokuz yüz kırk altıda yöneticiler adları şapkaya attı. Çoğunda Nikırbokırs yazıyordu. Ad sonra Niks'e kısaldı.",
+   "show": "1946'da yöneticiler adları şapkaya attı. Çoğunda Knickerbockers yazıyordu. Ad sonra Knicks'e kısaldı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "EWING? MELO? BRUNSON?",
+   "sub": "Knicks'in en büyük yıldızı",
+   "subColor": "yellow",
+   "say": "Niks'in en büyük yıldızı kim? Yuing mi, Melo mu, Bransın mı?",
+   "show": "Knicks'in en büyük yıldızı kim? Ewing mi, Melo mu, Brunson mu?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Her gün bir basketbol hikâyesi için abone ol."
+  }
+ ]
+}

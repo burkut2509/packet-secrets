@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-22-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Allen Iverson: 1,83 Boyla 4 Kez Sayı Kralı",
+  "categoryId": "17",
+  "description": "Kısaların kralı kim: Iverson mu, Isiah mı, Curry mi? Yorumlara yaz.\n\nAllen Iverson yaklaşık 1,83 boyunda listelenen bir guard'dı. 1996 draftında 1 numaradan seçildi, 1997'de Yılın Çaylağı oldu ve kariyerinde 4 kez sayı kralı oldu. 2000-01'de maç başı 31,1 sayıyla MVP seçildi; 76ers 56 galibiyetle Doğu'nun en iyisiydi. 2001 finalinin ilk maçında Lakers'a 48 sayı attı ve uzatmada kazandı.\n\n#nba #basketbol #shorts #alleniverson #76ers"
+ },
+ "highlight": [
+  "sayı",
+  "kralı",
+  "dört",
+  "MVP",
+  "kırk",
+  "sekiz",
+  "kısaların"
+ ],
+ "sources": [
+  "https://www.nba.com/sixers/76ers-alumni/allen-iverson",
+  "https://www.nba.com/news/legendary-moments-history-allen-iverson-wins-mvp-2001-season",
+  "https://www.nba.com/news/archive-75-allen-iverson",
+  "https://www.nba.com/sixers/news/date-iverson-named-2001-mvp",
+  "https://www.nba.com/news/history-finals-moments-allen-iverson-crossover-2001"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "IVERSON",
+   "number": 3,
+   "skin": "dark",
+   "team": {
+    "abbr": "PHI",
+    "c1": [
+     0,
+     107,
+     182
+    ],
+    "c2": [
+     237,
+     23,
+     76
+    ]
+   },
+   "chip": "DEVLERİN LİGİNDE",
+   "name": "1,83 m",
+   "sub": "4 kez sayı kralı",
+   "say": "Boyu sadece bir seksen üç. Ama devlerin liginde dört kez sayı kralı oldu.",
+   "show": "Boyu sadece 1,83. Ama devlerin liginde 4 kez sayı kralı oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "1996 DRAFTI",
+   "name": "ALLEN IVERSON",
+   "sub": "Philadelphia 76ers",
+   "items": [
+    {
+     "value": "1.",
+     "label": "sıradan seçildi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1997",
+     "label": "Yılın Çaylağı",
+     "color": "green",
+     "count": false
+    }
+   ],
+   "say": "Allen Ayverson, bin dokuz yüz doksan altı draftında birinci sıradan seçildi ve ilk sezonunda yılın çaylağı oldu.",
+   "show": "Allen Iverson, 1996 draftında 1. sıradan seçildi ve ilk sezonunda yılın çaylağı oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "2000-01 SEZONU",
+   "name": "MVP",
+   "sub": "en değerli oyuncu",
+   "items": [
+    {
+     "value": "31,1",
+     "label": "sayı ortalaması, ligde 1.",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "56",
+     "label": "galibiyet, Doğu'da 1.",
+     "color": "blue"
+    }
+   ],
+   "say": "İki bin bir sezonunda maç başı otuz bir virgül bir sayıyla MVP seçildi. Takımı Doğu'nun en iyisiydi.",
+   "show": "2000-01 sezonunda maç başı 31,1 sayıyla MVP seçildi. Takımı Doğu'nun en iyisiydi."
+  },
+  {
+   "type": "compare",
+   "chip": "2001 FİNALİ · 1. MAÇ",
+   "left": {
+    "head": "IVERSON",
+    "big": "48",
+    "lines": [
+     "sayı",
+     "uzatmada galibiyet"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "LAKERS",
+    "big": "4-1",
+    "lines": [
+     "Shaq ve Kobe",
+     "seriyi aldı"
+    ],
+    "color": "yellow"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Finalin ilk maçında Şak ve Kobi'li Leykırs'a kırk sekiz sayı attı. Seriyi Leykırs aldı ama o gece unutulmadı.",
+   "show": "Finalin ilk maçında Shaq ve Kobe'li Lakers'a 48 sayı attı. Seriyi Lakers aldı ama o gece unutulmadı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "IVERSON? ISIAH? CURRY?",
+   "sub": "kısaların kralı kim",
+   "subColor": "yellow",
+   "say": "Kısaların kralı kim? Ayverson mu, Ayzaya mı, Kari mi?",
+   "show": "Kısaların kralı kim? Iverson mu, Isiah mı, Curry mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "1,83 m, 4 kez sayı kralı",
+    "2001 MVP: 31,1 sayı",
+    "Finalde Lakers'a 48 sayı"
+   ],
+   "say": "Devleri yenen oyuncular için abone ol."
+  }
+ ]
+}
