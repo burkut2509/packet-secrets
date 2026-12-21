@@ -376,3 +376,16 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 8/10 scheduled after this run. Next JOTF run: target 12-25; the limit 12-26 00:54 falls past W3 (ends 00:40), so a JOTF reset is due:
   use W1 or W2 of 12-26 instead of drifting further.
 - Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-21 (nba1o1 daily run, Mon 12-21 03:36)
+- Target day 2026-12-22 (12-21 21:33 Iverson already scheduled). New Shorts in nba/episodes/2026-12-23-0x (the 2026-12-22-0x ids were taken).
+- 02 "Jordan Neden 23 Giydi? Bir Gece de 12 Giydi" scheduled 12-22 21:47 (W3 ends 20:50; limit 21:43 = 24 h 10 min after 12-21 21:33;
+  W1/W2 inside 24 h). Drift is now +57 min past W3. Gave the slot to Jordan: "Neden?" format + the most-searched name of the three.
+- 01 "Dirk Nowitzki: 21 Sezon Tek Takım, 1 Rövanş" and 03 "Flagrant Faul 1 ve 2: Fark Ne? Biri Oyundan Atar" = reserve drafts (max 1 post/day).
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Weekly nba1o1 window review (Buffer views, sent posts 12-11..12-20): W1 ~12:00 = 1053 (n=1); W2 ~17:00-18:00 = 1292, 1096, 1034, 528;
+  W3 ~19:46-21:14 = 1288, 1240, 1057, 1006, 989, 981, then 355 (12-19, ~1 day) and 0 (12-20, metrics lag). Topic and post age explain the
+  spread; no clear window effect -> windows UNCHANGED. Note for the daily review: the W3 slot keeps drifting (+57 min); a reset to W2 of a
+  later day would need a 2-post gap, which Kutay ruled out for nba — still his call.
+- Org: 9/10 scheduled after this run. Next run: target 12-23, >= 21:57 under the 24 h 10 min margin (67 min past W3).
+- Windows, the cap rule and Shorts per day NOT changed.
