@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
-import endcards
+import endcards, captions
 
 ROOT = Path(__file__).resolve().parent
 MODELS = Path(os.environ.get("PS_MODELS", str(Path.home() / "ps-models")))
@@ -693,19 +693,12 @@ SCENES = {"hoop": scene_hoop, "balls": scene_balls, "title": scene_title, "big":
 
 # ---------------------------------------------------------------- captions
 LIFT, CAP_Y, CAP_MAXW = 130, 1360, 900  # caption at ~71% height, away from the right-side buttons
+_cap_d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
 def caption_chunks(text, dur):
-    words = text.split(); chunks, cur = [], []
-    for w in words:
-        cur.append(w)
-        if len(cur) >= 3 or w.endswith((".", ",", "?", ":", "!")):
-            chunks.append(cur); cur = []
-    if cur: chunks.append(cur)
-    speak = dur - 0.3
-    weights = [len(" ".join(c)) + 4 for c in chunks]; tot = sum(weights)
-    out, t0 = [], 0.0
-    for c, wgt in zip(chunks, weights):
-        l = wgt / tot * speak; out.append((t0, t0 + l, c)); t0 += l
-    return out
+    # shared chunker (pipeline/captions.py): keeps negations whole, no one-word leftovers, never below 64 px
+    words = captions.chunk_words(text, lambda line, size: _cap_d.textlength(line, font=font("Inter-Black.otf", size)),
+                                 CAP_MAXW, 64, tr_upper, "tr")
+    return captions.timed(words, dur)
 
 def draw_caption(d, chunks, t, hl):
     for i, (a, b, words) in enumerate(chunks):
