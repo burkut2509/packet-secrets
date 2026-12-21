@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-24-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Magic Johnson: 20 Yaşında Finalde Pivot Oynadı",
+  "categoryId": "17",
+  "description": "En iyi çaylak sezonu kimin: Magic mi, LeBron mu, Wemby mi? Yorumlara yaz.\n\n1980 NBA Finali'nin 5. maçında Lakers'ın pivotu Kareem Abdul-Jabbar ayak bileğini burktu ve 6. maça gidemedi. 16 Mayıs 1980'de Philadelphia'da 20 yaşındaki çaylak Magic Johnson pivot olarak başladı: 42 sayı, 15 ribaund, 7 asist. Lakers 123-107 kazandı, seriyi 4-2 aldı ve Magic Final MVP seçildi.\n\n#nba #basketbol #shorts #magicjohnson #lakers"
+ },
+ "highlight": [
+  "yirmi",
+  "pivot",
+  "kırk",
+  "iki",
+  "on",
+  "beş",
+  "yedi",
+  "MVP",
+  "bileğini"
+ ],
+ "sources": [
+  "https://www.nba.com/news/history-finals-moments-magic-johnson-steps-in-at-center-in-1980",
+  "https://www.history.com/this-day-in-history/May-16/magic-plays-center-as-a-rookie-wins-championship",
+  "https://en.wikipedia.org/wiki/1980_NBA_Finals"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "1980 FİNALİ · 6. MAÇ",
+   "label": "ÇAYLAK GUARD, PİVOT YERİNDE",
+   "labelColor": "orange",
+   "highlight": "paint",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.62,
+     "team": "a",
+     "label": "32",
+     "ball": true,
+     "to": [
+      0.5,
+      0.22
+     ],
+     "at": 0.0,
+     "travel": 1.1
+    },
+    {
+     "x": 0.35,
+     "y": 0.35,
+     "team": "b"
+    },
+    {
+     "x": 0.7,
+     "y": 0.45,
+     "team": "b"
+    }
+   ],
+   "say": "Yirmi yaşında bir çaylak, NBA finalinde pivot oynadı ve kırk iki sayı attı.",
+   "show": "20 yaşında bir çaylak, NBA finalinde pivot oynadı ve 42 sayı attı."
+  },
+  {
+   "type": "compare",
+   "chip": "PİVOT SAKAT",
+   "left": {
+    "head": "KAREEM",
+    "big": "5. MAÇ",
+    "lines": [
+     "ayak bileğini",
+     "burktu"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "MAGIC",
+    "big": "6. MAÇ",
+    "lines": [
+     "pivot olarak",
+     "başladı"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Leykırs'ın pivotu Kerim Abdül Cabbar, beşinci maçta ayak bileğini burktu ve altıncı maça gidemedi.",
+   "show": "Lakers'ın pivotu Kareem Abdul-Jabbar, 5. maçta ayak bileğini burktu ve 6. maça gidemedi."
+  },
+  {
+   "type": "stat",
+   "chip": "16 MAYIS 1980 · PHILADELPHIA",
+   "name": "MAGIC JOHNSON",
+   "sub": "6. maç, pivot olarak",
+   "items": [
+    {
+     "value": "42",
+     "label": "sayı",
+     "color": "orange"
+    },
+    {
+     "value": "15",
+     "label": "ribaund",
+     "color": "yellow"
+    },
+    {
+     "value": "7",
+     "label": "asist",
+     "color": "blue"
+    }
+   ],
+   "say": "Mecik ilk topa pivot olarak çıktı. Kırk iki sayı, on beş ribaund ve yedi asist yaptı.",
+   "show": "Magic ilk topa pivot olarak çıktı. 42 sayı, 15 ribaund ve 7 asist yaptı."
+  },
+  {
+   "type": "player",
+   "surname": "JOHNSON",
+   "number": 32,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "name": "FİNAL MVP",
+   "sub": "123-107 · seri 4-2 Lakers'ın",
+   "say": "Leykırs yüz yirmi üçe yüz yedi kazandı ve şampiyon oldu. Final MVP, yirmi yaşındaki çaylaktı.",
+   "show": "Lakers 123-107 kazandı ve şampiyon oldu. Final MVP, 20 yaşındaki çaylaktı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "MAGIC? LEBRON? WEMBY?",
+   "sub": "en iyi çaylak sezonu",
+   "subColor": "yellow",
+   "say": "En iyi çaylak sezonu kimin? Mecik mi, Lebron mu, Vembi mi?",
+   "show": "En iyi çaylak sezonu kimin? Magic mi, LeBron mu, Wemby mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Kareem sakat, Magic pivotta",
+    "42 sayı ve 15 ribaund",
+    "20 yaşında Final MVP"
+   ],
+   "say": "Finallerin unutulmaz geceleri için abone ol."
+  }
+ ]
+}

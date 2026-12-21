@@ -1,0 +1,6 @@
+# Review — 2026-12-24-01 (night studio 2026-12-21, extra day for target 2026-12-23)
+- Preview: compare 1,68 vs 2,01 hook, 3-row draft stat, court (7 straight rebound titles), titles/awards compare, question, side end card; no overlaps.
+- Watch 1 (final, 15 frames 0.3/1.2/3/.../39.5 s): hook compare held the same frame ~7.5 s (0-8 s) while the voice said the whole first sentence. Fix: shorter hook line ("Lisede boyu 1,68'di. Sonra uzadı ve 7 kez ribaund kralı oldu."). Re-rendered: 39.9 -> 38.1 s.
+- Watch 2 (14 frames 0.3/1.5/4/.../37.8 s + check_audio): WER 0.11 (pass; ASR hears "rebound" and "Buzla" for Bulls'la, sense intact). Hook on screen at 0.3 s; captions keep "27. SIRADAN SEÇTİ." and "DETROIT, SAN ANTONIO" whole (new chunker); side end card, ABONE OL, no "takip". Court scene ~16-24 s moves little (known open item).
+- Watch 3: final check 38.1 s; title "Dennis Rodman: Lisede 1,68'di, 7 Kez Ribaund Kralı" matches hook. Done.
+- Facts (Wikipedia "Dennis Rodman" + ESPN Classic biography): 5'6" (1.68 m) as a high-school freshman, grew to 6'7" (2.01 m) after high school; overnight janitor at DFW airport; 1986 draft, 2nd round, 27th pick, Detroit, age 25 (born 13 May 1961); 7 straight rebounding titles 1991-92..1997-98 (DET 2, SAS 2, CHI 3); 5 titles (1989, 1990, 1996-98); DPOY 1990, 1991.

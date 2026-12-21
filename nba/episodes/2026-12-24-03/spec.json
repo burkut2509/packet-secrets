@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-24-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Klay Thompson: 27 Dakikada 14 Üçlük Rekoru",
+  "categoryId": "17",
+  "description": "Tarihin en iyi şutörü kim: Klay Thompson, Stephen Curry, yoksa Ray Allen? Yorumlara yaz.\n\n29 Ekim 2018'de Chicago'da Klay Thompson 24 denemede 14 üçlük attı: NBA'de bir maçta en çok üçlük rekoru, hâlâ onun. 27 dakikada 52 sayı attı, ilk yarıda 10 üçlük soktu ve dördüncü çeyrekte hiç oynamadı. Sezonun ilk 7 maçında 36 üçlükten sadece 5'ini sokmuştu. Önceki rekor takım arkadaşı Stephen Curry'nin 13 üçlüğüydü (2016). Warriors maçı 149-124 kazandı.\n\n#nba #basketbol #shorts #klaythompson #warriors"
+ },
+ "highlight": [
+  "on",
+  "dört",
+  "üçlük",
+  "beşini",
+  "yirmi",
+  "yedi",
+  "sıfır",
+  "hiç",
+  "rekor"
+ ],
+ "sources": [
+  "https://www.basketball-reference.com/leaders/fg3_game.html",
+  "https://www.nba.com/news/extra-numbers-know-klay-thompson-record",
+  "https://www.npr.org/2018/10/30/662120808/klay-thompson-breaks-nbas-3-point-record-held-by-teammate-stephen-curry",
+  "https://www.washingtontimes.com/news/2018/oct/29/thompson-hits-nba-record-14-3s-as-warriors-top-bul/",
+  "https://nba.com/news/most-3-pointers-made-single-game-nba-history"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "REKOR",
+   "name": "KLAY THOMPSON",
+   "sub": "29 Ekim 2018, Chicago",
+   "items": [
+    {
+     "value": "14",
+     "label": "üçlük: NBA rekoru",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "27",
+     "label": "dakika oynadı",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "52",
+     "label": "sayı attı",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Yirmi yedi dakikada on dört üçlük. NBA'de bir maçta en çok üçlük rekoru, hâlâ ona ait.",
+   "show": "27 dakikada 14 üçlük. NBA'de bir maçta en çok üçlük rekoru, hâlâ ona ait."
+  },
+  {
+   "type": "compare",
+   "chip": "2018-19 SEZONU",
+   "left": {
+    "head": "İLK 7 MAÇ",
+    "big": "5/36",
+    "lines": [
+     "üçlük isabeti"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "BULLS MAÇI",
+    "big": "14/24",
+    "lines": [
+     "tek gecede"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Oysa sezonun ilk yedi maçında otuz altı üçlükten sadece beşini sokmuştu. Şikago'ya karşı yirmi dört denemede on dört soktu.",
+   "show": "Oysa sezonun ilk 7 maçında 36 üçlükten sadece 5'ini sokmuştu. Chicago'ya karşı 24 denemede 14 soktu."
+  },
+  {
+   "type": "court",
+   "chip": "İLK YARI",
+   "highlight": "three",
+   "label": "İLK YARIDA 10 ÜÇLÜK",
+   "labelColor": "yellow",
+   "players": [
+    {
+     "x": 0.15,
+     "y": 0.25,
+     "team": "a",
+     "label": "11",
+     "ball": true
+    },
+    {
+     "x": 0.3,
+     "y": 0.32,
+     "team": "b",
+     "to": [
+      0.22,
+      0.28
+     ],
+     "at": 0.1,
+     "travel": 0.8
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.17,
+      0.22
+     ],
+     "to": [
+      0.48,
+      0.06
+     ],
+     "at": 0.2,
+     "color": "yellow"
+    }
+   ],
+   "say": "Sadece ilk yarıda tam on tane üçlük attı.",
+   "show": "Sadece ilk yarıda tam 10 tane üçlük attı."
+  },
+  {
+   "type": "stat",
+   "chip": "REKORDAN SONRA",
+   "name": "KENARA GEÇTİ",
+   "items": [
+    {
+     "value": "0 dk",
+     "label": "4. çeyrekte oynadı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "13",
+     "label": "önceki rekor: Curry, 2016",
+     "color": "yellow"
+    },
+    {
+     "value": "149-124",
+     "label": "Warriors kazandı",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Dördüncü çeyrekte hiç oynamadı. Önceki rekor, takım arkadaşı Stefın Kari'nindi: on üç üçlük.",
+   "show": "Dördüncü çeyrekte hiç oynamadı. Önceki rekor, takım arkadaşı Stephen Curry'nindi: 13 üçlük."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "KLAY? CURRY? RAY ALLEN?",
+   "sub": "tarihin en iyi şutörü",
+   "subColor": "yellow",
+   "say": "Tarihin en iyi şutörü kim? Kley Tamsın, Stefın Kari, yoksa Rey Alın?",
+   "show": "Tarihin en iyi şutörü kim? Klay Thompson, Stephen Curry, yoksa Ray Allen?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Kırılmayan rekorlar için abone ol."
+  }
+ ]
+}

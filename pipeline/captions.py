@@ -22,7 +22,9 @@ NEG_AFTER = {"değil", "değildi", "değildir", "değiller", "yok", "yoktu", "yo
 # Turkish negated verb endings: -maz/-mez, -madı/-medi, -mıyor/-miyor, -mamalı, -mayacak, -madan, -mamış, -mayın, -masın
 _TR_NEG = re.compile(r"(m[ae]z(l[ae]r|d[ıi]|s[ıi]n)?|m[ae]d[ıi](l[ae]r|k|m|n)?|m[ıiuü]yor(lar|du|um|sun)?|m[ae]m[ae]l[ıi]"
                      r"|m[ae]y[ae]c[ae]k(t[ıi]r)?|m[ae]d[ae]n|m[ae]m[ıiuü]ş|m[ae]y[ıi]n(ız)?|m[ae]s[ıi]n|m[ae]y[ıi]p)$")
-_TR_NEG_MIN = 5  # shorter words ("yaz", "kaz", "midi") are not treated as negated verbs
+_TR_NEG_MIN = 5
+# fixed word pairs that read wrong when split
+KEEP_PAIRS = {("üst", "üste"), ("art", "arda"), ("yan", "yana"), ("in", "a"), ("per", "cent")}  # shorter words ("yaz", "kaz", "midi") are not treated as negated verbs
 
 
 def _key(w):
@@ -54,6 +56,9 @@ def chunk_words(text, measure, maxw=900, minsize=64, upper=str.upper, lang="en",
     words = text.split()
     n = len(words)
     if not n: return []
+    # Turkish ordinals ("6. maç", "27. sıra") end in a dot but are not the end of a sentence
+    ordinal = [lang == "tr" and bool(re.fullmatch(r"\d+\.", w)) and k < n - 1 for k, w in enumerate(words)]
+    ends = lambda k, p=PUNCT: not ordinal[k] and words[k].endswith(p)
     fits_cache = {}
 
     def fits(a, b, size=minsize):
@@ -69,14 +74,16 @@ def chunk_words(text, measure, maxw=900, minsize=64, upper=str.upper, lang="en",
         if L == 1 and n > 1: c += 6
         if L == per + 1: c += 2
         for k in range(a, b - 1):  # punctuation inside the chunk
-            w = words[k]
-            if w.endswith(SENT_END): c += 5
-            elif w.endswith(PUNCT): c += 3
+            if ends(k, SENT_END): c += 5
+            elif ends(k): c += 3
         if L > 1 and not fits(a, b, 76): c += 0.5           # prefer chunks that stay near full size
-        if b < n and not words[b - 1].endswith(PUNCT):     # a border inside a phrase
+        if b < n and not ends(b - 1):                      # a border inside a phrase
             c += 1.5                                        # prefer breaking at punctuation
             if neg_before(words[b - 1]): c += 8             # "... NOT" | "WORK"
             if neg_after(words[b], lang): c += 8            # "HÜCUM FAULÜ" | "ALAMAZ"
+            if words[b - 1][:1].isupper() and words[b][:1].isupper() and b - 1 > 0:
+                c += 2.5                                    # a name: "SAN" | "ANTONIO"
+            if (_key(words[b - 1]), _key(words[b])) in KEEP_PAIRS: c += 4
         return c
 
     best = [0.0] + [float("inf")] * n

@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-24-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Dennis Rodman: Lisede 1,68'di, 7 Kez Ribaund Kralı",
+  "categoryId": "17",
+  "description": "Tarihin en iyi ribaundçusu kim: Rodman mı, Wilt mi, Russell mı? Yorumlara yaz.\n\nDennis Rodman lise birinci sınıfta 1,68 boyundaydı; liseden sonra 2,01'e uzadı. Dallas-Fort Worth havalimanında gece temizlikçisi olarak çalıştı, 1986 draftında 25 yaşında 27. sıradan Detroit Pistons'a seçildi. 1991-92'den 1997-98'e üst üste 7 sezon ribaund kralı oldu (Detroit, San Antonio, Chicago). 5 şampiyonluk (Pistons 1989, 1990; Bulls 1996-98) ve 2 kez Yılın Savunma Oyuncusu ödülü kazandı.\n\n#nba #basketbol #shorts #dennisrodman #bulls"
+ },
+ "highlight": [
+  "bir",
+  "altmış",
+  "sekiz",
+  "yedi",
+  "ribaund",
+  "yirmi",
+  "beş",
+  "temizlikçisi",
+  "iki",
+  "sıfır"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dennis_Rodman",
+  "https://www.espn.com/classic/biography/s/Rodman_Dennis.html"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "DENNIS RODMAN",
+   "left": {
+    "head": "LİSEDE",
+    "big": "1,68",
+    "lines": [
+     "metre",
+     "birinci sınıfta"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "SONRA",
+    "big": "2,01",
+    "lines": [
+     "metre",
+     "liseden sonra uzadı"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Lisede boyu bir altmış sekizdi. Sonra uzadı ve yedi kez ribaund kralı oldu.",
+   "show": "Lisede boyu 1,68'di. Sonra uzadı ve 7 kez ribaund kralı oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "GEÇ GELEN ŞANS",
+   "name": "1986 DRAFTI",
+   "sub": "önce havalimanında gece temizlikçisiydi",
+   "items": [
+    {
+     "value": "25",
+     "label": "yaşındaydı",
+     "color": "orange"
+    },
+    {
+     "value": "27.",
+     "label": "sıradan seçildi",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "DET",
+     "label": "Detroit Pistons",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Önce havalimanında gece temizlikçisi olarak çalıştı. Draft'a yirmi beş yaşında girdi ve Detroit onu yirmi yedinci sıradan seçti.",
+   "show": "Önce havalimanında gece temizlikçisi olarak çalıştı. Drafta 25 yaşında girdi ve Detroit onu 27. sıradan seçti."
+  },
+  {
+   "type": "court",
+   "chip": "7 SEZON ÜST ÜSTE",
+   "label": "DETROIT · SAN ANTONIO · CHICAGO",
+   "labelColor": "orange",
+   "highlight": "paint",
+   "players": [
+    {
+     "x": 0.62,
+     "y": 0.42,
+     "team": "a",
+     "label": "R",
+     "to": [
+      0.52,
+      0.2
+     ],
+     "at": 0.05,
+     "travel": 1.0
+    },
+    {
+     "x": 0.4,
+     "y": 0.3,
+     "team": "b"
+    },
+    {
+     "x": 0.55,
+     "y": 0.6,
+     "team": "b"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.05
+     ],
+     "to": [
+      0.52,
+      0.18
+     ],
+     "at": 0.25,
+     "color": "orange"
+    }
+   ],
+   "say": "Doksanlarda üç farklı takımda, üst üste yedi sezon ribaund kralı oldu: Detroit, San Antonio ve Şikago.",
+   "show": "Doksanlarda üç farklı takımda, üst üste 7 sezon ribaund kralı oldu: Detroit, San Antonio ve Chicago."
+  },
+  {
+   "type": "compare",
+   "chip": "KUPALAR VE ÖDÜLLER",
+   "left": {
+    "head": "ŞAMPİYONLUK",
+    "big": "5",
+    "lines": [
+     "2 Pistons",
+     "3 Bulls"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "YILIN SAVUNMACISI",
+    "big": "2",
+    "lines": [
+     "1990",
+     "1991"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Beş kez şampiyon oldu: ikisi Pistıns, üçü Buls'la. İki kez de yılın savunma oyuncusu seçildi.",
+   "show": "5 kez şampiyon oldu: ikisi Pistons, üçü Bulls'la. 2 kez de yılın savunma oyuncusu seçildi."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "RODMAN? WILT? RUSSELL?",
+   "sub": "tarihin en iyi ribaundçusu",
+   "subColor": "yellow",
+   "say": "En iyi ribaundçu kim? Rodmın mı, Vilt mi, Rasıl mı?",
+   "show": "En iyi ribaundçu kim? Rodman mı, Wilt mi, Russell mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Rodman mı, Wilt mi, Russell mı?",
+   "say": "Sıradaki oyuncu hikâyesi için abone ol."
+  }
+ ]
+}
