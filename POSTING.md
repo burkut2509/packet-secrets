@@ -360,3 +360,19 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   W3 ~22:38-23:41 = 382, 313, 147 (12-20 22:41: 0, metrics lag). Topic and post age explain the spread; no clear window effect -> windows UNCHANGED.
 - Org: 7/10 scheduled after this run. Next Packet run: target 12-24, >= 12-24 23:58 under the 24 h 10 min margin (8 min past W3).
 - Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-21 (Just One Tiny Fix daily run, Mon 12-21 02:24)
+- Target day 2026-12-24 (12-21 23:26, 12-22 23:53 and 12-24 00:23 [the 12-23 slot] already scheduled). W1/W2 of 12-24 are inside 24 h of 12-24 00:23,
+  so the slot is W3: 01 "Holiday Party Is Optional? Saying Yes Was Worse" 12-25 00:39 (limit 00:38 = 24 h 15 min after 12-24 00:23; W3 ends 00:40).
+  Gave the slot to the holiday-party Short: it goes out Dec 24, 18:39 ET.
+- 02 "No Bad Ideas in Brainstorms? Except Mine" and 03 "Monday 9 AM vs Friday 4:58 PM Energy" = reserve drafts (max 1 post/day). JOTF now has 22 reserve drafts.
+- The backlog premise "laptop restarts before the demo" (and the thermostat one) had already been posted on 12-12; a first 02 was rendered on it and
+  replaced before scheduling. Both duplicates are removed from office/topics.json.
+- vidIQ: not called (0 credits in the last runs).
+- Weekly JOTF window review (Buffer views, sent posts 12-09..12-20): W1 ~13:37-14:13 = 1292, 1271, 1082, 888; W2 ~18:23-19:49 = 1369, 1195, 1103, 1084,
+  376, 237, and the two newest 86 (12-19 18:11) and 82 (12-20 18:52); W3 ~23:41-01:26 = 1263, 1254, 1219, 1214, 1194, 549, 7. Topic and post age explain the
+  spread; no clear window effect -> windows UNCHANGED. Note for the daily review: the 12-19 and 12-20 posts sit at ~85 views after 1-2 days, against
+  ~1,100-1,300 for the earlier posts; worth watching (metrics lag, or reach dropped).
+- Org: 8/10 scheduled after this run. Next JOTF run: target 12-25; the limit 12-26 00:54 falls past W3 (ends 00:40), so a JOTF reset is due:
+  use W1 or W2 of 12-26 instead of drifting further.
+- Windows, the cap rule and Shorts per day NOT changed.
