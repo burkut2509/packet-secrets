@@ -214,21 +214,38 @@
    "premise": "Dev's code review comment 'nit:' that becomes a 300-comment thread",
    "date": "2026-12-23",
    "title": "Code Review Nitpick: 1 Comment, 312 Replies"
+  },
+  {
+   "premise": "The 'mandatory optional' holiday party RSVP that HR keeps chasing",
+   "date": "2026-12-24",
+   "title": "Holiday Party Is Optional? Saying Yes Was Worse"
+  },
+  {
+   "premise": "Monday 9 AM vs Friday 5 PM energy",
+   "date": "2026-12-24",
+   "title": "Monday 9 AM vs Friday 4:58 PM Energy"
+  },
+  {
+   "premise": "'There are no bad ideas' brainstorm: every wild idea approved, fixing the real bug rejected",
+   "date": "2026-12-24",
+   "title": "No Bad Ideas in Brainstorms? Except Mine"
   }
  ],
  "backlog": [
   "The coworker who microwaves fish",
-  "Monday 9 AM vs Friday 5 PM energy",
   "Daily stand-up that is actually a sit-down for an hour",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
   "The ergonomic chair that needs a 40-page manual and a certification",
   "The out-of-office auto-reply that replies to itself all weekend",
   "The standing desk stuck at the highest setting during an all-day call",
-  "The 'mandatory optional' holiday party RSVP that HR keeps chasing",
-  "Dev's laptop restarts for updates two minutes before the big demo",
-  "The office thermostat lock box and the person who has the key",
   "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
-  "The team-wide 'quick survey' that turns out to be 87 questions"
+  "The team-wide 'quick survey' that turns out to be 87 questions",
+  "The 'camera on' all-hands where Dev's cat attends instead",
+  "Dev labels his stapler; it still disappears every week",
+  "The new ticketing system needs a ticket to get access to it",
+  "Dev's 'two-minute' standup update becomes a TED talk by the boss",
+  "Secret Santa: Dev draws the boss",
+  "Year-end 'use it or lose it' vacation days nobody is allowed to use"
  ]
 }

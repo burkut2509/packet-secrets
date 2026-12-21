@@ -1,0 +1,303 @@
+{
+ "id": "2026-12-24-01",
+ "youtube": {
+  "title": "Holiday Party Is Optional? Saying Yes Was Worse",
+  "description": "The holiday party was optional. Dev said no. Forty-one reminders later he said yes. The fine print said the first yes plans the party.\n\n#officehumor #holidayparty #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "PARTY:\nOPTIONAL",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "OPTIONAL",
+     "PARTY"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Optional party?",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "RSVP:\nNO",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "EASY",
+     "NO"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Easy. No."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:10",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "REMINDER\n#2",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "REMINDER",
+     "#2"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Ten minutes later. Reminder two."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:30",
+   "coffee": 2,
+   "laptop": {
+    "mode": "text",
+    "text": "#9",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "JUST",
+     "CHECKING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Just checking! You're coming, right?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:31",
+   "coffee": 2,
+   "laptop": {
+    "mode": "text",
+    "text": "#9",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT'S",
+     "OPTIONAL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It says optional."
+    },
+    {
+     "who": "boss",
+     "text": "Optional means you choose to be happy about it."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "11:00",
+    "17:00"
+   ],
+   "coffee": [
+    2,
+    6
+   ],
+   "mess": [
+    0,
+    0.6
+   ],
+   "sfx": [
+    "phone"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "REMINDER\n#41",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "REMINDER",
+     "#41"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By five, reminder forty-one. With a crying reindeer."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:01",
+   "coffee": 6,
+   "mess": 0.6,
+   "sfx": [
+    "typing",
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "RSVP:\nYES",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "FINE.",
+     "YES."
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine. Yes. Happy now?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:01",
+   "coffee": 6,
+   "mess": 0.6,
+   "sfx": [
+    "ding"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "YOU'RE\nHOSTING!",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "YOU'RE",
+     "HOSTING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Thanks, Dev! The first yes plans the party."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I need forty snacks."
+    }
+   ]
+  }
+ ]
+}

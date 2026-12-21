@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-24-03",
+ "youtube": {
+  "title": "Monday 9 AM vs Friday 4:58 PM Energy",
+  "description": "Monday Dev runs on nothing. Friday 4:58 PM Dev fixes ten bugs in two minutes. The boss noticed. That was the mistake.\n\n#officehumor #mondaymood #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "cast": {
+    "coworker": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "MONDAY",
+     "9",
+     "AM"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Good morning!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "lineStart": 0.1,
+   "mess": 0.7,
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "LOW",
+     "BATTERY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Big week!"
+    },
+    {
+     "who": "dev",
+     "text": "Mm. Still loading."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "09:05",
+    "16:55"
+   ],
+   "day": "Mon-Fri",
+   "coffee": [
+    1,
+    9
+   ],
+   "mess": 0.7,
+   "laptop": {
+    "mode": "progress",
+    "text": "LOADING DEV"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ALL",
+     "WEEK"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Monday to Friday. Nine coffees. Two emails."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "16:58",
+   "day": "Friday",
+   "coffee": 9,
+   "mess": [
+    0.7,
+    0
+   ],
+   "sfx": [
+    "typing",
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "10 BUGS\nFIXED",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FRIDAY",
+     "4:58",
+     "PM"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Friday, four fifty-eight."
+    },
+    {
+     "who": "dev",
+     "text": "Ten bugs! Two features! I am unstoppable!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "16:59",
+   "coffee": 9,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "PERFECT",
+     "ENERGY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Dev! Look at you go. Perfect for the Saturday release."
+    },
+    {
+     "who": "dev",
+     "text": "Saturday?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "coffee": 9,
+   "mess": 0.9,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SATURDAY\nRELEASE",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEVER",
+     "PEAK",
+     "EARLY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Lesson: never peak at four fifty-eight."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. Quietly."
+    }
+   ]
+  }
+ ]
+}

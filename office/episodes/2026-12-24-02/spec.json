@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-24-02",
+ "youtube": {
+  "title": "No Bad Ideas in Brainstorms? Except Mine",
+  "description": "The boss said there are no bad ideas. Nap pods: approved. A slide to the lobby: approved. Fixing the login bug: rejected.\n\n#officehumor #brainstorm #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "14:00",
+   "board": [
+    "BRAINSTORM",
+    "No bad ideas!"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO",
+     "BAD",
+     "IDEAS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "No bad ideas.",
+     "speed": 1.8
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:02",
+   "board": [
+    "BRAINSTORM",
+    "1. Nap pods"
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "lineStart": 0.1,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "NAP",
+     "PODS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Nap pods!"
+    },
+    {
+     "who": "boss",
+     "text": "Love it!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:10",
+   "board": [
+    "BRAINSTORM",
+    "1. Nap pods",
+    "2. Slide to the lobby"
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "A",
+     "SLIDE?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "A slide. From our floor to the lobby."
+    },
+    {
+     "who": "boss",
+     "text": "Genius! Write it down!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:15",
+   "board": [
+    "BRAINSTORM",
+    "1. Nap pods",
+    "2. Slide to the lobby"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FIX",
+     "THE",
+     "BUG?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Or we fix the login bug customers keep reporting?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:15",
+   "board": [
+    "BAD IDEAS:",
+    "1. Fixing bugs"
+   ],
+   "sfx": [
+    "sad"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "BAD",
+     "IDEA"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Okay. That one is a bad idea."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:20",
+   "board": [
+    "APPROVED:",
+    "Nap pods + slide",
+    "Builder: Dev"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "BUILDER:",
+     "DEV"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Two ideas approved. One builder assigned."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I'll be in the nap pod."
+    }
+   ]
+  }
+ ]
+}
