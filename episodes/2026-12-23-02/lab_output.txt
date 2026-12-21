@@ -1,0 +1,5 @@
+$ python3 band_lab.py
+Wi-Fi ch  1: 2412 MHz  oven: 38 MHz away
+Wi-Fi ch  6: 2437 MHz  oven: 13 MHz away
+Wi-Fi ch 11: 2462 MHz  oven: 12 MHz away
+Wi-Fi ch 36: 5180 MHz  oven: 2730 MHz away

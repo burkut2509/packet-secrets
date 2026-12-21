@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-23-02",
+ "youtube": {
+  "title": "Why Your Wi-Fi Drops When the Microwave Is On",
+  "description": "A microwave oven works at about 2.45 GHz, right inside the 2.4 GHz Wi-Fi band. Its shielding keeps almost all of the power in, but the little that leaks is loud next to a Wi-Fi signal of about a nanowatt. Three fixes, plus the real channel numbers from my lab.\n\n#wifi #microwave #2ghz #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "microwave",
+  "2.45",
+  "5",
+  "channel",
+  "band"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "icon": "ap",
+   "color": "orange",
+   "big": "2.45 GHz",
+   "sub": "Microwave = Wi-Fi band",
+   "subColor": "pink",
+   "say": "Wi-Fi drops when the microwave runs? Your oven works at two point four five gigahertz. Right in your Wi-Fi band.",
+   "show": "Wi-Fi drops when the microwave runs? Your oven works at 2.45 gigahertz. Right in your Wi-Fi band."
+  },
+  {
+   "type": "compare",
+   "chip": "SAME BAND · HUGE GAP",
+   "vs": true,
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Microwave",
+    "color": "pink",
+    "lines": [
+     "about 2.45 GHz",
+     "around 1,000 W inside",
+     "a tiny bit leaks out"
+    ]
+   },
+   "right": {
+    "head": "2.4 GHz Wi-Fi",
+    "color": "cyan",
+    "icon": "phone",
+    "lines": [
+     "2.400 to 2.4835 GHz",
+     "your phone hears about a nanowatt"
+    ]
+   },
+   "say": "The oven's metal mesh keeps almost all of its thousand watts inside. But the bit that leaks is still loud, because the Wi-Fi signal your phone receives is around a billionth of a watt."
+  },
+  {
+   "type": "list",
+   "chip": "3 FIXES",
+   "delays": [
+    0,
+    0.33,
+    0.62
+   ],
+   "items": [
+    {
+     "text": "Use 5 GHz for calls and TV",
+     "color": "green"
+    },
+    {
+     "text": "Keep the router away from the kitchen",
+     "color": "cyan"
+    },
+    {
+     "text": "Stuck on 2.4 GHz? Try channel 1",
+     "color": "orange"
+    }
+   ],
+   "say": "Three fixes. Put calls and TV on your five gigahertz network: the oven can't touch it. Keep the router out of your kitchen area. And if a gadget can only do two point four, try channel one.",
+   "show": "Three fixes. Put calls and TV on your 5 gigahertz network: the oven can't touch it. Keep the router out of your kitchen area. And if a gadget can only do 2.4, try channel 1."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE NUMBERS",
+   "title": "packet-secrets lab · channel math",
+   "lines": [
+    "$ python3 band_lab.py",
+    "Wi-Fi ch  1: 2412 MHz  oven: 38 MHz away",
+    "Wi-Fi ch  6: 2437 MHz  oven: 13 MHz away",
+    "Wi-Fi ch 11: 2462 MHz  oven: 12 MHz away",
+    "Wi-Fi ch 36: 5180 MHz  oven: 2730 MHz away"
+   ],
+   "highlightLines": [
+    "38 MHz away",
+    "2730 MHz away"
+   ],
+   "typeUntil": 0.3,
+   "caption": "real output · 802.11 channel centres vs a 2450 MHz oven",
+   "say": "Why channel one? I ran the real numbers. Channels six and eleven sit about twelve megahertz from the oven. Channel one is thirty-eight away. On the job, before we blame the internet, we check which band and channel the slow device is on.",
+   "show": "Why channel 1? I ran the real numbers. Channels 6 and 11 sit about 12 megahertz from the oven. Channel 1 is 38 away. On the job, before we blame the internet, we check which band and channel the slow device is on."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Microwaves run at about 2.45 GHz",
+    "5 GHz Wi-Fi stays clear",
+    "On 2.4 GHz? Try channel 1"
+   ],
+   "say": "Subscribe now, and maybe move that router out of the kitchen."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-23-03",
+ "youtube": {
+  "title": "SSH Explained: What Typing Yes Really Trusts",
+  "description": "The first time you SSH into a server, it shows a key fingerprint and asks yes or no. Here is what typing yes saves, how every later login is checked, and the real REMOTE HOST IDENTIFICATION HAS CHANGED warning from my lab, plus what engineers do before removing the old key.\n\n#ssh #linux #cybersecurity #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "yes",
+  "fingerprint",
+  "key",
+  "known_hosts",
+  "changed"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "WHAT I SAW",
+   "title": "packet-secrets lab · first ssh login",
+   "lines": [
+    "$ ssh -p 2222 root@127.0.0.1",
+    "Are you sure you want to continue connecting (yes/no/[fingerprint])?"
+   ],
+   "highlightLines": [
+    "are you sure"
+   ],
+   "typeUntil": 0,
+   "size": 52,
+   "caption": "real output · lab server on 127.0.0.1",
+   "say": "You've typed yes to this. So what did you just trust?"
+  },
+  {
+   "type": "chain",
+   "chip": "WHAT YES SAVES",
+   "nodes": [
+    {
+     "icon": "server",
+     "label": "The server",
+     "note": "has its own key pair",
+     "color": "yellow"
+    },
+    {
+     "icon": "lock",
+     "label": "Fingerprint",
+     "note": "SHA256 of its public key",
+     "color": "orange"
+    },
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "note": "saves it in known_hosts",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "key",
+    "from": 0.15,
+    "to": 0.8,
+    "color": "orange"
+   },
+   "say": "Every SSH server has its own key pair. On first contact, ssh shows a fingerprint of the server's public key. Type yes, and your laptop saves that key in a file called known hosts.",
+   "show": "Every SSH server has its own key pair. On first contact, ssh shows a fingerprint of the server's public key. Type yes, and your laptop saves that key in a file called known_hosts."
+  },
+  {
+   "type": "flow",
+   "chip": "EVERY LOGIN AFTER",
+   "left": {
+    "icon": "laptop",
+    "label": "You",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "server",
+    "label": "Server",
+    "color": "yellow"
+   },
+   "wire": "green",
+   "packets": [
+    {
+     "label": "key",
+     "dir": "left",
+     "at": 0.05,
+     "color": "yellow",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "same key → you're in",
+    "at": 0.6,
+    "color": "green"
+   },
+   "say": "From then on, ssh checks the key quietly. Same key? You're in."
+  },
+  {
+   "type": "terminal",
+   "chip": "KEY CHANGED",
+   "title": "packet-secrets lab · server key swapped",
+   "lines": [
+    "$ ssh -p 2222 root@127.0.0.1",
+    "@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @",
+    "IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!",
+    "It is also possible that a host key has just been changed.",
+    "Host key verification failed."
+   ],
+   "highlightLines": [
+    "has changed!",
+    "verification failed"
+   ],
+   "typeUntil": 0.5,
+   "caption": "real output · same lab server, new host key",
+   "say": "In my lab, I swapped the server's key. Now ssh refuses to connect: remote host identification has changed. It could be a reinstalled server, or someone in the middle."
+  },
+  {
+   "type": "title",
+   "chip": "YOUR TURN",
+   "icon": "lock",
+   "color": "green",
+   "big": "Verify first",
+   "sub": "then ssh-keygen -R",
+   "subColor": "cyan",
+   "say": "On the job: confirm the new fingerprint first. Then remove the old key."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for one network secret, every day."
+  }
+ ]
+}

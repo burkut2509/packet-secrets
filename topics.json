@@ -267,6 +267,24 @@
    "id": "2026-12-22-03",
    "title": "Guest Wi-Fi Network: Can Guests See Your Devices?",
    "topic": "Guest Wi-Fi: what it really separates from your devices"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "2026-12-23-03",
+   "title": "SSH Explained: What Typing Yes Really Trusts",
+   "topic": "SSH explained: how engineers log into servers safely"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "2026-12-23-01",
+   "title": "IP Address Conflict? Two Devices, One Address",
+   "topic": "'IP address conflict' on your laptop: what two devices are fighting over"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "2026-12-23-02",
+   "title": "Why Your Wi-Fi Drops When the Microwave Is On",
+   "topic": "Why your Wi-Fi drops when the microwave is on (2.4 GHz interference)"
   }
  ],
  "backlog": [
@@ -287,10 +305,6 @@
    "keyword": "http3 quic"
   },
   {
-   "topic": "SSH explained: how engineers log into servers safely",
-   "keyword": "ssh explained"
-  },
-  {
    "topic": "Why your phone uses a random MAC address on each Wi-Fi (private Wi-Fi address)",
    "keyword": "private wifi address"
   },
@@ -303,20 +317,28 @@
    "keyword": "wifi slow in one room"
   },
   {
-   "topic": "'IP address conflict' on your laptop: what two devices are fighting over",
-   "keyword": "ip address conflict"
-  },
-  {
-   "topic": "Why your Wi-Fi drops when the microwave is on (2.4 GHz interference)",
-   "keyword": "microwave wifi interference"
-  },
-  {
    "topic": "What 'Weak Security' on your iPhone Wi-Fi means (WPA/TKIP warning)",
    "keyword": "weak security wifi iphone"
   },
   {
    "topic": "Why your smart plug only works on 2.4 GHz Wi-Fi",
    "keyword": "smart plug 2.4ghz"
+  },
+  {
+   "topic": "Why your phone says 'No SIM' or 'SOS only' (how your phone finds a cell tower)",
+   "keyword": "sos only iphone"
+  },
+  {
+   "topic": "What your router's blinking lights actually mean (WAN, LAN, Wi-Fi LEDs)",
+   "keyword": "router lights meaning"
+  },
+  {
+   "topic": "Why a speed test shows 500 Mbps but downloads crawl (server limits, Wi-Fi, TCP)",
+   "keyword": "speed test fast but download slow"
+  },
+  {
+   "topic": "What 'limited connectivity' / 169.254 address means on your laptop (APIPA, no DHCP reply)",
+   "keyword": "169.254 ip address"
   }
  ]
 }

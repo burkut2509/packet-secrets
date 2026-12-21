@@ -1,0 +1,11 @@
+# camera already uses 192.168.1.50
+# laptop asks: is .50 free?
+$ arping -D -c 2 192.168.1.50
+Unicast reply from 192.168.1.50 [02:00:00:BB:BB:BB]  0.536ms
+Received 1 response(s)
+# router: who is .50 right now?
+$ ip neigh show 192.168.1.50
+192.168.1.50 dev lan0 lladdr 02:00:00:bb:bb:bb REACHABLE 
+# a moment later
+$ ip neigh show 192.168.1.50
+192.168.1.50 dev lan0 lladdr 02:00:00:aa:aa:aa STALE 

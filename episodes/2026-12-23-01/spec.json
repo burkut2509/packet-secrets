@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-23-01",
+ "youtube": {
+  "title": "IP Address Conflict? Two Devices, One Address",
+  "description": "\"IP address conflict\" on your laptop means two devices on your Wi-Fi use the same address, so the router's replies land on the wrong one. Reproduced for real in my lab, how your laptop detects it, and the two fixes: back to automatic (DHCP) or a reservation in the router.\n\n#ipaddress #wifi #networking #homenetwork #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "conflict",
+  "same",
+  "mac",
+  "camera",
+  "automatic"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "SAME IP · TWO DEVICES",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "who is 192.168.1.50?",
+     "color": "yellow"
+    },
+    {
+     "icon": "laptop",
+     "label": "Laptop",
+     "note": "192.168.1.50",
+     "color": "cyan"
+    },
+    {
+     "icon": "camera",
+     "label": "Smart camera",
+     "note": "192.168.1.50 too",
+     "color": "pink"
+    }
+   ],
+   "packet": {
+    "label": "?",
+    "from": 0.2,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "IP address conflict on your laptop? Two devices on your Wi-Fi share one address. So who gets the internet?"
+  },
+  {
+   "type": "journey",
+   "chip": "WHERE THE REPLY GOES",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "reply for .50",
+     "color": "yellow"
+    },
+    {
+     "icon": "switch",
+     "label": "Switch",
+     "note": "looks up the MAC",
+     "color": "cyan"
+    },
+    {
+     "icon": "camera",
+     "label": "Camera",
+     "note": "gets it instead",
+     "color": "pink"
+    },
+    {
+     "icon": "laptop",
+     "label": "Laptop",
+     "note": "still waiting",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "label": "reply",
+    "from": 0.25,
+    "to": 0.75,
+    "color": "orange",
+    "stop": 2
+   },
+   "say": "Inside your network, frames are delivered by MAC address, not by IP. The router's table says dot fifty is the camera, so the reply meant for your laptop lands on the camera. And your laptop gets nothing.",
+   "show": "Inside your network, frames are delivered by MAC address, not by IP. The router's table says .50 is the camera, so the reply meant for your laptop lands on the camera. And your laptop gets nothing."
+  },
+  {
+   "type": "terminal",
+   "chip": "REAL OUTPUT",
+   "title": "packet-secrets lab · router + laptop + camera",
+   "lines": [
+    "# camera already uses 192.168.1.50",
+    "# laptop asks: is .50 free?",
+    "$ arping -D -c 2 192.168.1.50",
+    "Unicast reply from 192.168.1.50 [02:00:00:BB:BB:BB]  0.536ms",
+    "Received 1 response(s)",
+    "# router: who is .50 right now?",
+    "$ ip neigh show 192.168.1.50",
+    "192.168.1.50 dev lan0 lladdr 02:00:00:bb:bb:bb REACHABLE ",
+    "# a moment later",
+    "$ ip neigh show 192.168.1.50",
+    "192.168.1.50 dev lan0 lladdr 02:00:00:aa:aa:aa STALE "
+   ],
+   "highlightLines": [
+    "unicast reply",
+    "bb:bb:bb",
+    "aa:aa:aa"
+   ],
+   "typeUntil": 0.35,
+   "caption": "real output · lab network, laptop and camera on one IP",
+   "say": "In my lab, the laptop checks: is dot fifty free? The camera answers. That's how your laptop spots a conflict like this. Then the router's table flips between camera and laptop. On the job, that answer hands us the other device's MAC address, so we can track it down.",
+   "show": "In my lab, the laptop checks: is .50 free? The camera answers. That's how your laptop spots a conflict like this. Then the router's table flips between camera and laptop. On the job, that answer hands us the other device's MAC address, so we can track it down."
+  },
+  {
+   "type": "compare",
+   "chip": "WHY · AND THE FIX",
+   "delays": [
+    0,
+    0.42
+   ],
+   "left": {
+    "head": "Why",
+    "color": "orange",
+    "icon": "camera",
+    "lines": [
+     "Fixed IP typed by hand",
+     "inside the router's DHCP range"
+    ]
+   },
+   "right": {
+    "head": "Fix",
+    "color": "green",
+    "icon": "router",
+    "lines": [
+     "Set it back to automatic",
+     "or reserve its IP in the router"
+    ]
+   },
+   "say": "And why does it happen? Usually someone gave one device a fixed IP inside the range your router hands out. The fix: set that device back to automatic, or reserve its address in the router's DHCP settings."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "One address, one device.",
+   "say": "Subscribe for a new network secret every single day."
+  }
+ ]
+}
