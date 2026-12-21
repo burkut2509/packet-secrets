@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-23-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Flagrant Faul 1 ve 2: Fark Ne? Biri Oyundan Atar",
+  "categoryId": "17",
+  "description": "En sert savunmacı kim: Rodman mı, Draymond Green mi? Yorumlara yaz.\n\nNBA kurallarında flagrant faul 1 gereksiz temas, flagrant faul 2 gereksiz ve aşırı temastır. İkisinde de faulü yiyen takım 2 serbest atış kullanır ve top yine onlarda kalır. Fark oyundan atılmada: flagrant 2'de oyuncu hemen atılır, flagrant 1'de aynı maçta ikincisini yaparsa.\n\n#nba #basketbol #shorts #basketbolkurallari #flagrantfaul"
+ },
+ "highlight": [
+  "flagrant",
+  "gereksiz",
+  "aşırı",
+  "iki",
+  "atılır",
+  "top"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-12-fouls-and-pe",
+  "https://en.wikipedia.org/wiki/Flagrant_foul"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "FLAGRANT 1 MI, 2 Mİ?",
+   "label": "BİRİ OYUNDAN ATAR",
+   "labelColor": "pink",
+   "players": [
+    {
+     "x": 0.45,
+     "y": 0.85,
+     "team": "a",
+     "label": "7",
+     "ball": true,
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.0,
+     "travel": 1.2
+    },
+    {
+     "x": 0.62,
+     "y": 0.55,
+     "team": "b",
+     "label": "4",
+     "to": [
+      0.53,
+      0.36
+     ],
+     "at": 0.15,
+     "travel": 1.0
+    },
+    {
+     "x": 0.2,
+     "y": 0.6,
+     "team": "b",
+     "label": "9"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.66,
+      0.52
+     ],
+     "to": [
+      0.54,
+      0.38
+     ],
+     "at": 0.3,
+     "color": "pink"
+    }
+   ],
+   "say": "Bu sert faul flegrınt bir mi, flegrınt iki mi? Biri oyuncuyu hemen oyundan atar.",
+   "show": "Bu sert faul flagrant 1 mi, flagrant 2 mi? Biri oyuncuyu hemen oyundan atar."
+  },
+  {
+   "type": "compare",
+   "chip": "NBA KURAL 12",
+   "left": {
+    "head": "FLAGRANT 1",
+    "big": "GEREKSİZ",
+    "lines": [
+     "temas"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "FLAGRANT 2",
+    "big": "AŞIRI",
+    "lines": [
+     "gereksiz ve",
+     "aşırı temas"
+    ],
+    "color": "pink"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Flegrınt bir, gereksiz temas demek. Flegrınt iki ise hem gereksiz hem de aşırı temas.",
+   "show": "Flagrant 1, gereksiz temas demek. Flagrant 2 ise hem gereksiz hem de aşırı temas."
+  },
+  {
+   "type": "stat",
+   "chip": "İKİSİNDE DE CEZA",
+   "name": "AYNI CEZA",
+   "sub": "faulü yiyen takıma",
+   "items": [
+    {
+     "value": "2",
+     "label": "serbest atış",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "+ TOP",
+     "label": "atıştan sonra yine onlarda",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1",
+     "label": "kişisel faul, faulü yapana",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "İkisinde de rakip iki serbest atış kullanır ve top yine onlarda kalır.",
+   "show": "İkisinde de rakip 2 serbest atış kullanır ve top yine onlarda kalır."
+  },
+  {
+   "type": "compare",
+   "chip": "FARK: OYUNDAN ATILMA",
+   "left": {
+    "head": "FLAGRANT 1",
+    "big": "2.",
+    "lines": [
+     "aynı maçta",
+     "ikincisinde atılır"
+    ],
+    "color": "yellow"
+   },
+   "right": {
+    "head": "FLAGRANT 2",
+    "big": "1.",
+    "lines": [
+     "ilk seferde",
+     "hemen atılır"
+    ],
+    "color": "pink"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Fark burada: flegrınt ikide oyuncu hemen atılır. Flegrınt birde ise aynı maçta ikinciyi yaparsa atılır.",
+   "show": "Fark burada: flagrant 2'de oyuncu hemen atılır. Flagrant 1'de ise aynı maçta ikinciyi yaparsa atılır."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "RODMAN? GREEN?",
+   "sub": "en sert savunmacı kim",
+   "subColor": "yellow",
+   "say": "Sence en sert savunmacı kim? Rodmın mı, Dreymınd Grin mi?",
+   "show": "Sence en sert savunmacı kim? Rodman mı, Draymond Green mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Kuralları kolayca öğrenmek için abone ol."
+  }
+ ]
+}

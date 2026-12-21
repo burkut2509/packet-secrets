@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-23-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Jordan Neden 23 Giydi? Bir Gece de 12 Giydi",
+  "categoryId": "17",
+  "description": "En efsane forma numarası hangisi: 23 mü, 24 mü, 33 mü? Yorumlara yaz.\n\nMichael Jordan lisede 45 giymek istedi ama ağabeyi Larry o numarayı giyiyordu; Michael yarısını seçti: 22,5, yani 23. 14 Şubat 1990'da Orlando'da forması çalındı, isimsiz 12 numarayla oynadı ve 49 sayı attı. 1995'te 45 ile döndü; Orlando serisinin 2. maçında yeniden 23'ü giydi ve 38 sayı attı.\n\n#nba #basketbol #shorts #michaeljordan #bulls"
+ },
+ "highlight": [
+  "yirmi",
+  "üç",
+  "on",
+  "iki",
+  "kırk",
+  "beş",
+  "dokuz",
+  "yarısını"
+ ],
+ "sources": [
+  "https://www.complex.com/sneakers/a/gerald-flores/why-michael-jordan-wore-the-number-45",
+  "https://www.yardbarker.com/nba/articles/michael_jordan_explained_why_he_chose_no_23_in_the_nba_my_brother_wore_the_45_which_was_my_number_so_i_chose_half_of_what_his_jersey_is_which_is_225_i_would_rather_have_23/s1_16751_37429654",
+  "https://www.si.com/nba/2015/02/18/michael-jordan-bulls-jersey-number-12",
+  "https://www.thescore.com/nba/news/1717348",
+  "https://www.espn.com/blog/nba/post/_/id/2648/flashback-20-years-ago-today-anderson-forces-mj-back-to-no-23",
+  "https://www.cbssports.com/nba/news/why-michael-jordan-switched-from-number-45-back-to-23-after-first-retirement-in-1995/"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "NEDEN?",
+   "name": "MICHAEL JORDAN",
+   "sub": "üç forma, üç hikâye",
+   "items": [
+    {
+     "value": "23",
+     "label": "efsane numara",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "12",
+     "label": "tek bir gece",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "45",
+     "label": "geri dönüşte",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Cordın neden yirmi üç giydi? Peki neden bir gece on iki, bir dönem kırk beş?",
+   "show": "Jordan neden 23 giydi? Peki neden bir gece 12, bir dönem 45?"
+  },
+  {
+   "type": "compare",
+   "chip": "LİSEDE",
+   "left": {
+    "head": "AĞABEYİ LARRY",
+    "big": "45",
+    "lines": [
+     "numara onundu"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "MICHAEL",
+    "big": "23",
+    "lines": [
+     "45'in yarısı: 22,5",
+     "yukarı yuvarladı"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Lisede ağabeyi Leri kırk beş giyiyordu. Maykıl yarısını seçti: yirmi iki buçuk, yani yirmi üç.",
+   "show": "Lisede ağabeyi Larry 45 giyiyordu. Michael yarısını seçti: 22,5, yani 23."
+  },
+  {
+   "type": "player",
+   "surname": "",
+   "number": 12,
+   "skin": "dark",
+   "team": {
+    "abbr": "CHI",
+    "c1": [
+     206,
+     17,
+     65
+    ],
+    "c2": [
+     20,
+     20,
+     20
+    ]
+   },
+   "chip": "14 ŞUBAT 1990 · ORLANDO",
+   "name": "FORMA ÇALINDI",
+   "sub": "isimsiz 12 ile 49 sayı",
+   "say": "Bin dokuz yüz doksanda Orlando'da forması çalındı. Sırtında isim olmayan on iki numarayla oynadı ve kırk dokuz sayı attı.",
+   "show": "1990'da Orlando'da forması çalındı. Sırtında isim olmayan 12 numarayla oynadı ve 49 sayı attı."
+  },
+  {
+   "type": "compare",
+   "chip": "1995 · YİNE ORLANDO",
+   "left": {
+    "head": "DÖNÜŞ",
+    "big": "45",
+    "lines": [
+     "yeni bir başlangıç"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "2. MAÇ",
+    "big": "23",
+    "lines": [
+     "numaraya geri döndü",
+     "38 sayı"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Bin dokuz yüz doksan beşte kırk beşle döndü. Orlando'dan Nik Andırsın 'kırk beş, yirmi üç gibi değil' deyince, sonraki maçta yine yirmi üçü giydi ve otuz sekiz attı.",
+   "show": "1995'te 45'le döndü. Orlando'dan Nick Anderson '45, 23 gibi değil' deyince, sonraki maçta yine 23'ü giydi ve 38 attı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "23? 24? 33?",
+   "sub": "en efsane forma numarası",
+   "subColor": "yellow",
+   "say": "Sence en efsane numara hangisi? Yirmi üç mü, yirmi dört mü, otuz üç mü?",
+   "show": "Sence en efsane numara hangisi? 23 mü, 24 mü, 33 mü?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "23: 45'in yarısı",
+    "12: çalınan forma, 49 sayı",
+    "45: 1995'teki dönüş"
+   ],
+   "say": "Formaların arkasındaki hikâyeler için abone ol."
+  }
+ ]
+}

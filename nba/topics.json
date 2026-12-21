@@ -293,31 +293,44 @@
    "date": "2026-12-21",
    "id": "2026-12-22-03",
    "title": "Knicks Adı Nereden Geliyor? Sahte Bir Yazardan"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dirk Nowitzki: 21 sezon aynı takım ve 2011 şampiyonluğu",
+   "date": "2026-12-21",
+   "id": "2026-12-23-01",
+   "title": "Dirk Nowitzki: 21 Sezon Tek Takım, 1 Rövanş"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Jordan neden 23 giydi? (12: çalınan forma 1990, 45: 1995 dönüşü)",
+   "date": "2026-12-21",
+   "id": "2026-12-23-02",
+   "title": "Jordan Neden 23 Giydi? Bir Gece de 12 Giydi"
+  },
+  {
+   "format": "Kural",
+   "topic": "Flagrant faul 1 ve 2: fark ne?",
+   "date": "2026-12-21",
+   "id": "2026-12-23-03",
+   "title": "Flagrant Faul 1 ve 2: Fark Ne? Biri Oyundan Atar"
   }
  ],
  "backlog": [
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting)"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source)"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source)"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
-   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Dirk Nowitzki: 21 sezon aynı takım ve 2011 şampiyonluğu"
-  },
-  {
-   "format": "Kural",
-   "topic": "Flagrant faul 1 ve 2: fark ne?"
+   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one"
   },
   {
    "format": "Oyuncu",
@@ -347,6 +360,16 @@
    "format": "Rekor",
    "topic": "Tek maçta en çok üçlük (Klay Thompson 14, 2018)",
    "note": "added 2026-12-20; re-check if broken since"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Stephen Curry: 2009 draftında 7. sıra, üçlük rekoru",
+   "note": "added 2026-12-21; re-check career 3PM same day"
   }
  ]
 }

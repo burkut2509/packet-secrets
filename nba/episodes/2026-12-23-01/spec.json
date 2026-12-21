@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-23-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Dirk Nowitzki: 21 Sezon Tek Takım, 1 Rövanş",
+  "categoryId": "17",
+  "description": "Tek takıma en sadık efsane kim: Dirk mi, Kobe mi, Duncan mı? Yorumlara yaz.\n\nDirk Nowitzki 21 sezonunun hepsini Dallas Mavericks'te oynadı; NBA'de tek takımda en uzun kariyer. 1998 draftında 9. sıradan seçildi, 2007'de Avrupa'dan çıkan ilk MVP oldu. 2006 finalinde Miami'ye karşı 2-0 öne geçip 4-2 kaybetti; 2011'de LeBron, Wade ve Bosh'lu Heat'i 4-2 yendi ve Final MVP seçildi.\n\n#nba #basketbol #shorts #dirknowitzki #mavericks"
+ },
+ "highlight": [
+  "yirmi",
+  "bir",
+  "tek",
+  "MVP",
+  "dört",
+  "iki",
+  "rövanş"
+ ],
+ "sources": [
+  "https://www.nba.com/news/archive-75-dirk-nowitzki",
+  "https://www.nba.com/news/most-seasons-with-1-nba-team",
+  "https://en.wikipedia.org/wiki/2011_NBA_Finals",
+  "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "NOWITZKI",
+   "number": 41,
+   "skin": "light",
+   "team": {
+    "abbr": "DAL",
+    "c1": [
+     0,
+     83,
+     188
+    ],
+    "c2": [
+     187,
+     196,
+     202
+    ]
+   },
+   "chip": "NBA REKORU",
+   "name": "21 SEZON",
+   "sub": "tek takım: Dallas",
+   "say": "Yirmi bir sezon, tek takım. NBA'de bunu yapan tek oyuncu: Dirk Novitski.",
+   "show": "21 sezon, tek takım. NBA'de bunu yapan tek oyuncu: Dirk Nowitzki."
+  },
+  {
+   "type": "stat",
+   "chip": "ALMANYA'DAN DALLAS'A",
+   "name": "DIRK NOWITZKI",
+   "sub": "Würzburg, Almanya",
+   "items": [
+    {
+     "value": "9.",
+     "label": "sıradan seçildi, 1998",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2007",
+     "label": "Avrupa'dan ilk MVP",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "14",
+     "label": "kez All-Star",
+     "color": "blue"
+    }
+   ],
+   "say": "Bin dokuz yüz doksan sekizde dokuzuncu sıradan seçildi. İki bin yedide Avrupa'dan çıkan ilk MVP oldu.",
+   "show": "1998'de 9. sıradan seçildi. 2007'de Avrupa'dan çıkan ilk MVP oldu."
+  },
+  {
+   "type": "compare",
+   "chip": "2006 FİNALİ",
+   "left": {
+    "head": "MAVERICKS",
+    "big": "2-0",
+    "lines": [
+     "seriye önde başladı"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "HEAT",
+    "big": "4-2",
+    "lines": [
+     "kupayı aldı"
+    ],
+    "color": "pink"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "İki bin altı finalinde Mayami'ye karşı iki-sıfır öne geçti ama seriyi dört-iki kaybetti.",
+   "show": "2006 finalinde Miami'ye karşı 2-0 öne geçti ama seriyi 4-2 kaybetti."
+  },
+  {
+   "type": "compare",
+   "chip": "2011 FİNALİ · RÖVANŞ",
+   "left": {
+    "head": "HEAT",
+    "big": "3 YILDIZ",
+    "lines": [
+     "LeBron, Wade, Bosh",
+     "favoriydi"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "MAVERICKS",
+    "big": "4-2",
+    "lines": [
+     "ilk şampiyonluk",
+     "Final MVP: Dirk"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Beş yıl sonra aynı rakip: Lebron, Ueyd ve Boş'lu Hit. Bu kez Dallas dört-iki kazandı ve final MVP'si Dirk oldu.",
+   "show": "Beş yıl sonra aynı rakip: LeBron, Wade ve Bosh'lu Heat. Bu kez Dallas 4-2 kazandı ve final MVP'si Dirk oldu."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "DIRK? KOBE? DUNCAN?",
+   "sub": "tek takıma en sadık efsane",
+   "subColor": "yellow",
+   "say": "Tek takıma en sadık efsane kim? Dirk mi, Kobi mi, Dankın mı?",
+   "show": "Tek takıma en sadık efsane kim? Dirk mi, Kobe mi, Duncan mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Dirk mi, Kobe mi, Duncan mı?",
+   "say": "Efsanelerin hikâyesi için abone ol."
+  }
+ ]
+}
