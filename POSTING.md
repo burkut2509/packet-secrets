@@ -349,3 +349,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Org: 9/10 scheduled posts after this run. Next run: target 12-22, >= 21:43 under the 24 h 10 min margin (53 min past W3).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-21 (Packet daily run, Mon 12-21 01:13)
+- Target day 2026-12-23 (12-21 23:14 and 12-22 23:37 already scheduled). W2 unreachable (limit 23:47 = 24 h 10 min after 12-22 23:37),
+  so the slot is W3: 01 "IP Address Conflict? Two Devices, One Address" 23:48.
+- 02 "Why Your Wi-Fi Drops When the Microwave Is On" and 03 "SSH Explained: What Typing Yes Really Trusts" = reserve drafts (max 1 post/day).
+  Gave the slot to 01: a home-network error message people search for, with a real lab (arping -D + ARP table flip). Skipped BGP/API/VLAN again (topic weighting).
+- vidIQ: not called (0 credits in the last 4 runs). No "From the field" case: only enterprise cases are left (controller/AAA/OIDs, at most 1 a week).
+- Weekly Packet window review (Buffer views, posts 12-11..12-20): W2 ~19:37-20:37 = 462, 343, 284, 190, 146, 139 (12-19 19:49: 16 after ~1 day);
+  W3 ~22:38-23:41 = 382, 313, 147 (12-20 22:41: 0, metrics lag). Topic and post age explain the spread; no clear window effect -> windows UNCHANGED.
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-24, >= 12-24 23:58 under the 24 h 10 min margin (8 min past W3).
+- Windows, the cap rule and Shorts per day NOT changed.
