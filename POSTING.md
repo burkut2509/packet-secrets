@@ -389,3 +389,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   later day would need a 2-post gap, which Kutay ruled out for nba — still his call.
 - Org: 9/10 scheduled after this run. Next run: target 12-23, >= 21:57 under the 24 h 10 min margin (67 min past W3).
 - Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-21 (night studio, Mon 12-21 ~05:35): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 -> extra day for nba1o1, target day 2026-12-23 (first day without an nba post).
+  New Shorts in nba/episodes/2026-12-24-0x (ids follow the daily runs' +1 pattern).
+- Org already had 9/10 scheduled posts ("never queue more than 9"), so all three are Buffer DRAFTS, not scheduled:
+  02 "Magic Johnson: 20 Yaşında Finalde Pivot Oynadı" -> draft carries dueAt 12-23 21:59 (limit 21:57 = 24 h 10 min after 12-22 21:47; W3 ends 20:50, drift +69 min).
+  01 "Dennis Rodman: Lisede 1,68'di, 7 Kez Ribaund Kralı" and 03 "Klay Thompson: 27 Dakikada 14 Üçlük Rekoru" = reserve drafts (max 1 post/day).
+- The next nba1o1 daily run (12-22 03:36) should schedule draft 02 (Magic) for 12-23 >= 21:57 instead of making a new 12-23 day, then target 12-24.
+  If editing/scheduling the draft is blocked again (as on 12-19), it stays a reserve and the daily run makes its own 12-23 Short.
+- vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
