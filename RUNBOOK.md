@@ -84,3 +84,7 @@ the enterprise-only cases (controller, AAA, SNMP) at most once a week, not every
 frame for ~14 s. A cold-open terminal shows only the hook lines (<= 4 rows) and lasts <= 6 s; reveal the second run on its words as a
 new scene or cut to the next visual. Buffer (12-13..12-19): engagement is the best of the 3 channels (1.8-3.3%), views still low
 (DHCP 462, 5G vs Wi-Fi 284, Wi-Fi bars 190, quantum 146, SNMPv3 147): keep the practical-topic weighting.
+**Hold time (daily review 2026-12-21):** 12-23-01 held its opening `chain` unchanged for ~10 s and its terminal for ~12 s, 12-23-02 its
+"2.45 GHz" `title` hook for ~8 s (19-20 spoken words on one static picture). Until the renderer has a push-in (/IMPROVEMENTS.md),
+keep the first scene to <= 12 spoken words (~5 s) and no scene's picture unchanged for more than ~8 s: split long voice over two
+scenes or reveal terminal lines on their words. Completeness rule unchanged: split, do not cut information.
