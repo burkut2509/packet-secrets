@@ -1,0 +1,273 @@
+{
+ "id": "2026-12-25-03",
+ "youtube": {
+  "title": "Use It or Lose It Vacation Days (I Lost It)",
+  "description": "Twelve vacation days, use them or lose them by December 31. Every request: denied. Then the boss gave Dev a reward. One more day. Use by 6 PM.\n\n#officehumor #vacationdays #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "board": [
+    "PTO LEFT: 12 DAYS",
+    ""
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "dur": 0.8,
+   "lineStart": 0.05,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "12",
+     "DAYS",
+     "LEFT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Twelve days!",
+     "speed": 1.45
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "board": [
+    "PTO LEFT: 12 DAYS",
+    "Use by Dec 31!"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "USE",
+     "OR",
+     "LOSE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Use them, or lose them!",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "10:01",
+   "board": [
+    "PTO LEFT: 12 DAYS",
+    "Next week: RELEASE"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEXT",
+     "WEEK?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Great. I'll take next week."
+    },
+    {
+     "who": "boss",
+     "text": "That's release week."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "10:30",
+    "17:00"
+   ],
+   "coffee": [
+    1,
+    4
+   ],
+   "sfx": [
+    "sad"
+   ],
+   "mess": [
+    0,
+    0.5
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PTO:\nDENIED x3",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "DENIED",
+     "x3"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Twenty-eighth? Denied. Twenty-ninth? Denied. Thirtieth? Denied."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:55",
+   "day": "DEC 31",
+   "coffee": 4,
+   "mess": 0.5,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "12 DAYS:\nEXPIRED",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "12",
+     "DAYS",
+     "GONE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "December thirty-first. Twelve days, gone."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "clock": "17:58",
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BONUS",
+     "DAY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Zero days off! Here's a bonus vacation day."
+    },
+    {
+     "who": "dev",
+     "text": "Really?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:59",
+   "day": "DEC 31",
+   "coffee": 4,
+   "mess": 0.5,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "USE BY:\n18:00 TODAY",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "USE",
+     "BY",
+     "6PM"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Use by six P M. Today."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. I'm taking the minute."
+    }
+   ]
+  }
+ ]
+}

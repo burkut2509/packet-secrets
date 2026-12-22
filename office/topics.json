@@ -229,6 +229,21 @@
    "premise": "'There are no bad ideas' brainstorm: every wild idea approved, fixing the real bug rejected",
    "date": "2026-12-24",
    "title": "No Bad Ideas in Brainstorms? Except Mine"
+  },
+  {
+   "premise": "Secret Santa: Dev draws the boss",
+   "date": "2026-12-25",
+   "title": "Secret Santa: I Drew My Boss (Got Him a Duck)"
+  },
+  {
+   "premise": "The new ticketing system needs a ticket to get access to it",
+   "date": "2026-12-25",
+   "title": "New Ticket System: File a Ticket to Log In"
+  },
+  {
+   "premise": "Year-end 'use it or lose it' vacation days nobody is allowed to use",
+   "date": "2026-12-25",
+   "title": "Use It or Lose It Vacation Days (I Lost It)"
   }
  ],
  "backlog": [
@@ -243,9 +258,6 @@
   "The team-wide 'quick survey' that turns out to be 87 questions",
   "The 'camera on' all-hands where Dev's cat attends instead",
   "Dev labels his stapler; it still disappears every week",
-  "The new ticketing system needs a ticket to get access to it",
-  "Dev's 'two-minute' standup update becomes a TED talk by the boss",
-  "Secret Santa: Dev draws the boss",
-  "Year-end 'use it or lose it' vacation days nobody is allowed to use"
+  "Dev's 'two-minute' standup update becomes a TED talk by the boss"
  ]
 }

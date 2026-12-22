@@ -1,0 +1,269 @@
+{
+ "id": "2026-12-25-02",
+ "youtube": {
+  "title": "New Ticket System: File a Ticket to Log In",
+  "description": "New rule: everything goes through the ticket system. Dev can't log in to it. To get access, file a ticket. Guess who got the ticket.\n\n#officehumor #itsupport #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "board": [
+    "NEW RULE:",
+    "TICKETS ONLY"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "dur": 0.8,
+   "lineStart": 0.05,
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "TICKETS",
+     "ONLY"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Tickets only!",
+     "speed": 1.45
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:01",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "ACCESS\nDENIED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ACCESS",
+     "DENIED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I can't log in."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:02",
+   "board": [
+    "NEW RULE:",
+    "TICKETS ONLY",
+    "(no exceptions)"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "FILE",
+     "A",
+     "TICKET"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Then file a ticket."
+    },
+    {
+     "who": "dev",
+     "text": "In the system that won't let me in?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "09:30",
+    "13:00"
+   ],
+   "coffee": [
+    1,
+    3
+   ],
+   "sfx": [
+    "typing",
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "AUTO-REPLY:\nFILE A TICKET",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "AUTO",
+     "REPLY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "He emailed I T. Auto-reply: file a ticket."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "13:05",
+   "coffee": 3,
+   "sfx": [
+    "phone"
+   ],
+   "mess": 0.4,
+   "laptop": {
+    "mode": "text",
+    "text": "HOLD TIME:\n3 HOURS",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "phone",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ON",
+     "HOLD"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Even the phone line says file a ticket."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "16:40",
+   "coffee": 3,
+   "mess": 0.4,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FILED",
+     "IT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Fine. I filed it for you."
+    },
+    {
+     "who": "dev",
+     "text": "Thank you!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "16:45",
+   "coffee": 3,
+   "mess": 0.4,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "ASSIGNED TO:\nDEV",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ASSIGNED",
+     "TO",
+     "ME"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "I T assigned it to the nearest developer."
+    },
+    {
+     "who": "dev",
+     "text": "Me. Subscribe."
+    }
+   ]
+  }
+ ]
+}

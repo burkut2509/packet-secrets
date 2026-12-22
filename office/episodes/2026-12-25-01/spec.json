@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-25-01",
+ "youtube": {
+  "title": "Secret Santa: I Drew My Boss (Got Him a Duck)",
+  "description": "Secret Santa, five dollar limit, and Dev drew the boss. Ops suggested a rubber duck. Best five dollars Dev ever spent.\n\n#officehumor #secretsanta #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:30",
+   "coffee": 1,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "YOU DREW:\nTHE BOSS",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "SECRET",
+     "SANTA"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I drew the boss?!",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:31",
+   "coffee": 1,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "LIMIT:\n$5",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "FIVE",
+     "DOLLARS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Five dollars. For the man who owns my weekends?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "12:10",
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "RUBBER",
+     "DUCK"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Rubber duck. Devs explain bugs to it."
+    },
+    {
+     "who": "dev",
+     "text": "A duck that listens."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "16:00",
+   "board": [
+    "SECRET SANTA",
+    "Boss: 1 rubber duck"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "A",
+     "DUCK?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "A duck?"
+    },
+    {
+     "who": "dev",
+     "text": "It listens. Any hour."
+    },
+    {
+     "who": "boss",
+     "text": "I love him."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "09:00",
+    "17:00"
+   ],
+   "day": "ONE WEEK LATER",
+   "coffee": [
+    1,
+    2
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BOSS\nPINGS: 0",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ZERO",
+     "PINGS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Now the boss tells every idea to the duck."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:05",
+   "coffee": 2,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "1:1 MOVED\nTO DUCK",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DUCK",
+     "WINS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Even the one on ones."
+    },
+    {
+     "who": "dev",
+     "text": "Best five dollars ever. Subscribe."
+    }
+   ]
+  }
+ ]
+}
