@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-25-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Hack-a-Shaq: NBA Bu Faulü Neden Değiştirdi?",
+  "categoryId": "17",
+  "description": "En kötü serbest atışçı kim: Shaq mı, Ben Wallace mı, Drummond mı? Yorumlara yaz.\n\nHack-a-Shaq, serbest atışı zayıf bir pivota top ondayken değil, bilerek topsuz faul yapma taktiği. Shaquille O'Neal kariyerinde serbest atışların %52,7'sini soktu: 11.252 denemede 5.317 kaçan. NBA'e göre bu fauller çok artınca 2016-17 sezonundan itibaren kural değişti: her çeyreğin son 2 dakikasında topsuz faule 1 serbest atış artı top. Önceden bu sadece son çeyrekte ve uzatmadaydı.\n\n#nba #basketbol #shorts #shaq #kurallar"
+ },
+ "highlight": [
+  "bilerek",
+  "elli",
+  "iki",
+  "son",
+  "iki",
+  "dakikasında",
+  "bir"
+ ],
+ "sources": [
+  "https://pr.nba.com/nba-board-governors-new-rules-away-from-the-play-fouls",
+  "https://www.cbssports.com/nba/news/nba-implements-rule-changes-to-the-hack-a-intentional-fouling-strategy",
+  "https://africa.espn.com/nba/story/_/id/17029515/nba-tries-curb-hack-strategy-tweaking-away-play-foul-rules",
+  "https://www.espn.com/nba/player/stats/_/id/614",
+  "https://sportskeeda.com/basketball/news-what-shaquille-o-neal-s-free-throw-percentage-taking-closer-look"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TOPU YOK",
+   "label": "AMA FAUL ONA. NEDEN?",
+   "labelColor": "pink",
+   "highlight": "paint",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.78,
+     "team": "a",
+     "label": "3",
+     "ball": true
+    },
+    {
+     "x": 0.42,
+     "y": 0.3,
+     "team": "a",
+     "label": "34"
+    },
+    {
+     "x": 0.75,
+     "y": 0.5,
+     "team": "b",
+     "label": "5",
+     "to": [
+      0.47,
+      0.33
+     ],
+     "at": 0.0,
+     "travel": 1.0
+    },
+    {
+     "x": 0.3,
+     "y": 0.65,
+     "team": "b",
+     "label": "8"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.72,
+      0.48
+     ],
+     "to": [
+      0.48,
+      0.34
+     ],
+     "at": 0.2,
+     "color": "pink"
+    }
+   ],
+   "say": "Topu olmayan oyuncuya, savunma bilerek faul yapıyor. Neden?",
+   "show": "Topu olmayan oyuncuya, savunma bilerek faul yapıyor. Neden?"
+  },
+  {
+   "type": "stat",
+   "chip": "KARİYER SERBEST ATIŞ",
+   "name": "SHAQUILLE O'NEAL",
+   "sub": "normal sezon",
+   "items": [
+    {
+     "value": "52,7",
+     "unit": "%",
+     "label": "isabet",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "11.252",
+     "label": "deneme",
+     "color": "yellow"
+    },
+    {
+     "value": "5.317",
+     "label": "kaçan atış",
+     "color": "blue"
+    }
+   ],
+   "say": "Çünkü bazı pivotlar çizgide zayıftı. Şakil O'Nil kariyerinde serbest atışların sadece yüzde elli iki virgül yedisini soktu.",
+   "show": "Çünkü bazı pivotlar çizgide zayıftı. Shaquille O'Neal kariyerinde serbest atışların sadece %52,7'sini soktu."
+  },
+  {
+   "type": "compare",
+   "chip": "TAKTİK",
+   "left": {
+    "head": "HACK-A-SHAQ",
+    "lines": [
+     "topsuz oyuncuya",
+     "bilerek faul",
+     "çizgide 2 atış"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "LİG VERİSİ",
+    "lines": [
+     "bu fauller",
+     "çok arttı"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Bu taktiğe Hek e Şak dendi. Lig verilerine göre bu bilerek yapılan fauller çok arttı.",
+   "show": "Bu taktiğe Hack-a-Shaq dendi. Lig verilerine göre bu bilerek yapılan fauller çok arttı."
+  },
+  {
+   "type": "court",
+   "chip": "2016'DAN BERİ",
+   "label": "SON 2 DAKİKA: 1 ATIŞ + TOP",
+   "labelColor": "orange",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.8,
+     "team": "a",
+     "label": "3",
+     "ball": true
+    },
+    {
+     "x": 0.42,
+     "y": 0.32,
+     "team": "a",
+     "label": "34"
+    },
+    {
+     "x": 0.47,
+     "y": 0.36,
+     "team": "b",
+     "label": "5"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.78
+     ],
+     "to": [
+      0.5,
+      0.55
+     ],
+     "at": 0.4,
+     "color": "green"
+    }
+   ],
+   "say": "İki bin on altıda kural değişti. Artık her çeyreğin son iki dakikasında topsuz faulde rakip bir serbest atış kullanır ve topu da alır.",
+   "show": "2016'da kural değişti. Artık her çeyreğin son 2 dakikasında topsuz faulde rakip 1 serbest atış kullanır ve topu da alır."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "SHAQ? WALLACE? DRUMMOND?",
+   "sub": "en kötü serbest atışçı",
+   "subColor": "yellow",
+   "say": "En kötü serbest atışçı kim? Şak mı, Ben Valas mı, Andre Drammond mu?",
+   "show": "En kötü serbest atışçı kim? Shaq mı, Ben Wallace mı, Drummond mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Topsuz faul: Hack-a-Shaq",
+    "Shaq çizgide %52,7",
+    "2016: son 2 dk 1 atış + top"
+   ],
+   "say": "Kuralların arkasındaki sebepler için abone ol."
+  }
+ ]
+}

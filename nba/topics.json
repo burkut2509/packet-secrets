@@ -338,6 +338,24 @@
    "title": "Klay Thompson: 27 Dakikada 14 Üçlük Rekoru",
    "date": "2026-12-21",
    "id": "2026-12-24-03"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "Oyuncu",
+   "topic": "Kareem Abdul-Jabbar: skyhook ve 6 MVP",
+   "title": "Kareem Abdul-Jabbar: Jordan'dan Fazla MVP Onda"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "Neden?",
+   "topic": "Hack-a-Shaq: NBA topsuz faul kuralını neden değiştirdi? (2016)",
+   "title": "Hack-a-Shaq: NBA Bu Faulü Neden Değiştirdi?"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "Rekor",
+   "topic": "En büyük galibiyet farkı: Grizzlies 152-79 Thunder (2021)",
+   "title": "Grizzlies 152-79: NBA Tarihinin En Büyük Farkı"
   }
  ],
  "backlog": [
@@ -358,10 +376,6 @@
   },
   {
    "format": "Oyuncu",
-   "topic": "Kareem Abdul-Jabbar: skyhook ve 6 MVP"
-  },
-  {
-   "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
    "note": "added 2026-12-19"
   },
@@ -379,6 +393,26 @@
    "format": "Oyuncu",
    "topic": "Stephen Curry: 2009 draftında 7. sıra, üçlük rekoru",
    "note": "added 2026-12-21; re-check career 3PM same day"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En uzun kariyer: Vince Carter 22 sezon (1998-2020)",
+   "note": "added 2026-12-22; verify seasons and 4 decades fact"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dikembe Mutombo: 4 kez Yılın Savunmacısı ve parmak sallama",
+   "note": "added 2026-12-22"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En çok sayılı maç: Pistons 186-184 Nuggets (1983, 3 uzatma)",
+   "note": "added 2026-12-22; avoid within 7 days of the Grizzlies 152-79 Short"
+  },
+  {
+   "format": "Kural",
+   "topic": "Hava atışı (jump ball): NBA'de neden top sırası oku yok?",
+   "note": "added 2026-12-22; needs rulebook source"
   }
  ]
 }

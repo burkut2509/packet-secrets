@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-25-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Kareem Abdul-Jabbar: Jordan'dan Fazla MVP Onda",
+  "categoryId": "17",
+  "description": "Tarihin en iyi pivotu kim: Kareem mi, Shaq mı, Hakeem mi? Yorumlara yaz.\n\nNBA tarihinde en çok MVP ödülü Kareem Abdul-Jabbar'da: 6 kez (1971-1980). Michael Jordan 5 kez seçildi. Kareem'in silahı tek kolla attığı kanca şut skyhook'tu. Kariyerinde 6 şampiyonluk, 19 All-Star seçimi ve 38.387 sayısı var; 1985'te 38 yaşında Final MVP oldu, bu ödülü alan en yaşlı oyuncu.\n\n#nba #basketbol #shorts #kareemabduljabbar #lakers"
+ },
+ "highlight": [
+  "altı",
+  "beş",
+  "skayhuk",
+  "on",
+  "dokuz",
+  "otuz",
+  "sekiz",
+  "yaşlı"
+ ],
+ "sources": [
+  "https://www.nba.com/news/nba-players-with-at-least-3-mvps",
+  "https://www.nba.com/news/history-nba-legend-kareem-abdul-jabbar",
+  "https://www.nba.com/lakers/history/alumni/kareem-abdul-jabbar",
+  "https://www.nba.com/history/top-moments/1985-abdul-jabbar-lakers-celtics",
+  "https://andscape.com/features/nba-finals-history-kareem-abdul-jabbar-oldest-finals-mvp/"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "ABDUL-JABBAR",
+   "number": 33,
+   "skin": "dark",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "name": "EN ÇOK MVP",
+   "sub": "Jordan değil",
+   "say": "En çok MVP ödülü Maykıl Cordın'da değil. Kerim Abdül Cabbar'da.",
+   "show": "En çok MVP ödülü Michael Jordan'da değil. Kareem Abdul-Jabbar'da."
+  },
+  {
+   "type": "compare",
+   "chip": "NORMAL SEZON MVP",
+   "left": {
+    "head": "KAREEM",
+    "big": "6",
+    "lines": [
+     "MVP ödülü",
+     "1971-1980"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "JORDAN",
+    "big": "5",
+    "lines": [
+     "MVP ödülü",
+     "1988-1998"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Kerim altı kez MVP seçildi. Cordın ise beş kez.",
+   "show": "Kareem 6 kez MVP seçildi. Jordan ise 5 kez."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "shot": "in",
+   "chip": "SKYHOOK",
+   "label": "TEK KOLLA KANCA ŞUT",
+   "labelColor": "orange",
+   "say": "Silahı skayhuk'tu: tek kolla, başının üstünden kanca şut. Savunma uzanamıyordu.",
+   "show": "Silahı skyhook'tu: tek kolla, başının üstünden kanca şut. Savunma uzanamıyordu."
+  },
+  {
+   "type": "stat",
+   "chip": "KARİYER",
+   "name": "KAREEM ABDUL-JABBAR",
+   "sub": "Bucks ve Lakers",
+   "items": [
+    {
+     "value": "6",
+     "label": "şampiyonluk",
+     "color": "orange"
+    },
+    {
+     "value": "19",
+     "label": "All-Star seçimi",
+     "color": "yellow"
+    },
+    {
+     "value": "38.387",
+     "label": "sayı",
+     "color": "blue"
+    }
+   ],
+   "say": "Altı şampiyonluk, on dokuz Ol Star seçimi ve otuz sekiz bin üç yüz seksen yedi sayı.",
+   "show": "6 şampiyonluk, 19 All-Star seçimi ve 38.387 sayı."
+  },
+  {
+   "type": "compare",
+   "chip": "İKİ FİNAL MVP",
+   "left": {
+    "head": "1971",
+    "big": "BUCKS",
+    "lines": [
+     "Final MVP",
+     "Lew Alcindor adıyla"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "1985",
+    "big": "38",
+    "lines": [
+     "yaşında Final MVP",
+     "tarihin en yaşlısı"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "Bin dokuz yüz seksen beşte, otuz sekiz yaşında yine Final MVP oldu: tarihin en yaşlısı.",
+   "show": "1985'te, 38 yaşında yine Final MVP oldu: tarihin en yaşlısı."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "KAREEM? SHAQ? HAKEEM?",
+   "sub": "tarihin en iyi pivotu",
+   "subColor": "yellow",
+   "say": "Tarihin en iyi pivotu kim? Kerim mi, Şak mı, Hakim mi?",
+   "show": "Tarihin en iyi pivotu kim? Kareem mi, Shaq mı, Hakeem mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Kareem mi, Shaq mı, Hakeem mi?",
+   "say": "Basketbolun devlerini tanımak için abone ol."
+  }
+ ]
+}

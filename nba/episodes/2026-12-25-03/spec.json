@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-25-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Grizzlies 152-79: NBA Tarihinin En Büyük Farkı",
+  "categoryId": "17",
+  "description": "Hangisi asla kırılmaz: Wilt'in 100 sayısı mı, Grizzlies'in 73 farkı mı, Russell'ın 11 yüzüğü mü? Yorumlara yaz.\n\nAralık 2021'de Memphis Grizzlies, Oklahoma City Thunder'ı 152-79 yendi: 73 sayı farkla NBA tarihinin en büyük galibiyeti. Grizzlies'in yedekleri 93 sayı attı, Thunder'ın tüm takımından fazla. Eski rekor 1991'de Cavaliers'ın Heat'i 148-80 yendiği maçtaki 68 sayıydı. Takımın yıldızı Ja Morant dizindeki sakatlık yüzünden oynamadı.\n\n#nba #basketbol #shorts #grizzlies #rekor"
+ },
+ "highlight": [
+  "yetmiş",
+  "üç",
+  "doksan",
+  "altmış",
+  "sekiz",
+  "sakattı"
+ ],
+ "sources": [
+  "https://www.nba.com/news/grizzlies-set-nba-record-with-73-point-victory-over-thunder",
+  "https://www.cbssports.com/nba/news/grizzlies-set-nba-record-with-73-point-win-over-depleted-thunder-and-ja-morant-didnt-even-play"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NBA REKORU · 2021",
+   "left": {
+    "head": "GRIZZLIES",
+    "big": "152",
+    "lines": [
+     "Memphis"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "THUNDER",
+    "big": "79",
+    "lines": [
+     "Oklahoma City"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.05
+   ],
+   "say": "Yüz elli ikiye yetmiş dokuz. NBA tarihinin en büyük farkı: tam yetmiş üç sayı.",
+   "show": "152'ye 79. NBA tarihinin en büyük farkı: tam 73 sayı."
+  },
+  {
+   "type": "stat",
+   "chip": "ARALIK 2021 · MEMPHIS",
+   "name": "GRIZZLIES - THUNDER",
+   "sub": "152-79",
+   "items": [
+    {
+     "value": "73",
+     "label": "sayı fark",
+     "color": "orange"
+    },
+    {
+     "value": "93",
+     "label": "yedeklerin sayısı",
+     "color": "yellow"
+    },
+    {
+     "value": "79",
+     "label": "Thunder'ın toplamı",
+     "color": "blue"
+    }
+   ],
+   "say": "Grizlis'in yedekleri tek başına doksan üç sayı attı. Bu, Tandır'ın bütün takımından fazlaydı.",
+   "show": "Grizzlies'in yedekleri tek başına 93 sayı attı. Bu, Thunder'ın bütün takımından fazlaydı."
+  },
+  {
+   "type": "compare",
+   "chip": "30 YILLIK REKOR",
+   "left": {
+    "head": "ESKİ REKOR",
+    "big": "68",
+    "lines": [
+     "Cavaliers 148-80 Heat",
+     "1991"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "YENİ REKOR",
+    "big": "73",
+    "lines": [
+     "Grizzlies 152-79",
+     "2021"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Eski rekor otuz yıl dayanmıştı. Kevıliırs, bin dokuz yüz doksan birde Hit'i altmış sekiz farkla yenmişti.",
+   "show": "Eski rekor 30 yıl dayanmıştı. Cavaliers, 1991'de Heat'i 68 farkla yenmişti."
+  },
+  {
+   "type": "player",
+   "surname": "MORANT",
+   "number": 12,
+   "skin": "dark",
+   "team": {
+    "abbr": "MEM",
+    "c1": [
+     18,
+     23,
+     63
+    ],
+    "c2": [
+     93,
+     118,
+     169
+    ]
+   },
+   "name": "YILDIZ YOKTU",
+   "sub": "dizinden sakat, oynamadı",
+   "say": "Üstelik takımın yıldızı Ca Morent sakattı. O gece oynamadı bile.",
+   "show": "Üstelik takımın yıldızı Ja Morant sakattı. O gece oynamadı bile."
+  },
+  {
+   "type": "title",
+   "chip": "SIRA SENDE",
+   "big": "100? 73? 11?",
+   "sub": "hangisi asla kırılmaz",
+   "subColor": "yellow",
+   "say": "Hangisi asla kırılmaz? Yüz sayı mı, yetmiş üç fark mı, on bir yüzük mü?",
+   "show": "Hangisi asla kırılmaz? 100 sayı mı, 73 fark mı, 11 yüzük mü?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Kırılmaz sanılan rekorlar için abone ol."
+  }
+ ]
+}
