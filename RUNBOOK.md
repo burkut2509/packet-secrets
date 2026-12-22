@@ -88,3 +88,9 @@ new scene or cut to the next visual. Buffer (12-13..12-19): engagement is the be
 "2.45 GHz" `title` hook for ~8 s (19-20 spoken words on one static picture). Until the renderer has a push-in (/IMPROVEMENTS.md),
 keep the first scene to <= 12 spoken words (~5 s) and no scene's picture unchanged for more than ~8 s: split long voice over two
 scenes or reveal terminal lines on their words. Completeness rule unchanged: split, do not cut information.
+**End-card promises (daily review 2026-12-22):** 2 of every 3 Shorts become reserve drafts that go out days or weeks later, so the
+`cta.say`/bubble must never say "tomorrow" or name a day (12-24-02: "Subscribe for a new network secret tomorrow."). Say "next",
+"more", or tease the topic only.
+**Views check (daily review 2026-12-22, Buffer):** subnet mask (12-20 22:41) 33 views after ~2 days and DNS not responding (12-21
+23:14) 22 after ~1 day, against 147-234 for the 12-15..12-19 posts. Metrics lag up to a day; if both stay < 100 on 12-24, the next
+weekly review should compare topic (both are "settings/error" topics) and the late W3 slot (+0-9 min past 23:50) before changing anything.

@@ -33,3 +33,7 @@ Dev standing): cut to the prop/laptop for the punchline, or end sooner. Laptop t
 **Moving hook (daily review 2026-12-19):** 12-22-03 opens on one identical standing frame for ~5 s and 12-22-01 repeats its first
 frame for ~2.3 s. The first beat lasts <= 2.5 s and the picture must change within 1.5 s (a new beat, a laptop/whiteboard text
 change, a pose change or a cut), so the viewer sees something happen before deciding to swipe.
+**Same-day repeats (daily review 2026-12-22):** 12-25-02 and 12-25-03 open on the same meeting-table frame (2 people, purple wall,
+whiteboard left, clock right) and end on the same frame (Dev shocked at the desk, red laptop with the punchline); all three 12-25
+Shorts end at the desk. At most one Short per day opens on the meeting table, and the 3 last beats of a day use 3 different
+pictures (set, pose, and where the punchline text sits: laptop / whiteboard / character / window).
