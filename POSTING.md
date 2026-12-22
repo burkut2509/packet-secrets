@@ -399,3 +399,15 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - The next nba1o1 daily run (12-22 03:36) should schedule draft 02 (Magic) for 12-23 >= 21:57 instead of making a new 12-23 day, then target 12-24.
   If editing/scheduling the draft is blocked again (as on 12-19), it stays a reserve and the daily run makes its own 12-23 Short.
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-22 (Packet daily run, Tue 12-22 01:13)
+- Target day 2026-12-24 (12-22 23:37 and 12-23 23:48 already scheduled). W2 unreachable (limit 12-24 23:58 = 24 h 10 min after 12-23 23:48, past W3's end 23:50),
+  so the slot is limit + 1 min: 03 "Speed Test Fast but Downloads Slow? Here's Why" 12-24 23:59 (+9 min past W3).
+- 01 "169.254 IP Address? Why You Have No Internet" and 02 "Private Wi-Fi Address: Your Phone's Random MAC" = reserve drafts (max 1 post/day).
+  Gave the slot to the speed-test Short: widest home-internet audience. 01 is also a laptop error message like 12-23-01 (IP conflict), so not back to back.
+- Buffer refuses "<" or ">" in a YouTube description ("Invalid post"): write menu paths as "Settings, Wi-Fi, ..." not "Settings > Wi-Fi".
+- netem is not available in the run's kernel (tc: "qdisc kind is unknown"); tbf works. Labs needing delay/loss must be told, not shown.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check. No "From the field" case (only enterprise ones left).
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-25; the limit 12-26 00:09 falls on the next calendar day, past W3 -> Packet slot drift
+  needs a decision (move to W2 of a later day = one gap day, which Kutay ruled out; or keep drifting past midnight).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
