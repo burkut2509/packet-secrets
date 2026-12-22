@@ -422,3 +422,15 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 8/10 scheduled after this run. Next JOTF run: target 12-26, limit 12-27 01:13 (+33 min past W3). JOTF drift is still under the 60-min
   reset threshold; the run after next (~+48 min, then +63) will need the reset (skip to W1/W2 of a later day).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-22 (nba1o1 daily run, Tue 12-22 03:36)
+- Target day 2026-12-23 (first day without a SCHEDULED nba post; 12-22 21:47 Jordan is the only one). New Shorts in nba/episodes/2026-12-25-0x (12-23/12-24 ids taken).
+- 01 "Kareem Abdul-Jabbar: Jordan'dan Fazla MVP Onda" scheduled 12-23 22:01 (limit 21:57 = 24 h 10 min after 12-22 21:47; W3 ends 20:50, drift +71 min,
+  past the 60-min mark — Kutay ruled out a gap day for nba, so it keeps drifting; still inside the +2 h 30 min stretch). Gave the slot to Kareem: Oyuncu format
+  (best performer), and 12-22 is a Neden? Short, so no two of the same format in a row.
+- 02 "Hack-a-Shaq: NBA Bu Faulü Neden Değiştirdi?" and 03 "Grizzlies 152-79: NBA Tarihinin En Büyük Farkı" = reserve drafts (max 1 post/day).
+- The night studio's Magic draft (12-24-02, planned 12-23 21:59) was NOT scheduled: the stored daily prompt takes the first day without a scheduled post and
+  makes 3 new Shorts for it, so Kareem took 12-23. Magic stays a reserve draft.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 9/10 scheduled after this run. Next nba run: target 12-24, >= 22:11 (24 h 10 min after 12-23 22:01).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
