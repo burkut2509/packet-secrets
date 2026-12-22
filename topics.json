@@ -285,6 +285,24 @@
    "id": "2026-12-23-02",
    "title": "Why Your Wi-Fi Drops When the Microwave Is On",
    "topic": "Why your Wi-Fi drops when the microwave is on (2.4 GHz interference)"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-02",
+   "title": "Private Wi-Fi Address: Your Phone's Random MAC",
+   "topic": "Why your phone uses a random MAC address on each Wi-Fi (private Wi-Fi address)"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-03",
+   "title": "Speed Test Fast but Downloads Slow? Here's Why",
+   "topic": "Why a speed test shows 500 Mbps but downloads crawl (server limits, Wi-Fi, TCP)"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-01",
+   "title": "169.254 IP Address? Why You Have No Internet",
+   "topic": "What 'limited connectivity' / 169.254 address means on your laptop (APIPA, no DHCP reply)"
   }
  ],
  "backlog": [
@@ -303,10 +321,6 @@
   {
    "topic": "HTTP/3 and QUIC: why the web moved to UDP",
    "keyword": "http3 quic"
-  },
-  {
-   "topic": "Why your phone uses a random MAC address on each Wi-Fi (private Wi-Fi address)",
-   "keyword": "private wifi address"
   },
   {
    "topic": "Why your smart TV / IoT devices should be on a separate network",
@@ -333,12 +347,12 @@
    "keyword": "router lights meaning"
   },
   {
-   "topic": "Why a speed test shows 500 Mbps but downloads crawl (server limits, Wi-Fi, TCP)",
-   "keyword": "speed test fast but download slow"
+   "topic": "Why your phone forgets the Wi-Fi password after a router swap (SSID + password + security type must match)",
+   "keyword": "wifi saved password not working new router"
   },
   {
-   "topic": "What 'limited connectivity' / 169.254 address means on your laptop (APIPA, no DHCP reply)",
-   "keyword": "169.254 ip address"
+   "topic": "What 'DNS_PROBE_FINISHED_NXDOMAIN' means in Chrome (the name has no answer)",
+   "keyword": "dns_probe_finished_nxdomain"
   }
  ]
 }

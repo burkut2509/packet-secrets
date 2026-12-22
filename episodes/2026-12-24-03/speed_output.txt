@@ -1,0 +1,2 @@
+$ iperf3 -c server -R -t 10
+[  5]   0.00-10.00  sec   570 MBytes   478 Mbits/sec                  receiver

@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-24-01",
+ "youtube": {
+  "title": "169.254 IP Address? Why You Have No Internet",
+  "description": "A 169.254.x.x address means your laptop asked for an IP and nobody answered. With no DHCP reply, Windows and macOS pick a self-assigned (link-local) address, which has no gateway, so nothing reaches the internet. Reproduced in my lab with real output, plus the three fixes and what I check first on the job.\n\n#ipaddress #dhcp #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "169.254",
+  "nobody",
+  "dhcp",
+  "gateway",
+  "automatic"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "NO INTERNET?",
+   "title": "packet-secrets lab · laptop, no DHCP answer",
+   "lines": [
+    "$ ip -br addr show eth0",
+    "eth0@if2 UP 169.254.14.123/16"
+   ],
+   "highlightLines": [
+    "169.254.14.123"
+   ],
+   "typeUntil": 0,
+   "size": 54,
+   "caption": "real output · my lab laptop",
+   "say": "A one sixty-nine two fifty-four address? Nobody answered your laptop.",
+   "show": "A 169.254 address? Nobody answered your laptop."
+  },
+  {
+   "type": "journey",
+   "chip": "STEP 1 · ASK FOR AN ADDRESS",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Laptop",
+     "note": "I need an IP!",
+     "color": "cyan"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi",
+     "note": "passes it on",
+     "color": "white"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "DHCP: no reply",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "DISCOVER",
+    "from": 0.15,
+    "to": 0.6,
+    "color": "yellow",
+    "stop": 2
+   },
+   "say": "When you join a network, your laptop shouts: I need an address. Your router's DHCP server normally answers. In my lab, it asked again and again. No reply.",
+   "show": "When you join a network, your laptop shouts: I need an address. Your router's DHCP server normally answers. In my lab, it asked again and again. No reply."
+  },
+  {
+   "type": "flow",
+   "chip": "PLAN B",
+   "left": {
+    "icon": "laptop",
+    "label": "Laptop",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "switch",
+    "label": "Local network",
+    "color": "white"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "anyone on .14.123?",
+     "dir": "right",
+     "at": 0.25,
+     "color": "yellow",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "claimed 169.254.14.123",
+    "at": 0.7,
+    "color": "pink"
+   },
+   "say": "So it picks its own address from one sixty-nine two fifty-four, and checks nobody else has it.",
+   "show": "So it picks its own address from 169.254, and checks nobody else has it."
+  },
+  {
+   "type": "chain",
+   "chip": "WHY NO INTERNET",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Laptop",
+     "note": "169.254.14.123",
+     "color": "pink"
+    },
+    {
+     "icon": "router",
+     "label": "Gateway",
+     "note": "none given",
+     "color": "dim"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "note": "unreachable",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "label": "?",
+    "from": 0.2,
+    "to": 0.5,
+    "color": "orange"
+   },
+   "say": "But that address only works on the local network. Nobody gave it a gateway, so nothing reaches the internet.",
+   "show": "But that address only works on the local network. Nobody gave it a gateway, so nothing reaches the internet."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT I'D CHECK",
+   "items": [
+    {
+     "text": "Restart the router",
+     "color": "cyan"
+    },
+    {
+     "text": "Forget + rejoin the Wi-Fi",
+     "color": "cyan"
+    },
+    {
+     "text": "IP settings: Automatic",
+     "color": "green"
+    },
+    {
+     "text": "Job: check DHCP, not DNS",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0.05,
+    0.2,
+    0.38,
+    0.6
+   ],
+   "say": "The fix: restart the router, forget and rejoin the Wi-Fi, and set IP to automatic. On the job, one sixty-nine two fifty-four tells me DHCP failed, so I check the DHCP server first, not DNS.",
+   "show": "The fix: restart the router, forget and rejoin the Wi-Fi, and set IP to automatic. On the job, 169.254 tells me DHCP failed, so I check the DHCP server first, not DNS."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "169.254 = no DHCP answer",
+    "Self-picked, no gateway",
+    "Restart · rejoin · Automatic"
+   ],
+   "say": "Subscribe, and the next error message won't scare you."
+  }
+ ]
+}

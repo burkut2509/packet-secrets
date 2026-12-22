@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-24-03",
+ "youtube": {
+  "title": "Speed Test Fast but Downloads Slow? Here's Why",
+  "description": "A speed test says 500 Mbps, your download says 60 MB/s, and both are right: speed tests count bits, downloads count bytes. Plus the other three reasons downloads look slow (server limits, one connection instead of many, Wi-Fi or disk), and a real iperf3 run from my lab on a 500 Mbit link.\n\n#speedtest #internet #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "bits",
+  "bytes",
+  "eight",
+  "nearby",
+  "one"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "SPEED TEST",
+   "big": "500 Mbps",
+   "sub": "but your download says 60?",
+   "icon": "laptop",
+   "color": "cyan",
+   "subColor": "orange",
+   "say": "Speed test says five hundred. Your download says sixty. Both are right.",
+   "show": "Speed test says 500. Your download says 60. Both are right."
+  },
+  {
+   "type": "list",
+   "chip": "FOUR REASONS",
+   "items": [
+    {
+     "text": "Bits vs bytes: divide by 8",
+     "color": "yellow"
+    },
+    {
+     "text": "The server's own limit",
+     "color": "cyan"
+    },
+    {
+     "text": "One connection, not many",
+     "color": "cyan"
+    },
+    {
+     "text": "Wi-Fi or a slow disk",
+     "color": "cyan"
+    }
+   ],
+   "delays": [
+    0.05,
+    0.38,
+    0.55,
+    0.75
+   ],
+   "say": "Four reasons. Speed tests count bits, downloads count bytes, and a byte is eight bits. The server may cap each download. Speed tests use several connections. And Wi-Fi or your disk can be the slow part.",
+   "show": "Four reasons. Speed tests count bits, downloads count bytes, and a byte is 8 bits. The server may cap each download. Speed tests use several connections. And Wi-Fi or your disk can be the slow part."
+  },
+  {
+   "type": "compare",
+   "chip": "SAME LINE, TWO TESTS",
+   "delays": [
+    0,
+    0.45
+   ],
+   "left": {
+    "head": "Speed test",
+    "color": "green",
+    "icon": "server",
+    "lines": [
+     "Nearby server",
+     "Many connections",
+     "Nothing saved"
+    ]
+   },
+   "right": {
+    "head": "Your download",
+    "color": "orange",
+    "icon": "cloud",
+    "lines": [
+     "Far server",
+     "One connection",
+     "Saved to disk"
+    ]
+   },
+   "say": "A speed test picks a server nearby and uses many connections at once. Your download comes from wherever the file lives, often over one connection, and gets saved to disk. On the job, I test against my own server with iperf3, to rule the far end out."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE SAME 500",
+   "title": "packet-secrets lab · link shaped to 500 Mbit/s",
+   "lines": [
+    "$ iperf3 -c server -R -t 10",
+    "[ 5]  0.00-10.00 sec  570 MBytes  478 Mbits/sec  receiver"
+   ],
+   "highlightLines": [
+    "570 MBytes",
+    "478 Mbits/sec"
+   ],
+   "typeUntil": 0.25,
+   "caption": "real output · iperf3 in my lab",
+   "say": "In my lab, on a five hundred megabit link: four seventy-eight megabits per second. That's five hundred seventy megabytes in ten seconds. Under sixty a second.",
+   "show": "In my lab, on a 500 megabit link: 478 megabits per second. That's 570 megabytes in 10 seconds. Under 60 a second.",
+   "size": 46
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe, and next time, divide by eight."
+  }
+ ]
+}

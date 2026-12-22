@@ -1,0 +1,15 @@
+$ sudo dhclient -v -1 eth0
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b56c0e2) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x42ffe775)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 7 (xid=0x42ffe775)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x42ffe775)
+No DHCPOFFERS received.
+No working leases in persistent database - sleeping.
+$ sudo avahi-autoipd -D eth0
+$ ip -br addr show eth0
+eth0@if2         UP             169.254.14.123/16 
+$ ip route
+169.254.0.0/16 dev eth0 proto kernel scope link src 169.254.14.123 
+$ ping -c 1 1.1.1.1
+ping: connect: Network is unreachable

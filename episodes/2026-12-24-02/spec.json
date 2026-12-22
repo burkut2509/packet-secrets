@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-24-02",
+ "youtube": {
+  "title": "Private Wi-Fi Address: Your Phone's Random MAC",
+  "description": "Your phone shows each Wi-Fi network a made-up MAC address (Private Wi-Fi Address on iPhone, randomized MAC on Android), so networks can't track it from one place to the next. How to spot one in a single bit, real check from my lab, and when to turn it off for your home Wi-Fi (iPhone: Settings > Wi-Fi > (i) > Private Wi-Fi Address).\n\n#wifi #macaddress #iphone #android #privacy #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "stranger",
+  "made-up",
+  "second",
+  "different",
+  "home"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "YOUR ROUTER'S DEVICE LIST",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "6e:a1:07:52:c3:18",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "unknown device?",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "hi!",
+    "from": 0.1,
+    "to": 0.6,
+    "color": "yellow"
+   },
+   "say": "Your router sees your own phone as a stranger. Here's why."
+  },
+  {
+   "type": "terminal",
+   "chip": "SPOT THE MADE-UP ONE",
+   "title": "packet-secrets lab · one bit check",
+   "lines": [
+    ">>> rand=lambda m:int(m[1],16)&2>0",
+    ">>> rand(\"3c:22:fb:4a:10:9e\")",
+    "False",
+    ">>> rand(\"6e:a1:07:52:c3:18\")",
+    "True"
+   ],
+   "highlightLines": [
+    "False",
+    "True"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · example addresses",
+   "say": "In my lab, one bit gives a made-up MAC away. If the second digit is two, six, A, or E, it's made up. On the job, that tells me not to look up a vendor.",
+   "show": "In my lab, one bit gives a made-up MAC away. If the second digit is 2, 6, A or E, it's made up. On the job, that tells me not to look up a vendor."
+  },
+  {
+   "type": "flow",
+   "chip": "ONE PER NETWORK",
+   "left": {
+    "icon": "phone",
+    "label": "Phone",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "ap",
+    "label": "Each Wi-Fi",
+    "color": "white"
+   },
+   "wire": "solid",
+   "packets": [
+    {
+     "label": "new MAC",
+     "dir": "right",
+     "at": 0.2,
+     "color": "pink",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "different MAC per network",
+    "at": 0.6,
+    "color": "green"
+   },
+   "say": "Your phone shows every Wi-Fi network a different one."
+  },
+  {
+   "type": "compare",
+   "chip": "WHY · AND WHEN IT BITES",
+   "delays": [
+    0,
+    0.45
+   ],
+   "left": {
+    "head": "Why",
+    "color": "green",
+    "icon": "lock",
+    "lines": [
+     "Cafés can't",
+     "track you"
+    ]
+   },
+   "right": {
+    "head": "When it bites",
+    "color": "orange",
+    "icon": "router",
+    "lines": [
+     "Parental controls",
+     "Reserved IPs",
+     "Fix: off at home"
+    ]
+   },
+   "say": "That stops cafés and shops from tracking your phone across networks. But at home, parental controls or a reserved IP can miss it. Then turn it off just for your home Wi-Fi."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Check the 2nd digit.",
+   "say": "Subscribe for a new network secret tomorrow."
+  }
+ ]
+}
