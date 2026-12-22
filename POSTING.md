@@ -411,3 +411,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 7/10 scheduled after this run. Next Packet run: target 12-25; the limit 12-26 00:09 falls on the next calendar day, past W3 -> Packet slot drift
   needs a decision (move to W2 of a later day = one gap day, which Kutay ruled out; or keep drifting past midnight).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-22 (Just One Tiny Fix daily run, Tue 12-22 02:24)
+- Target day 2026-12-25 (W3 slots of 12-22, 12-23 and 12-24 already scheduled: 12-22 23:53, 12-24 00:23, 12-25 00:39). The 24 h 15 min limit
+  from 12-25 00:39 is 12-26 00:54, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
+  01 "Secret Santa: I Drew My Boss (Got Him a Duck)" 12-26 00:58 (+18 min past W3; goes out Dec 25, 18:58 ET).
+  Gave the slot to the Secret Santa Short: seasonal, and Dev wins (the last 6 mostly ended with Dev losing).
+- 02 "New Ticket System: File a Ticket to Log In" and 03 "Use It or Lose It Vacation Days (I Lost It)" = reserve drafts (max 1 post/day). JOTF now has 24 reserve drafts.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 8/10 scheduled after this run. Next JOTF run: target 12-26, limit 12-27 01:13 (+33 min past W3). JOTF drift is still under the 60-min
+  reset threshold; the run after next (~+48 min, then +63) will need the reset (skip to W1/W2 of a later day).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
