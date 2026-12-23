@@ -445,3 +445,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 7/10 scheduled after this run. Next Packet run: target 12-26, limit 12-27 00:23 (+33 min past W3, on the next calendar day). The slot keeps drifting
   ~10 min/day past midnight; it stays inside the +2 h 30 min stretch until ~01:20 (about a week). A reset (one gap day) is Kutay's call.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
+- Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
+  12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
+  01 "Out-of-Office Loop: 4,812 Emails by Monday" 12-27 01:17 (+37 min past W3; goes out Dec 26, 19:17 ET).
+  Gave the slot to the out-of-office Short: Dec 26 is the peak out-of-office day for US office workers, and Dev wins.
+- 02 "Quick Survey: 2 Minutes, 87 Questions" and 03 "My Stapler Keeps Disappearing (Found the Thief)" = reserve drafts (max 1 post/day). JOTF now has 26 reserve drafts.
+- vidIQ: not called (0 credits in the last runs). Org: 8/10 scheduled after this run.
+- Next JOTF run: target 12-27, limit 12-28 01:32 (+52 min past W3); the run after that crosses the 60-min reset threshold (skip to W1/W2 of a later day).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
