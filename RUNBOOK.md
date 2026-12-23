@@ -94,3 +94,6 @@ scenes or reveal terminal lines on their words. Completeness rule unchanged: spl
 **Views check (daily review 2026-12-22, Buffer):** subnet mask (12-20 22:41) 33 views after ~2 days and DNS not responding (12-21
 23:14) 22 after ~1 day, against 147-234 for the 12-15..12-19 posts. Metrics lag up to a day; if both stay < 100 on 12-24, the next
 weekly review should compare topic (both are "settings/error" topics) and the late W3 slot (+0-9 min past 23:50) before changing anything.
+**Views check, update (daily review 2026-12-23, Buffer):** subnet mask 45 views after 3 days and DNS not responding 57 after 2 days;
+mobile data on Wi-Fi 8 after ~1 day. Packet views have fallen from 147-233 (12-16..12-19) to < 60, while the slot drifted from ~19:00
+to 23:37-00:14. Both topics and slot changed at once, so no topic rule change yet: the next weekly review should decide on the slot.

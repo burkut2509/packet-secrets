@@ -37,3 +37,9 @@ change, a pose change or a cut), so the viewer sees something happen before deci
 whiteboard left, clock right) and end on the same frame (Dev shocked at the desk, red laptop with the punchline); all three 12-25
 Shorts end at the desk. At most one Short per day opens on the meeting table, and the 3 last beats of a day use 3 different
 pictures (set, pose, and where the punchline text sits: laptop / whiteboard / character / window).
+**Empty sets and premise families (daily review 2026-12-23):** 12-26-01 shows the whiteboard alone on an empty wall for ~4 s and then an
+empty room (window + plant) — ~6 s of a 21 s Short without a face. Every beat shows at least one character, or a prop close-up that
+fills the frame; an empty set is never on screen for more than 1 s. 12-26-03 (stapler thief: label -> gone again -> GPS -> found in
+Dev's bag) repeats the structure of the lunch-thief Short posted 12-17 (labels -> hidden camera -> twist culprit). The same premise
+family (thief hunt, survey/meeting overload, reply-all, out-of-office) leads a scheduled Short at most once in 14 days: check the
+last 14 posted titles in Buffer before giving a draft the slot.

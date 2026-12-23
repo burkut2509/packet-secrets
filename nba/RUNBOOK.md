@@ -54,3 +54,11 @@ question (good): keep that.
 origin stories made one day apart: a sub-format like "takım adı nereden geliyor" at most once in 7 days. A `stat` scene with only 2
 rows leaves the lower half of the band empty (12-22-01, ~11 s): use 3 rows, or show 2 numbers as a `compare`.
 **Question cards (night studio 2026-12-23):** write the closing question as a `question` scene (nba/SPEC.md): `ask` + 2-3 `options` as they should be read on screen. It replaces the empty "SIRA SENDE" text frame; do not show the options on a `list` or `compare` any more.
+**Phonetic spelling on screen (daily review 2026-12-23):** captions come from `show`, else `say`. 12-26-01's cta `say` "Her gün bir En
+Bi Ey hikâyesi..." had no `show`, so the caption reads "EN Bİ EY HİKÂYESİ". Every scene whose `say` uses a phonetic spelling (En Bi Ey,
+Vilt Çembırleyn, Yokiç, Tandır, Nagıts...) needs a `show` with the real spelling, the cta included; grep the specs before rendering
+and LOOK at the cta caption frame.
+**Same visuals across days (daily review 2026-12-23):** the `hoop` 3,05 m drawing is in 3 of the 6 newest Shorts (12-26-02, 12-27-01,
+12-27-03 as hook) and the `balls`-on-parquet picture in 4 (12-26-01, 12-26-03 as hook, 12-27-02, 12-27-03); 12-26-01 and 12-27-02
+both end on the "AKLINDA KALSIN" recap. Use `hoop` only when a height is the point, and each of `hoop`, `balls` and the recap end
+card at most once per day; the opening scene type must differ from the previous 3 Shorts' openings.

@@ -10,14 +10,21 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
+- [ ] PRIORITY nba 2026-12-26-01 (Noel rekoru, Buffer post SCHEDULED 12-24 22:14 Belgrade): the cta caption reads "EN Bİ EY
+  HİKÂYESİ" for the last ~2 s, because its `say` has the phonetic "En Bi Ey" and the scene has no `show`. Before 12-24 22:00: add
+  `"show": "Her gün bir NBA hikâyesi için abone ol."` to the cta of nba/episodes/2026-12-26-01/spec.json, re-render to the SAME path
+  (as on 12-10), check duration within ±1 s, LOOK at the 25-29 s frames, run nba/check_audio.py, check the raw URL is 200. Do not
+  touch the Buffer post. Then (small, same run) make nba/render.py print a WARNING when a caption chunk contains a known phonetic
+  spelling (EN Bİ EY, VİLT, ÇEMBIRLEYN, YOKİÇ, TANDIR, NAGITS...) so a missing `show` is caught at render time.
 - [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
   still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
-  "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
+  "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-25 (rendered 12-23) "ASKS DNS FOR", "YOUR SMART", "IF ONE WI-FI NAME", "THESE
+  ADDRESSES ARE"; nba 12-26-01 "NOEL'DE EN ÇOK"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
   pipeline/captions.py add a cost for a chunk that ENDS on an article/determiner/preposition/possessive/auxiliary/conjunction (the,
   a, an, your, my, its, in, on, of, to, at, for, and, or, did, is, was; Turkish en, bir, çok, daha, sence, oysa, ve, ile, her) so
   it moves to the next chunk. Check old vs new chunks on all packet + nba specs as on 12-21; muted viewers read only these.
 - [ ] PRIORITY office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all three
-  12-25 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px ("ASSIGNED
+  12-25 renders and all three 12-26 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px ("ASSIGNED
   TO: DEV", "USE BY: 18:00 TODAY", "1:1 MOVED TO DUCK" on 12-25; 12-23-02 clue ~25 px): make it >= 48 px. (c) a slow push-in on
   every beat longer than 2.5 s (12-25-01 holds the same two-person `talk` frame ~4.7-7.1 s; 12-23-02 ~13 of 25 s on one standing
   shot). (d) framing leftovers: standing ops covers the desk prop; meeting table with 3 people cuts outer arms (12-24-02 boss and
@@ -27,17 +34,22 @@ long-term investments that are specific to it.
   "bank.example", 12-18-03): colour continuation rows of a command green too (remember which original line each wrapped row came
   from, as `hitset` does). (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line `trim` option showing
   "…" + the readable tail, highlighted. (3) the box is drawn at its final height from the first line, so a typing terminal is
-  mostly an empty box (12-22-01, 12-22-03, 12-23-02 ~31.5 s, 12-23-03 ~21 s): let the box grow with its lines.
+  mostly an empty box (12-22-01, 12-22-03, 12-23-02 ~31.5 s, 12-23-03 ~21 s, 12-25-03 at 13.8 s: one command line in a full-height box): let the box grow with its lines.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
 - [ ] packet long static beats on half-empty frames: a slow push-in on every scene longer than 4 s would cover all of these, plus
   optional `steps` (2-3 short lines revealed on their words) for `flow` and `title`. Seen: 2-node `flow` 11-12 s (12-21-01/03),
   "ON THE JOB" `title` 6-8 s (12-20-01/03), cold-open terminal ~14 s unchanged (12-22-02), hook `chain` ~10 s (12-23-01), hook
   `title` ~8 s (12-23-02). 12-24 renders follow the RUNBOOK "Hold time" rule better (scenes change every ~5 s); 12-24-01 and
-  12-24-02 still open on a small 2-line terminal / 2-node chain with the top and bottom thirds empty.
+  12-24-02 still open on a small 2-line terminal / 2-node chain with the top and bottom thirds empty. 12-25 renders break the
+  "Hold time" rule again: 12-25-01 `chain` "WHERE THE NAME GOES" ~5.6-20 s (only the NXDOMAIN tag changes), 12-25-03 `flow`
+  "WHAT HAPPENED" ~27-40 s; the runbook rule alone is not holding, so the push-in is the next packet item after the chunker.
 - [ ] packet: forced upper-case breaks technical names: compare heads "IPV4/IPV6" (12-15-01), "SNMPV2C/SNMPV3" (12-16-03), caption
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
   per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS", "WİLLİAM" in captions (12-27-02/03); keep-case them.
+- [ ] office: no-character frames. 12-26-01 shows the whiteboard alone on an empty wall ~4.9-9 s and then an empty room with only
+  window + plant at ~9.4 s (~6 s of 21 s without a face). Until the camera item lands: whiteboard/prop beats show at least one
+  character (or cut to a close-up of the prop that fills the frame), never an empty set (rule added to office/RUNBOOK.md).
 - [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics. Would have replaced stacked stat
   rows in 12-12-02, 12-12-03, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row) and 12-25-01 (Kareem MVPs 1971-1980).
 - [ ] nba: period-correct court. Add a `court` option to hide the three-point line (added 1979-80) and a `timer` style "5:00" for
@@ -50,6 +62,13 @@ long-term investments that are specific to it.
 Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-23 (daily review) fact check of the newest renders: nba 12-26 (Bernard King 60 on 25 Dec 1984, Nets 120-114; first
+  Christmas game 1947 Knicks 89-75 Providence; Wilt 59 in 1961, Jokić 56 in 2025; Mutombo 3,289 blocks 2nd, 8 All-Star, 18 seasons,
+  4 DPOY tied with Wallace and Gobert; Celtics parquet 1946, 247 panels, 988 bolts, ~$11,000), nba 12-27 (Carter 22 seasons, 8 teams,
+  4 decades, last game at 43 on 11 Mar 2020; Bird MVP 1984-86 and the first three 3-point contests 1986-88; Naismith 1891, 13 rules,
+  9 a side, William Chase the only basket, 5 a side from 1897) and packet 12-25 (NXDOMAIN vs not responding, 2.4 GHz-only plugs,
+  Facebook BGP withdrawal 4 Oct 2021, ~6 h): nothing wrong. Only defect: nba 12-26-01 cta caption "EN Bİ EY" (new PRIORITY item).
+  No new failed Buffer post (last errors 12-16/12-17, daily limit). All 12 review.md files list the watches (nba 12-26-03 only 2).
 - [x] 2026-12-23 (night studio) PRIORITY nba: half-empty frames in `stat` and the closing-question scene (nba/render.py). Do (b) first: it is on every Short.
   (b) the "SIRA SENDE" question scene is still a 2-line text frame on an empty background for ~4-7 s in EVERY Short since 12-19,
   incl. all three 12-25 renders (12-25-01 "KAREEM? SHAQ? HAKEEM?" 30.0-34.3+ s, 12-25-02 "SHAQ? WALLACE? DRUMMOND?" 27.7-31.7+ s,
