@@ -434,3 +434,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Org: 9/10 scheduled after this run. Next nba run: target 12-24, >= 22:11 (24 h 10 min after 12-23 22:01).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-23 (Packet daily run, Wed 12-23 01:13)
+- Target day 2026-12-25 (12-23 23:48 and 12-24 23:59 already scheduled). W2/W3 of 12-25 are inside 24 h 10 min of 12-24 23:59 (limit 12-26 00:09),
+  so per the cap rule the slot is limit + 4 min: 02 "Smart Plug Only Works on 2.4 GHz? Here's Why" 12-26 00:13 (+23 min past W3; Dec 25, 18:13 ET).
+- 01 "DNS_PROBE_FINISHED_NXDOMAIN? What It Means" and 03 "BGP Explained: How Facebook Vanished for 6 Hours" = reserve drafts (max 1 post/day).
+  Gave the slot to the smart plug Short: a device people own (topic weighting); the two newest "settings/error" posts are under watch (views check 12-22).
+  03 finally takes BGP from the top of the backlog, told through the 2021 Facebook outage; API and VLAN still skipped (abstract).
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check. No "From the field" case (only enterprise ones left).
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-26, limit 12-27 00:23 (+33 min past W3, on the next calendar day). The slot keeps drifting
+  ~10 min/day past midnight; it stays inside the +2 h 30 min stretch until ~01:20 (about a week). A reset (one gap day) is Kutay's call.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
