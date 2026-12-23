@@ -356,38 +356,59 @@
    "format": "Rekor",
    "topic": "En büyük galibiyet farkı: Grizzlies 152-79 Thunder (2021)",
    "title": "Grizzlies 152-79: NBA Tarihinin En Büyük Farkı"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "Rekor",
+   "topic": "Noel'de tek maçta en çok sayı (Bernard King 60, 1984) ve ilk Noel maçı 1947",
+   "id": "2026-12-26-01",
+   "title": "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "Oyuncu",
+   "topic": "Dikembe Mutombo: tıp için geldi, 4 Yılın Savunmacısı ve parmak sallama",
+   "id": "2026-12-26-02",
+   "title": "Dikembe Mutombo: Doktor Olacaktı, Blok Kralı Oldu"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "Neden?",
+   "topic": "Celtics parkesi neden kare desenli? (1946 kereste kıtlığı)",
+   "id": "2026-12-26-03",
+   "title": "Celtics Parkesi Neden Kare Kare? Cevap Hurda Tahta"
   }
  ],
  "backlog": [
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again; 2026-12-23: skipped again (height)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source)"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source); 2026-12-23: skipped again (no WHY source)"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
-   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one"
+   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one; 2026-12-23: skipped (needs same-day Jokić total)"
   },
   {
    "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
-   "note": "added 2026-12-19"
+   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 6 faulde oyundan atılırsın, FIBA'da 5'te?",
-   "note": "added 2026-12-19; needs a historical source for the WHY"
+   "note": "added 2026-12-19; needs a historical source for the WHY; 2026-12-23: skipped, BAA Wikipedia gives 48 min/6 fouls but no stated WHY"
   },
   {
    "format": "Neden?",
    "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
-   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format)"
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27)"
   },
   {
    "format": "Oyuncu",
@@ -400,11 +421,6 @@
    "note": "added 2026-12-22; verify seasons and 4 decades fact"
   },
   {
-   "format": "Oyuncu",
-   "topic": "Dikembe Mutombo: 4 kez Yılın Savunmacısı ve parmak sallama",
-   "note": "added 2026-12-22"
-  },
-  {
    "format": "Rekor",
    "topic": "En çok sayılı maç: Pistons 186-184 Nuggets (1983, 3 uzatma)",
    "note": "added 2026-12-22; avoid within 7 days of the Grizzlies 152-79 Short"
@@ -413,6 +429,16 @@
    "format": "Kural",
    "topic": "Hava atışı (jump ball): NBA'de neden top sırası oku yok?",
    "note": "added 2026-12-22; needs rulebook source"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Neden NBA'de Noel maçı en çok Knicks'te? / Noel forması geleneği",
+   "note": "added 2026-12-23; only for next December; needs a sourced WHY"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Ben Wallace: draft edilmeden 4 Yılın Savunmacısı",
+   "note": "added 2026-12-23; not within 7 days of the Mutombo Short (same DPOY record)"
   }
  ]
 }

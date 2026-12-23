@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-26-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Celtics Parkesi Neden Kare Kare? Cevap Hurda Tahta",
+  "categoryId": "17",
+  "description": "En efsane salon hangisi: Boston Garden mı, Madison Square Garden mı? Yorumlara yaz.\n\nBoston Celtics'in kare desenli parkesi 1946'da yapıldı. İkinci Dünya Savaşı'ndan sonra kereste kıtlığı vardı; takım sahibi Walter Brown kereste depolarından artık meşe parçaları topladı. Sonuç: 247 kare panel, 988 cıvata ve yaklaşık 11.000 dolar. Bu zemin 53 yıl kullanıldı ve 1999'da söküldü; kare desen bugün hâlâ Celtics'in imzası.\n\n#nba #basketbol #shorts #celtics #boston"
+ },
+ "highlight": [
+  "kare",
+  "savaştan",
+  "kıtlığı",
+  "iki",
+  "yüz",
+  "kırk",
+  "yedi",
+  "dokuz",
+  "seksen",
+  "sekiz",
+  "elli",
+  "üç"
+ ],
+ "sources": [
+  "https://www.nbcsportsboston.com/nba/boston-celtics/ever-wonder-series-why-do-the-celtics-have-a-parquet-floor/335971/",
+  "https://www.espn.com/nba/news/1999/1109/160801.html",
+  "https://www.woodfloorbusiness.com/business/history/article/15125488/vintage-moments-why-does-the-celtics-court-have-square-panels",
+  "https://www.athleticbusiness.com/industry-press-room/press-release/15838187/robbins-inc-boston-celtics-new-parquet-floor-carries-four-boards-from-the-original-1946-court"
+ ],
+ "scenes": [
+  {
+   "type": "balls",
+   "big": "NEDEN KARE KARE?",
+   "balls": [
+    {
+     "kind": "orange",
+     "at": 0
+    }
+   ],
+   "label": "BOSTON CELTICS PARKESİ",
+   "say": "Celtics'in parkesi neden kare kare? Cevap: savaştan kalan hurda tahta.",
+   "show": "Celtics'in parkesi neden kare kare? Cevap: savaştan kalan hurda tahta."
+  },
+  {
+   "type": "compare",
+   "chip": "1946",
+   "left": {
+    "head": "SORUN",
+    "lines": [
+     "savaş yeni bitmiş",
+     "kereste kıtlığı"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "ÇÖZÜM",
+    "lines": [
+     "artık meşe parçaları",
+     "küçük kareler"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Bin dokuz yüz kırk altıda kereste kıtlığı vardı. Takım sahibi Valter Braun, depolardan artık meşe parçaları topladı.",
+   "show": "1946'da kereste kıtlığı vardı. Takım sahibi Walter Brown, depolardan artık meşe parçaları topladı."
+  },
+  {
+   "type": "stat",
+   "chip": "İLK PARKE",
+   "name": "1946 ZEMİNİ",
+   "sub": "Boston Celtics",
+   "items": [
+    {
+     "value": "247",
+     "label": "kare panel",
+     "color": "orange"
+    },
+    {
+     "value": "988",
+     "label": "cıvata",
+     "color": "yellow"
+    },
+    {
+     "value": "11.000",
+     "label": "dolar",
+     "color": "blue"
+    }
+   ],
+   "say": "İki yüz kırk yedi kare panel, dokuz yüz seksen sekiz cıvata, yaklaşık on bir bin dolar.",
+   "show": "247 kare panel, 988 cıvata, yaklaşık 11.000 dolar."
+  },
+  {
+   "type": "compare",
+   "chip": "53 YIL",
+   "left": {
+    "head": "1946-1999",
+    "big": "53",
+    "lines": [
+     "yıl kullanıldı"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "BUGÜN",
+    "big": "KARE",
+    "lines": [
+     "desen kaldı",
+     "Celtics'in imzası"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Bu zemin elli üç yıl kullanıldı. Ama kare desen bugün hâlâ Celtics'in imzası.",
+   "show": "Bu zemin 53 yıl kullanıldı. Ama kare desen bugün hâlâ Celtics'in imzası."
+  },
+  {
+   "type": "compare",
+   "chip": "SIRA SENDE",
+   "left": {
+    "head": "BOSTON",
+    "big": "GARDEN",
+    "lines": [
+     "Celtics"
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "MADISON",
+    "big": "SQUARE",
+    "lines": [
+     "Knicks"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "En efsane salon hangisi? Boston Garden mı, Madison Skuer Garden mı?",
+   "show": "En efsane salon hangisi? Boston Garden mı, Madison Square Garden mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolun hikâyeleri için abone ol."
+  }
+ ]
+}

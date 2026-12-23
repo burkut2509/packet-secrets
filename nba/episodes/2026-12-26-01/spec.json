@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-26-01",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti",
+  "categoryId": "17",
+  "description": "Bu Noel hangi maçı izleyeceksin: Knicks-Spurs mü, Thunder-Wolves mu, Nuggets-Warriors mı? Yorumlara yaz.\n\nNBA'de Noel'de tek maçta en çok sayı Bernard King'in: 25 Aralık 1984'te Knicks formasıyla 60 sayı attı, ama Nets maçı 120-114 kazandı. İlk Noel maçı 1947'de oynandı (Knicks 89-75 Providence) ve Knicks bugün en çok Noel maçına çıkan takım. Listede Wilt Chamberlain 59 (1961) ve Nikola Jokić 56 sayıyla (2025) onu izliyor.\n\n#nba #basketbol #shorts #noel #knicks"
+ },
+ "highlight": [
+  "altmış",
+  "kaybetti",
+  "kırk",
+  "yedide",
+  "elli",
+  "dokuz",
+  "altı",
+  "Noel"
+ ],
+ "sources": [
+  "https://www.nba.com/news/nba-on-christmas-day-history",
+  "https://www.statmuse.com/nba/ask/most-pts-in-single-game-on-christmas",
+  "https://www.si.com/nba/new-york-knicks-christmas-day-history-record-statistics-more",
+  "https://www.fanduel.com/research/theduel/new-york-knicks-christmas-day-game-history-all-time-record-results-01gmtwrsq0t5/",
+  "https://aws.basketball-reference.com/boxscores/194712250NYK.html",
+  "https://aws.basketball-reference.com/boxscores/196112250NYK.html",
+  "https://www.nba.com/nuggets/news/nuggets-win-against-timberwolves-in-christmas-day-classic",
+  "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings",
+  "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-times-teams-watch/6585441/"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NOEL REKORU · 1984",
+   "left": {
+    "head": "BERNARD KING",
+    "big": "60",
+    "lines": [
+     "sayı attı",
+     "Knicks"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "MAÇ",
+    "big": "114-120",
+    "lines": [
+     "Knicks kaybetti",
+     "Nets kazandı"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.25
+   ],
+   "say": "Noel'de en çok sayıyı atan oyuncu, o maçı kaybetti.",
+   "show": "Noel'de en çok sayıyı atan oyuncu, o maçı kaybetti."
+  },
+  {
+   "type": "balls",
+   "big": "İLK NOEL MAÇI: 1947",
+   "balls": [
+    {
+     "kind": "brown",
+     "label": "KNICKS 89",
+     "at": 0
+    },
+    {
+     "kind": "brown",
+     "label": "PROVIDENCE 75",
+     "at": 0.3
+    }
+   ],
+   "label": "Knicks: en çok Noel maçına çıkan takım",
+   "say": "Gelenek bin dokuz yüz kırk yedide başladı. Knicks kazandı ve bugün en çok Noel maçına çıkan takım.",
+   "show": "Gelenek 1947'de başladı. Knicks kazandı ve bugün en çok Noel maçına çıkan takım."
+  },
+  {
+   "type": "stat",
+   "chip": "NOEL'DE EN ÇOK SAYI",
+   "name": "TEK MAÇ REKORU",
+   "sub": "25 Aralık maçları",
+   "items": [
+    {
+     "value": "60",
+     "label": "King · 1984",
+     "color": "orange"
+    },
+    {
+     "value": "59",
+     "label": "Wilt · 1961",
+     "color": "yellow"
+    },
+    {
+     "value": "56",
+     "label": "Jokić · 2025",
+     "color": "blue"
+    }
+   ],
+   "say": "Bernard King bin dokuz yüz seksen dörtte altmış attı. Vilt Çembırleyn elli dokuz, Nikola Yokiç geçen Noel elli altı.",
+   "show": "Bernard King 1984'te 60 attı. Wilt Chamberlain 59, Nikola Jokić geçen Noel 56."
+  },
+  {
+   "type": "list",
+   "chip": "SIRA SENDE",
+   "items": [
+    {
+     "text": "Knicks - Spurs",
+     "color": "orange"
+    },
+    {
+     "text": "Thunder - Wolves",
+     "color": "blue"
+    },
+    {
+     "text": "Nuggets - Warriors",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.3,
+    0.55
+   ],
+   "say": "Bu Noel hangisini izleyeceksin? Knicks mi, Tandır mı, Nagıts mı?",
+   "show": "Bu Noel hangisini izleyeceksin? Knicks mi, Thunder mı, Nuggets mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Noel rekoru: King 60",
+    "İlk Noel maçı: 1947",
+    "En çok Noel maçı: Knicks"
+   ],
+   "say": "Her gün bir En Bi Ey hikâyesi için abone ol."
+  }
+ ]
+}

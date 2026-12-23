@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-26-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Dikembe Mutombo: Doktor Olacaktı, Blok Kralı Oldu",
+  "categoryId": "17",
+  "description": "En efsane kutlama hangisi: Mutombo'nun parmak sallaması mı, Curry'nin \"iyi geceler\"i mi? Yorumlara yaz.\n\nDikembe Mutombo ABD'ye tıp okumak için Georgetown bursuyla geldi, sonunda NBA'in en korkulan blokçusu oldu. 4 kez Yılın Savunma Oyuncusu seçildi (Ben Wallace ve Rudy Gobert ile ortak rekor), kariyerinde 3.289 blok yaptı (Hakeem Olajuwon'dan sonra tarihte 2.) ve 8 kez All-Star oldu. Blok sonrası parmak sallaması efsaneleşti; Atlanta Hawks 55 numarasını emekliye ayırdı.\n\n#nba #basketbol #shorts #mutombo #hawks"
+ },
+ "highlight": [
+  "doktor",
+  "dört",
+  "üç",
+  "bin",
+  "iki",
+  "yüz",
+  "seksen",
+  "dokuz",
+  "sekiz",
+  "parmağını"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dikembe_Mutombo",
+  "https://www.npr.org/2024/09/30/nx-s1-5133466/remembering-nba-hall-of-famer-dikembe-mutombo-dead-at-58-from-brain-tumor",
+  "https://africa.espn.com/nba/story/_/id/13623471/2015-basketball-hall-fame-long-odds-dikembe-mutombo-found-success-the-court",
+  "https://www.nba.com/news/legendary-moments-history-dikembe-mutombo-wins-three-career-dpoy-awards",
+  "https://www.espn.com/nba/history/leaders/_/stat/blocks",
+  "https://www.cbssports.com/nba/news/timberwolves-rudy-gobert-named-nba-defensive-player-of-the-year-for-record-tying-fourth-time",
+  "https://pr.nba.com/victor-wembanyama-2025-26-kia-nba-defensive-player-of-the-year/",
+  "https://www.nba.com/hawks/yes-yes-yes-hawks-retire-dikembe-mutombos-no-55"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "name": "DOKTOR OLACAKTI",
+   "surname": "MUTOMBO",
+   "number": 55,
+   "skin": "dark",
+   "team": {
+    "abbr": "ATL",
+    "c1": [
+     225,
+     58,
+     62
+    ],
+    "c2": [
+     255,
+     255,
+     255
+    ]
+   },
+   "sub": "Georgetown'a tıp için geldi",
+   "say": "Amerika'ya doktor olmak için geldi. En Bi Ey'in en korkulan blokçusu oldu.",
+   "show": "Amerika'ya doktor olmak için geldi. NBA'in en korkulan blokçusu oldu."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "shot": "miss",
+   "chip": "BLOK",
+   "label": "BLOKTAN SONRA: PARMAK SALLAMA",
+   "labelColor": "orange",
+   "say": "Topu blokladıktan sonra parmağını sallardı. Bu hareket onun imzası oldu.",
+   "show": "Topu blokladıktan sonra parmağını sallardı. Bu hareket onun imzası oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "KARİYER",
+   "name": "DIKEMBE MUTOMBO",
+   "sub": "1991-2009",
+   "items": [
+    {
+     "value": "3.289",
+     "label": "blok · tarihte 2.",
+     "color": "orange"
+    },
+    {
+     "value": "8",
+     "label": "All-Star seçimi",
+     "color": "yellow"
+    },
+    {
+     "value": "18",
+     "label": "sezon",
+     "color": "blue"
+    }
+   ],
+   "say": "Üç bin iki yüz seksen dokuz blokla tarihte ikinci. Sekiz kez Ol Star oldu.",
+   "show": "3.289 blokla tarihte ikinci. 8 kez All-Star oldu."
+  },
+  {
+   "type": "compare",
+   "chip": "YILIN SAVUNMA OYUNCUSU",
+   "left": {
+    "head": "MUTOMBO",
+    "big": "4",
+    "lines": [
+     "ödül",
+     "1995-2001"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "ORTAK REKOR",
+    "big": "4",
+    "lines": [
+     "Ben Wallace",
+     "Rudy Gobert"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Dört kez Yılın Savunma Oyuncusu seçildi. Bu ortak rekor, Ben Vallıs ve Rudi Gobert'le.",
+   "show": "4 kez Yılın Savunma Oyuncusu seçildi. Bu ortak rekor, Ben Wallace ve Rudy Gobert'le."
+  },
+  {
+   "type": "compare",
+   "chip": "SIRA SENDE",
+   "left": {
+    "head": "MUTOMBO",
+    "lines": [
+     "parmak sallama",
+     "blok sonrası"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "CURRY",
+    "lines": [
+     "\"iyi geceler\"",
+     "maç sonu"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.3
+   ],
+   "say": "En efsane kutlama hangisi? Mutombo'nun parmağı mı, Stefın Köri'nin iyi geceler'i mi?",
+   "show": "En efsane kutlama hangisi? Mutombo'nun parmağı mı, Stephen Curry'nin iyi geceler'i mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Parmak mı, iyi geceler mi?",
+   "say": "Efsaneleri tanımak için abone ol."
+  }
+ ]
+}
