@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-27-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "İlk Basketbol Maçı Neden 9'a 9 Oynandı?",
+  "categoryId": "17",
+  "description": "Sahada kaç oyuncu olmalı: 4 mü, 5 mi, 6 mı? Yorumlara yaz.\n\nİlk basketbol maçı 21 Aralık 1891'de Springfield'da oynandı: takımlar 9'ar kişiydi. Sebep basit: James Naismith'in kurallarında oyuncu sayısı yazmıyordu ve sınıfta 18 öğrenci vardı. Futbol topu ve şeftali sepetleriyle oynanan maçta tek basket atıldı (William Chase). Beş kişilik takım 1897'de kurala yazıldı.\n\n#nba #basketbol #shorts #basketboltarihi #naismith"
+ },
+ "highlight": [
+  "on",
+  "sekiz",
+  "dokuz",
+  "beş",
+  "tek",
+  "basket"
+ ],
+ "sources": [
+  "https://www.history.com/this-day-in-history/december-21/basketball-invention-james-naismith",
+  "https://www.fiba.basketball/en/news/basketballs-first-game-was-125-years-ago-today",
+  "https://www.nba.com/news/celebrating-125th-anniversary-basketball",
+  "https://www.ebsco.com/research-starters/history/naismith-invents-basketball",
+  "https://www.mentalfloss.com/sports/baseball/9-things-you-need-know-about-origins-basketball",
+  "https://moneyweek.com/373018/15-january-1892-the-rules-of-basketball-are-published",
+  "https://basketballplayers.omeka.net/evolution-of-the-rules",
+  "https://www.putnamcountyleague.org/phocadownload/Boys_Basketball_Book_2020/12_Rule_Changes/23 13 Original Rules.pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hoop",
+   "kind": "basket",
+   "chip": "ARALIK 1891",
+   "label": "İLK MAÇ: SAHADA 18 OYUNCU",
+   "labelColor": "orange",
+   "say": "İlk basketbol maçında sahada on sekiz oyuncu vardı. Neden?",
+   "show": "İlk basketbol maçında sahada 18 oyuncu vardı. Neden?"
+  },
+  {
+   "type": "compare",
+   "chip": "TAKIM BAŞINA",
+   "left": {
+    "head": "1891",
+    "big": "9",
+    "lines": [
+     "oyuncu",
+     "her takımda"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "BUGÜN",
+    "big": "5",
+    "lines": [
+     "oyuncu",
+     "her takımda"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Takımlar dokuzar kişiydi. Bugün her takımdan beş oyuncu sahada.",
+   "show": "Takımlar dokuzar kişiydi. Bugün her takımdan 5 oyuncu sahada."
+  },
+  {
+   "type": "stat",
+   "chip": "CEVAP",
+   "name": "NAISMITH'İN SINIFI",
+   "sub": "Springfield, 1891",
+   "items": [
+    {
+     "value": "13",
+     "label": "kural yazdı",
+     "color": "orange"
+    },
+    {
+     "value": "0",
+     "count": false,
+     "label": "kuralda oyuncu sayısı",
+     "color": "pink"
+    },
+    {
+     "value": "18",
+     "label": "öğrenci: ikiye bölündü",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.3,
+    0.5
+   ],
+   "say": "Neysmit on üç kural yazdı ama oyuncu sayısını yazmadı. Sınıfta on sekiz öğrenci vardı. İkiye bölündüler.",
+   "show": "Naismith 13 kural yazdı ama oyuncu sayısını yazmadı. Sınıfta 18 öğrenci vardı. İkiye bölündüler."
+  },
+  {
+   "type": "balls",
+   "big": "TEK BASKET",
+   "balls": [
+    {
+     "kind": "brown",
+     "label": "WILLIAM CHASE",
+     "at": 0
+    }
+   ],
+   "label": "Futbol topu ve şeftali sepeti",
+   "labelColor": "yellow",
+   "say": "Futbol topuyla oynanan maçta tek basket atıldı. Atan, Uilyım Çeys'ti.",
+   "show": "Futbol topuyla oynanan maçta tek basket atıldı. Atan, William Chase'ti."
+  },
+  {
+   "type": "list",
+   "chip": "BEŞE BEŞ",
+   "items": [
+    {
+     "text": "1891: 9'a 9, kural yok",
+     "color": "orange"
+    },
+    {
+     "text": "1897: 5 oyuncu kurala girdi",
+     "color": "blue"
+    },
+    {
+     "text": "Bugün: hâlâ 5'e 5",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0,
+    0.25,
+    0.7
+   ],
+   "say": "Beş kişilik takım, bin sekiz yüz doksan yedide kurala yazıldı. Bugün de hâlâ beşe beş.",
+   "show": "Beş kişilik takım, 1897'de kurala yazıldı. Bugün de hâlâ 5'e 5."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Sahada kaç oyuncu olmalı?",
+   "options": [
+    {
+     "label": "4'e 4",
+     "note": "daha hızlı"
+    },
+    {
+     "label": "5'e 5",
+     "note": "bugünkü"
+    },
+    {
+     "label": "6'ya 6",
+     "note": "daha kalabalık"
+    }
+   ],
+   "say": "Kaça kaç olmalı? Dörde dört mü, beşe beş mi, altıya altı mı?",
+   "show": "Kaça kaç olmalı? 4'e 4 mü, 5'e 5 mi, 6'ya 6 mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolun gizli tarihi için abone ol."
+  }
+ ]
+}

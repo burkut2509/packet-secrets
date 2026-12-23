@@ -11,6 +11,7 @@ Same format as `pipeline/SPEC.md` (Packet Secrets), with these differences:
   - `stat`: `name`, `sub`, `items`: up to 4 × {value, unit, label, color, count:false for years}.
   - `balls`: 1-3 bouncing basketballs on parquet: `balls`: [{kind: brown|orange|tricolor, label, at}], `big` (text above), `label` (text below).
   - `hoop`: hoop seen from the front with a height ruler in metres. `kind`: basket (1891 peach basket on a balcony rail) | rim; `ft` (default 10), `raise`: {at, to} (feet), `shot`: in | miss, `person`: false hides the figure, `label`.
+  - `question` (closing question, night studio 2026-12-23): `chip` ("SIRA SENDE"), `ask` (the question, short; default: first sentence of `show`), `options`: 2-3 × (text | {label, note, color}) written in the case they should appear ("LeBron", "4'e 4"). Draws 2-3 full-width A/B/C answer cards + a pulsing "YORUMLARA YAZ" line; the card whose name is being spoken lights up. Keep the voice <= 3.5 s. An older `title` scene whose `big` is "A? B? C?" is drawn the same way automatically.
 - Extra `compare` icons: `box` (wooden crate), `basket` (peach basket).
 
 ## Content rules (important)

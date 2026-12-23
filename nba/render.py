@@ -573,10 +573,16 @@ def scene_stat(d, sc, t, dur):
     items = sc.get("items", [])[:4]; n = max(1, len(items))
     top = y + 40; gap = min(280, (BAND_BOT - top) / n); h = gap - 34
     for i, it in enumerate(items):
-        at = 0.0 if i == 0 else (0.08 + i * 0.12) * dur
-        if t < at: continue
-        k = ease((t - at) / 0.8)
+        at = reveal_at(sc, dur, i, n, 0.0 if i == 0 else 0.08 + i * 0.12)
         yy = top + i * gap
+        c = col(it.get("color"), "orange")
+        if t < at:  # ghost row (night studio 2026-12-23): dim outline + dim label, value lights up when spoken
+            rr(d, (60, yy, 1020, yy + h), 34, fill=(26, 18, 15), outline=dim_c(c, 0.45), width=5)
+            ctext(d, (250, yy + h / 2), "?", font("Inter-Black.otf", int(min(110, h * 0.75))), dim_c(c, 0.45))
+            f, ls = wrap_text(d, it["label"], "Inter-ExtraBold.otf", 60, 1000 - 450, 2, MIN_TXT)
+            draw_block(d, 0, yy + h / 2 - block_h(f, ls, 1.12) / 2, f, ls, dim_c(WHITE, 0.4), 1.12, "lm", 450)
+            continue
+        k = ease((t - at) / 0.8)
         rr(d, (60, yy, 1020, yy + h), 34, fill=(34, 24, 20), outline=col(it.get("color"), "orange"), width=6)
         v = it["value"]
         try:
@@ -688,8 +694,94 @@ def scene_hoop(d, sc, t, dur):
     if sc.get("label"):
         ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))
 
+
+# ---------------------------------------------------------------- closing question (night studio 2026-12-23)
+def question_parts(sc):
+    """(ask, options) of a closing-question scene. `options`: [str | {label, note, color}] or, for the older
+    `title` form, the "?"-separated parts of `big` ("KAREEM? SHAQ? HAKEEM?"). ask: `ask`, else the first sentence
+    of `show` when it is a question, else `sub`."""
+    opts = sc.get("options")
+    if not opts:
+        parts = [p.strip() for p in str(sc.get("big", "")).split("?") if p.strip()]
+        opts = parts if len(parts) >= 2 else []
+    opts = [o if isinstance(o, dict) else {"label": str(o)} for o in opts][:3]
+    ask = sc.get("ask")
+    if not ask:
+        first = str(sc.get("show", sc.get("say", ""))).split("?")[0].strip()
+        if first and "?" in str(sc.get("show", "")) and not any(o["label"].lower() in first.lower() for o in opts):
+            ask = first + "?"
+    if not ask and sc.get("sub"):
+        ask = sc["sub"][0].upper() + sc["sub"][1:] + ("" if sc["sub"].endswith("?") else "?")
+    return ask or "", opts
+
+def is_question(sc):
+    if sc.get("type") == "question": return True
+    return sc.get("type") in ("title", "big") and len(question_parts(sc)[1]) >= 2 and str(sc.get("big", "")).count("?") >= 2
+
+def _norm(w): return tr_upper(w).strip(",.?:!\"'").replace("'", "")
+
+def speech_bubble(d, cx, cy, s, c):
+    rr(d, (cx - 46 * s, cy - 34 * s, cx + 46 * s, cy + 26 * s), int(20 * s), fill=c)
+    d.polygon([(cx - 20 * s, cy + 22 * s), (cx - 30 * s, cy + 48 * s), (cx + 2 * s, cy + 24 * s)], fill=c)
+    for k in (-1, 0, 1):
+        d.ellipse((cx + k * 24 * s - 7 * s, cy - 4 * s - 7 * s, cx + k * 24 * s + 7 * s, cy - 4 * s + 7 * s), fill=BG)
+
+def scene_question(d, sc, t, dur):
+    """2-3 answer cards filling the band; the card whose name is being spoken lights up (from the caption timing),
+    then a 'YORUMLARA YAZ' line pulses. Every card is on screen by ~0.3 s."""
+    ask, opts = question_parts(sc)
+    n = max(1, len(opts))
+    if "_qchunks" not in sc:
+        sc["_qchunks"] = caption_chunks(sc.get("show", sc.get("say", "")), dur)
+    spoken = " ".join(" ".join(w for w in ws) for a, b, ws in sc["_qchunks"] if a <= t < b)
+    spoken_n = {_norm(w) for w in spoken.split()}
+    y = BAND_TOP + 10
+    if ask:
+        f, ls = wrap_text(d, ask, "Inter-Black.otf", 84, 960, 2, 56)
+        y = draw_block(d, W / 2, y, f, ls, WHITE, 1.1)
+    foot = 110
+    top = y + 34; bot = BAND_BOT - foot
+    gap = 30; ch = min(300, (bot - top - gap * (n - 1)) / n)
+    top += max(0, (bot - top) - (ch * n + gap * (n - 1))) / 2
+    palette = ("orange", "blue", "yellow")
+    for i, o in enumerate(opts):
+        at = 0.12 * i
+        if t < at: continue
+        a = enter(t, at)
+        c = col(o.get("color") or palette[i % 3])
+        words = {_norm(w) for w in o["label"].split()}
+        others = set().union(*[{_norm(w) for w in q["label"].split()} for j, q in enumerate(opts) if j != i]) if n > 1 else set()
+        words = (words - others) or words  # "3 saniye / 8 saniye": only the number picks the card
+        live = bool(words & spoken_n)
+        yy = top + i * (ch + gap) + (1 - a) * 40
+        x0, x1 = 60 + (1 - a) * 40, 1020
+        if live:
+            rr(d, (x0 - 8, yy - 8, x1 + 8, yy + ch + 8), 44, fill=c)
+            fill_in, ink, badge_bg, badge_ink = dim_c(c, 0.30), WHITE, BG, c
+        else:
+            fill_in, ink, badge_bg, badge_ink = (34, 24, 20), WHITE, c, BG
+        rr(d, (x0, yy, x1, yy + ch), 40, fill=fill_in, outline=c, width=6)
+        bs = min(150, ch - 50)
+        bx = x0 + 40
+        rr(d, (bx, yy + ch / 2 - bs / 2, bx + bs, yy + ch / 2 + bs / 2), 30, fill=badge_bg)
+        ctext(d, (bx + bs / 2, yy + ch / 2), "ABC"[i], font("Inter-Black.otf", int(bs * 0.62)), badge_ink)
+        tx = bx + bs + 40; tw = 920 - tx  # text stays left of the Shorts buttons (x <= 940)
+        lab = o["label"]  # as written: tr_upper would turn English names into "BİRD"
+        note = o.get("note")
+        fl, ll = wrap_text(d, lab, "Inter-Black.otf", min(120, ch * 0.5 if note else ch * 0.6), tw, 1, 52)
+        fn, nl = wrap_text(d, note, "Inter-SemiBold.otf", 50, tw, 1, MIN_TXT) if note else (None, [])
+        hh = block_h(fl, ll, 1.05) + (block_h(fn, nl, 1.1) if nl else 0)
+        yt = draw_block(d, 0, yy + ch / 2 - hh / 2, fl, ll, ink, 1.05, "lm", tx)
+        if nl: draw_block(d, 0, yt, fn, nl, (220, 210, 200), 1.1, "lm", tx)
+    pul = 1 + 0.05 * math.sin(t * 6)
+    fy = BAND_BOT - foot / 2 + 10
+    f = font("Inter-Black.otf", int(64 * pul)); txt = "YORUMLARA YAZ"
+    tw = d.textlength(txt, font=f); bx = W / 2 - (tw + 110) / 2
+    speech_bubble(d, bx + 46, fy, 1.0 * pul, COLORS["yellow"])
+    d.text((bx + 110, fy), txt, font=f, fill=COLORS["yellow"], anchor="lm")
+
 SCENES = {"hoop": scene_hoop, "balls": scene_balls, "title": scene_title, "big": scene_title, "flow": scene_flow, "chain": scene_chain,
-          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player}
+          "compare": scene_compare, "list": scene_list, "cta": scene_cta2, "terminal": scene_terminal, "court": scene_court, "stat": scene_stat, "player": scene_player, "question": scene_question}
 
 # ---------------------------------------------------------------- captions
 LIFT, CAP_Y, CAP_MAXW = 130, 1360, 900  # caption at ~71% height, away from the right-side buttons
@@ -726,7 +818,7 @@ def frame(sc, t, dur, chunks, hl, talk=0.0):
         cx = max(W/2, 250 + cw/2 + 40)
         rr(d, (cx - cw/2 - 40, 300, cx + cw/2 + 40, 380), 40, fill=(24, 36, 72), outline=COLORS["orange"], width=3)
         ctext(d, (cx, 340), chip, f, COLORS["orange"])
-    SCENES[sc["type"]](d, sc, t, dur)
+    (scene_question if is_question(sc) else SCENES[sc["type"]])(d, sc, t, dur)
     if sc["type"] not in ("cta",) and not sc.get("noMascot"):
         mascot(d, 120, 345, 0.36, t, talk)
     # Shorts safe zone: lift the whole picture so captions and visuals stay clear of YouTube's bottom overlay

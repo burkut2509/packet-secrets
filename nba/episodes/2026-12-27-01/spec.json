@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-27-01",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Vince Carter: NBA'de 4 On Yılda Oynayan Tek İsim",
+  "categoryId": "17",
+  "description": "4 farklı on yılda oynayan ikinci oyuncu kim olur: LeBron mu, Curry mi, Durant mı? Yorumlara yaz.\n\nVince Carter NBA'de 4 farklı on yılda (1990'lar, 2000'ler, 2010'lar, 2020'ler) oynayan ilk ve tek oyuncu. 1998-99'da Toronto'da başladı, 22 sezonda 8 takımda oynadı ve 2020'de Atlanta'da, 43 yaşında bıraktı. Son maçı 11 Mart 2020'de, sezon durdurulmadan önceki son geceydi; son şutu da bir üçlüktü.\n\n#nba #basketbol #shorts #vincecarter #raptors"
+ },
+ "highlight": [
+  "dört",
+  "yirmi",
+  "iki",
+  "sekiz",
+  "üçlük",
+  "son"
+ ],
+ "sources": [
+  "https://www.cbssports.com/nba/news/vince-carter-43-officially-announces-retirement-from-nba-after-record-breaking-22-seasons",
+  "https://www.foxsports.com/articles/nba/vince-carter-43-retires-after-record-22-nba-seasons",
+  "https://www.wabe.org/vince-carter-retires-after-record-22-nba-seasons/",
+  "https://www.nba.com/news/nba-players-with-most-seasons-played-in-history"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "name": "VINCE CARTER",
+   "sub": "1999'dan 2020'ye",
+   "items": [
+    {
+     "value": "4",
+     "label": "farklı on yılda oynadı",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "22",
+     "label": "sezon",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "8",
+     "label": "takım",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Vins Karter, NBA'de dört farklı on yılda oynayan tek oyuncu.",
+   "show": "Vince Carter, NBA'de 4 farklı on yılda oynayan tek oyuncu."
+  },
+  {
+   "type": "list",
+   "chip": "DÖRT ON YIL",
+   "items": [
+    {
+     "text": "1990'lar: çaylak sezonu",
+     "color": "orange"
+    },
+    {
+     "text": "2000'ler",
+     "color": "blue"
+    },
+    {
+     "text": "2010'lar",
+     "color": "yellow"
+    },
+    {
+     "text": "2020: son sezon",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0,
+    0.42,
+    0.55,
+    0.72
+   ],
+   "say": "İlk sezonu bin dokuz yüz doksan dokuzdaydı. Sonra iki binler, iki bin onlar ve iki bin yirmi.",
+   "show": "İlk sezonu 1999'daydı. Sonra 2000'ler, 2010'lar ve 2020."
+  },
+  {
+   "type": "compare",
+   "chip": "22 SEZON, 8 TAKIM",
+   "left": {
+    "head": "TORONTO",
+    "big": "1999",
+    "lines": [
+     "ilk sezon",
+     "Raptors"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "ATLANTA",
+    "big": "43",
+    "lines": [
+     "yaşında",
+     "son sezon"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Yirmi iki sezonda sekiz takımda oynadı. Toronto'da başladı, Atlanta'da kırk üç yaşında bıraktı.",
+   "show": "22 sezonda 8 takımda oynadı. Toronto'da başladı, Atlanta'da 43 yaşında bıraktı."
+  },
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "shot": "in",
+   "chip": "SON ŞUT",
+   "number": 15,
+   "label": "11 MART 2020: SON ŞUTU ÜÇLÜK",
+   "labelColor": "orange",
+   "say": "Son maçı, sezon durdurulmadan önceki son geceydi. Son şutu bir üçlüktü ve girdi.",
+   "show": "Son maçı, sezon durdurulmadan önceki son geceydi. Son şutu bir üçlüktü ve girdi."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "4 on yılda oynayan ikinci kim olur?",
+   "options": [
+    "LeBron",
+    "Curry",
+    "Durant"
+   ],
+   "say": "İkinci kim olur? Lebron mu, Kerri mi, Dürent mi?",
+   "show": "İkinci kim olur? LeBron mu, Curry mi, Durant mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "say": "Basketbolun rekorları için abone ol.",
+   "bubble": "LeBron mu, Curry mi, Durant mı?"
+  }
+ ]
+}

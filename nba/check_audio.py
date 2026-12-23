@@ -19,7 +19,8 @@ def tr_num(n):
     if n: out.append(ONES[n])
     return " ".join(out)
 # Whisper sometimes writes Turkish basketball words in their English spelling; the voice is right, so map them back.
-ASR_SPELLING = {"shoot": "şut", "shot": "şut", "rebound": "ribaund", "reboundunu": "ribaundunu", "ribound": "ribaund"}
+ASR_SPELLING = {"shoot": "şut", "shot": "şut", "rebound": "ribaund", "reboundunu": "ribaundunu", "ribound": "ribaund",
+                "byrd": "bird"}  # "Börd" (Larry Bird) is voiced right; Whisper spells it Byrd
 def norm(s):
     s = s.replace("İ", "i").replace("I", "ı").lower()
     s = re.sub(r"(\d+)[.,](\d{3})\b", r"\1\2", s)          # 4.000 -> 4000

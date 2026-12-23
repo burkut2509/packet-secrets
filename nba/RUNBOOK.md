@@ -53,3 +53,4 @@ question (good): keep that.
 **Same-type repeats and 2-row stats (daily review 2026-12-20):** 12-21-02 (Lakers adı) and 12-22-03 (Knicks adı) are both team-name
 origin stories made one day apart: a sub-format like "takım adı nereden geliyor" at most once in 7 days. A `stat` scene with only 2
 rows leaves the lower half of the band empty (12-22-01, ~11 s): use 3 rows, or show 2 numbers as a `compare`.
+**Question cards (night studio 2026-12-23):** write the closing question as a `question` scene (nba/SPEC.md): `ask` + 2-3 `options` as they should be read on screen. It replaces the empty "SIRA SENDE" text frame; do not show the options on a `list` or `compare` any more.

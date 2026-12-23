@@ -10,14 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY nba: half-empty frames in `stat` and the closing-question scene (nba/render.py). Do (b) first: it is on every Short.
-  (b) the "SIRA SENDE" question scene is still a 2-line text frame on an empty background for ~4-7 s in EVERY Short since 12-19,
-  incl. all three 12-25 renders (12-25-01 "KAREEM? SHAQ? HAKEEM?" 30.0-34.3+ s, 12-25-02 "SHAQ? WALLACE? DRUMMOND?" 27.7-31.7+ s,
-  12-25-03 "100? 73? 11?" 28.0-32.0+ s). Buffer 12-15..12-21: 0 comments on every nba post, engagement 0-0.33%. Give the scene
-  2-3 answer options as cards or jerseys (the options are already in the spec text, e.g. three player names), full frame, <= 3.5 s.
-  (a) `stat` rows still appear one by one (left out of the 12-18 compare/list fix): 12-25-01 shows only "6 şampiyonluk" in the top
-  third at ~17 s, 12-25-03 only "73 sayı fark" at ~8 s; earlier 12-19-03, 12-21-02, 12-23-02 the same. Draw not-yet-spoken rows as
-  dim outlines from t=0, as `compare`/`list` do.
 - [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
   still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
   "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
@@ -45,7 +37,7 @@ long-term investments that are specific to it.
   12-24-02 still open on a small 2-line terminal / 2-node chain with the top and bottom thirds empty.
 - [ ] packet: forced upper-case breaks technical names: compare heads "IPV4/IPV6" (12-15-01), "SNMPV2C/SNMPV3" (12-16-03), caption
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
-  per-word keep-case option for heads, node labels and captions.
+  per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS", "WİLLİAM" in captions (12-27-02/03); keep-case them.
 - [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics. Would have replaced stacked stat
   rows in 12-12-02, 12-12-03, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row) and 12-25-01 (Kareem MVPs 1971-1980).
 - [ ] nba: period-correct court. Add a `court` option to hide the three-point line (added 1979-80) and a `timer` style "5:00" for
@@ -58,6 +50,18 @@ long-term investments that are specific to it.
 Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-23 (night studio) PRIORITY nba: half-empty frames in `stat` and the closing-question scene (nba/render.py). Do (b) first: it is on every Short.
+  (b) the "SIRA SENDE" question scene is still a 2-line text frame on an empty background for ~4-7 s in EVERY Short since 12-19,
+  incl. all three 12-25 renders (12-25-01 "KAREEM? SHAQ? HAKEEM?" 30.0-34.3+ s, 12-25-02 "SHAQ? WALLACE? DRUMMOND?" 27.7-31.7+ s,
+  12-25-03 "100? 73? 11?" 28.0-32.0+ s). Buffer 12-15..12-21: 0 comments on every nba post, engagement 0-0.33%. Give the scene
+  2-3 answer options as cards or jerseys (the options are already in the spec text, e.g. three player names), full frame, <= 3.5 s.
+  (a) `stat` rows still appear one by one (left out of the 12-18 compare/list fix): 12-25-01 shows only "6 şampiyonluk" in the top
+  third at ~17 s, 12-25-03 only "73 sayı fark" at ~8 s; earlier 12-19-03, 12-21-02, 12-23-02 the same. Draw not-yet-spoken rows as
+  dim outlines from t=0, as `compare`/`list` do.
+  Done 2026-12-23: (b) new `question` scene in nba/render.py (also used automatically for an old `title` with big "A? B? C?"):
+  2-3 full-width A/B/C answer cards, the spoken name's card lights up (caption timing), pulsing "YORUMLARA YAZ"; all cards on by
+  ~0.3 s. (a) `stat` rows not yet spoken are dim outlines with a "?" and a dim label from t=0 (first scene: all rows by ~0.5 s).
+  Checked on test-3-saniye (question + 3-row stat added) and the 12-27 nba Shorts; packet/office test previews unchanged.
 - [x] 2026-12-22 (daily review) fact check of the newest renders: nba 12-25 (Kareem 6 MVP 1971-1980 vs Jordan 5 1988-1998, 6 rings,
   19 All-Star, 38,387 pts, 1971 Finals MVP as Lew Alcindor, 1985 Finals MVP at 38 = oldest; Shaq FT 52.7%, 11,252 attempts, 5,317
   misses, 2016 away-from-play rule; Grizzlies 152-79 Thunder 2 Dec 2021, 73 pts, bench 93, old record Cavs 148-80 Heat 1991, Morant

@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-27-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Larry Bird: 3 Yıl Üst Üste MVP, 3 Kez Üçlük Kralı",
+  "categoryId": "17",
+  "description": "En iyi Celtics oyuncusu kim: Bird mü, Russell mı, Tatum mu? Yorumlara yaz.\n\nLarry Bird 1984, 1985 ve 1986'da üst üste 3 kez normal sezon MVP'si oldu. All-Star hafta sonundaki üçlük yarışması 1986'da başladı ve ilk üçünü (1986, 1987, 1988) Bird kazandı. Rakiplerine \"İkinci kim olacak?\" diye sordu; 1988'de ısınma ceketini çıkarmadan yarıştı ve yine kazandı.\n\n#nba #basketbol #shorts #larrybird #celtics"
+ },
+ "highlight": [
+  "üç",
+  "mvp",
+  "üçlük",
+  "ikinci",
+  "ceketini"
+ ],
+ "sources": [
+  "https://www.nba.com/news/history-season-review-1985-86",
+  "https://thescore.com/nba/news/1034882",
+  "https://www.sportskeeda.com/basketball/news-watch-who-s-coming-second-throwback-larry-bird-won-3rd-consecutive-3-point-shooting-contest-still-wearing-warm-up-jacket-34-years-ago-today",
+  "https://thesportsrush.com/nba-news-whos-coming-in-2nd-when-michael-jordan-watched-larry-bird-win-the-3-point-shootout-in-a-warm-up-jacket"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "BIRD",
+   "number": 33,
+   "skin": "light",
+   "team": {
+    "abbr": "BOS",
+    "c1": [
+     0,
+     122,
+     51
+    ],
+    "c2": [
+     255,
+     255,
+     255
+    ]
+   },
+   "name": "3 MVP + 3 ÜÇLÜK TACI",
+   "sub": "hepsi üst üste",
+   "say": "Üç yıl üst üste MVP. Üç yıl üst üste üçlük kralı.",
+   "show": "3 yıl üst üste MVP. 3 yıl üst üste üçlük kralı."
+  },
+  {
+   "type": "stat",
+   "chip": "MVP ÜÇLEMESİ",
+   "name": "LARRY BIRD",
+   "sub": "Boston Celtics",
+   "items": [
+    {
+     "value": "1984",
+     "count": false,
+     "label": "MVP",
+     "color": "green"
+    },
+    {
+     "value": "1985",
+     "count": false,
+     "label": "MVP",
+     "color": "yellow"
+    },
+    {
+     "value": "1986",
+     "count": false,
+     "label": "MVP, üst üste üçüncü",
+     "color": "orange"
+    }
+   ],
+   "delays": [
+    0,
+    0.35,
+    0.55
+   ],
+   "say": "Lerri Börd, bin dokuz yüz seksen dört, seksen beş ve seksen altıda normal sezon MVP'si oldu.",
+   "show": "Larry Bird, 1984, 85 ve 86'da normal sezon MVP'si oldu."
+  },
+  {
+   "type": "balls",
+   "big": "ÜÇLÜK YARIŞMASI",
+   "balls": [
+    {
+     "kind": "orange",
+     "label": "1986",
+     "at": 0
+    },
+    {
+     "kind": "orange",
+     "label": "1987",
+     "at": 0.45
+    },
+    {
+     "kind": "orange",
+     "label": "1988",
+     "at": 0.6
+    }
+   ],
+   "label": "İlk 3 yarışmanın şampiyonu: Bird",
+   "labelColor": "green",
+   "say": "Üçlük yarışması bin dokuz yüz seksen altıda başladı. İlk üçünü de o kazandı.",
+   "show": "Üçlük yarışması 1986'da başladı. İlk üçünü de o kazandı."
+  },
+  {
+   "type": "compare",
+   "chip": "ÖZGÜVEN",
+   "left": {
+    "head": "RAKİPLERE",
+    "big": "2.?",
+    "lines": [
+     "\"İkinci kim olacak?\""
+    ],
+    "color": "green"
+   },
+   "right": {
+    "head": "1988",
+    "big": "3/3",
+    "lines": [
+     "ısınma ceketiyle",
+     "yine şampiyon"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Rakiplerine, ikinci kim olacak, diye sordu. Seksen sekizde ceketini bile çıkarmadan yine kazandı.",
+   "show": "Rakiplerine \"İkinci kim olacak?\" diye sordu. 88'de ceketini bile çıkarmadan yine kazandı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi Celtics oyuncusu kim?",
+   "options": [
+    "Bird",
+    "Russell",
+    "Tatum"
+   ],
+   "say": "Seltiks'in en iyisi kim? Börd mü, Rasıl mı, Teytım mı?",
+   "show": "Celtics'in en iyisi kim? Bird mü, Russell mı, Tatum mu?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "say": "Efsanelerin hikâyesi için abone ol.",
+   "recap": [
+    "3 MVP: 1984-86",
+    "3 üçlük tacı: 1986-88",
+    "\"İkinci kim olacak?\""
+   ]
+  }
+ ]
+}
