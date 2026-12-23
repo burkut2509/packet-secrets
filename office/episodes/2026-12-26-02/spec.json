@@ -1,0 +1,282 @@
+{
+ "id": "2026-12-26-02",
+ "youtube": {
+  "title": "Quick Survey: 2 Minutes, 87 Questions",
+  "description": "The boss promised a quick two-minute survey. It had 87 questions. Question 86: do we send too many surveys? Dev answered honestly. The company listened.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "10:00",
+   "board": [
+    "QUICK SURVEY",
+    "Only 2 minutes!"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "dur": 0.9,
+   "lineStart": 0.05,
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "2",
+     "MINUTE",
+     "SURVEY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Quick survey!",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:02",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "QUESTION 1\nOF 87",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "1",
+     "OF",
+     "87"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One of eighty-seven?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "10:05",
+    "12:30"
+   ],
+   "coffee": [
+    1,
+    3
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "Q14: RATE\nYOUR CHAIR",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "RATE",
+     "YOUR",
+     "CHAIR"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Question fourteen. Rate your chair. Then explain why."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "12:30",
+    "17:30"
+   ],
+   "coffee": [
+    3,
+    6
+   ],
+   "mess": [
+    0,
+    0.6
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "Q86: TOO MANY\nSURVEYS?",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "TOO",
+     "MANY",
+     "SURVEYS?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Question eighty-six. Do we send too many surveys?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:31",
+   "coffee": 6,
+   "mess": 0.6,
+   "sfx": [
+    "typing",
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "YES YES\nYES YES",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "YES.",
+     "YES.",
+     "YES."
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Yes! Ten out of ten! Yes!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:45",
+   "coffee": 6,
+   "mess": 0.6,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "100%",
+     "AGREE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Everyone agrees. Too many surveys."
+    },
+    {
+     "who": "dev",
+     "text": "Finally!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:46",
+   "board": [
+    "SOLUTION:",
+    "A survey about surveys",
+    "(94 questions)"
+   ],
+   "sfx": [
+    "sad"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "94",
+     "QUESTIONS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So we made a survey about it."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. It's one question."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-26-01",
+ "youtube": {
+  "title": "Out-of-Office Loop: 4,812 Emails by Monday",
+  "description": "Dev and Ops both switched on their auto-replies on Friday. The two auto-replies found each other. By Monday: 4,812 emails, and the boss was impressed.\n\n#officehumor #outofoffice #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "coffee": 2,
+   "sfx": [
+    "pop"
+   ],
+   "dur": 1.0,
+   "lineStart": 0.05,
+   "laptop": {
+    "mode": "text",
+    "text": "OUT OF OFFICE:\nON",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHAT",
+     "COULD",
+     "GO",
+     "WRONG?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Out of office!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "lineStart": 0.1,
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ME",
+     "TOO!"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Mine too! See you Monday."
+    },
+    {
+     "who": "dev",
+     "text": "See you!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "cast": {},
+   "board": [
+    "FRIDAY NIGHT",
+    "Dev: I'm away!",
+    "Ops: I'm away!",
+    "Dev: I'm away!"
+   ],
+   "sfx": [
+    "ding"
+   ],
+   "caption": {
+    "words": [
+     "212",
+     "EMAILS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Friday night, the two out of office replies found each other."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "night>day",
+   "cast": {},
+   "plant": "alive",
+   "sfx": [
+    "ding",
+    "pop"
+   ],
+   "caption": {
+    "words": [
+     "4,812",
+     "EMAILS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "They replied to each other. All weekend."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "day": "MONDAY",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "INBOX:\n4,812",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "INBOX:",
+     "4,812"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Four thousand emails?!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "09:05",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "MOST",
+     "RESPONSIVE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Replies all weekend? Most responsive employee ever. Take Friday off!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:06",
+   "day": "MONDAY",
+   "coffee": 1,
+   "sfx": [
+    "typing",
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "OUT OF OFFICE:\nFOREVER",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "OUT",
+     "OF",
+     "OFFICE:",
+     "FOREVER"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Out of office: on. Forever. Subscribe."
+    }
+   ]
+  }
+ ]
+}

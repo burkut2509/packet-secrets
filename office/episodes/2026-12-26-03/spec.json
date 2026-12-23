@@ -1,0 +1,243 @@
+{
+ "id": "2026-12-26-03",
+ "youtube": {
+  "title": "My Stapler Keeps Disappearing (Found the Thief)",
+  "description": "Every week Dev's stapler vanished. He labeled it. Gone. He put a GPS tracker on it. The thief was much closer than he thought.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "sfx": [
+    "pop"
+   ],
+   "dur": 0.9,
+   "lineStart": 0.05,
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "WHO",
+     "TOOK",
+     "MY",
+     "STAPLER?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Who took my stapler?!",
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "lineStart": 0.1,
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "LABEL",
+     "IT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Not me. Put a label on it."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "LABEL:\nDEV'S STAPLER",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WEEK",
+     "2:",
+     "LABEL"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Week two. A label."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "coffee": 3,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "STAPLER:\nGONE",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "GONE",
+     "AGAIN"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Friday. Gone again."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "coffee": 1,
+   "mess": 0.3,
+   "sfx": [
+    "typing",
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "GPS TRACKER:\nON",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "WEEK",
+     "3:",
+     "GPS"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Week three. GPS tracker. Run, thief."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "coffee": 3,
+   "mess": 0.3,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "STAPLER IN:\nDEV'S BAG",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IN",
+     "MY",
+     "BAG?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "My bag?"
+    },
+    {
+     "who": "narrator",
+     "text": "Every Friday, he packed it with his laptop."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "CASE",
+     "CLOSED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Is my mug in there too?"
+    },
+    {
+     "who": "dev",
+     "text": "Case closed. Subscribe."
+    }
+   ]
+  }
+ ]
+}

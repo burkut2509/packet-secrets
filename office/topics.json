@@ -244,6 +244,21 @@
    "premise": "Year-end 'use it or lose it' vacation days nobody is allowed to use",
    "date": "2026-12-25",
    "title": "Use It or Lose It Vacation Days (I Lost It)"
+  },
+  {
+   "premise": "The out-of-office auto-reply that replies to itself all weekend",
+   "date": "2026-12-26",
+   "title": "Out-of-Office Loop: 4,812 Emails by Monday"
+  },
+  {
+   "premise": "The team-wide 'quick survey' that turns out to be 87 questions",
+   "date": "2026-12-26",
+   "title": "Quick Survey: 2 Minutes, 87 Questions"
+  },
+  {
+   "premise": "Dev labels his stapler; it still disappears every week",
+   "date": "2026-12-26",
+   "title": "My Stapler Keeps Disappearing (Found the Thief)"
   }
  ],
  "backlog": [
@@ -252,12 +267,14 @@
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
   "The ergonomic chair that needs a 40-page manual and a certification",
-  "The out-of-office auto-reply that replies to itself all weekend",
   "The standing desk stuck at the highest setting during an all-day call",
   "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
-  "The team-wide 'quick survey' that turns out to be 87 questions",
   "The 'camera on' all-hands where Dev's cat attends instead",
-  "Dev labels his stapler; it still disappears every week",
-  "Dev's 'two-minute' standup update becomes a TED talk by the boss"
+  "Dev's 'two-minute' standup update becomes a TED talk by the boss",
+  "The 'reply by EOD' email sent at 11:58 PM",
+  "Dev's 'small' commit message: 'minor fix' for 4,000 changed lines",
+  "the 'urgent' sticker that makes every ticket urgent",
+  "Dev's laptop fan sounds like a jet engine every time he shares his screen",
+  "The farewell card for a coworker who isn't actually leaving"
  ]
 }
