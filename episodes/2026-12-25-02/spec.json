@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-25-02",
+ "youtube": {
+  "title": "Smart Plug Only Works on 2.4 GHz? Here's Why",
+  "description": "Most smart plugs have a cheap, low-power Wi-Fi radio that only speaks 2.4 GHz: it reaches further and through walls better, and a plug needs almost no speed. Why setup can fail when one Wi-Fi name covers both bands, and the fix I use: rename the 5 GHz band for a moment, not the 2.4 one, because the plug saves the name it joined.\n\n#smartplug #smarthome #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "2.4",
+  "5",
+  "rename",
+  "walls",
+  "bands"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "SAME HOUSE, SAME WI-FI?",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "on 5 GHz",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "2.4 + 5 GHz",
+     "color": "white"
+    },
+    {
+     "icon": "switch",
+     "label": "Smart plug",
+     "note": "hears 2.4 GHz only",
+     "color": "pink"
+    }
+   ],
+   "packet": {
+    "label": "Wi-Fi?",
+    "from": 0.15,
+    "to": 0.7,
+    "color": "yellow"
+   },
+   "say": "Your smart plug can't find the Wi-Fi your phone is on? Here's why.",
+   "show": "Your smart plug can't find the Wi-Fi your phone is on? Here's why."
+  },
+  {
+   "type": "compare",
+   "chip": "WHY PLUGS PICK 2.4",
+   "delays": [
+    0,
+    0.55
+   ],
+   "left": {
+    "head": "2.4 GHz",
+    "color": "green",
+    "icon": "ap",
+    "lines": [
+     "Longer range",
+     "Better through walls",
+     "Cheap, low-power chip"
+    ]
+   },
+   "right": {
+    "head": "5 GHz",
+    "color": "orange",
+    "icon": "ap",
+    "lines": [
+     "Much faster",
+     "Shorter range",
+     "Speed a plug never needs"
+    ]
+   },
+   "say": "Most smart plugs have a cheap, low-power radio that only speaks two point four gigahertz. It reaches further and gets through walls better. Five gigahertz is faster, but a plug only sends a few bytes.",
+   "show": "Most smart plugs have a cheap, low-power radio that only speaks 2.4 GHz. It reaches further and gets through walls better. 5 GHz is faster, but a plug only sends a few bytes."
+  },
+  {
+   "type": "list",
+   "chip": "WHEN SETUP FAILS",
+   "items": [
+    {
+     "text": "Check 2.4 GHz is on",
+     "color": "cyan"
+    },
+    {
+     "text": "Rename the 5 GHz band",
+     "color": "yellow"
+    },
+    {
+     "text": "Phone joins 2.4, then pair",
+     "color": "cyan"
+    },
+    {
+     "text": "Merge the bands back",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0.05,
+    0.3,
+    0.55,
+    0.8
+   ],
+   "say": "If one Wi-Fi name covers both bands, setup can fail. Check two point four is switched on. Then give the five gigahertz band its own name for a moment. Join your phone to two point four and pair the plug. Then merge the bands back.",
+   "show": "If one Wi-Fi name covers both bands, setup can fail. Check 2.4 GHz is switched on. Then give the 5 GHz band its own name for a moment. Join your phone to 2.4 and pair the plug. Then merge the bands back."
+  },
+  {
+   "type": "title",
+   "chip": "ON THE JOB",
+   "big": "Rename 5, not 2.4",
+   "sub": "the plug saves the name it joined",
+   "icon": "router",
+   "color": "yellow",
+   "subColor": "white",
+   "say": "Rename five, not two point four. The plug saves the name it joined.",
+   "show": "Rename 5, not 2.4. The plug saves the name it joined."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Plugs: 2.4 GHz-only radio",
+    "Range + walls beat speed",
+    "Rename 5 GHz to set up"
+   ],
+   "say": "Subscribe for more fixes for the gadgets in your home."
+  }
+ ]
+}

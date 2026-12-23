@@ -1,0 +1,7 @@
+# Review 2026-12-25-03 (BGP Explained: How Facebook Vanished for 6 Hours)
+- Format: "What happens when..." story (title > chain > terminal > journey > cta classic).
+- Lab: route_lab.sh: two network namespaces; isp reaches 203.0.113.0/24 (documentation range) via site; ping 1 received; `ip route del`; same ping -> "Network is unreachable" (route_output.txt). Narrated as removing the route by hand, the effect a BGP withdrawal has everywhere.
+- Preview: route line wrapped (veth-isp) -> interface renamed eth1, size 44; only the long ping summary wraps (output colour).
+- Watch 1 (final render, frames 0.3/1.0/4.6/9.2/13.8/18.3/22.9/27.5/32.1/36.7/40.8 s + faster-whisper base.en): "6 hours" on screen at 0.3 s, 9 words; BGP packet travels Facebook -> ISP; terminal lines appear on their words, unreachable line highlighted on "network is unreachable"; DNS? packet stops at the ISP with the red X on "no network could reach them"; classic end card clean. Transcript matches. Facts: Meta engineering post-mortem of 2021-10-04 (backbone cut by a capacity-assessment command, DNS servers withdrew BGP advertisements, ~6 h). Nothing to fix.
+- Watch 2 (frames 0.3/1.0 s + end card): hook visual and caption match the title; end card says SUBSCRIBE; no "follow"/"tomorrow" in the spec.
+- Watch 3: no overlapping or cut-off text, no text under the right-side buttons, no scene picture unchanged > 8 s. Done. 41.3 s.

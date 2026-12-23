@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-25-03",
+ "youtube": {
+  "title": "BGP Explained: How Facebook Vanished for 6 Hours",
+  "description": "BGP is how the internet's networks tell each other which addresses they can reach. On October 4, 2021 a maintenance command cut Facebook's backbone, its DNS servers withdrew their BGP routes, and Facebook, Instagram and WhatsApp were unreachable for about six hours. Plus a real lab: the same ping before and after its route is removed.\n\n#bgp #internet #dns #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "bgp",
+  "route",
+  "unreachable",
+  "withdrew",
+  "six hours"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "OCTOBER 4, 2021",
+   "big": "6 hours",
+   "sub": "Facebook, Instagram, WhatsApp: gone",
+   "icon": "phone",
+   "color": "pink",
+   "subColor": "white",
+   "say": "Six hours. Facebook, Instagram and WhatsApp vanished. Here's why.",
+   "show": "6 hours. Facebook, Instagram and WhatsApp vanished. Here's why."
+  },
+  {
+   "type": "chain",
+   "chip": "HOW NETWORKS FIND EACH OTHER",
+   "nodes": [
+    {
+     "icon": "cloud",
+     "label": "Facebook",
+     "note": "I have these addresses",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Other networks",
+     "note": "pass it on",
+     "color": "white"
+    },
+    {
+     "icon": "router",
+     "label": "Your ISP",
+     "note": "learns the route",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "BGP",
+    "from": 0.2,
+    "to": 0.8,
+    "color": "yellow"
+   },
+   "say": "The internet is thousands of networks. With B G P, each one announces: these addresses are reachable through me. Your I S P learns those routes.",
+   "show": "The internet is thousands of networks. With BGP, each one announces: these addresses are reachable through me. Your ISP learns those routes."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHEN THE ROUTE IS GONE",
+   "title": "packet-secrets lab · two networks, one route",
+   "lines": [
+    "$ ip route show 203.0.113.0/24",
+    "203.0.113.0/24 via 10.0.0.2 dev eth1",
+    "$ ping -c1 203.0.113.10",
+    "1 packets transmitted, 1 received, 0% packet loss, time 0ms",
+    "$ ip route del 203.0.113.0/24",
+    "$ ping -c1 203.0.113.10",
+    "ping: connect: Network is unreachable"
+   ],
+   "highlightLines": [
+    "1 received",
+    "Network is unreachable"
+   ],
+   "typeUntil": 0.8,
+   "caption": "real output · my lab, route removed by hand",
+   "say": "In my lab, the route to a site works, and ping gets a reply. I delete the route, and the same ping says: network is unreachable. On the job, when a whole site vanishes, I first check: is its route still there?",
+   "size": 44
+  },
+  {
+   "type": "journey",
+   "chip": "WHAT HAPPENED",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "facebook.com?",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Your ISP",
+     "note": "no route",
+     "color": "orange"
+    },
+    {
+     "icon": "server",
+     "label": "Facebook DNS",
+     "note": "routes withdrawn",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "label": "DNS?",
+    "from": 0.35,
+    "to": 0.7,
+    "color": "yellow",
+    "stop": 1
+   },
+   "say": "That day, a maintenance command cut Facebook's backbone. Its DNS servers then withdrew their B G P routes, so no network could reach them. Even facebook dot com couldn't be looked up, for about six hours.",
+   "show": "That day, a maintenance command cut Facebook's backbone. Its DNS servers then withdrew their BGP routes, so no network could reach them. Even facebook.com couldn't be looked up, for about six hours."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more of the internet's hidden plumbing."
+  }
+ ]
+}

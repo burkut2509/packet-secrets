@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-25-01",
+ "youtube": {
+  "title": "DNS_PROBE_FINISHED_NXDOMAIN? What It Means",
+  "description": "DNS_PROBE_FINISHED_NXDOMAIN in Chrome means DNS did answer, and the answer was: that name does not exist. How the lookup travels, why it is a different problem from DNS not responding, a one-letter typo reproduced in my lab (routr vs router), and what to try: spelling, mobile data, flushing the DNS cache.\n\n#dns #chrome #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "nxdomain",
+  "no such name",
+  "answered",
+  "spelling",
+  "not responding"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "CHROME ERROR",
+   "big": "NXDOMAIN",
+   "sub": "= that name doesn't exist",
+   "icon": "laptop",
+   "color": "pink",
+   "subColor": "white",
+   "say": "N X domain in Chrome? DNS answered: that name doesn't exist.",
+   "show": "NXDOMAIN in Chrome? DNS answered: that name doesn't exist."
+  },
+  {
+   "type": "journey",
+   "chip": "WHERE THE NAME GOES",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Laptop",
+     "note": "typed a name",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "passes it on",
+     "color": "white"
+    },
+    {
+     "icon": "server",
+     "label": "DNS resolver",
+     "note": "asks around",
+     "color": "orange"
+    },
+    {
+     "icon": "cloud",
+     "label": ".com servers",
+     "note": "never heard of it",
+     "color": "pink"
+    }
+   ],
+   "packet": {
+    "label": "NAME?",
+    "from": 0.08,
+    "to": 0.55,
+    "color": "yellow",
+    "back": true,
+    "backLabel": "NXDOMAIN",
+    "backColor": "pink"
+   },
+   "reveal": true,
+   "say": "Your browser asks DNS for the site's address. The resolver asks the servers in charge of dot com. They reply: no such name. Chrome calls that D N S probe finished, N X domain.",
+   "show": "Your browser asks DNS for the site's address. The resolver asks the servers in charge of .com. They reply: no such name. Chrome calls that DNS_PROBE_FINISHED_NXDOMAIN."
+  },
+  {
+   "type": "compare",
+   "chip": "TWO DIFFERENT ERRORS",
+   "delays": [
+    0,
+    0.42
+   ],
+   "left": {
+    "head": "NXDOMAIN",
+    "color": "pink",
+    "icon": "server",
+    "lines": [
+     "DNS answered",
+     "Name not found",
+     "Typo or dead domain"
+    ]
+   },
+   "right": {
+    "head": "Not responding",
+    "color": "orange",
+    "icon": "router",
+    "lines": [
+     "No answer at all",
+     "DNS server down",
+     "Or no internet"
+    ]
+   },
+   "say": "That's not D N S not responding. N X domain means DNS works and answered. Not responding means no answer came back at all. On the job, N X domain sends me to check the name, not the network.",
+   "show": "That's not DNS not responding. NXDOMAIN means DNS works and answered. Not responding means no answer came back at all. On the job, NXDOMAIN sends me to check the name, not the network."
+  },
+  {
+   "type": "terminal",
+   "chip": "ONE LETTER OFF",
+   "title": "packet-secrets lab · laptop + local DNS server",
+   "lines": [
+    "$ host routr.lab",
+    "Host routr.lab not found: 3(NXDOMAIN)",
+    "$ host router.lab",
+    "router.lab has address 192.168.1.1"
+   ],
+   "highlightLines": [
+    "NXDOMAIN",
+    "has address"
+   ],
+   "typeUntil": 0.75,
+   "caption": "real output · my lab DNS server",
+   "say": "In my lab, one missing letter: N X domain. The right spelling gets an address straight away.",
+   "show": "In my lab, one missing letter: NXDOMAIN. The right spelling gets an address straight away.",
+   "size": 40
+  },
+  {
+   "type": "list",
+   "chip": "WHAT I'D TRY",
+   "items": [
+    {
+     "text": "Check the spelling",
+     "color": "cyan"
+    },
+    {
+     "text": "Try mobile data",
+     "color": "cyan"
+    },
+    {
+     "text": "Flush the DNS cache",
+     "color": "cyan"
+    },
+    {
+     "text": "Still failing? Domain gone",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0.05,
+    0.2,
+    0.48,
+    0.68
+   ],
+   "say": "So check the spelling, try mobile data to rule out your Wi-Fi's DNS, and flush the DNS cache. Still failing everywhere? The domain may not exist anymore."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "More error messages, decoded",
+   "say": "Subscribe, and decode the next error message with me."
+  }
+ ]
+}

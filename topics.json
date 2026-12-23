@@ -303,13 +303,27 @@
    "id": "2026-12-24-01",
    "title": "169.254 IP Address? Why You Have No Internet",
    "topic": "What 'limited connectivity' / 169.254 address means on your laptop (APIPA, no DHCP reply)"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "2026-12-25-03",
+   "title": "BGP Explained: How Facebook Vanished for 6 Hours",
+   "topic": "What is BGP (how the internet routes between countries)"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "2026-12-25-02",
+   "title": "Smart Plug Only Works on 2.4 GHz? Here's Why",
+   "topic": "Why your smart plug only works on 2.4 GHz Wi-Fi"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "2026-12-25-01",
+   "title": "DNS_PROBE_FINISHED_NXDOMAIN? What It Means",
+   "topic": "What 'DNS_PROBE_FINISHED_NXDOMAIN' means in Chrome (the name has no answer)"
   }
  ],
  "backlog": [
-  {
-   "topic": "What is BGP (how the internet routes between countries)",
-   "keyword": "bgp explained"
-  },
   {
    "topic": "What is an API (in network terms)",
    "keyword": "what is an api"
@@ -335,10 +349,6 @@
    "keyword": "weak security wifi iphone"
   },
   {
-   "topic": "Why your smart plug only works on 2.4 GHz Wi-Fi",
-   "keyword": "smart plug 2.4ghz"
-  },
-  {
    "topic": "Why your phone says 'No SIM' or 'SOS only' (how your phone finds a cell tower)",
    "keyword": "sos only iphone"
   },
@@ -351,8 +361,20 @@
    "keyword": "wifi saved password not working new router"
   },
   {
-   "topic": "What 'DNS_PROBE_FINISHED_NXDOMAIN' means in Chrome (the name has no answer)",
-   "keyword": "dns_probe_finished_nxdomain"
+   "topic": "Why your laptop says 'Connected, secured' but pages won't load (captive portal vs DNS vs gateway)",
+   "keyword": "connected secured no internet"
+  },
+  {
+   "topic": "What happens to your Wi-Fi when you hit 'Forget this network'",
+   "keyword": "forget wifi network"
+  },
+  {
+   "topic": "Why your phone's hotspot is slower than your phone (sharing one mobile link)",
+   "keyword": "hotspot slow"
+  },
+  {
+   "topic": "What 'Your connection is not private' really means (expired or wrong certificate)",
+   "keyword": "your connection is not private"
   }
  ]
 }
