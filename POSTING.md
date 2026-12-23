@@ -455,3 +455,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: not called (0 credits in the last runs). Org: 8/10 scheduled after this run.
 - Next JOTF run: target 12-27, limit 12-28 01:32 (+52 min past W3); the run after that crosses the 60-min reset threshold (skip to W1/W2 of a later day).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
+- Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
+- 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
+  still inside the +2 h 30 min stretch). Goes out Dec 25 00:14 TR, the start of Christmas Day (5 NBA games); Rekor format, after Kareem (Oyuncu).
+- 02 "Dikembe Mutombo: Doktor Olacaktı, Blok Kralı Oldu" and 03 "Celtics Parkesi Neden Kare Kare? Cevap Hurda Tahta" = reserve drafts (max 1 post/day).
+- Backlog skips: Wembanyama (height), 12-min quarters and 6-foul (no WHY source), Westbrook (live total), Goaltending-Neden (within 7 days of smaç yasağı),
+  Duncan (too close to the Dirk "tek takım" Short). Christmas record and Celtics parquet are new topics.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 9/10 scheduled after this run. Next nba run: target 12-25, >= 22:24 (24 h 10 min after 12-24 22:14).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
