@@ -466,3 +466,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Org: 9/10 scheduled after this run. Next nba run: target 12-25, >= 22:24 (24 h 10 min after 12-24 22:14).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-23 (night studio, Wed 12-23 ~05:35): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 -> extra day for nba1o1, target day 2026-12-25 (first day without an nba post).
+  New Shorts in nba/episodes/2026-12-27-0x. Org had 9/10 scheduled posts ("never queue more than 9"), so all three are Buffer DRAFTS:
+  02 "Larry Bird: 3 Yıl Üst Üste MVP, 3 Kez Üçlük Kralı" -> draft carries dueAt 12-25 22:26 (limit 22:24 = 24 h 10 min after 12-24 22:14).
+  01 "Vince Carter: NBA'de 4 On Yılda Oynayan Tek İsim" and 03 "İlk Basketbol Maçı Neden 9'a 9 Oynandı?" = reserve drafts (no dueAt).
+- First Shorts with the new `question` cards (A/B/C answers) instead of the empty "SIRA SENDE" frame.
+- As on 12-21/12-22, the nba daily run (12-24 03:36) will probably make its own 12-25 day; if it fails, schedule draft 02 (Bird) instead.
+  While the org sits at 9/10 every night, the night studio's extra days can only become reserves — Kutay's call (paid plan, or let the daily
+  run schedule an existing draft instead of making a new day).
+- vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
