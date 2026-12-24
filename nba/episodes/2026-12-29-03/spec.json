@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-29-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Geri Saha Kuralı: Top Orta Çizgiden Geri Dönerse?",
+  "categoryId": "17",
+  "description": "Hangisi daha zor: 8 saniye mi, geri saha mı, 3 saniye mi? Yorumlara yaz.\n\nNBA kuralı (Kural 10): top ön sahadayken ve top sizin takımınızdayken top geri sahaya geçerse, ona ilk siz ya da takım arkadaşınız dokunamaz. Topu rakip geri sahaya gönderdiyse alabilirsiniz. İhlalde top, orta çizgiden rakibe geçer. Ayrıca topu 8 saniyede ön sahaya geçirmek gerekir; bu süre 2001'de alınan kararla 10 saniyeden 8 saniyeye indirildi (2001-02 sezonu).\n\n#nba #basketbol #shorts #basketbolkurallari #kural"
+ },
+ "highlight": [
+  "geri",
+  "sekiz",
+  "on",
+  "rakibe",
+  "alabilirsin"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-10-violations-and-penalties",
+  "https://official.nba.com/rule-no-10-violations/",
+  "https://www.espn.com/nba/news/2001/0412/1172176.html",
+  "https://www.tuftsdaily.com/article/2001/04/a-closer-look-at-the-nba-rule-changes"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TOP GERİ DÖNERSE?",
+   "players": [
+    {
+     "x": 0.35,
+     "y": 0.72,
+     "team": "a",
+     "label": "7",
+     "ball": true
+    },
+    {
+     "x": 0.62,
+     "y": 0.55,
+     "team": "b",
+     "label": "3"
+    },
+    {
+     "x": 0.72,
+     "y": 0.85,
+     "team": "a",
+     "label": "11"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.38,
+      0.76
+     ],
+     "to": [
+      0.45,
+      0.99
+     ],
+     "at": 0.0,
+     "color": "orange"
+    }
+   ],
+   "label": "ALT ÇİZGİ = ORTA ÇİZGİ",
+   "labelColor": "orange",
+   "say": "Orta çizgiyi geçtin, top geri sahaya kaçtı. Ona dokunabilir misin?",
+   "show": "Orta çizgiyi geçtin, top geri sahaya kaçtı. Ona dokunabilir misin?"
+  },
+  {
+   "type": "compare",
+   "chip": "NBA KURAL 10: KİM GÖNDERDİ?",
+   "left": {
+    "head": "RAKİP GÖNDERDİ",
+    "big": "SERBEST",
+    "lines": [
+     "topu",
+     "alabilirsin"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "SEN GÖNDERDİN",
+    "big": "İHLAL",
+    "lines": [
+     "top orta çizgiden",
+     "rakibe geçer"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Top ön sahada sendeyken geri kaçtıysa, ilk sen dokunamazsın. Rakip gönderdiyse alabilirsin. Sen dokunursan top rakibe geçer.",
+   "show": "Top ön sahada sendeyken geri kaçtıysa, ilk sen dokunamazsın. Rakip gönderdiyse alabilirsin. Sen dokunursan top rakibe geçer."
+  },
+  {
+   "type": "stat",
+   "chip": "BİR DE SÜRE VAR",
+   "name": "8 SANİYE KURALI",
+   "sub": "geri sahadan ön sahaya",
+   "items": [
+    {
+     "value": "10",
+     "unit": " sn",
+     "label": "eski süre",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "8",
+     "unit": " sn",
+     "label": "2001'den beri",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "İHLAL",
+     "label": "süre dolarsa top rakibe",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Topu sekiz saniyede ön sahaya geçirmelisin. Eskiden on saniyeydi, iki bin birde sekize indirildi.",
+   "show": "Topu 8 saniyede ön sahaya geçirmelisin. Eskiden 10 saniyeydi, 2001'de 8'e indirildi."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Hangisi daha zor?",
+   "options": [
+    "8 saniye",
+    "Geri saha",
+    "3 saniye"
+   ],
+   "say": "Sence hangisi daha zor? Sekiz saniye mi, geri saha mı, üç saniye mi?",
+   "show": "Sence hangisi daha zor? 8 saniye mi, geri saha mı, 3 saniye mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolu öğrenmek için abone ol.",
+   "show": "Basketbolu öğrenmek için abone ol.",
+   "take": 2
+  }
+ ]
+}

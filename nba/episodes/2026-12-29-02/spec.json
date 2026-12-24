@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-29-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Basketbol Topu Neden Turuncu? Önce Kahverengiydi",
+  "categoryId": "17",
+  "description": "Sence top hangi renk olmalı: turuncu mu, kahverengi mi, üç renkli mi? Yorumlara yaz.\n\nİlk basketbol topları koyu kahverengi deriydi ve hem oyuncular hem seyirciler topu zor görüyordu. 1950'lerin sonunda Butler Üniversitesi koçu Tony Hinkle, daha kolay görünen parlak turuncu bir top istedi; turuncu top 1958'de üniversite finallerinde kullanıldı ve kısa sürede her yere yayıldı. 1967'de kurulan ABA ise kırmızı, beyaz, mavi top kullandı: komiser George Mikan kahverengi topu zor gördüğünü söylüyordu. ABA 1976'da NBA ile birleşti.\n\n#nba #basketbol #shorts #basketboltarihi #aba"
+ },
+ "highlight": [
+  "turuncu",
+  "kahverengiydi",
+  "kahverengi",
+  "görünsün",
+  "kırmızı",
+  "beyaz",
+  "mavi"
+ ],
+ "sources": [
+  "https://www.mentalfloss.com/sports/basketball/why-are-basketballs-orange",
+  "https://www.hoopsaddict.com/why-are-basketballs-orange/",
+  "https://1061evansville.com/indiana-legend-invented-orange-basketballs/",
+  "https://www.smithsonianmag.com/arts-culture/aba-short-lived-impact-on-court-eternal-180964775/",
+  "https://www.oursportscentral.com/services/releases/aba-remembers-george-mikan/n-3171823",
+  "https://www.history.com/this-day-in-history/june-17/nba-merges-with-aba"
+ ],
+ "scenes": [
+  {
+   "type": "balls",
+   "big": "TOP NEDEN TURUNCU?",
+   "balls": [
+    {
+     "kind": "brown",
+     "label": "ESKİ",
+     "at": 0
+    },
+    {
+     "kind": "orange",
+     "label": "YENİ",
+     "at": 0
+    }
+   ],
+   "label": "Cevap: görünsün diye",
+   "say": "Basketbol topu neden turuncu? Çünkü eskiden kahverengiydi.",
+   "show": "Basketbol topu neden turuncu? Çünkü eskiden kahverengiydi."
+  },
+  {
+   "type": "list",
+   "chip": "SORUN",
+   "items": [
+    {
+     "text": "Koyu kahverengi deri",
+     "color": "orange"
+    },
+    {
+     "text": "Oyuncular topu zor görüyor",
+     "color": "blue"
+    },
+    {
+     "text": "Seyirciler de zor görüyor",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.35,
+    0.65
+   ],
+   "say": "İlk toplar koyu kahverengi deriydi. Oyuncular da seyirciler de topu zor görüyordu.",
+   "show": "İlk toplar koyu kahverengi deriydi. Oyuncular da seyirciler de topu zor görüyordu."
+  },
+  {
+   "type": "compare",
+   "chip": "ÇÖZÜM",
+   "left": {
+    "head": "1950'LER",
+    "big": "FİKİR",
+    "lines": [
+     "Tony Hinkle",
+     "Butler koçu"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "1958",
+    "big": "TURUNCU",
+    "lines": [
+     "üniversite",
+     "finallerinde"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Ellili yılların sonunda koç Toni Hinkıl parlak turuncu bir top istedi. Top bin dokuz yüz elli sekizde üniversite finallerinde kullanıldı.",
+   "show": "1950'lerin sonunda koç Tony Hinkle parlak turuncu bir top istedi. Top 1958'de üniversite finallerinde kullanıldı."
+  },
+  {
+   "type": "stat",
+   "chip": "ABA · 1967",
+   "name": "ÜÇ RENKLİ TOP",
+   "sub": "komiser George Mikan",
+   "items": [
+    {
+     "value": "3",
+     "label": "renk: kırmızı, beyaz, mavi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1967",
+     "label": "ABA'nın ilk sezonu",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1976",
+     "label": "NBA ile birleşme",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Rakip lig Ey Bi Ey ise kırmızı, beyaz, mavi top kullandı. Komiser Maykın, kahverengi topu zor gördüğünü söylüyordu.",
+   "show": "Rakip lig ABA ise kırmızı, beyaz, mavi top kullandı. Komiser Mikan, kahverengi topu zor gördüğünü söylüyordu."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Top hangi renk olmalı?",
+   "options": [
+    "Turuncu",
+    "Kahverengi",
+    "Üç renkli"
+   ],
+   "say": "Sence top hangi renk olmalı? Turuncu mu, kahverengi mi, üç renkli mi?",
+   "show": "Sence top hangi renk olmalı? Turuncu mu, kahverengi mi, üç renkli mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Eski top: kahverengi",
+    "Turuncu: görünsün diye",
+    "ABA: üç renkli top"
+   ],
+   "say": "Her gün bir basketbol sırrı için abone ol.",
+   "show": "Her gün bir basketbol sırrı için abone ol.",
+   "take": 2
+  }
+ ]
+}

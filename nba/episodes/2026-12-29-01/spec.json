@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-29-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Manu Ginóbili: 57. Sıradan Şöhretler Müzesi'ne",
+  "categoryId": "17",
+  "description": "En iyi altıncı adam kim: Ginóbili mi, Jamal Crawford mı, Lou Williams mı? Yorumlara yaz.\n\nManu Ginóbili 1999 NBA draftında San Antonio Spurs tarafından 57. sıradan seçildi. Spurs'le 4 şampiyonluk kazandı (2003, 2005, 2007, 2014), 2008'de Yılın Altıncı Adamı seçildi. 2001'de Bologna ile Avrupa Ligi'ni, 2004'te Arjantin ile olimpiyat altınını kazandı: Avrupa Ligi, NBA şampiyonluğu ve olimpiyat altınını birlikte kazanan iki oyuncudan biri (diğeri Bill Bradley). 2022'de Şöhretler Müzesi'ne (Hall of Fame) girdi.\n\n#nba #basketbol #shorts #ginobili #spurs"
+ },
+ "highlight": [
+  "elli",
+  "yedinci",
+  "dört",
+  "altıncı",
+  "iki",
+  "üçünü"
+ ],
+ "sources": [
+  "https://www.nba.com/spurs/manu-ginobili-announces-retirement",
+  "https://en.wikipedia.org/wiki/Manu_Gin%C3%B3bili",
+  "https://news4sanantonio.com/sports/happy-draft-day-anniversary-manu-ginobili",
+  "https://www.nba.com/news/for-one-night-glue-guy-manu-ginobilis-star-shines-brightest-at-basketball-hall-of-fame"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "1999 DRAFTI",
+   "name": "MANU GINÓBILI",
+   "sub": "San Antonio Spurs",
+   "items": [
+    {
+     "value": "57.",
+     "label": "sıradan seçildi",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "4",
+     "label": "NBA şampiyonluğu",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "2022",
+     "label": "Şöhretler Müzesi",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Draftta elli yedinci sıradan seçildi. Sonunda Şöhretler Müzesi'ne girdi.",
+   "show": "Draft'ta 57. sıradan seçildi. Sonunda Şöhretler Müzesi'ne girdi."
+  },
+  {
+   "type": "player",
+   "surname": "GINOBILI",
+   "number": 20,
+   "skin": "light",
+   "team": {
+    "abbr": "SAS",
+    "c1": [
+     25,
+     25,
+     25
+    ],
+    "c2": [
+     196,
+     206,
+     212
+    ]
+   },
+   "name": "YILIN 6. ADAMI",
+   "sub": "2008 · yedekten yıldız",
+   "say": "Dört şampiyonluğun hepsi San Antonyo'da geldi. İki bin sekizde Yılın Altıncı Adamı seçildi.",
+   "show": "4 şampiyonluğun hepsi San Antonio'da geldi. 2008'de Yılın 6. Adamı seçildi."
+  },
+  {
+   "type": "list",
+   "chip": "ÜÇ BÜYÜK KUPA",
+   "items": [
+    {
+     "text": "2001: Avrupa Ligi",
+     "color": "blue"
+    },
+    {
+     "text": "2003-2014: 4 NBA şampiyonluğu",
+     "color": "orange"
+    },
+    {
+     "text": "2004: Olimpiyat altını",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.3,
+    0.6
+   ],
+   "say": "İki bin birde Avrupa Ligi, sonra En Bi Ey şampiyonlukları, iki bin dörtte de Arjantin'le olimpiyat altını.",
+   "show": "2001'de Avrupa Ligi, sonra NBA şampiyonlukları, 2004'te de Arjantin'le olimpiyat altını."
+  },
+  {
+   "type": "compare",
+   "chip": "ÜÇÜNÜ DE KAZANAN 2 İSİM",
+   "left": {
+    "head": "BILL BRADLEY",
+    "big": "3/3",
+    "lines": [
+     "ABD",
+     "Knicks"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "MANU GINÓBILI",
+    "big": "3/3",
+    "lines": [
+     "Arjantin",
+     "Spurs"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Bu üçünü de kazanan sadece iki oyuncu var: Bil Bredli ve Manu Cinobili.",
+   "show": "Bu üçünü de kazanan sadece iki oyuncu var: Bill Bradley ve Manu Ginóbili."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi altıncı adam kim?",
+   "options": [
+    "Ginóbili",
+    "Jamal Crawford",
+    "Lou Williams"
+   ],
+   "say": "En iyi altıncı adam kim? Cinobili mi, Camal Krofırd mı, Lu Uilyıms mı?",
+   "show": "En iyi 6. adam kim? Ginóbili mi, Jamal Crawford mı, Lou Williams mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Ginóbili mi, Crawford mu, Williams mı?",
+   "say": "Her gün bir basketbol hikâyesi için abone ol.",
+   "show": "Her gün bir basketbol hikâyesi için abone ol."
+  }
+ ]
+}
