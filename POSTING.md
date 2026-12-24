@@ -446,6 +446,17 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   ~10 min/day past midnight; it stays inside the +2 h 30 min stretch until ~01:20 (about a week). A reset (one gap day) is Kutay's call.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-24 (Packet daily run, Thu 12-24 01:13)
+- Target day 2026-12-26 (12-24 23:59 and 12-26 00:13 [the 12-25 slot] already scheduled; no calendar slot on 12-25 can meet the 24 h 10 min rule
+  from 12-24 23:59 without pushing 12-26 00:13 inside 24 h). Limit 12-27 00:23 = 24 h 10 min after 12-26 00:13, past W3, so the slot is limit + 4 min:
+  01 "SOS Only on iPhone? What It Really Means" 12-27 00:27 (+37 min past W3; Dec 26, 18:27 ET).
+- 02 "Wi-Fi Slow in One Room? It's Not Your Plan" and 03 "Smart Devices on Their Own Network? Here's Why" = reserve drafts (max 1 post/day).
+  Gave the slot to the SOS Short: the viewer's own phone, a status-bar message people search for. Topics: the next 3 practical backlog items,
+  skipping API/VLAN/HTTP3 (abstract) and "Weak Security" (2nd threat topic on one day; 03 is the day's one threat topic).
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check. No "From the field" case (only enterprise ones left).
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-27, limit 12-28 00:37 (+47 min past W3, next calendar day); drift continues ~10-14 min/day.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
