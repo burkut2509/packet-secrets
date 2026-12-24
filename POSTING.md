@@ -500,3 +500,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   While the org sits at 9/10 every night, the night studio's extra days can only become reserves — Kutay's call (paid plan, or let the daily
   run schedule an existing draft instead of making a new day).
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-24 (nba1o1 daily run, Thu 12-24 03:37)
+- Target day 2026-12-25 (12-24 22:14 Noel rekoru is the only scheduled nba post). New Shorts in nba/episodes/2026-12-28-0x (12-25..12-27 ids taken).
+- 01 "Steph Curry: Minnesota Onu Bir Gecede 2 Kez Geçti" scheduled 12-25 22:28 (limit 22:24 = 24 h 10 min after 12-24 22:14; W3 ends 20:50, drift +98 min,
+  still inside the +2 h 30 min stretch). Gave the slot to Curry: Oyuncu format (best performer) and the biggest name of the three.
+- 02 "NBA Finalleri Neden 29 Yıl 2-3-2 Oynandı?" and 03 "Hava Atışı Kuralı: İki Oyuncu Topu Tutarsa?" = reserve drafts (max 1 post/day).
+- The night studio's Bird draft (12-27-02, planned 12-25 22:26) was NOT scheduled (same as 12-22/12-23): it stays a reserve draft.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Backlog skips: Duncan, Goaltending-Neden, Ben Wallace, Pistons 186-184 (7-day spacing); Wembanyama/12-min/6-foul/Westbrook (unchanged reasons). 4 new topics added.
+- Org: 9/10 scheduled after this run. Next nba run: target 12-26, >= 22:38 (24 h 10 min after 12-25 22:28).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
