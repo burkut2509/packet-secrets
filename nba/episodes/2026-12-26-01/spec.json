@@ -125,7 +125,8 @@
     0.55
    ],
    "say": "Bu Noel hangisini izleyeceksin? Knicks mi, Tandır mı, Nagıts mı?",
-   "show": "Bu Noel hangisini izleyeceksin? Knicks mi, Thunder mı, Nuggets mı?"
+   "show": "Bu Noel hangisini izleyeceksin? Knicks mi, Thunder mı, Nuggets mı?",
+   "take": 2
   },
   {
    "type": "cta",
@@ -135,7 +136,9 @@
     "İlk Noel maçı: 1947",
     "En çok Noel maçı: Knicks"
    ],
-   "say": "Her gün bir En Bi Ey hikâyesi için abone ol."
+   "say": "Her gün bir En Bi Ey hikâyesi için abone ol.",
+   "show": "Her gün bir NBA hikâyesi için abone ol.",
+   "take": 2
   }
  ]
 }

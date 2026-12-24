@@ -10,12 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY nba 2026-12-26-01 (Noel rekoru, Buffer post SCHEDULED 12-24 22:14 Belgrade): the cta caption reads "EN Bİ EY
-  HİKÂYESİ" for the last ~2 s, because its `say` has the phonetic "En Bi Ey" and the scene has no `show`. Before 12-24 22:00: add
-  `"show": "Her gün bir NBA hikâyesi için abone ol."` to the cta of nba/episodes/2026-12-26-01/spec.json, re-render to the SAME path
-  (as on 12-10), check duration within ±1 s, LOOK at the 25-29 s frames, run nba/check_audio.py, check the raw URL is 200. Do not
-  touch the Buffer post. Then (small, same run) make nba/render.py print a WARNING when a caption chunk contains a known phonetic
-  spelling (EN Bİ EY, VİLT, ÇEMBIRLEYN, YOKİÇ, TANDIR, NAGITS...) so a missing `show` is caught at render time.
 - [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
   still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
   "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-25 (rendered 12-23) "ASKS DNS FOR", "YOUR SMART", "IF ONE WI-FI NAME", "THESE
@@ -62,6 +56,16 @@ long-term investments that are specific to it.
 Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-24 (night studio) PRIORITY nba 2026-12-26-01 (Noel rekoru, Buffer post SCHEDULED 12-24 22:14 Belgrade): the cta caption reads "EN Bİ EY
+  HİKÂYESİ" for the last ~2 s, because its `say` has the phonetic "En Bi Ey" and the scene has no `show`. Before 12-24 22:00: add
+  `"show": "Her gün bir NBA hikâyesi için abone ol."` to the cta of nba/episodes/2026-12-26-01/spec.json, re-render to the SAME path
+  (as on 12-10), check duration within ±1 s, LOOK at the 25-29 s frames, run nba/check_audio.py, check the raw URL is 200. Do not
+  touch the Buffer post. Then (small, same run) make nba/render.py print a WARNING when a caption chunk contains a known phonetic
+  spelling (EN Bİ EY, VİLT, ÇEMBIRLEYN, YOKİÇ, TANDIR, NAGITS...) so a missing `show` is caught at render time.
+  Done 2026-12-24: cta `show` added, re-rendered to the same path (29.3 -> 28.6 s after a `take: 2` on cta + question; the first
+  take was 27.1 s), check_audio WER 0.05, cta frames read "BİR NBA HİKÂYESİ", raw URL 200, Buffer post untouched. nba/render.py now
+  prints "WARNING: phonetic spelling in the caption of scene N" (list PHONETIC, ~90 spellings taken from the say/show pairs of all
+  nba specs) before the voice step; across all nba specs it fires only on the old 12-26-01 cta. Test previews of all 3 channels unchanged.
 - [x] 2026-12-23 (daily review) fact check of the newest renders: nba 12-26 (Bernard King 60 on 25 Dec 1984, Nets 120-114; first
   Christmas game 1947 Knicks 89-75 Providence; Wilt 59 in 1961, Jokić 56 in 2025; Mutombo 3,289 blocks 2nd, 8 All-Star, 18 seasons,
   4 DPOY tied with Wallace and Gobert; Celtics parquet 1946, 247 panels, 988 bolts, ~$11,000), nba 12-27 (Carter 22 seasons, 8 teams,

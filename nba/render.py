@@ -792,6 +792,35 @@ def caption_chunks(text, dur):
                                  CAP_MAXW, 64, tr_upper, "tr")
     return captions.timed(words, dur)
 
+# Phonetic spellings used only in `say` so the Turkish voice pronounces English names. If one reaches a caption, the
+# scene is missing its `show` (12-26-01 cta: "EN Bİ EY HİKÂYESİ"). Lower-case Turkish, punctuation stripped.
+PHONETIC = {"en bi ey", "bi ey", "vilt", "çembırleyn", "çembırlen", "yokiç", "tandır", "nagıts", "leykırs", "cordın", "kobi",
+            "flegrınt", "stefın", "köri", "maykıl", "buls", "şak", "şakil", "steyt", "şikago", "börd", "böörd", "pistıns",
+            "niks", "goltending", "goltendinge", "hyustın", "milvoki", "baks", "vorriırs", "neysmit", "seltiks", "rasıl",
+            "rassıl", "vaşington", "vembi", "rodmın", "ayverson", "alsindor", "mecik", "brayınt", "kevalırs", "kevıliırs",
+            "ceyms", "kley", "tamsın", "uilyım", "lerri", "larri", "teytım", "detroyt", "yuta", "vallıs", "volıs", "valas",
+            "didrik", "nikırbokır", "nikırbokırs", "yuing", "bransın", "corç", "maykın", "novitski", "mayami", "ueyd",
+            "dankın", "hinkıl", "drammond", "sakrey", "vins", "karter", "kerri", "dürent", "dreymınd", "raşid", "aurbah",
+            "grizlis", "morent", "minesota", "ayzaya", "antonyo", "anceles", "skayls", "mozis", "malon", "andırsın", "kari"}
+
+def phonetic_hits(chunks):
+    """Known phonetic spellings that ended up on screen (single words and the 2-3 word "EN Bİ EY")."""
+    words = [w.lower().strip(",.?:!\"'()") for _, _, ws in chunks for w in ws]
+    words = [w.replace("i̇", "i") for w in words]
+    hits = []
+    for n in (3, 2, 1):
+        for i in range(len(words) - n + 1):
+            g = " ".join(words[i:i + n])
+            if g in PHONETIC and not any(g in h for h in hits): hits.append(g)
+    return hits
+
+def warn_phonetic(i, sc, chunks):
+    hits = phonetic_hits(chunks)
+    if hits:
+        print(f"WARNING: phonetic spelling in the caption of scene {i} ({sc['type']}): {', '.join(h.upper() for h in hits)}"
+              f" -- add a `show` with the real spelling", file=sys.stderr)
+    return hits
+
 def draw_caption(d, chunks, t, hl):
     for i, (a, b, words) in enumerate(chunks):
         if a <= t < b or (i == len(chunks) - 1 and t >= a):
@@ -890,6 +919,8 @@ def render(spec_path, only_preview=False):
             out = subprocess.run([sys.executable, str(ROOT / "lab.py"), *sc["lab"]], capture_output=True, text=True, timeout=60)
             sc["lines"] = [l for l in out.stdout.splitlines() if l.strip()]
             (outdir / f"lab_{sc['lab'][0]}.txt").write_text(out.stdout)
+    for i, sc in enumerate(spec["scenes"]):  # cheap check before the slow voice step
+        warn_phonetic(i, sc, caption_chunks(sc.get("show", sc["say"]), 10.0))
     durs = tts(spec, work)
     total = sum(durs)
     if only_preview:
