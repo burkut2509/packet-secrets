@@ -467,6 +467,18 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Next JOTF run: target 12-27, limit 12-28 01:32 (+52 min past W3); the run after that crosses the 60-min reset threshold (skip to W1/W2 of a later day).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-24 (Just One Tiny Fix daily run, Thu 12-24 02:24)
+- Target day 2026-12-27 (W3 slots of 12-24, 12-25 and 12-26 already scheduled: 12-25 00:39, 12-26 00:58, 12-27 01:17; the 12-24 00:23 post was already sent).
+  The 24 h 15 min limit from 12-27 01:17 is 12-28 01:32, past W3's end (00:40), so the slot is limit + 5 min:
+  02 "Said I Quit Sugar at Stand-Up. HR Heard I Quit" 12-28 01:37 (+57 min past W3; goes out Dec 27, 19:37 ET).
+  Gave the slot to the quit-sugar Short: New Year's resolution week, and the broadest office premise of the three.
+- 01 "Commit Said Minor Fix. 4,000 Files Changed" and 03 "Every Ticket Urgent? I Marked Mine Not Urgent" = reserve drafts (max 1 post/day). JOTF now has 28 reserve drafts.
+- vidIQ: the one call was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- faster-whisper: `transcribe(path)` fails with the installed PyAV ("unexpected keyword argument 'metadata_errors'"); decode with ffmpeg to 16 kHz float and pass the array.
+- Org: 8/10 scheduled after this run. Next JOTF run: target 12-28, limit 12-29 01:52 (+72 min past W3) -> crosses the 60-min threshold: the JOTF reset is due
+  (per "Channel priority under the cap": skip to W1/W2 of 12-29, i.e. 12-28 gets no JOTF post).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
 - Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
 - 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
