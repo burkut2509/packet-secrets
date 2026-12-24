@@ -10,16 +10,26 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
+- [ ] PRIORITY nba duplicate topic: the night studio's reserve draft nba/episodes/2026-12-29-02 "Basketbol Topu Neden Turuncu? Önce
+  Kahverengiydi" repeats nba 2026-12-17-01, already POSTED 12-17 (1,062 views): same facts (koyu kahverengi deri, Tony Hinkle,
+  1958 NCAA, ABA üç renkli top) and the same question (kahverengi / turuncu / üç renkli). Never give this draft a slot; next nba
+  run: mark the Buffer draft "DUPLICATE - do not use" (or delete it) and move nba/topics.json entry "Basketbol topu neden turuncu?
+  (kahverengi deri, Tony Hinkle ...)" to `done` as a duplicate. Cause: topics.json had the same topic twice (lines ~173 and ~432).
+  Small tool, same run: nba/render.py (or a tiny nba/check_dupes.py) warns when a new spec's title/topic shares 2+ key words with any
+  earlier nba spec title (rule added to nba/RUNBOOK.md).
 - [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
   still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
   "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-25 (rendered 12-23) "ASKS DNS FOR", "YOUR SMART", "IF ONE WI-FI NAME", "THESE
-  ADDRESSES ARE"; nba 12-26-01 "NOEL'DE EN ÇOK"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
+  ADDRESSES ARE"; nba 12-26-01 "NOEL'DE EN ÇOK"; 12-24 renders: packet 12-26 "THROUGH ANY", "AND READS WHICH", "ABROAD WITH",
+  "IT CAN SCAN YOUR", "THAT IS THE", "WAYS TO LOCK DOWN"; nba 12-28/12-29 "SIRADA İKİ OYUN", "2016'DA OY BİRLİĞİYLE", "LAKERS
+  FİNALLERİNDEKİ", "HER UZATMADA", "BİR KURAL ÖĞRENMEK", "2008'DE YILIN"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
   pipeline/captions.py add a cost for a chunk that ENDS on an article/determiner/preposition/possessive/auxiliary/conjunction (the,
   a, an, your, my, its, in, on, of, to, at, for, and, or, did, is, was; Turkish en, bir, çok, daha, sence, oysa, ve, ile, her) so
   it moves to the next chunk. Check old vs new chunks on all packet + nba specs as on 12-21; muted viewers read only these.
 - [ ] PRIORITY office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all three
   12-25 renders and all three 12-26 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px ("ASSIGNED
-  TO: DEV", "USE BY: 18:00 TODAY", "1:1 MOVED TO DUCK" on 12-25; 12-23-02 clue ~25 px): make it >= 48 px. (c) a slow push-in on
+  TO: DEV", "USE BY: 18:00 TODAY", "1:1 MOVED TO DUCK" on 12-25; 12-23-02 clue ~25 px; 12-27-01 hook reveal "4,000 FILES
+  CHANGED" ~20 px at ~2 s, i.e. the joke of the hook is unreadable on a phone): make it >= 48 px. (c) a slow push-in on
   every beat longer than 2.5 s (12-25-01 holds the same two-person `talk` frame ~4.7-7.1 s; 12-23-02 ~13 of 25 s on one standing
   shot). (d) framing leftovers: standing ops covers the desk prop; meeting table with 3 people cuts outer arms (12-24-02 boss and
   Dev hands at the edges); "Zzz" cut when Dev has the right seat. (e) `talk` set needs 2-3 wall/prop variants (door with badge
@@ -28,7 +38,9 @@ long-term investments that are specific to it.
   "bank.example", 12-18-03): colour continuation rows of a command green too (remember which original line each wrapped row came
   from, as `hitset` does). (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line `trim` option showing
   "…" + the readable tail, highlighted. (3) the box is drawn at its final height from the first line, so a typing terminal is
-  mostly an empty box (12-22-01, 12-22-03, 12-23-02 ~31.5 s, 12-23-03 ~21 s, 12-25-03 at 13.8 s: one command line in a full-height box): let the box grow with its lines.
+  mostly an empty box (12-22-01, 12-22-03, 12-23-02 ~31.5 s, 12-23-03 ~21 s, 12-25-03 at 13.8 s: one command line in a full-height box): let the box grow with its lines. (4) the opposite on short output:
+  packet 12-26-02 "THE MATH" sits in the top third with ~2/3 of the band empty for ~10 s, 12-26-03 "WHY IT WORKS" the same with a
+  4-line box: centre a short terminal in the band and scale its font up (as the 12-14 fill rule meant) when it has <= 5 rows.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
 - [ ] packet long static beats on half-empty frames: a slow push-in on every scene longer than 4 s would cover all of these, plus
@@ -56,6 +68,14 @@ long-term investments that are specific to it.
 Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-24 (daily review) fact check of the newest renders: packet 12-26 (SOS = no own-carrier network, emergency calls via
+  any carrier; FSPL at 10 m 60.1 dB at 2.4 GHz vs 66.8 dB at 5.2 GHz, 6.7 dB = 4.7x; IoT VLAN/ipaddress lab), nba 12-28 (2009 draft
+  Rubio 5 / Flynn 6 / Curry 7; MVP 2015-16, unanimous 2016; 4,000 threes March 2025 vs Ray Allen 2,973; Finals 2-3-2 1985-2013 = 29
+  Finals, Auerbach 1984, 2-2-1-1-1 from 2014; NBA held ball = jump at the nearest circle, FIBA arrow) and nba 12-29 (Ginóbili 57th pick
+  1999, 4 rings, 6MOY 2008, EuroLeague 2001 + Olympic gold 2004 + NBA title like Bill Bradley, HOF 2022; Hinkle / 1958 orange ball,
+  ABA ball under Mikan 1967; 8-second rule since 2001-02, deflection by the defence = no violation): nothing wrong. nba 12-26-01 cta
+  re-render confirmed. Problem found: nba 12-29-02 duplicates the posted 12-17-01 (new PRIORITY item). No new failed Buffer post (last
+  error 12-17, daily limit). Watch loops: packet 12-26 and nba 12-28-03 stopped after Watch 1 ("not needed").
 - [x] 2026-12-24 (night studio) PRIORITY nba 2026-12-26-01 (Noel rekoru, Buffer post SCHEDULED 12-24 22:14 Belgrade): the cta caption reads "EN Bİ EY
   HİKÂYESİ" for the last ~2 s, because its `say` has the phonetic "En Bi Ey" and the scene has no `show`. Before 12-24 22:00: add
   `"show": "Her gün bir NBA hikâyesi için abone ol."` to the cta of nba/episodes/2026-12-26-01/spec.json, re-render to the SAME path

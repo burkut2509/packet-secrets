@@ -62,3 +62,11 @@ and LOOK at the cta caption frame.
 12-27-03 as hook) and the `balls`-on-parquet picture in 4 (12-26-01, 12-26-03 as hook, 12-27-02, 12-27-03); 12-26-01 and 12-27-02
 both end on the "AKLINDA KALSIN" recap. Use `hoop` only when a height is the point, and each of `hoop`, `balls` and the recap end
 card at most once per day; the opening scene type must differ from the previous 3 Shorts' openings.
+**Never repeat a posted topic (daily review 2026-12-24):** the night studio's 12-29-02 "Basketbol Topu Neden Turuncu?" is the same Short
+as 12-17-01, posted 12-17 (same facts, same three answer options), because nba/topics.json held the topic twice. Before writing a spec,
+grep the titles and topics of ALL earlier nba specs (`grep -h '"title"' nba/episodes/*/spec.json`) and `done` in nba/topics.json for the
+topic's key words (player, record, rule, object); a match means pick another topic. This applies to extra days and reserve drafts too.
+**Same middle every day (daily review 2026-12-24):** 5 of the 6 newest Shorts (12-28-01/02/03, 12-29-01/02) use `list` + a two-card
+`compare` + `stat` before the question; 12-28-01 and 12-28-02 are almost the same sequence (list/compare/stat/compare vs
+compare/list/stat/compare). Per day: `compare` in at most 2 Shorts, `list` in at most 2, and no two Shorts of the day share 3 of their
+first 4 scene types. Use `court`, `player`, `hoop`/`balls` (once a day, see above) or a single big `stat` to vary the middle.
