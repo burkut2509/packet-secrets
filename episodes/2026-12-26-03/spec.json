@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-26-03",
+ "youtube": {
+  "title": "Smart Devices on Their Own Network? Here's Why",
+  "description": "On one flat home network, every device can reach every other one, so a hacked cheap camera or smart plug can scan your laptop and phone. Put smart devices on a guest Wi-Fi or an IoT network (a separate subnet, often a VLAN): they still reach the internet, and the router blocks them from your home devices. Note: casting or local control may need an extra rule, because some apps expect your phone and the device on the same network.\n\n#smarthome #iot #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "network",
+  "hacked",
+  "guest",
+  "blocked",
+  "subnet"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "ONE NETWORK FOR EVERYTHING?",
+   "big": "Same network",
+   "sub": "your smart camera and your laptop",
+   "icon": "camera",
+   "color": "orange",
+   "subColor": "white",
+   "say": "Your smart camera and your laptop share one network. Should they?"
+  },
+  {
+   "type": "journey",
+   "chip": "IF ONE GADGET GETS HACKED",
+   "nodes": [
+    {
+     "icon": "camera",
+     "label": "Cheap camera",
+     "note": "never updated",
+     "color": "pink"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "same network",
+     "color": "white"
+    },
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "note": "reachable",
+     "color": "cyan"
+    },
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "reachable",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "scan",
+    "from": 0.25,
+    "to": 0.85,
+    "color": "pink"
+   },
+   "say": "On one network, every device can reach every other. If a cheap camera that never gets updates is hacked, it can scan your laptop and phone, from inside your home."
+  },
+  {
+   "type": "chain",
+   "chip": "THE FIX",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Home network",
+     "note": "192.168.1.x",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "blocks IoT to home",
+     "color": "white"
+    },
+    {
+     "icon": "camera",
+     "label": "IoT network",
+     "note": "192.168.20.x",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "internet",
+    "from": 0.4,
+    "to": 0.9,
+    "color": "green"
+   },
+   "say": "Put gadgets on their own network: a guest Wi-Fi, or an I o T network on your router. They still reach the internet, but the router keeps them away from your laptop.",
+   "show": "Put gadgets on their own network: a guest Wi-Fi, or an IoT network on your router. They still reach the internet, but the router keeps them away from your laptop."
+  },
+  {
+   "type": "flow",
+   "chip": "SAME SCAN, NOW",
+   "left": {
+    "icon": "camera",
+    "label": "IoT camera",
+    "color": "orange"
+   },
+   "right": {
+    "icon": "laptop",
+    "label": "Your laptop",
+    "color": "cyan"
+   },
+   "wire": "red",
+   "packets": [
+    {
+     "label": "scan",
+     "dir": "right",
+     "at": 0.1,
+     "color": "pink",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "BLOCKED",
+    "at": 0.5,
+    "color": "pink"
+   },
+   "say": "The hacked camera tries the same scan. Blocked."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHY IT WORKS",
+   "title": "packet-secrets lab · lan = 192.168.1.0/24",
+   "lines": [
+    ">>> ip('192.168.1.42') in lan",
+    "True",
+    ">>> ip('192.168.20.7') in lan",
+    "False"
+   ],
+   "highlightLines": [
+    "True",
+    "False"
+   ],
+   "typeUntil": 0.7,
+   "caption": "real output · my lab, Python ipaddress",
+   "say": "Each network is its own subnet. In my lab, the laptop's address is in the home range: true. The camera's dot twenty address is not: false. On the job, that is the line the firewall rule is drawn on.",
+   "show": "Each network is its own subnet. In my lab, the laptop's address is in the home range: True. The camera's .20 address is not: False. On the job, that is the line the firewall rule is drawn on."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Guest Wi-Fi counts too",
+   "say": "Subscribe for more ways to lock down your home network."
+  }
+ ]
+}

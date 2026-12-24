@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-26-02",
+ "youtube": {
+  "title": "Wi-Fi Slow in One Room? It's Not Your Plan",
+  "description": "Fast Wi-Fi in one room and slow Wi-Fi in another is almost never your internet plan: the plan ends at the router. Wi-Fi is radio, and distance, walls, floors, metal, mirrors, water and your neighbors' networks all weaken it. The free-space math from my lab (at 10 m, 5 GHz arrives about 4.7x weaker than 2.4 GHz, before any wall), and what actually helps.\n\n#wifi #homenetwork #mesh #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "walls",
+  "distance",
+  "router",
+  "mesh",
+  "4.7"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "KITCHEN FAST, BEDROOM SLOW",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "in the kitchen",
+     "color": "white"
+    },
+    {
+     "icon": "laptop",
+     "label": "Kitchen",
+     "note": "fast",
+     "color": "green"
+    },
+    {
+     "icon": "phone",
+     "label": "Bedroom",
+     "note": "one bar",
+     "color": "pink"
+    }
+   ],
+   "packet": {
+    "label": "Wi-Fi",
+    "from": 0.1,
+    "to": 0.8,
+    "color": "yellow"
+   },
+   "say": "Fast Wi-Fi in the kitchen, slow in the bedroom? It's not your plan."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT EATS THE SIGNAL",
+   "delays": [
+    0.05,
+    0.25,
+    0.55,
+    0.78
+   ],
+   "items": [
+    {
+     "text": "Distance",
+     "color": "cyan"
+    },
+    {
+     "text": "Walls and floors",
+     "color": "orange"
+    },
+    {
+     "text": "Metal, mirrors, water",
+     "color": "orange"
+    },
+    {
+     "text": "Neighbors' Wi-Fi",
+     "color": "pink"
+    }
+   ],
+   "say": "Wi-Fi is radio. It fades with distance, and every wall and floor takes a bite. Metal, mirrors and water block or bounce it, and your neighbors' networks crowd the same channels."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE MATH",
+   "title": "packet-secrets lab · free-space loss, 10 m",
+   "lines": [
+    ">>> loss(10, 2.4e9)",
+    "60.1",
+    ">>> loss(10, 5.2e9)",
+    "66.8",
+    ">>> round(10 ** (6.7 / 10), 1)",
+    "4.7"
+   ],
+   "highlightLines": [
+    "60.1",
+    "66.8",
+    "4.7"
+   ],
+   "typeUntil": 0.75,
+   "caption": "real output · my lab, loss in dB, no walls",
+   "say": "I ran the free-space formula. At ten meters, with no walls, five gigahertz arrives about four point seven times weaker than two point four. Walls widen the gap.",
+   "show": "I ran the free-space formula. At 10 meters, with no walls, 5 GHz arrives about 4.7 times weaker than 2.4 GHz. Walls widen the gap."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT ACTUALLY HELPS",
+   "delays": [
+    0,
+    0.35
+   ],
+   "left": {
+    "head": "Won't fix it",
+    "color": "orange",
+    "icon": "cloud",
+    "lines": [
+     "Faster internet plan",
+     "Plan ends at the router"
+    ]
+   },
+   "right": {
+    "head": "Fixes it",
+    "color": "green",
+    "icon": "ap",
+    "lines": [
+     "Router high, central, open",
+     "Mesh node halfway",
+     "Cable to a 2nd access point"
+    ]
+   },
+   "say": "A faster plan won't fix it, because the plan ends at the router. Move the router high and central, out of cabinets, or add a mesh node halfway. On the job, I measure signal in the weak room before changing anything."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more home network secrets."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Review 2026-12-26-01 "SOS Only on iPhone? What It Really Means" (46.2 s)
+Sequence: title, compare, journey, list, flow, cta(recap). No terminal (cellular registration can't be shown with real lab output here).
+- Watch 1 (final render; 14 frames 0.3-45.9 s + faster-whisper transcript): hook "SOS" + phone on screen at 0.3 s, question by 4.3 s; BARS card full from 4.3 s, SOS card fills at ~9 s on "SOS means you're not"; journey packet reaches the carrier with the red X on "registration fails" (~23-25 s); list rows land on their words (27-35 s); flow "register?/OK/Bars back" on the airplane-mode tip (35.6-42.8 s); recap end card clean, SUBSCRIBE. Transcript matches the script word for word. Captions: "THROUGH ANY", "OR THERE'S A" chunk endings (open renderer item, not spec). No changes needed.
+- Watch 2: not needed (nothing to fix after watch 1).
+Facts: SOS/SOS only = not connected to your carrier's network, emergency calls possible via other carriers (Apple support wording); causes and airplane-mode rescan are standard.

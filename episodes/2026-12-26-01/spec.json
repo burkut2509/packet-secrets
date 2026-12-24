@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-26-01",
+ "youtube": {
+  "title": "SOS Only on iPhone? What It Really Means",
+  "description": "SOS (or SOS only) in your iPhone's status bar means it isn't connected to your carrier's network, but emergency calls can still go through any carrier's tower in range. How your phone finds a tower and registers with your SIM, the four usual causes, and the first thing I try: airplane mode on for ten seconds, then off.\n\n#iphone #sos #cellular #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "sos",
+  "carrier",
+  "emergency",
+  "register",
+  "airplane"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NO BARS?",
+   "big": "SOS",
+   "sub": "where your bars should be",
+   "icon": "phone",
+   "color": "pink",
+   "subColor": "white",
+   "say": "Your iPhone shows SOS instead of bars. What does that mean?"
+  },
+  {
+   "type": "compare",
+   "chip": "BARS VS SOS",
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Bars",
+    "color": "green",
+    "icon": "phone",
+    "lines": [
+     "On your carrier's network",
+     "Calls, texts, data"
+    ]
+   },
+   "right": {
+    "head": "SOS",
+    "color": "pink",
+    "icon": "phone",
+    "lines": [
+     "Not on your carrier",
+     "Emergency calls only",
+     "Via any carrier's tower"
+    ]
+   },
+   "say": "Bars mean you're on your carrier's network: calls, texts and data. SOS means you're not. But emergency calls still work, through any carrier's tower that can hear you."
+  },
+  {
+   "type": "journey",
+   "chip": "HOW YOUR PHONE GETS ON",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "scans for towers",
+     "color": "cyan"
+    },
+    {
+     "icon": "ap",
+     "label": "Cell tower",
+     "note": "which network?",
+     "color": "white"
+    },
+    {
+     "icon": "server",
+     "label": "Your carrier",
+     "note": "checks your SIM",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "SIM ID",
+    "from": 0.1,
+    "to": 0.7,
+    "color": "yellow",
+    "stop": 2
+   },
+   "say": "Your phone scans for towers and reads which network each one belongs to. It needs your carrier's network, so it can register with your SIM. If it only finds other carriers, or registration fails, you get SOS."
+  },
+  {
+   "type": "list",
+   "chip": "WHY IT HAPPENS",
+   "delays": [
+    0.05,
+    0.3,
+    0.55,
+    0.75
+   ],
+   "items": [
+    {
+     "text": "Outside your carrier's coverage",
+     "color": "cyan"
+    },
+    {
+     "text": "Abroad with roaming off",
+     "color": "cyan"
+    },
+    {
+     "text": "Carrier outage",
+     "color": "orange"
+    },
+    {
+     "text": "SIM or plan problem",
+     "color": "pink"
+    }
+   ],
+   "say": "Usually you're outside your carrier's coverage, abroad with roaming off, caught in a carrier outage, or there's a problem with your SIM or plan."
+  },
+  {
+   "type": "flow",
+   "chip": "WHAT I TRY FIRST",
+   "left": {
+    "icon": "phone",
+    "label": "Your phone",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "ap",
+    "label": "Cell tower",
+    "color": "white"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "register?",
+     "dir": "right",
+     "at": 0.15,
+     "color": "yellow"
+    },
+    {
+     "label": "OK",
+     "dir": "left",
+     "at": 0.55,
+     "color": "green"
+    }
+   ],
+   "result": {
+    "text": "Bars back",
+    "at": 0.8,
+    "color": "green"
+   },
+   "say": "On the job, my first step: airplane mode on for ten seconds, then off. The phone rescans and registers fresh."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "SOS = not on your carrier",
+    "Emergency calls still work",
+    "Airplane mode forces a rescan"
+   ],
+   "say": "Subscribe for more of what your phone is really doing."
+  }
+ ]
+}

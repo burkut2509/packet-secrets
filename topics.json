@@ -321,6 +321,24 @@
    "id": "2026-12-25-01",
    "title": "DNS_PROBE_FINISHED_NXDOMAIN? What It Means",
    "topic": "What 'DNS_PROBE_FINISHED_NXDOMAIN' means in Chrome (the name has no answer)"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2026-12-26-03",
+   "title": "Smart Devices on Their Own Network? Here's Why",
+   "topic": "Why your smart TV / IoT devices should be on a separate network"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2026-12-26-02",
+   "title": "Wi-Fi Slow in One Room? It's Not Your Plan",
+   "topic": "Why Wi-Fi is slow in one room (2.4 vs 5 GHz, walls, distance)"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2026-12-26-01",
+   "title": "SOS Only on iPhone? What It Really Means",
+   "topic": "Why your phone says 'No SIM' or 'SOS only' (how your phone finds a cell tower)"
   }
  ],
  "backlog": [
@@ -337,20 +355,8 @@
    "keyword": "http3 quic"
   },
   {
-   "topic": "Why your smart TV / IoT devices should be on a separate network",
-   "keyword": "iot network separate"
-  },
-  {
-   "topic": "Why Wi-Fi is slow in one room (2.4 vs 5 GHz, walls, distance)",
-   "keyword": "wifi slow in one room"
-  },
-  {
    "topic": "What 'Weak Security' on your iPhone Wi-Fi means (WPA/TKIP warning)",
    "keyword": "weak security wifi iphone"
-  },
-  {
-   "topic": "Why your phone says 'No SIM' or 'SOS only' (how your phone finds a cell tower)",
-   "keyword": "sos only iphone"
   },
   {
    "topic": "What your router's blinking lights actually mean (WAN, LAN, Wi-Fi LEDs)",
@@ -375,6 +381,18 @@
   {
    "topic": "What 'Your connection is not private' really means (expired or wrong certificate)",
    "keyword": "your connection is not private"
+  },
+  {
+   "topic": "Why your phone's location works without GPS (Wi-Fi and cell tower positioning)",
+   "keyword": "location without gps"
+  },
+  {
+   "topic": "Why Zoom says 'Your internet connection is unstable' (jitter and packet loss, not speed)",
+   "keyword": "zoom unstable internet connection"
+  },
+  {
+   "topic": "How Wi-Fi on a plane works (satellite vs air-to-ground, why it's slow)",
+   "keyword": "how does wifi work on a plane"
   }
  ]
 }
