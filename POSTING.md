@@ -511,3 +511,12 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Backlog skips: Duncan, Goaltending-Neden, Ben Wallace, Pistons 186-184 (7-day spacing); Wembanyama/12-min/6-foul/Westbrook (unchanged reasons). 4 new topics added.
 - Org: 9/10 scheduled after this run. Next nba run: target 12-26, >= 22:38 (24 h 10 min after 12-25 22:28).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-24 (night studio, Thu 12-24 ~05:55): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 -> extra day for nba1o1, target day 2026-12-26 (first day without an nba post).
+  New Shorts in nba/episodes/2026-12-29-0x. Org had 9/10 scheduled posts ("never queue more than 9"), so all three are Buffer DRAFTS:
+  01 "Manu Ginóbili: 57. Sıradan Şöhretler Müzesi'ne" -> draft carries dueAt 12-26 22:39 (limit 22:38 = 24 h 10 min after 12-25 22:28).
+  02 "Basketbol Topu Neden Turuncu? Önce Kahverengiydi" and 03 "Geri Saha Kuralı: Top Orta Çizgiden Geri Dönerse?" = reserve drafts (no dueAt).
+- As on 12-22..12-24, the nba daily run will probably make its own 12-26 day; the night studio's extra days stay reserves while the org sits at 9/10.
+- Same run: nba 12-26-01 (scheduled 12-24 22:14) re-rendered to the same path with the fixed cta caption ("BİR NBA HİKÂYESİ"), 28.6 s (was 29.3); Buffer post untouched.
+- vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
