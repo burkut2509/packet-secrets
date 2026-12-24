@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-28-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA Finalleri Neden 29 Yıl 2-3-2 Oynandı?",
+  "categoryId": "17",
+  "description": "Final için hangisi daha adil: eski 2-3-2 mi, yeni 2-2-1-1-1 mi, tarafsız saha mı? Yorumlara yaz.\n\n1985'ten 2013'e kadar NBA Finalleri 2-3-2 düzeniyle oynandı: ilk 2 maç iyi dereceli takımın evinde, sonraki 3 maç rakipte, son 2 maç yine iyi dereceli takımda. Sebep yolculuktu: Celtics başkanı Red Auerbach, Lakers'la oynanan finallerdeki uzun uçuşlardan şikâyet etmişti. Ama iyi dereceli takım 8 güne kadar evinden uzak kalabiliyordu; takım sahipleri Ekim 2013'te oy birliğiyle karar verdi ve 2014'ten beri Finaller de play-off'un geri kalanı gibi 2-2-1-1-1.\n\n#nba #basketbol #shorts #nbafinals #celtics"
+ },
+ "highlight": [
+  "yolculuk",
+  "yirmi",
+  "sekiz",
+  "iki",
+  "dört",
+  "adil"
+ ],
+ "sources": [
+  "https://www.espn.com/nba/story/_/id/9867672/nba-owners-unanimously-vote-change-finals-format",
+  "https://www.si.com/nba/2013/10/23/nba-finals-format-david-stern-adam-silver-board-of-governors",
+  "https://www.foxnews.com/sports/nba-considering-changing-nba-finals-back-to-2-2-1-1-1-format",
+  "https://www.dallasnews.com/sports/mavericks/2013/10/23/nba-getting-rid-of-2-3-2-finals-format-change-begins-this-season/"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NBA FİNALLERİ",
+   "left": {
+    "head": "1985-2013",
+    "big": "2-3-2",
+    "lines": [
+     "29 final"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "2014'TEN BERİ",
+    "big": "2-2-1-1-1",
+    "lines": [
+     "bugünkü düzen"
+    ],
+    "color": "orange"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.1
+   ],
+   "say": "En Bi Ey Finalleri yirmi dokuz yıl neden iki, üç, iki oynandı?",
+   "show": "NBA Finalleri 29 yıl neden 2-3-2 oynandı?"
+  },
+  {
+   "type": "list",
+   "chip": "2-3-2 NEDİR?",
+   "items": [
+    {
+     "text": "1. ve 2. maç: iyi derecelide",
+     "color": "orange"
+    },
+    {
+     "text": "3., 4. ve 5. maç: rakipte",
+     "color": "blue"
+    },
+    {
+     "text": "6. ve 7. maç: yine iyi derecelide",
+     "color": "orange"
+    }
+   ],
+   "delays": [
+    0,
+    0.33,
+    0.66
+   ],
+   "say": "İlk iki maç iyi dereceli takımın evinde oynanır. Sonraki üç maç rakipte, son iki maç yine evde.",
+   "show": "İlk 2 maç iyi dereceli takımın evinde oynanır. Sonraki 3 maç rakipte, son 2 maç yine evde."
+  },
+  {
+   "type": "stat",
+   "chip": "SEBEP: YOLCULUK",
+   "name": "RED AUERBACH",
+   "sub": "Boston Celtics başkanı",
+   "items": [
+    {
+     "value": "1984",
+     "label": "uzun uçuşlardan şikâyet",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "1985",
+     "label": "Finaller 2-3-2 oldu",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2",
+     "label": "şehir değişikliği, 7 maçta",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Sebep yolculuktu. Seltiks başkanı Red Aurbah, Leykırs finallerindeki uzun uçuşlardan şikâyet etti.",
+   "show": "Sebep yolculuktu. Celtics başkanı Red Auerbach, Lakers finallerindeki uzun uçuşlardan şikâyet etti.",
+   "delays": [
+    0,
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "compare",
+   "chip": "AMA BİR SORUN VARDI",
+   "left": {
+    "head": "İYİ DERECELİ",
+    "big": "8 GÜN",
+    "lines": [
+     "evinden uzak"
+    ],
+    "color": "pink"
+   },
+   "right": {
+    "head": "EKİM 2013",
+    "big": "OY BİRLİĞİ",
+    "lines": [
+     "2014'ten itibaren",
+     "2-2-1-1-1"
+    ],
+    "color": "green"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Ama iyi dereceli takım, bazen sekiz gün evinden uzak kalıyordu. İki bin on dörtte eski düzene dönüldü.",
+   "show": "Ama iyi dereceli takım, bazen 8 gün evinden uzak kalıyordu. 2014'te eski düzene dönüldü."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Final için hangisi daha adil?",
+   "options": [
+    {
+     "label": "Eski",
+     "note": "2-3-2"
+    },
+    {
+     "label": "Yeni",
+     "note": "2-2-1-1-1"
+    },
+    {
+     "label": "Tarafsız saha",
+     "note": "tek şehir"
+    }
+   ],
+   "say": "Hangisi daha adil? Eski mi, yeni mi, tarafsız saha mı?",
+   "show": "Hangisi daha adil? Eski mi, yeni mi, tarafsız saha mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "1985-2013: 2-3-2",
+    "Sebep: yolculuk",
+    "2014'ten beri: 2-2-1-1-1"
+   ],
+   "say": "Basketbolun perde arkası için abone ol."
+  }
+ ]
+}

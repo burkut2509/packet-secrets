@@ -398,6 +398,27 @@
    "topic": "İlk basketbol maçı neden 9'a 9? (18 öğrenci, kurallarda oyuncu sayısı yok; 5'e 5 1897)",
    "id": "2026-12-27-03",
    "title": "İlk Basketbol Maçı Neden 9'a 9 Oynandı?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Stephen Curry: 2009 draftında 7. sıra, üçlük rekoru",
+   "date": "2026-12-24",
+   "id": "2026-12-28-01",
+   "title": "Steph Curry: Minnesota Onu Bir Gecede 2 Kez Geçti"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA Finalleri neden 1985-2013 arası 2-3-2 oynandı, 2014'te neden 2-2-1-1-1'e dönüldü?",
+   "date": "2026-12-24",
+   "id": "2026-12-28-02",
+   "title": "NBA Finalleri Neden 29 Yıl 2-3-2 Oynandı?"
+  },
+  {
+   "format": "Kural",
+   "topic": "Hava atışı (jump ball): NBA'de neden top sırası oku yok?",
+   "date": "2026-12-24",
+   "id": "2026-12-28-03",
+   "title": "Hava Atışı Kuralı: İki Oyuncu Topu Tutarsa?"
   }
  ],
  "backlog": [
@@ -419,7 +440,7 @@
   {
    "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
-   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days)"
+   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days); 2026-12-24: skipped (7-day spacing rule)"
   },
   {
    "format": "Neden?",
@@ -429,22 +450,12 @@
   {
    "format": "Neden?",
    "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
-   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27)"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Stephen Curry: 2009 draftında 7. sıra, üçlük rekoru",
-   "note": "added 2026-12-21; re-check career 3PM same day"
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule)"
   },
   {
    "format": "Rekor",
    "topic": "En çok sayılı maç: Pistons 186-184 Nuggets (1983, 3 uzatma)",
-   "note": "added 2026-12-22; avoid within 7 days of the Grizzlies 152-79 Short"
-  },
-  {
-   "format": "Kural",
-   "topic": "Hava atışı (jump ball): NBA'de neden top sırası oku yok?",
-   "note": "added 2026-12-22; needs rulebook source"
+   "note": "added 2026-12-22; avoid within 7 days of the Grizzlies 152-79 Short; 2026-12-24: skipped (7-day spacing rule)"
   },
   {
    "format": "Neden?",
@@ -454,7 +465,27 @@
   {
    "format": "Oyuncu",
    "topic": "Ben Wallace: draft edilmeden 4 Yılın Savunmacısı",
-   "note": "added 2026-12-23; not within 7 days of the Mutombo Short (same DPOY record)"
+   "note": "added 2026-12-23; not within 7 days of the Mutombo Short (same DPOY record); 2026-12-24: skipped (7-day spacing rule)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Manu Ginóbili: 1999 draftında 57. sıradan 4 şampiyonluk ve Hall of Fame",
+   "note": "added 2026-12-24; verify pick number, titles, HOF year (2 sources)"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Kevin Garnett: 1995'te liseden doğrudan NBA'e (20 yıl sonra ilk)",
+   "note": "added 2026-12-24; verify the '20 years' claim and draft pick"
+  },
+  {
+   "format": "Kural",
+   "topic": "Geri alan ihlali (backcourt): top orta çizgiyi geçince neden geri dönemez?",
+   "note": "added 2026-12-24; NBA rulebook Rule 4/10 source"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA All-Star maçı formatı neden sık sık değişiyor? (Elam ending, takım seçimi)",
+   "note": "added 2026-12-24; verify the current format the same day"
   }
  ]
 }

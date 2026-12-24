@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-28-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Steph Curry: Minnesota Onu Bir Gecede 2 Kez Geçti",
+  "categoryId": "17",
+  "description": "Tüm zamanların en iyi üçlükçüsü kim: Curry mi, Ray Allen mı, Bird mü? Yorumlara yaz.\n\n2009 draftında Minnesota Timberwolves 5. ve 6. sırada iki oyun kurucu seçti: Ricky Rubio ve Jonny Flynn. Stephen Curry 7. sırada Golden State'e gitti. Sonra 4 şampiyonluk ve 2 MVP kazandı; 2016'da oy birliğiyle seçilen ilk MVP oldu. Aralık 2021'de Ray Allen'ı geçerek en çok üçlük atan oyuncu oldu, Mart 2025'te de 4.000 üçlüğe ulaşan ilk oyuncu.\n\n#nba #basketbol #shorts #stephcurry #warriors"
+ },
+ "highlight": [
+  "iki",
+  "yedinci",
+  "dört",
+  "MVP",
+  "üçlük",
+  "ilk"
+ ],
+ "sources": [
+  "https://www.cbsnews.com/amp/minnesota/news/minnesota-timberwolves-david-kahn-nba-draft-steph-curry",
+  "https://amp.foxsports.com/stories/nba/passing-on-steph-curry-twice-continues-to-haunt-the-timberwolves",
+  "https://www.nbcnewyork.com/news/sports/Point-Guards-Rule-the-2009-NBA-Draft.html",
+  "https://www.nba.com/news/10-milestone-moments-in-stephen-currys-nba-career",
+  "https://www.skysports.com/nba/news/12040/12493594/stephen-curry-a-dozen-key-milestones-in-legendary-shooters-nba-career",
+  "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Stephen_Curry",
+  "https://www.nba.com/news/stephen-curry-set-to-become-first-player-to-reach-4000-career-3-pointers-made"
+ ],
+ "scenes": [
+  {
+   "type": "list",
+   "chip": "2009 DRAFTI",
+   "items": [
+    {
+     "text": "5. sıra: Ricky Rubio (MIN)",
+     "color": "blue"
+    },
+    {
+     "text": "6. sıra: Jonny Flynn (MIN)",
+     "color": "blue"
+    },
+    {
+     "text": "7. sıra: Steph Curry (GSW)",
+     "color": "orange"
+    }
+   ],
+   "say": "Minesota, Stef Köri'yi bir gecede iki kez geçti.",
+   "show": "Minnesota, Steph Curry'yi bir gecede iki kez geçti."
+  },
+  {
+   "type": "compare",
+   "chip": "İKİ HAK, İKİ OYUN KURUCU",
+   "left": {
+    "head": "MINNESOTA",
+    "big": "5 + 6",
+    "lines": [
+     "Rubio",
+     "Flynn"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "GOLDEN STATE",
+    "big": "7",
+    "lines": [
+     "Curry"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Beşinci ve altıncı sırada iki oyun kurucu aldılar: Rubio ve Flin. Yedinci sırada Köri, Golden Steyt'e gitti.",
+   "show": "5. ve 6. sırada iki oyun kurucu aldılar: Rubio ve Flynn. 7. sırada Curry, Golden State'e gitti."
+  },
+  {
+   "type": "stat",
+   "chip": "SONRASI",
+   "name": "STEPH CURRY",
+   "sub": "Golden State Warriors",
+   "items": [
+    {
+     "value": "4",
+     "label": "şampiyonluk",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2",
+     "label": "MVP: 2015 ve 2016",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1.",
+     "label": "oy birliğiyle MVP",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Sonra dört şampiyonluk ve iki MVP kazandı. İki bin on altıda oy birliğiyle seçilen ilk MVP oldu.",
+   "show": "Sonra 4 şampiyonluk ve 2 MVP kazandı. 2016'da oy birliğiyle seçilen ilk MVP oldu."
+  },
+  {
+   "type": "compare",
+   "chip": "ÜÇLÜK REKORU",
+   "left": {
+    "head": "RAY ALLEN",
+    "big": "2.973",
+    "lines": [
+     "eski rekor"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "CURRY",
+    "big": "4.000",
+    "lines": [
+     "Mart 2025",
+     "bir ilk"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "İki bin yirmi birde Rey Allen'ı geçti. İki bin yirmi beş yılında da dört bin üçlüğe ulaşan ilk oyuncu oldu.",
+   "show": "2021'de Ray Allen'ı geçti. 2025 yılında da 4000 üçlüğe ulaşan ilk oyuncu oldu."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi üçlükçü kim?",
+   "options": [
+    "Curry",
+    "Ray Allen",
+    "Bird"
+   ],
+   "say": "En iyi üçlükçü kim? Köri mi, Rey Allen mı, Börd mü?",
+   "show": "En iyi üçlükçü kim? Curry mi, Ray Allen mı, Bird mü?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Curry mi, Ray Allen mı, Bird mü?",
+   "say": "Her gün bir basketbol efsanesi için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# Review — 2026-12-28-01 (nba daily run 2026-12-24, target day 2026-12-25)
+- Preview: list hook (5./6./7. pick) all rows on by 0.5 s; compare/stat/compare/question/side end card fit, nothing cut off. 33.0 s.
+- Watch 1 (final 33.0 s; check_audio): WER 0.16 FAIL — ASR wrote "Carey" for "Kerri", "shooter" for "şutör", "Clay" for "Kley", "Minna Sota". Fix: "Köri", "Minesota", question -> "En iyi üçlükçü kim? Curry / Ray Allen / Bird", "2025 yılında", CTA "basketbol efsanesi".
+- Watch 2 (final 34.1 s; frames 0.3/1/4/7/10/13/16/19/22/25.5/28.5/32.5 + check_audio): WER 0.08 pass. Hook 0.3 s: three picks on screen; right card lights on "Golden State"; stat rows light on 4 / 2 / ilk; record cards 2.973 then 4.000; question cards light per name; side end card with bubble. Nothing to fix -> no watch 3.
+- Facts (2 sources each): Wolves 5th+6th = Rubio, Flynn (CBS, Fox Sports); Curry 7th (NBA.com x2, Sky); 4 titles (Wikipedia achievements list, Sky); MVP 2015/2016, first unanimous (NBA.com, Sky); passed Ray Allen Dec 14 2021 with 2,974th three -> Allen 2,973 (Sky, SI/NBA.com tracker); first to 4,000 threes March 2025 (NBA.com, Wikipedia). No live career total quoted.
+- No "takip" in spec; end card ABONE OL + @nba1o1tr.

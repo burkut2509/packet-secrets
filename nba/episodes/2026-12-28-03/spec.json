@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-28-03",
+ "lang": "tr",
+ "format": "Kural",
+ "youtube": {
+  "title": "Hava Atışı Kuralı: İki Oyuncu Topu Tutarsa?",
+  "categoryId": "17",
+  "description": "Hava atışında en iyisi kim: Wemby mi, Gobert mi, Giannis mi? Yorumlara yaz.\n\nNBA'de iki rakip oyuncu topu aynı anda sıkıca tutarsa (held ball), hakem en yakın çemberde o iki oyuncu arasında hava atışı yaptırır. FIBA maçlarında ise ilk hava atışından sonra hava atışı yok: masadaki top sırası oku topu sırayla bir takıma verir. NBA'de hava atışı maçın başında, her uzatmanın başında ve top arada kaldığında yapılır; 2., 3. ve 4. çeyrek sırayla kenar atışıyla başlar.\n\n#nba #basketbol #shorts #basketbolkurallari #fiba"
+ },
+ "highlight": [
+  "hava",
+  "atışı",
+  "çemberde",
+  "ok",
+  "sırayla"
+ ],
+ "sources": [
+  "https://official.nba.com/rule-no-6-putting-ball-in-play-live-dead-ball",
+  "https://en.wikipedia.org/wiki/Jump_ball",
+  "https://hoopsaddict.com/possession-arrow-in-basketball/"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "TOP ARADA KALDI",
+   "players": [
+    {
+     "x": 0.44,
+     "y": 0.62,
+     "team": "a",
+     "label": "8",
+     "ball": true
+    },
+    {
+     "x": 0.56,
+     "y": 0.62,
+     "team": "b",
+     "label": "21"
+    },
+    {
+     "x": 0.25,
+     "y": 0.35,
+     "team": "b",
+     "label": "4"
+    },
+    {
+     "x": 0.78,
+     "y": 0.4,
+     "team": "a",
+     "label": "10"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.68,
+      0.62
+     ],
+     "to": [
+      0.58,
+      0.62
+     ],
+     "at": 0.0,
+     "color": "yellow"
+    },
+    {
+     "from": [
+      0.32,
+      0.62
+     ],
+     "to": [
+      0.42,
+      0.62
+     ],
+     "at": 0.0,
+     "color": "yellow"
+    }
+   ],
+   "label": "İKİSİ DE TUTUYOR: TOP KİMİN?",
+   "labelColor": "yellow",
+   "say": "İki oyuncu topu aynı anda tuttu. En Bi Ey'de top kimin?",
+   "show": "İki oyuncu topu aynı anda tuttu. NBA'de top kimin?"
+  },
+  {
+   "type": "court",
+   "chip": "NBA KURAL 6",
+   "players": [
+    {
+     "x": 0.44,
+     "y": 0.62,
+     "team": "a",
+     "label": "8",
+     "to": [
+      0.42,
+      0.475
+     ],
+     "at": 0.05,
+     "travel": 1.0
+    },
+    {
+     "x": 0.56,
+     "y": 0.62,
+     "team": "b",
+     "label": "21",
+     "to": [
+      0.58,
+      0.475
+     ],
+     "at": 0.05,
+     "travel": 1.0
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.5
+     ],
+     "to": [
+      0.5,
+      0.3
+     ],
+     "at": 0.45,
+     "color": "orange"
+    }
+   ],
+   "label": "EN YAKIN ÇEMBERDE HAVA ATIŞI",
+   "labelColor": "orange",
+   "say": "Hakem hava atışı yaptırır. Hem de en yakın çemberde, o iki oyuncu arasında.",
+   "show": "Hakem hava atışı yaptırır. Hem de en yakın çemberde, o iki oyuncu arasında."
+  },
+  {
+   "type": "compare",
+   "chip": "FIBA'DA FARKLI",
+   "left": {
+    "head": "NBA",
+    "big": "HAVA",
+    "lines": [
+     "atışı:",
+     "iki oyuncu zıplar"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "FIBA",
+    "big": "OK",
+    "lines": [
+     "top sırayla",
+     "bir takıma"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.4
+   ],
+   "say": "Fiba maçlarında ise hava atışı yok. Masadaki ok, topu sırayla bir takıma verir.",
+   "show": "FIBA maçlarında ise hava atışı yok. Masadaki ok, topu sırayla bir takıma verir."
+  },
+  {
+   "type": "list",
+   "chip": "NBA'DE HAVA ATIŞI",
+   "items": [
+    {
+     "text": "Maçın başında",
+     "color": "orange"
+    },
+    {
+     "text": "Her uzatmanın başında",
+     "color": "yellow"
+    },
+    {
+     "text": "Top arada kalınca",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0,
+    0.25,
+    0.5
+   ],
+   "say": "En Bi Ey'de hava atışı maçın başında, her uzatmada ve top arada kalınca yapılır.",
+   "show": "NBA'de hava atışı maçın başında, her uzatmada ve top arada kalınca yapılır."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Hava atışında en iyisi kim?",
+   "options": [
+    "Wemby",
+    "Gobert",
+    "Giannis"
+   ],
+   "say": "En iyisi kim? Vembi mi, Gober mi, Yanis mi?",
+   "show": "En iyisi kim? Wemby mi, Gobert mi, Giannis mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Her gün bir kural öğrenmek için abone ol."
+  }
+ ]
+}
