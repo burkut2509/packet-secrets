@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-27-03",
+ "youtube": {
+  "title": "Every Ticket Urgent? I Marked Mine Not Urgent",
+  "description": "Dev's ticket sat for three weeks, so he marked it urgent. Then everyone did. So he tried the opposite.\n\n#officehumor #itsupport #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "TICKET:",
+     "3",
+     "WEEKS",
+     "OPEN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Three weeks. Still open.",
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "MARK",
+     "IT",
+     "URGENT"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Just mark it urgent. Works every time."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:04",
+   "coffee": 1,
+   "sfx": [
+    "typing",
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "URGENT\nFIXED: 4 MIN",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "4",
+     "MINUTES!"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Four minutes!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "11:00",
+   "board": [
+    "EVERY TICKET:",
+    "URGENT",
+    "URGENT",
+    "URGENT"
+   ],
+   "sfx": [
+    "alarm"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "47",
+     "URGENT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Forty-seven urgent tickets? Then nothing is urgent!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "14:00",
+   "coffee": 2,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "NOT\nURGENT",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NOT",
+     "URGENT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine. Then mine is not urgent."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "14:01",
+   "coffee": 2,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "FIXED:\n1 MIN",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "1",
+     "MINUTE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Not urgent? Suspicious. Fixed it in one minute."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "16:00",
+   "board": [
+    "EVERY TICKET:",
+    "NOT URGENT",
+    "NOT URGENT",
+    "NOT URGENT"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "61",
+     "NOT",
+     "URGENT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Sixty-one tickets. Not urgent."
+    },
+    {
+     "who": "dev",
+     "text": "Mine says medium now. Subscribe."
+    }
+   ]
+  }
+ ]
+}

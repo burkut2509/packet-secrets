@@ -259,6 +259,21 @@
    "premise": "Dev labels his stapler; it still disappears every week",
    "date": "2026-12-26",
    "title": "My Stapler Keeps Disappearing (Found the Thief)"
+  },
+  {
+   "premise": "Dev's 'small' commit message: 'minor fix' for 4,000 changed lines",
+   "date": "2026-12-27",
+   "title": "Commit Said Minor Fix. 4,000 Files Changed"
+  },
+  {
+   "premise": "A misheard 'I quit (sugar)' at stand-up turns into a farewell party",
+   "date": "2026-12-27",
+   "title": "Said I Quit Sugar at Stand-Up. HR Heard I Quit"
+  },
+  {
+   "premise": "the 'urgent' sticker that makes every ticket urgent",
+   "date": "2026-12-27",
+   "title": "Every Ticket Urgent? I Marked Mine Not Urgent"
   }
  ],
  "backlog": [
@@ -272,9 +287,10 @@
   "The 'camera on' all-hands where Dev's cat attends instead",
   "Dev's 'two-minute' standup update becomes a TED talk by the boss",
   "The 'reply by EOD' email sent at 11:58 PM",
-  "Dev's 'small' commit message: 'minor fix' for 4,000 changed lines",
-  "the 'urgent' sticker that makes every ticket urgent",
   "Dev's laptop fan sounds like a jet engine every time he shares his screen",
-  "The farewell card for a coworker who isn't actually leaving"
+  "The farewell card for a coworker who isn't actually leaving",
+  "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
+  "Dev's dark-mode IDE vs the boss who thinks the screen is off",
+  "The office kettle with a passive-aggressive sign-up sheet"
  ]
 }

@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-27-01",
+ "youtube": {
+  "title": "Commit Said Minor Fix. 4,000 Files Changed",
+  "description": "Dev pushed one tiny fix: the company name had a typo, everywhere. The boss said the typo was the brand. Then the boss had an idea.\n\n#officehumor #programmerhumor #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "coffee": 1,
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "COMMIT:\nMINOR FIX",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "TINY",
+     "FIX"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "One tiny fix.",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:02",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "4,000 FILES\nCHANGED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "4,000",
+     "FILES?!"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Four thousand files?!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:03",
+   "coffee": 1,
+   "laptop": {
+    "mode": "text",
+    "text": "SYNERGEE\nTO SYNERGY",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "WAS",
+     "A",
+     "TYPO"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Our company name had a typo. Everywhere."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "plant": "alive",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "SYNERGEE",
+     "IS",
+     "THE",
+     "BRAND"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "It's Synergee. Double E. That's the brand!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:15",
+   "coffee": 2,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "ALREADY\nLIVE",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "phone",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "ALREADY",
+     "LIVE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Why does every invoice say Synergy?"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "plant": "alive",
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "HIS",
+     "IDEA"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Synergy. Looks better. My idea! Let's rebrand."
+    },
+    {
+     "who": "dev",
+     "text": "Your idea. Subscribe."
+    }
+   ]
+  }
+ ]
+}

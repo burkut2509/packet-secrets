@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-27-02",
+ "youtube": {
+  "title": "Said I Quit Sugar at Stand-Up. HR Heard I Quit",
+  "description": "Dev told stand-up he quit. Sugar. Nobody heard the second word. They ate his farewell cake anyway.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "15:00",
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "BYE, DEV!",
+    "We'll miss you"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "FAREWELL",
+     "PARTY?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "We'll miss you!",
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:00",
+   "board": [
+    "BYE, DEV!",
+    "We'll miss you"
+   ],
+   "lineStart": 0.1,
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "I'M",
+     "NOT",
+     "LEAVING!"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Miss me? I'm not leaving!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:01",
+   "board": [
+    "STAND-UP, 9:00",
+    "Dev: I quit"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "sad"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "\"I",
+     "QUIT\""
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "You said, I quit. At stand-up."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "I",
+     "QUIT",
+     "SUGAR!"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I said I quit sugar!"
+    },
+    {
+     "who": "coworker",
+     "text": "Oh. Well. We ate your cake."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "15:20",
+   "coffee": 1,
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "BADGE:\nDISABLED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "BADGE:",
+     "OFF"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "My badge?!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "15:30",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "INTERN\nDEV",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "REHIRED:",
+     "INTERN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Good news. HR rehired you. As an intern."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "15:31",
+   "coffee": 1,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "INTERN CAKE:\nNO",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "CAKE",
+     "FOR",
+     "INTERNS?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Do interns get cake?"
+    },
+    {
+     "who": "boss",
+     "text": "No. Subscribe."
+    }
+   ]
+  }
+ ]
+}
