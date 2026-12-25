@@ -339,6 +339,24 @@
    "id": "2026-12-26-01",
    "title": "SOS Only on iPhone? What It Really Means",
    "topic": "Why your phone says 'No SIM' or 'SOS only' (how your phone finds a cell tower)"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "2026-12-27-02",
+   "title": "Weak Security on iPhone Wi-Fi? What It Means",
+   "topic": "What 'Weak Security' on your iPhone Wi-Fi means (WPA/TKIP warning)"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "2026-12-27-03",
+   "title": "Router Lights: Which One Means No Internet?",
+   "topic": "What your router's blinking lights actually mean (WAN, LAN, Wi-Fi LEDs)"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "2026-12-27-01",
+   "title": "How Wi-Fi on a Plane Works (and Why It's Slow)",
+   "topic": "How Wi-Fi on a plane works (satellite vs air-to-ground, why it's slow)"
   }
  ],
  "backlog": [
@@ -353,14 +371,6 @@
   {
    "topic": "HTTP/3 and QUIC: why the web moved to UDP",
    "keyword": "http3 quic"
-  },
-  {
-   "topic": "What 'Weak Security' on your iPhone Wi-Fi means (WPA/TKIP warning)",
-   "keyword": "weak security wifi iphone"
-  },
-  {
-   "topic": "What your router's blinking lights actually mean (WAN, LAN, Wi-Fi LEDs)",
-   "keyword": "router lights meaning"
   },
   {
    "topic": "Why your phone forgets the Wi-Fi password after a router swap (SSID + password + security type must match)",
@@ -391,8 +401,16 @@
    "keyword": "zoom unstable internet connection"
   },
   {
-   "topic": "How Wi-Fi on a plane works (satellite vs air-to-ground, why it's slow)",
-   "keyword": "how does wifi work on a plane"
+   "topic": "Why your Wi-Fi password works on your laptop but not your smart TV (WPA3-only, 5 GHz-only, hidden SSID)",
+   "keyword": "tv wont connect to wifi"
+  },
+  {
+   "topic": "What 'No Internet, Secured' on Windows actually checks (the NCSI test page)",
+   "keyword": "no internet secured windows"
+  },
+  {
+   "topic": "Why Bluetooth earbuds stutter when your phone is in your back pocket (2.4 GHz and your body)",
+   "keyword": "bluetooth headphones cutting out"
   }
  ]
 }

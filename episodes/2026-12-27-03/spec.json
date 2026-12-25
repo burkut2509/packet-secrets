@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-27-03",
+ "youtube": {
+  "title": "Router Lights: Which One Means No Internet?",
+  "description": "On most routers the power light just says it is on, Wi-Fi and LAN lights say a radio is on or a cable is plugged in, and blinking only means data is moving. The one to watch is the Internet (WAN) light: off means no link from the modem, red or amber on many brands means a link but no internet. In my lab I read what a port's link light shows: carrier 0 with the other end unplugged, 1 when plugged in, and a packet counter going up is the blinking. Colors vary by brand, so check the label.\n\n#router #wifi #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "internet",
+  "red",
+  "blinking",
+  "modem",
+  "carrier"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "WHICH ONE MATTERS?",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Power",
+     "note": "solid",
+     "color": "green"
+    },
+    {
+     "icon": "cloud",
+     "label": "Internet",
+     "note": "red",
+     "color": "pink"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi",
+     "note": "blinking",
+     "color": "cyan"
+    },
+    {
+     "icon": "cable",
+     "label": "Ethernet",
+     "note": "blinking",
+     "color": "yellow"
+    }
+   ],
+   "packet": {
+    "label": "?",
+    "from": 0.1,
+    "to": 0.85,
+    "color": "white"
+   },
+   "say": "Your router's lights are blinking. Which one means no internet?"
+  },
+  {
+   "type": "list",
+   "chip": "WHAT EACH ONE SAYS",
+   "delays": [
+    0.03,
+    0.14,
+    0.48,
+    0.63,
+    0.8
+   ],
+   "items": [
+    {
+     "text": "Power solid: it's on",
+     "color": "white"
+    },
+    {
+     "text": "Internet off or red: trouble",
+     "color": "pink"
+    },
+    {
+     "text": "Wi-Fi lit: radio is on",
+     "color": "cyan"
+    },
+    {
+     "text": "Ethernet port lit: cable in",
+     "color": "green"
+    },
+    {
+     "text": "Blinking: data moving",
+     "color": "yellow"
+    }
+   ],
+   "say": "Power solid: it's on. The internet light is the one to watch. Off means no link from the modem. Red or amber, on many brands, means a link but no internet. Wi-Fi lit: the radio is on. Ethernet port lit: a cable is plugged in. And blinking is just data moving."
+  },
+  {
+   "type": "journey",
+   "chip": "WHERE IT BREAKS",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "Wi-Fi fine",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "Router",
+     "note": "internet light red",
+     "color": "orange"
+    },
+    {
+     "icon": "cable",
+     "label": "Modem",
+     "note": "check its lights",
+     "color": "pink"
+    },
+    {
+     "icon": "cloud",
+     "label": "Your provider",
+     "note": "",
+     "color": "white"
+    }
+   ],
+   "packet": {
+    "label": "request",
+    "from": 0.1,
+    "to": 0.6,
+    "color": "yellow",
+    "stop": 2
+   },
+   "say": "On the job, I read the lights from your phone outward. Wi-Fi fine, but the internet light red? The problem is past the router: the modem or your provider. Restart the modem first, then the router."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHAT A LINK LIGHT READS",
+   "title": "packet-secrets lab · port wan0, far end unplugged",
+   "lines": [
+    "$ cat carrier",
+    "0",
+    "$ cat operstate",
+    "lowerlayerdown"
+   ],
+   "highlightLines": [
+    "0",
+    "lowerlayerdown"
+   ],
+   "typeUntil": 0.7,
+   "caption": "real output · my lab, Linux",
+   "say": "A port light just shows the link. In my lab, with the far end unplugged, the port reads carrier zero: no link. Light off.",
+   "show": "A port light just shows the link. In my lab, with the far end unplugged, the port reads carrier 0: no link. Light off."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHY IT BLINKS",
+   "title": "packet-secrets lab · wan0, far end plugged in",
+   "lines": [
+    "$ cat carrier",
+    "1",
+    "$ cat statistics/tx_packets",
+    "0",
+    "$ python3 send_packets.py",
+    "$ cat statistics/tx_packets",
+    "100"
+   ],
+   "highlightLines": [
+    "1",
+    "100"
+   ],
+   "typeUntil": 0.8,
+   "caption": "real output · my lab, Linux",
+   "say": "Plug it in: carrier one, light on. Then I sent a hundred packets, and the counter jumped from zero to a hundred. That's all blinking is.",
+   "show": "Plug it in: carrier 1, light on. Then I sent 100 packets, and the counter jumped from 0 to 100. That's all blinking is."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Red light? Modem first",
+   "say": "Subscribe for more secrets your router keeps."
+  }
+ ]
+}

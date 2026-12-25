@@ -1,0 +1,6 @@
+# Review 2026-12-27-02 "Weak Security on iPhone Wi-Fi? What It Means" (48.4 s)
+Sequence: terminal(cold open), flow, compare, terminal, list, cta(classic). Lab: beacon.py (in this folder) builds an RSN element with scapy, parses it back and prints the cipher: `tkip` -> TKIP, `aes` -> CCMP-128 (real output).
+- Preview: the cold-open command wrapped at size 80 -> size 60, one line; highlight set to "cipher: TKIP" so the command line (contains "tkip") is not highlighted.
+- Watch 1 (final render; frames 0.3/1.5/6.1/10.8/15.4/20.0/24.6/29.3/33.9/38.5/43.1/47.8 + transcript): clue "cipher: TKIP" readable at 0.3 s; flow beacon -> "WEAK SECURITY" at ~7 s; compare Weak card on "Apple flags", Strong card on "Strong is WPA3" (~22 s); AES terminal with CCMP-128 highlighted; list rows on their words; classic end card. Transcript matches; whisper skipped "Your iPhone reads it, and warns" and the last line, but the audio is there (RMS checked). No changes needed.
+- Watch 2: not needed.
+Facts: Apple support 102766 calls WEP, WPA, anything with TKIP and WPA/WPA2 mixed modes weak/deprecated and recommends WPA3 Personal, WPA2/WPA3 Transitional, or WPA2 Personal (AES). TKIP: 2003 interim WPA fix on RC4, deprecated by the Wi-Fi Alliance. CCMP = the AES mode of WPA2/WPA3.

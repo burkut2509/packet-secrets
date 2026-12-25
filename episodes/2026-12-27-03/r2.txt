@@ -1,0 +1,7 @@
+$ cat carrier
+1
+$ cat statistics/tx_packets
+0
+$ python3 send_packets.py
+$ cat statistics/tx_packets
+100

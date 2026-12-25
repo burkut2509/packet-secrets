@@ -1,0 +1,6 @@
+# Review 2026-12-27-01 "How Wi-Fi on a Plane Works (and Why It's Slow)" (48.3 s)
+Sequence: title, journey, terminal, compare, cta(recap). Lab: light-speed delay computed in Python (`round(4*35786/299792*1000)` = 477, `round(4*550/299792*1000, 1)` = 7.3), shown exactly as run.
+- Preview: both terminal commands wrapped onto 2 rows (looked like replies) -> shortened to one line each (no spaces), re-ran, same output.
+- Watch 1 (final render; frames 0.3/1.5/6.1/10.7/15.4/20.0/24.6/29.2/33.8/38.5/43.1/47.7 + faster-whisper transcript): hook "36,000 km" + phone on screen at 0.3 s; journey request goes up to the satellite on "up to a satellite" (~10 s) and the page comes back (~15 s); terminal types 477 on "four hundred seventy-seven" (~22 s); compare right card fills at ~35 s on "Over oceans"; recap end card clean. Transcript matches script. Minor: at ~20 s the terminal box shows one command line in a full-height box (open renderer item, box grows later). No changes needed.
+- Watch 2: not needed.
+Facts: GEO altitude 35,786 km; request up+down and reply up+down = 4 x 35,786 km / 299,792 km/s = 477 ms minimum (overhead satellite; real slant paths longer); GEO in-flight latency typically 500-600 ms (Gogo); LEO ~550 km, physics floor ~7 ms, real-world under 100 ms; air-to-ground uses towers, over land only.

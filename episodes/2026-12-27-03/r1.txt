@@ -1,0 +1,4 @@
+$ cat carrier
+0
+$ cat operstate
+lowerlayerdown

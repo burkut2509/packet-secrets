@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-27-01",
+ "youtube": {
+  "title": "How Wi-Fi on a Plane Works (and Why It's Slow)",
+  "description": "Plane Wi-Fi either talks to towers on the ground (only over land) or bounces off a satellite. A geostationary satellite sits 35,786 km up, so every request goes up and down and every reply goes up and down again: at the speed of light that is at least 477 ms, before anything else. Low-orbit satellites at about 550 km cut that to milliseconds, and the whole plane shares one link either way. On a flight, a ping around 600 ms tells you it is a high satellite.\n\n#planewifi #wifi #satellite #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "satellite",
+  "477",
+  "towers",
+  "ping",
+  "share"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "WI-FI AT 10 KM",
+   "big": "36,000 km",
+   "sub": "how far plane Wi-Fi can climb",
+   "icon": "phone",
+   "color": "cyan",
+   "subColor": "white",
+   "say": "Plane Wi-Fi can climb thirty-six thousand kilometers, just to load a page.",
+   "show": "Plane Wi-Fi can climb 36,000 km, just to load a page."
+  },
+  {
+   "type": "journey",
+   "chip": "THE ROUTE FROM YOUR SEAT",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "seat 23B",
+     "color": "cyan"
+    },
+    {
+     "icon": "ap",
+     "label": "Cabin Wi-Fi",
+     "note": "on board",
+     "color": "white"
+    },
+    {
+     "icon": "router",
+     "label": "Roof antenna",
+     "note": "points up",
+     "color": "orange"
+    },
+    {
+     "icon": "cloud",
+     "label": "Satellite",
+     "note": "35,786 km up",
+     "color": "yellow"
+    },
+    {
+     "icon": "server",
+     "label": "Ground station",
+     "note": "to the internet",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "request",
+    "from": 0.08,
+    "to": 0.62,
+    "color": "yellow",
+    "back": true,
+    "backLabel": "page",
+    "backColor": "green"
+   },
+   "say": "Your phone joins the cabin Wi-Fi. The plane sends your request from an antenna on its roof up to a satellite, then down to a ground station on the internet. The page comes back the same way."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE SPEED OF LIGHT",
+   "title": "packet-secrets lab · km ÷ light speed, in ms",
+   "lines": [
+    ">>> round(4*35786/299792*1000)",
+    "477",
+    ">>> round(4*550/299792*1000, 1)",
+    "7.3"
+   ],
+   "highlightLines": [
+    "477",
+    "7.3"
+   ],
+   "typeUntil": 0.8,
+   "caption": "real output · my lab, Python",
+   "say": "That's four trips: up and down for the request, up and down for the reply. I ran the math. At light speed, four hundred seventy-seven milliseconds, minimum. A low-orbit satellite at five hundred fifty kilometers: about seven.",
+   "show": "That's four trips: up and down for the request, up and down for the reply. I ran the math. At light speed, 477 ms, minimum. A low-orbit satellite at 550 km: about 7."
+  },
+  {
+   "type": "compare",
+   "chip": "TOWERS OR SPACE",
+   "delays": [
+    0,
+    0.4
+   ],
+   "left": {
+    "head": "Ground towers",
+    "color": "orange",
+    "icon": "ap",
+    "lines": [
+     "Antenna under the plane",
+     "Over land only",
+     "Short trip, low delay"
+    ]
+   },
+   "right": {
+    "head": "Satellite",
+    "color": "cyan",
+    "icon": "cloud",
+    "lines": [
+     "Antenna on the roof",
+     "Works over oceans",
+     "High orbit: 500+ ms"
+    ]
+   },
+   "say": "Some planes skip space: an antenna under the belly talks to towers on the ground, but only over land. Over oceans, it's satellites. On a flight, I run ping: around six hundred milliseconds means a high satellite. And the whole plane shares that one link.",
+   "show": "Some planes skip space: an antenna under the belly talks to towers on the ground, but only over land. Over oceans, it's satellites. On a flight, I run ping: around 600 ms means a high satellite. And the whole plane shares that one link."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Up to a satellite and back",
+    "477 ms from distance alone",
+    "The whole plane shares one link"
+   ],
+   "say": "Subscribe for more network secrets you can test from your seat."
+  }
+ ]
+}

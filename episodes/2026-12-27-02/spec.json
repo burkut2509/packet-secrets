@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-27-02",
+ "youtube": {
+  "title": "Weak Security on iPhone Wi-Fi? What It Means",
+  "description": "Your iPhone shows Weak Security when the router announces an old security mode: WEP, WPA, anything with TKIP, or WPA/WPA2 mixed mode. In my lab I built the beacon such a router sends and read it back like a phone does: cipher TKIP. The fix is in the router settings: WPA3 Personal, or WPA2/WPA3 Transitional for older gadgets, with AES (CCMP), then reconnect anything that drops.\n\n#iphone #wifi #wifisecurity #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "TKIP",
+  "WPA3",
+  "AES",
+  "beacon"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "WEAK SECURITY?",
+   "title": "packet-secrets lab · an old router's beacon",
+   "lines": [
+    "$ python3 beacon.py tkip",
+    "cipher: TKIP",
+    "auth:   PSK"
+   ],
+   "highlightLines": [
+    "cipher: TKIP"
+   ],
+   "typeUntil": 0,
+   "size": 60,
+   "caption": "real output · my lab, scapy",
+   "say": "Your iPhone says Weak Security? This one word is why."
+  },
+  {
+   "type": "flow",
+   "chip": "WHAT YOUR IPHONE READS",
+   "left": {
+    "icon": "router",
+    "label": "Your router",
+    "color": "white"
+   },
+   "right": {
+    "icon": "phone",
+    "label": "Your iPhone",
+    "color": "cyan"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "beacon: TKIP",
+     "dir": "right",
+     "at": 0.1,
+     "color": "orange",
+     "travel": 1.3
+    }
+   ],
+   "result": {
+    "text": "Weak Security",
+    "at": 0.6,
+    "color": "pink"
+   },
+   "say": "Your router announces its security mode in every beacon. Your iPhone reads it, and warns."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT APPLE FLAGS",
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Weak",
+    "color": "pink",
+    "icon": "hacker",
+    "lines": [
+     "WEP",
+     "WPA",
+     "Anything with TKIP",
+     "WPA/WPA2 mixed"
+    ]
+   },
+   "right": {
+    "head": "Strong",
+    "color": "green",
+    "icon": "lock",
+    "lines": [
+     "WPA3 Personal",
+     "WPA2/WPA3",
+     "WPA2 with AES"
+    ]
+   },
+   "say": "Apple flags WEP, old WPA, anything with TKIP, and WPA-WPA2 mixed mode. TKIP was a 2003 stopgap built on the old RC4 cipher, and it's deprecated. Strong is WPA3, or WPA2-WPA3 for older gadgets.",
+   "show": "Apple flags WEP, old WPA, anything with TKIP, and WPA/WPA2 mixed mode. TKIP was a 2003 stopgap built on the old RC4 cipher, and it's deprecated. Strong is WPA3, or WPA2/WPA3 for older gadgets."
+  },
+  {
+   "type": "terminal",
+   "chip": "SAME BEACON, FIXED",
+   "title": "packet-secrets lab · same router, AES",
+   "lines": [
+    "$ python3 beacon.py aes",
+    "cipher: CCMP-128",
+    "auth:   PSK"
+   ],
+   "highlightLines": [
+    "cipher: CCMP-128"
+   ],
+   "typeUntil": 0.5,
+   "caption": "real output · my lab, scapy",
+   "say": "Set the router to AES, and the beacon says CCMP: the AES mode your iPhone wants.",
+   "show": "Set the router to AES, and the beacon says CCMP: the AES mode your iPhone wants."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT I'D CHANGE",
+   "delays": [
+    0.05,
+    0.3,
+    0.5,
+    0.75
+   ],
+   "items": [
+    {
+     "text": "Open the router's app or page",
+     "color": "white"
+    },
+    {
+     "text": "Security: WPA2/WPA3",
+     "color": "green"
+    },
+    {
+     "text": "Encryption: AES, not TKIP",
+     "color": "green"
+    },
+    {
+     "text": "Reconnect what drops",
+     "color": "cyan"
+    }
+   ],
+   "say": "On the job, I fix it at the router: open its app or admin page, choose WPA2-WPA3 and AES, and save. Then reconnect anything that drops. The warning goes away.",
+   "show": "On the job, I fix it at the router: open its app or admin page, choose WPA2/WPA3 and AES, and save. Then reconnect anything that drops. The warning goes away."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more Wi-Fi warnings, decoded."
+  }
+ ]
+}
