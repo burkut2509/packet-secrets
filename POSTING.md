@@ -531,3 +531,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - As on 12-22..12-24, the nba daily run will probably make its own 12-26 day; the night studio's extra days stay reserves while the org sits at 9/10.
 - Same run: nba 12-26-01 (scheduled 12-24 22:14) re-rendered to the same path with the fixed cta caption ("BİR NBA HİKÂYESİ"), 28.6 s (was 29.3); Buffer post untouched.
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-25 (Just One Tiny Fix daily run, Fri 12-25 02:24)
+- JOTF posts in Buffer before this run: 12-25 00:39 (sent), 12-26 00:58, 12-27 01:17, 12-28 01:37 (scheduled). First calendar day with no JOTF post: 2026-12-29.
+  The JOTF reset is done here, as planned on 12-24: 12-28's W3 slot gets no post, and the slot moves back to W1.
+  01 "Reply by EOD... Sent at 11:58 PM" scheduled 12-29 13:41 (W1 13:00-14:20; 36 h after 12-28 01:37, so well clear of the 24 h 15 min limit). Drift is back to 0.
+  Gave the slot to the EOD Short: the most relatable premise for US office workers, and Dev wins (the last two scheduled ended with Dev losing).
+- 02 "Dark Mode: Boss Thought My Screen Was Off" and 03 "My Laptop Fan Sounds Like a Jet Engine" = reserve drafts (max 1 post/day). JOTF now has 30 reserve drafts.
+- vidIQ: the one call (keyword_research "reply by eod") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Org: 8/10 scheduled after this run. Next JOTF run: target 12-30, W1 or W2 of 12-30 (limit 12-30 13:56 = 24 h 15 min after 12-29 13:41).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
