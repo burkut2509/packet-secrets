@@ -553,3 +553,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Drift warning: the nba slot moves ~10-15 min later every day; at this pace it passes the +2 h 30 min limit (23:20) in about 3-4 days. Kutay to decide (paid plan or a reset).
 - Org: 9/10 scheduled after this run. Next nba run: target 12-27, >= 22:53 (24 h 10 min after 12-26 22:43).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-25 (night studio, Fri 12-25 ~05:30): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 (org 9/10) -> extra day for nba1o1, target day 2026-12-27 (first day without an nba post).
+  New Shorts in nba/episodes/2026-12-31-0x (12-27..12-30 ids taken). Org at 9/10 ("never queue more than 9"), so all three are Buffer DRAFTS:
+  01 "Yao Ming: Üniversite Oynamadan Draftın 1 Numarası" -> draft carries dueAt 12-27 22:56 (limit 22:53 = 24 h 10 min after 12-26 22:43).
+  02 "Triple-Double Ortalaması: 55 Sezon Kimse Yapamadı" and 03 "NBA Logosundaki Adam Kim? Lig Yıllarca Söylemedi" = reserve drafts (no dueAt).
+- Topic picking used the new nba/check_dupes.py: it rejected Jokić "41. sıra" (posted 12-10) and goaltending (12-12-01) before any spec was written.
+- Same run: the duplicate draft nba 12-29-02 (orange ball) text now starts "DUPLICATE - do not use"; it stays a draft. Never schedule it.
+- As on 12-22..12-24, the nba daily run (12-26 03:36) will probably make its own 12-27 day; the night studio's days stay reserves while the org sits at 9/10.
+- vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
