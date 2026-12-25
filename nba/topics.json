@@ -440,6 +440,24 @@
    "date": "2026-12-24",
    "id": "2026-12-29-03",
    "title": "Geri Saha Kuralı: Top Orta Çizgiden Geri Dönerse?"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En çok sayılı maç: Pistons 186-184 Nuggets (1983, 3 uzatma)",
+   "date": "2026-12-25",
+   "title": "NBA'in En Çok Sayılı Maçı: 186-184, 3 Uzatma"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Ben Wallace: draft edilmeden 4 Yılın Savunmacısı",
+   "date": "2026-12-25",
+   "title": "Ben Wallace: Draft Edilmedi, 4 Kez En İyi Savunmacı"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA All-Star maçı formatı neden sık sık değişiyor? (Elam ending, takım seçimi)",
+   "date": "2026-12-25",
+   "title": "NBA All-Star Maçı Neden Her Yıl Değişiyor?"
   }
  ],
  "backlog": [
@@ -461,7 +479,7 @@
   {
    "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
-   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days); 2026-12-24: skipped (7-day spacing rule)"
+   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26)"
   },
   {
    "format": "Neden?",
@@ -471,12 +489,7 @@
   {
    "format": "Neden?",
    "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
-   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule)"
-  },
-  {
-   "format": "Rekor",
-   "topic": "En çok sayılı maç: Pistons 186-184 Nuggets (1983, 3 uzatma)",
-   "note": "added 2026-12-22; avoid within 7 days of the Grizzlies 152-79 Short; 2026-12-24: skipped (7-day spacing rule)"
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26)"
   },
   {
    "format": "Neden?",
@@ -485,18 +498,23 @@
   },
   {
    "format": "Oyuncu",
-   "topic": "Ben Wallace: draft edilmeden 4 Yılın Savunmacısı",
-   "note": "added 2026-12-23; not within 7 days of the Mutombo Short (same DPOY record); 2026-12-24: skipped (7-day spacing rule)"
-  },
-  {
-   "format": "Oyuncu",
    "topic": "Kevin Garnett: 1995'te liseden doğrudan NBA'e (20 yıl sonra ilk)",
    "note": "added 2026-12-24; verify the '20 years' claim and draft pick; 2026-12-24 night studio: skipped, '20 yıl sonra ilk' not confirmed (Wikipedia counts Shawn Kemp 1989 as a high-school draftee; NESN says 'nearly 20 years')"
   },
   {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok blok: Elmore Smith 17 (1973) ve blokların 1973-74'ten beri sayılması",
+   "note": "added 2026-12-25; verify date/opponent on B-Ref; old game: no modern court"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Chauncey Billups: 5 takım gezdikten sonra 2004 Finaller MVP'si",
+   "note": "added 2026-12-25; not within 7 days of the Ben Wallace Short (same 2004 Pistons)"
+  },
+  {
    "format": "Neden?",
-   "topic": "NBA All-Star maçı formatı neden sık sık değişiyor? (Elam ending, takım seçimi)",
-   "note": "added 2026-12-24; verify the current format the same day"
+   "topic": "Neden NBA'de serbest atış çizgisi 15 feet (4,57 m)?",
+   "note": "added 2026-12-25; needs a historical source for the WHY"
   }
  ]
 }

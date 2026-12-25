@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-30-03",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Ben Wallace: Draft Edilmedi, 4 Kez En İyi Savunmacı",
+  "categoryId": "17",
+  "description": "Tarihin en iyi savunmacısı kim: Wallace mı, Mutombo mu, Wembanyama mı? Yorumlara yaz.\n\nBen Wallace 1996 NBA draftında hiçbir takım tarafından seçilmedi; küçük bir üniversite olan Virginia Union'dan geldi. Detroit Pistons'la 4 kez Yılın Savunmacısı seçildi (2002, 2003, 2005, 2006), 4 kez All-Star oldu ve 2004'te NBA şampiyonluğu kazandı. 4 ödül rekorunu Dikembe Mutombo ve Rudy Gobert'le paylaşıyor; üçünden draft edilmeyen tek isim o. 2021'de Şöhretler Müzesi'ne (Hall of Fame) giren, modern dönemde draft edilmemiş ilk oyuncu oldu; Pistons 3 numaralı formasını 2016'da emekli etti.\n\n#nba #basketbol #shorts #benwallace #pistons"
+ },
+ "highlight": ["dört", "seçmedi", "şampiyonluk", "ilk"],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ben_Wallace_(basketball)",
+  "https://www.nba.com/pistons/news/detroit-pistons-legend-ben-wallace-elected-naismith-memorial-basketball-hall-fame",
+  "https://www.espn.com/nba/story/_/id/31449389/source-ex-detroit-pistons-star-ben-wallace-part-basketball-hall-fame-class-2021",
+  "https://www.cbssports.com/nba/news/timberwolves-rudy-gobert-named-nba-defensive-player-of-the-year-for-record-tying-fourth-time",
+  "https://www.nbcsports.com/nba/news/rudy-gobert-wins-record-tying-4th-defensive-player-of-the-year-award-victor-wembanyama-finishes-2nd",
+  "https://www.thescore.com/nba/news/3526876"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "WALLACE",
+   "number": 3,
+   "skin": "dark",
+   "team": {"abbr": "DET", "c1": [29, 66, 138], "c2": [200, 16, 46]},
+   "name": "DRAFT EDİLMEDİ",
+   "sub": "4 kez Yılın Savunmacısı",
+   "say": "Draftta hiçbir takım onu seçmedi. Sonra dört kez Yılın Savunmacısı oldu.",
+   "show": "Draft'ta hiçbir takım onu seçmedi. Sonra 4 kez Yılın Savunmacısı oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "BEN WALLACE · PISTONS",
+   "name": "1996: SEÇİLMEDİ",
+   "sub": "Virginia Union'dan geldi",
+   "items": [
+    {"value": "4", "label": "Yılın Savunmacısı", "color": "orange", "count": false},
+    {"value": "4", "label": "All-Star", "color": "blue", "count": false},
+    {"value": "2004", "label": "NBA şampiyonu", "color": "yellow", "count": false}
+   ],
+   "say": "Ben Uolıs küçük bir üniversiteden geldi. Detroit'te dört kez Ol Star oldu, iki bin dörtte de şampiyonluk kazandı.",
+   "show": "Ben Wallace küçük bir üniversiteden geldi. Detroit'te 4 kez All-Star oldu, 2004'te de şampiyonluk kazandı."
+  },
+  {
+   "type": "compare",
+   "chip": "4 ÖDÜL REKORU",
+   "left": {"head": "REKORU PAYLAŞAN", "big": "3 İSİM", "lines": ["Mutombo", "Wallace", "Gobert"], "color": "blue"},
+   "right": {"head": "DRAFT EDİLMEYEN", "big": "1", "lines": ["sadece", "Ben Wallace"], "color": "orange"},
+   "vs": false,
+   "delays": [0, 0.55],
+   "say": "Dört ödül rekorunu Mutombo ve Gobert'le paylaşıyor. Ama üçünden draft edilmeyen tek isim o.",
+   "show": "4 ödül rekorunu Mutombo ve Gobert'le paylaşıyor. Ama üçünden draft edilmeyen tek isim o."
+  },
+  {
+   "type": "stat",
+   "chip": "ŞÖHRETLER MÜZESİ",
+   "name": "BİR İLK",
+   "sub": "draft edilmeyen ilk modern üye",
+   "items": [
+    {"value": "2021", "label": "Hall of Fame", "color": "orange", "count": false},
+    {"value": "3", "label": "Pistons forması emekli", "color": "blue", "count": false},
+    {"value": "2016", "label": "emekli edildiği yıl", "color": "yellow", "count": false}
+   ],
+   "say": "İki bin yirmi birde Şöhretler Müzesi'ne giren, draft edilmemiş ilk modern oyuncu oldu. Üç numarası da emekli.",
+   "show": "2021'de Şöhretler Müzesi'ne giren, draft edilmemiş ilk modern oyuncu oldu. 3 numarası da emekli."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi savunmacı kim?",
+   "options": ["Wallace", "Mutombo", "Wembanyama"],
+   "say": "En iyi savunmacı kim? Uolıs mı, Mutombo mu, Vembanyama mı?",
+   "show": "En iyi savunmacı kim? Wallace mı, Mutombo mu, Wembanyama mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolu öğrenmek için abone ol.",
+   "show": "Basketbolu öğrenmek için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-30-01",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "NBA'in En Çok Sayılı Maçı: 186-184, 3 Uzatma",
+  "categoryId": "17",
+  "description": "Sence bu rekor kaç yıl daha dayanır: 5 mi, 10 mu, 50 mi? Yorumlara yaz.\n\n13 Aralık 1983'te Denver'da Detroit Pistons, Denver Nuggets'ı 3 uzatmada 186-184 yendi. Toplam 370 sayı hâlâ NBA tarihinin en çok sayı atılan maçı, Pistons'ın 186 sayısı da bir takımın tek maçta attığı en çok sayı. Dört oyuncu 40 sayıyı geçti: Kiki Vandeweghe 51, Isiah Thomas 47, Alex English 47, John Long 41.\n\n#nba #basketbol #shorts #pistons #nuggets"
+ },
+ "highlight": ["yetmiş", "uzatmada", "kırk", "elli", "seksen"],
+ "sources": [
+  "https://www.basketball-reference.com/boxscores/198312130DEN.html",
+  "https://www.nba.com/pistons/features/what-game-dalys-first-season-pistons-helped-set-nba-all-time-scoring-record",
+  "https://www.nba.com/news/week-history-denver-nuggets-detroit-pistons-highest-scoring-game",
+  "https://africa.espn.com/nba/story/_/id/39575923/what-highest-scoring-nba-games-all",
+  "https://www.nba.com/news/most-points-scored-by-a-team-in-an-nba-game"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "13 ARALIK 1983 · DENVER",
+   "name": "PISTONS - NUGGETS",
+   "sub": "toplam 370 sayı · NBA rekoru",
+   "items": [
+    {"value": "186", "label": "Pistons", "color": "blue"},
+    {"value": "184", "label": "Nuggets", "color": "orange"},
+    {"value": "3", "label": "uzatma", "color": "yellow"}
+   ],
+   "say": "Tek maçta üç yüz yetmiş sayı! En Bi Ey tarihinin en çok sayı atılan maçı.",
+   "show": "Tek maçta 370 sayı! NBA tarihinin en çok sayı atılan maçı."
+  },
+  {
+   "type": "list",
+   "chip": "40'I GEÇEN 4 OYUNCU",
+   "items": [
+    {"text": "Vandeweghe: 51", "color": "orange"},
+    {"text": "Isiah Thomas: 47", "color": "blue"},
+    {"text": "Alex English: 47", "color": "orange"},
+    {"text": "John Long: 41", "color": "blue"}
+   ],
+   "delays": [0, 0.3, 0.5, 0.7],
+   "say": "Pistons, Denver'ı üç uzatmada yüz seksen altıya yüz seksen dört yendi. Dört oyuncu kırk sayıyı geçti.",
+   "show": "Pistons, Denver'ı 3 uzatmada 186-184 yendi. Dört oyuncu 40 sayıyı geçti."
+  },
+  {
+   "type": "court",
+   "chip": "370 SAYI, SADECE 2 ÜÇLÜK",
+   "highlight": "paint",
+   "players": [
+    {"x": 0.30, "y": 0.70, "team": "a", "label": "11", "ball": true, "to": [0.46, 0.30], "at": 0.1, "travel": 0.9},
+    {"x": 0.62, "y": 0.50, "team": "b", "label": "2"},
+    {"x": 0.72, "y": 0.78, "team": "a", "label": "4"}
+   ],
+   "arrows": [{"from": [0.50, 0.32], "to": [0.50, 0.10], "at": 0.55, "color": "orange"}],
+   "label": "İKİ TAKIM: 2 ÜÇLÜK, 142 İSABET",
+   "labelColor": "orange",
+   "say": "Üç yüz yetmiş sayının sadece altısı üçlükten geldi. İki takım toplam yüz kırk iki şut soktu.",
+   "show": "370 sayının sadece 6'sı üçlükten geldi. İki takım toplam 142 şut soktu."
+  },
+  {
+   "type": "stat",
+   "chip": "HÂLÂ KIRILMADI",
+   "name": "REKORLAR",
+   "sub": "1983'ten beri",
+   "items": [
+    {"value": "370", "label": "toplam sayı rekoru", "color": "orange"},
+    {"value": "186", "label": "takım sayı rekoru", "color": "blue"},
+    {"value": "43", "label": "yıldır duruyor", "color": "yellow"}
+   ],
+   "say": "Pistons'ın yüz seksen altısı, bir takımın tek maçta attığı en çok sayı. İki rekor da kırk üç yıldır duruyor.",
+   "show": "Pistons'ın 186'sı, bir takımın tek maçta attığı en çok sayı. İki rekor da 43 yıldır duruyor."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Bu rekor kaç yıl daha dayanır?",
+   "options": ["5 yıl", "10 yıl", "50 yıl"],
+   "say": "Bu rekor kaç yıl daha dayanır? Beş mi, on mu, elli mi?",
+   "show": "Bu rekor kaç yıl daha dayanır? 5 mi, 10 mu, 50 mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "5 mi, 10 mu, 50 mi?",
+   "say": "Her gün bir basketbol rekoru için abone ol.",
+   "show": "Her gün bir basketbol rekoru için abone ol."
+  }
+ ]
+}

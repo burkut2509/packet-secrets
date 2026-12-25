@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-30-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA All-Star Maçı Neden Her Yıl Değişiyor?",
+  "categoryId": "17",
+  "description": "En iyi All-Star formatı hangisi: Doğu-Batı mı, 4 takım mı, ABD-Dünya mı? Yorumlara yaz.\n\n2024 All-Star maçında Doğu, Batı'yı 211-186 yendi: All-Star tarihinde ilk kez bir takım 200 sayıyı geçti ve maç savunma yapılmadığı için eleştirildi. NBA maçı yeniden rekabetçi yapmak için 2025'te 4 takımlı bir turnuva denedi: 40 sayıya ilk ulaşan kazanıyordu. 2026'da üç takımla ABD-Dünya formatı geldi: 12 dakikalık maçlar, finalde USA Stars, USA Stripes'ı 47-21 yendi. Şubat 2027'de Phoenix'te de aynı format oynanacak.\n\n#nba #basketbol #shorts #allstar #nbaallstar"
+ },
+ "highlight": ["üç", "iki yüz on bir", "kırk", "on iki"],
+ "sources": [
+  "https://www.nbcnews.com/sports/nba/nba-star-game-shifting-three-game-tournament-2025-rcna184598",
+  "https://www.nbcchicago.com/nba/adam-silver-nba-all-star-game-us-vs-world-format/3760551/",
+  "https://www.ktvu.com/sports/2026-nba-all-star-game-usa-vs-world-format-explained",
+  "https://www.cbssports.com/nba/news/2026-nba-all-star-game-updates-results-scores-highlights/live/",
+  "https://www.azfamily.com/2026/12/15/game-format-announced-2027-nba-all-star-game-phoenix/",
+  "https://fansided.com/posts/history-nba-all-star-game-format"
+ ],
+ "scenes": [
+  {
+   "type": "balls",
+   "big": "ALL-STAR NEDEN HEP DEĞİŞİYOR?",
+   "balls": [
+    {"kind": "orange", "label": "2024", "at": 0},
+    {"kind": "orange", "label": "2025", "at": 0},
+    {"kind": "orange", "label": "2026", "at": 0}
+   ],
+   "label": "3 yılda 3 farklı format",
+   "say": "Ol Star maçı neden her yıl değişiyor? Üç yılda üç farklı format.",
+   "show": "All-Star maçı neden her yıl değişiyor? Üç yılda üç farklı format."
+  },
+  {
+   "type": "stat",
+   "chip": "2024 · DOĞU - BATI",
+   "name": "SAVUNMA YOK",
+   "sub": "All-Star'da ilk 200+",
+   "items": [
+    {"value": "211", "label": "Doğu", "color": "blue"},
+    {"value": "186", "label": "Batı", "color": "orange"},
+    {"value": "397", "label": "toplam sayı", "color": "yellow"}
+   ],
+   "say": "İki bin yirmi dörtte Doğu, Batı'yı iki yüz on bire yüz seksen altı yendi. Neredeyse kimse savunma yapmadı.",
+   "show": "2024'te Doğu, Batı'yı 211-186 yendi. Neredeyse kimse savunma yapmadı."
+  },
+  {
+   "type": "compare",
+   "chip": "AMAÇ: GERÇEK REKABET",
+   "left": {"head": "2025", "big": "4 TAKIM", "lines": ["40 sayıya ilk", "ulaşan kazanır"], "color": "blue"},
+   "right": {"head": "2026", "big": "ABD-DÜNYA", "lines": ["3 takım", "12 dakikalık maçlar"], "color": "orange"},
+   "vs": false,
+   "delays": [0, 0.5],
+   "say": "Lig maçı yeniden rekabetçi yapmak istedi. Önce dört takımlı bir turnuva geldi, sonra ABD'ye karşı Dünya.",
+   "show": "Lig maçı yeniden rekabetçi yapmak istedi. Önce 4 takımlı bir turnuva geldi, sonra ABD'ye karşı Dünya."
+  },
+  {
+   "type": "list",
+   "chip": "2026 FORMATI",
+   "items": [
+    {"text": "ABD Stars", "color": "blue"},
+    {"text": "ABD Stripes", "color": "pink"},
+    {"text": "Dünya Karması", "color": "orange"},
+    {"text": "Final: Stars 47-21", "color": "yellow"}
+   ],
+   "delays": [0, 0.15, 0.3, 0.6],
+   "say": "İki ABD takımı ve bir Dünya karması, on iki dakikalık maçlar oynadı. Şubat'ta Finiks'te de aynı format var.",
+   "show": "İki ABD takımı ve bir Dünya karması, 12 dakikalık maçlar oynadı. Şubat'ta Phoenix'te de aynı format var."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi format hangisi?",
+   "options": ["Doğu-Batı", "4 takım", "ABD-Dünya"],
+   "say": "En iyi format hangisi? Doğu Batı mı, dört takım mı, ABD Dünya mı?",
+   "show": "En iyi format hangisi? Doğu-Batı mı, 4 takım mı, ABD-Dünya mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": ["2024: savunma yok", "2025: ilk 40 kazanır", "2026: ABD - Dünya"],
+   "say": "Basketbolun nedenlerini öğrenmek için abone ol.",
+   "show": "Basketbolun nedenlerini öğrenmek için abone ol."
+  }
+ ]
+}
