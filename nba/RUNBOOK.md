@@ -74,3 +74,7 @@ facts = pick another topic. It flags the same player too (Kobe 81 vs Adebayo 83,
 `compare` + `stat` before the question; 12-28-01 and 12-28-02 are almost the same sequence (list/compare/stat/compare vs
 compare/list/stat/compare). Per day: `compare` in at most 2 Shorts, `list` in at most 2, and no two Shorts of the day share 3 of their
 first 4 scene types. Use `court`, `player`, `hoop`/`balls` (once a day, see above) or a single big `stat` to vary the middle.
+**Hook picture = the subject (daily review 2026-12-25):** 12-31-03 asks "Kim bu? NBA logosundaki oyuncu" over the generic `balls`
+picture (one ball on brick), and 12-30-02 opens the All-Star Short on three balls: two of the three newest openings use `balls` as a
+filler. The first frame must show what the hook is about (the person as a `player` jersey with "?" for a "kim bu?" hook, the score as
+`stat`/`compare` for a game, the court for a rule). Use `balls` only when the ball itself is the topic. Facts of 12-30/12-31 checked: correct.

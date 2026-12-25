@@ -97,3 +97,8 @@ weekly review should compare topic (both are "settings/error" topics) and the la
 **Views check, update (daily review 2026-12-23, Buffer):** subnet mask 45 views after 3 days and DNS not responding 57 after 2 days;
 mobile data on Wi-Fi 8 after ~1 day. Packet views have fallen from 147-233 (12-16..12-19) to < 60, while the slot drifted from ~19:00
 to 23:37-00:14. Both topics and slot changed at once, so no topic rule change yet: the next weekly review should decide on the slot.
+**Views by slot (daily review 2026-12-25, Buffer 12-14..12-24):** the last two posts in the old ~18:40 slot got 217 (Wi-Fi owner, 12-19
+18:49) and 233 (Wi-Fi bars, 12-18 18:37); every post since the slot drifted to 22:14-23:59 got 32-87 (subnet 51, DNS 85, mobile data 32,
+IP conflict 87), while the topics stayed practical and viewer-side. JOTF and nba kept 400-1,100 in the same days. Evidence now points at the
+late slot rather than the topics: for the Monday 12-28 weekly review (Kutay's call, posting windows are not changed here). Packet metrics in
+Buffer were last refreshed 12-24 18:57, so judge 12-24/12-25 posts only after they update.

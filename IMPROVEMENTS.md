@@ -10,57 +10,67 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
-  still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
-  "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-25 (rendered 12-23) "ASKS DNS FOR", "YOUR SMART", "IF ONE WI-FI NAME", "THESE
-  ADDRESSES ARE"; nba 12-26-01 "NOEL'DE EN ÇOK"; 12-24 renders: packet 12-26 "THROUGH ANY", "AND READS WHICH", "ABROAD WITH",
-  "IT CAN SCAN YOUR", "THAT IS THE", "WAYS TO LOCK DOWN"; nba 12-28/12-29 "SIRADA İKİ OYUN", "2016'DA OY BİRLİĞİYLE", "LAKERS
-  FİNALLERİNDEKİ", "HER UZATMADA", "BİR KURAL ÖĞRENMEK", "2008'DE YILIN"; packet 12-23 "THE RANGE YOUR", "ADDRESS IN THE", "SSH CHECKS THE", "I RAN THE". In
-  pipeline/captions.py add a cost for a chunk that ENDS on an article/determiner/preposition/possessive/auxiliary/conjunction (the,
-  a, an, your, my, its, in, on, of, to, at, for, and, or, did, is, was; Turkish en, bir, çok, daha, sence, oysa, ve, ile, her) so
-  it moves to the next chunk. Check old vs new chunks on all packet + nba specs as on 12-21; muted viewers read only these.
-- [ ] PRIORITY office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all three
-  12-25 renders and all three 12-26 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px ("ASSIGNED
-  TO: DEV", "USE BY: 18:00 TODAY", "1:1 MOVED TO DUCK" on 12-25; 12-23-02 clue ~25 px; 12-27-01 hook reveal "4,000 FILES
-  CHANGED" ~20 px at ~2 s, i.e. the joke of the hook is unreadable on a phone): make it >= 48 px. (c) a slow push-in on
-  every beat longer than 2.5 s (12-25-01 holds the same two-person `talk` frame ~4.7-7.1 s; 12-23-02 ~13 of 25 s on one standing
-  shot). (d) framing leftovers: standing ops covers the desk prop; meeting table with 3 people cuts outer arms (12-24-02 boss and
-  Dev hands at the edges); "Zzz" cut when Dev has the right seat. (e) `talk` set needs 2-3 wall/prop variants (door with badge
-  reader, corridor, window). Smallest useful fix first: (a) + (b).
-- [ ] packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02
-  "bank.example", 12-18-03): colour continuation rows of a command green too (remember which original line each wrapped row came
-  from, as `hitset` does). (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line `trim` option showing
-  "…" + the readable tail, highlighted. (3) the box is drawn at its final height from the first line, so a typing terminal is
-  mostly an empty box (12-22-01, 12-22-03, 12-23-02 ~31.5 s, 12-23-03 ~21 s, 12-25-03 at 13.8 s: one command line in a full-height box): let the box grow with its lines. (4) the opposite on short output:
-  packet 12-26-02 "THE MATH" sits in the top third with ~2/3 of the band empty for ~10 s, 12-26-03 "WHY IT WORKS" the same with a
-  4-line box: centre a short terminal in the band and scale its font up (as the 12-14 fill rule meant) when it has <= 5 rows.
+- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 4 days in a row,
+  not picked: please do this one next). Newest renders still do it on almost every Short: packet 12-27 "PLANE WI-FI CAN", "YOUR PHONE
+  JOINS", "THE PAGE COMES", "YOUR IPHONE SAYS", "YOUR ROUTER ANNOUNCES", "AND THE", "YOUR ROUTER'S", "I READ THE", "THE PROBLEM IS";
+  nba 12-30/12-31 "ALL-STAR MAÇI NEDEN", "DRAFT'TA HİÇBİR TAKIM", "MUTOMBO VE", "BİR TAKIMIN", "İKİ REKOR DA", "HER GÜN BİR", "TA Kİ";
+  earlier: packet 12-23..12-26 "ASKS DNS FOR", "YOUR SMART", "THROUGH ANY", "SSH CHECKS THE"; nba 12-24..12-29 "SENCE EN SERT",
+  "TARİHİN EN", "NOEL'DE EN ÇOK", "2008'DE YILIN". In pipeline/captions.py add a cost for a chunk that ENDS on an article/determiner/
+  preposition/possessive/auxiliary/conjunction/subject pronoun or a bare subject before its verb (the, a, an, your, my, its, in, on,
+  of, to, at, for, and, or, did, is, was, can, I; Turkish en, bir, çok, daha, sence, oysa, ve, ile, her, ta, da/de as a separate word)
+  so it moves to the next chunk. Check old vs new chunks on all packet + nba specs as on 12-21; muted viewers read only these.
+- [ ] PRIORITY 2 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
+  12-26 and 12-29 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px
+  ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
+  it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
+  ~5.6 s). (d) framing leftovers: standing ops covers the desk prop; 3-person meeting table cuts outer arms; "Zzz" cut on the right
+  seat. (e) `talk` set needs 2-3 wall/prop variants. Smallest useful fix first: (a) + (b). Note: JOTF has the most views of the
+  3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
+- [ ] PRIORITY 3 packet long static beats on half-empty frames: a slow push-in on every scene longer than 4 s, plus optional `steps`
+  (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
+  `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
+  12-25-02 "ON THE JOB" `title` (router icon + 1 line) ~30-35 s; earlier 2-node `flow` 11-12 s (12-21), cold-open terminal ~14 s (12-22-02).
+- [ ] packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
+  colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
+  `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
+  is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
+  full-height box): let the box grow with its lines. (4) short output: 12-26-02 "THE MATH", 12-26-03 "WHY IT WORKS", 12-27-02 "SAME
+  BEACON, FIXED" (3 rows) leave ~2/3 of the band empty: centre a short terminal and scale its font up when it has <= 5 rows.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
-- [ ] packet long static beats on half-empty frames: a slow push-in on every scene longer than 4 s would cover all of these, plus
-  optional `steps` (2-3 short lines revealed on their words) for `flow` and `title`. Seen: 2-node `flow` 11-12 s (12-21-01/03),
-  "ON THE JOB" `title` 6-8 s (12-20-01/03), cold-open terminal ~14 s unchanged (12-22-02), hook `chain` ~10 s (12-23-01), hook
-  `title` ~8 s (12-23-02). 12-24 renders follow the RUNBOOK "Hold time" rule better (scenes change every ~5 s); 12-24-01 and
-  12-24-02 still open on a small 2-line terminal / 2-node chain with the top and bottom thirds empty. 12-25 renders break the
-  "Hold time" rule again: 12-25-01 `chain` "WHERE THE NAME GOES" ~5.6-20 s (only the NXDOMAIN tag changes), 12-25-03 `flow`
-  "WHAT HAPPENED" ~27-40 s; the runbook rule alone is not holding, so the push-in is the next packet item after the chunker.
+- [ ] nba `stat` count-up shows false in-between values long enough to read: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
+  12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. A paused or muted viewer
+  reads a wrong fact. Make the count-up <= 0.5 s, or show the final value at once and pulse it (`count: false` is already possible
+  per row; the night studio may simply make it the default for values > 99).
 - [ ] packet: forced upper-case breaks technical names: compare heads "IPV4/IPV6" (12-15-01), "SNMPV2C/SNMPV3" (12-16-03), caption
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
-  per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS", "WİLLİAM" in captions (12-27-02/03); keep-case them.
-- [ ] office: no-character frames. 12-26-01 shows the whiteboard alone on an empty wall ~4.9-9 s and then an empty room with only
-  window + plant at ~9.4 s (~6 s of 21 s without a face). Until the camera item lands: whiteboard/prop beats show at least one
-  character (or cut to a close-up of the prop that fills the frame), never an empty set (rule added to office/RUNBOOK.md).
+  per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS",
+  "WİLLİAM" in captions (12-27-02/03); keep-case them.
+- [ ] office: no-character frames. 12-26-01 shows the whiteboard alone ~4.9-9 s and then an empty room at ~9.4 s. Until the camera
+  item lands: whiteboard/prop beats show at least one character (or a prop close-up that fills the frame), never an empty set (rule
+  in office/RUNBOOK.md). The 12-29 renders follow it.
 - [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics. Would have replaced stacked stat
-  rows in 12-12-02, 12-12-03, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row) and 12-25-01 (Kareem MVPs 1971-1980).
+  rows in 12-12-02, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row), 12-25-01 (Kareem MVPs 1971-1980) and
+  12-30-02 (All-Star 2024 / 2025 / 2026 formats).
 - [ ] nba: period-correct court. Add a `court` option to hide the three-point line (added 1979-80) and a `timer` style "5:00" for
   game/overtime time. 12-17-03 (1951 game) is only a Buffer draft: re-render it before it is used.
 - [ ] office: 2 new sets (kitchen with fridge/coffee machine, elevator) + poses (running, celebrating, hiding under desk), small and
   reusable only, and a `badge` text option per character (12-20-01 visitor badge still says DEV). Low priority while JOTF may be
   replaced (Kutay, 12-09).
-- [ ] all: smoother scene transitions (slide/zoom) instead of hard cuts, kept inside each scene file
 
-Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
+Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-25 (daily review) watched packet 12-25 + 12-27, office 12-25 + 12-29, nba 12-25 + 12-30 + 12-31 (10 frames each) and
+  fact-checked the newest renders: packet 12-27 (GEO 35,786 km, 4 legs at light speed = 477 ms vs LEO 550 km 7.3 ms; Apple "Weak
+  Security" for WEP/WPA/TKIP/WPA-WPA2 mixed; carrier/operstate lab), nba 12-30 (Pistons 186-184 Nuggets 13 Dec 1983, 3 OT, 370 total,
+  Vandeweghe 51, Thomas 47, English 47, Long 41; All-Star 2024 East 211-186, 2025 four teams to 40, 2026 USA Stars/Stripes/World;
+  Ben Wallace undrafted 1996, 4 DPOY like Mutombo and Gobert, HOF 2021, no. 3 retired 2016) and nba 12-31 (Yao no. 1 pick 2002 without
+  US college, 2.29 m, 250 games missed in his last 6 seasons, retired 2011 at 30, 8 All-Star, HOF 2016; Robertson 1961-62 30.8/12.5/11.4
+  with 41 triple-doubles, Westbrook 42 in 2016-17; Jerry West logo, Alan Siegel 1969): nothing wrong. No new failed Buffer post (last
+  errors 12-16/12-17, daily limit). Buffer metrics for Packet Secrets were last refreshed 12-24 18:57 (other channels 12-25 09:34), so
+  the 12-25 00:00 Packet post shows 0 views: lag, not a failure. New item: nba count-up in-between values; rule added to nba/RUNBOOK.md
+  (the hook picture shows the subject of the hook) and a views note to RUNBOOK.md for the 12-28 weekly review.
 - [x] 2026-12-25 (night studio) PRIORITY nba duplicate topic: the night studio's reserve draft nba/episodes/2026-12-29-02 "Basketbol Topu Neden Turuncu? Önce
   Kahverengiydi" repeats nba 2026-12-17-01, already POSTED 12-17 (1,062 views): same facts (koyu kahverengi deri, Tony Hinkle,
   1958 NCAA, ABA üç renkli top) and the same question (kahverengi / turuncu / üç renkli). Never give this draft a slot; next nba
