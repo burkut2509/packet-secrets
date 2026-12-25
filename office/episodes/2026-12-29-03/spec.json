@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-29-03",
+ "youtube": {
+  "title": "My Laptop Fan Sounds Like a Jet Engine",
+  "description": "Every screen share, Dev's laptop fan took off like a plane. IT sent a silent one. Turns out Dev can't focus without the engine.\n\n#officehumor #techhumor #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "14:00",
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "SPRINT DEMO",
+    "Dev is sharing..."
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "SHARING",
+     "MY",
+     "SCREEN"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Sharing screen.",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "14:00",
+   "lineStart": 0.1,
+   "sfx": [
+    "whoosh",
+    "alarm"
+   ],
+   "flash": true,
+   "board": [
+    "SPRINT DEMO",
+    "Dev is sharing..."
+   ],
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "IS",
+     "THAT",
+     "A",
+     "PLANE?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Is that a plane?!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "plant": "alive",
+   "sfx": [
+    "whoosh"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "facepalm",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "9,000",
+     "RPM"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Three tabs open and it's ready for takeoff."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "15:00",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SILENT",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "TOTALLY",
+     "SILENT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "From IT. Totally silent."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "15:30",
+    "18:00"
+   ],
+   "coffee": [
+    1,
+    5
+   ],
+   "mess": [
+    0.1,
+    0.9
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "TOO",
+     "QUIET"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It's too quiet. I can't think."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "18:01",
+   "coffee": 5,
+   "mess": 0.9,
+   "sfx": [
+    "whoosh"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "JET ENGINE\n10 HOURS",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "phone",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FOCUS",
+     "MODE:",
+     "JET"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Jet engine sounds. Ten hours. Finally, focus. Subscribe."
+    }
+   ]
+  }
+ ]
+}

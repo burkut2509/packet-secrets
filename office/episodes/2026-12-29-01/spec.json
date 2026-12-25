@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-29-01",
+ "youtube": {
+  "title": "Reply by EOD... Sent at 11:58 PM",
+  "description": "The boss sent \"reply by EOD\" at 11:58 PM. Dev made it. Then the boss changed time zones. So did Dev.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "23:58",
+   "coffee": 2,
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "REPLY BY\nEOD",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "phone",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "SENT",
+     "11:58",
+     "PM"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Reply by end of day?!",
+     "speed": 1.35
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": [
+    "23:58",
+    "23:59"
+   ],
+   "coffee": [
+    2,
+    3
+   ],
+   "mess": [
+    0.2,
+    0.8
+   ],
+   "lineStart": 0.1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "progress",
+    "text": "TYPING"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "90",
+     "SECONDS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Ninety seconds. Three pages. Go."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "23:59",
+   "coffee": 3,
+   "mess": 0.8,
+   "sfx": [
+    "whoosh"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SENT\n23:59:59",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SENT",
+     "23:59:59"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Sent! One second to spare!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "TOKYO",
+     "TIME?!"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Late. I meant end of day in Tokyo."
+    },
+    {
+     "who": "dev",
+     "text": "Tokyo?!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:10",
+   "coffee": 1,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "TIME ZONE:\nHAWAII",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEW",
+     "TIME",
+     "ZONE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine. My laptop lives in Hawaii now."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "16:00",
+   "board": [
+    "DEADLINES MET",
+    "Dev: 100%",
+    "How?"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "shocked"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEVER",
+     "LATE",
+     "AGAIN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Every report on time. How?"
+    },
+    {
+     "who": "dev",
+     "text": "Hawaii time. Aloha. Subscribe."
+    }
+   ]
+  }
+ ]
+}

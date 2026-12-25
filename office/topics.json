@@ -274,6 +274,21 @@
    "premise": "the 'urgent' sticker that makes every ticket urgent",
    "date": "2026-12-27",
    "title": "Every Ticket Urgent? I Marked Mine Not Urgent"
+  },
+  {
+   "premise": "Dev's dark-mode IDE vs the boss who thinks the screen is off",
+   "date": "2026-12-29",
+   "title": "Dark Mode: Boss Thought My Screen Was Off"
+  },
+  {
+   "premise": "The 'reply by EOD' email sent at 11:58 PM",
+   "date": "2026-12-29",
+   "title": "Reply by EOD... Sent at 11:58 PM"
+  },
+  {
+   "premise": "Dev's laptop fan sounds like a jet engine every time he shares his screen",
+   "date": "2026-12-29",
+   "title": "My Laptop Fan Sounds Like a Jet Engine"
   }
  ],
  "backlog": [
@@ -286,11 +301,8 @@
   "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
   "The 'camera on' all-hands where Dev's cat attends instead",
   "Dev's 'two-minute' standup update becomes a TED talk by the boss",
-  "The 'reply by EOD' email sent at 11:58 PM",
-  "Dev's laptop fan sounds like a jet engine every time he shares his screen",
   "The farewell card for a coworker who isn't actually leaving",
   "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
-  "Dev's dark-mode IDE vs the boss who thinks the screen is off",
   "The office kettle with a passive-aggressive sign-up sheet"
  ]
 }

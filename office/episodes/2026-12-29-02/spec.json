@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-29-02",
+ "youtube": {
+  "title": "Dark Mode: Boss Thought My Screen Was Off",
+  "description": "The boss thought Dev's dark mode screen was switched off. Then he made dark mode company policy. Now every screen looks off.\n\n#officehumor #programmerhumor #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 1,
+   "dur": 0.8,
+   "lineStart": 0.0,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "> _",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "point",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "SCREEN",
+     "OFF?"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Your screen is off!",
+     "speed": 1.35
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "coffee": 1,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT'S",
+     "DARK",
+     "MODE"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It's dark mode. I'm coding."
+    },
+    {
+     "who": "boss",
+     "text": "In the dark? Suspicious."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:01",
+   "coffee": 1,
+   "flash": true,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "LIGHT\nMODE",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "EYES!"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine. Light mode."
+    },
+    {
+     "who": "boss",
+     "text": "My eyes!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "11:00",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "NEW POLICY",
+    "Dark mode for all",
+    "Saves power!"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "DARK",
+     "MODE",
+     "FOR",
+     "ALL"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "New policy. Dark mode for everyone. Saves power!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "plant": "alive",
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HOME",
+     "AT",
+     "3"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Every screen looks off now. He thinks we all went home."
+    },
+    {
+     "who": "dev",
+     "text": "So at three o'clock, we did. Subscribe."
+    }
+   ]
+  }
+ ]
+}
