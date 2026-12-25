@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-31-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA Logosundaki Adam Kim? Lig Yıllarca Söylemedi",
+  "categoryId": "17",
+  "description": "Yeni NBA logosu kim olmalı: Kobe mi, Jordan mı, LeBron mu? Yorumlara yaz.\n\nNBA logosu 1969'da tasarımcı Alan Siegel tarafından çizildi. Siegel, bir spor dergisinde yayımlanmış, Lakers'ın 44 numarası Jerry West'in top sürdüğü bir fotoğrafı seçti: fotoğraf dikeydi ve hareket doluydu. NBA logodaki oyuncunun West olduğunu yıllarca resmen açıklamadı. 'Mr. Clutch' lakaplı West ise logo olarak anılmaktan rahatsızdı ve logonun değişmesini istediğini söyledi.\n\n#nba #basketbol #shorts #jerrywest #lakers"
+ },
+ "highlight": [
+  "kim",
+  "dikeydi",
+  "değişmesini"
+ ],
+ "sources": [
+  "https://www.nba.com/news/qa-alan-siegel-creator-of-the-nbas-classic-logo",
+  "https://www.cbssports.com/nba/news/how-jerry-west-became-the-nbas-logo-and-why-the-league-never-officially-admitted-it-was-him",
+  "https://www.cbssports.com/nba/news/nba-commissioner-adam-silver-finally-says-that-jerry-west-inspired-the-leagues-logo",
+  "https://www.espn.com/nba/story/_/id/40333628",
+  "https://www.npr.org/transcripts/nx-s1-5003217",
+  "https://www.nba.com/lakers/history/alumni/jerry-west",
+  "https://www.thescore.com/nba/news/1274686"
+ ],
+ "scenes": [
+  {
+   "type": "balls",
+   "balls": [
+    {
+     "kind": "orange"
+    }
+   ],
+   "big": "KİM BU?",
+   "label": "NBA LOGOSUNDAKİ OYUNCU",
+   "say": "En Bi Ey logosundaki oyuncu kim? Lig bunu yıllarca resmen söylemedi.",
+   "show": "NBA logosundaki oyuncu kim? Lig bunu yıllarca resmen söylemedi."
+  },
+  {
+   "type": "player",
+   "surname": "WEST",
+   "number": 44,
+   "skin": "light",
+   "team": {
+    "abbr": "LAL",
+    "c1": [
+     85,
+     37,
+     130
+    ],
+    "c2": [
+     253,
+     185,
+     39
+    ]
+   },
+   "name": "JERRY WEST",
+   "sub": "Lakers · Mr. Clutch",
+   "say": "Cevap Ceri Uest. Leykırs'ın kırk dört numaralı yıldızı.",
+   "show": "Cevap Jerry West. Lakers'ın 44 numaralı yıldızı."
+  },
+  {
+   "type": "title",
+   "big": "1969",
+   "sub": "tasarımcı: Alan Siegel",
+   "color": "orange",
+   "say": "Bin dokuz yüz altmış dokuzda tasarımcı Alan Sigıl, bir spor dergisinde Uest'in top sürdüğü bir fotoğraf buldu.",
+   "show": "1969'da tasarımcı Alan Siegel, bir spor dergisinde West'in top sürdüğü bir fotoğraf buldu."
+  },
+  {
+   "type": "list",
+   "chip": "NEDEN BU FOTOĞRAF?",
+   "items": [
+    {
+     "text": "Dikey bir kare",
+     "color": "orange"
+    },
+    {
+     "text": "Hareket dolu",
+     "color": "blue"
+    },
+    {
+     "text": "West: keşke değişse",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.25,
+    0.55
+   ],
+   "say": "Onu seçti, çünkü fotoğraf dikeydi ve hareket doluydu. Uest ise logonun değişmesini isterdi.",
+   "show": "Onu seçti, çünkü fotoğraf dikeydi ve hareket doluydu. West ise logonun değişmesini isterdi."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Yeni logo kim olmalı?",
+   "options": [
+    "Kobe",
+    "Jordan",
+    "LeBron"
+   ],
+   "say": "Sence yeni logo kim olmalı? Kobi mi, Cordın mı, Lebron mu?",
+   "show": "Sence yeni logo kim olmalı? Kobe mi, Jordan mı, LeBron mu?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Logo: Jerry West, 1969",
+    "Tasarım: Alan Siegel",
+    "West logonun değişmesini isterdi"
+   ],
+   "say": "Basketbolun arka planı için abone ol.",
+   "show": "Basketbolun arka planı için abone ol."
+  }
+ ]
+}

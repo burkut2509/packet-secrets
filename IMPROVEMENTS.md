@@ -10,13 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY nba duplicate topic: the night studio's reserve draft nba/episodes/2026-12-29-02 "Basketbol Topu Neden Turuncu? Önce
-  Kahverengiydi" repeats nba 2026-12-17-01, already POSTED 12-17 (1,062 views): same facts (koyu kahverengi deri, Tony Hinkle,
-  1958 NCAA, ABA üç renkli top) and the same question (kahverengi / turuncu / üç renkli). Never give this draft a slot; next nba
-  run: mark the Buffer draft "DUPLICATE - do not use" (or delete it) and move nba/topics.json entry "Basketbol topu neden turuncu?
-  (kahverengi deri, Tony Hinkle ...)" to `done` as a duplicate. Cause: topics.json had the same topic twice (lines ~173 and ~432).
-  Small tool, same run: nba/render.py (or a tiny nba/check_dupes.py) warns when a new spec's title/topic shares 2+ key words with any
-  earlier nba spec title (rule added to nba/RUNBOOK.md).
 - [ ] PRIORITY packet + nba captions: chunks still end on a word that needs the next one. Renders made with the 12-21 chunker
   still do it: nba 12-25-01 "TARİHİN EN" | ..., nba 12-24-0x "SENCE EN SERT", "SIRADAKİ OYUNCU", "OYSA SEZONUN"; packet 12-24-01
   "FORGET AND" | ..., "IT A GATEWAY,"; packet 12-25 (rendered 12-23) "ASKS DNS FOR", "YOUR SMART", "IF ONE WI-FI NAME", "THESE
@@ -68,6 +61,21 @@ long-term investments that are specific to it.
 Parked (lower value now): all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-25 (night studio) PRIORITY nba duplicate topic: the night studio's reserve draft nba/episodes/2026-12-29-02 "Basketbol Topu Neden Turuncu? Önce
+  Kahverengiydi" repeats nba 2026-12-17-01, already POSTED 12-17 (1,062 views): same facts (koyu kahverengi deri, Tony Hinkle,
+  1958 NCAA, ABA üç renkli top) and the same question (kahverengi / turuncu / üç renkli). Never give this draft a slot; next nba
+  run: mark the Buffer draft "DUPLICATE - do not use" (or delete it) and move nba/topics.json entry "Basketbol topu neden turuncu?
+  (kahverengi deri, Tony Hinkle ...)" to `done` as a duplicate. Cause: topics.json had the same topic twice (lines ~173 and ~432).
+  Small tool, same run: nba/render.py (or a tiny nba/check_dupes.py) warns when a new spec's title/topic shares 2+ key words with any
+  earlier nba spec title (rule added to nba/RUNBOOK.md).
+  Done 2026-12-25: Buffer draft 6b2ca575 (12-29-02) text now starts "DUPLICATE - do not use (same Short as nba 2026-12-17-01...)" and
+  stays a draft; both topics.json entries were already in `done`, the 12-29-02 entry now carries a DUPLICATE note. New nba/check_dupes.py
+  (key words of title + topic, Turkish lower-case, generic words dropped, suffixes folded to 5 letters; 2+ shared = WARNING) against
+  every other nba spec title and every `done` entry; `--text "..."` checks an idea, `--all` lists every spec vs earlier ones.
+  nba/render.py calls it before the voice step (warning only). `--all` over 69 specs gives 5 hits: the real duplicate (12-29-02 ~ 12-17-01)
+  and 4 same-player/same-record pairs (Adebayo 83 ~ Kobe 81, Curry x2, Kareem ~ Jordan MVP, flagrant ~ 6 faul), i.e. what the 7-day rule
+  wants a human to look at. Tonight it already caught Jokić "41. sıra" (done 12-10) and goaltending (12-12-01) as ideas. Rule added to
+  nba/RUNBOOK.md. Test previews of all 3 channels unchanged (packet/office renderers not touched).
 - [x] 2026-12-24 (daily review) fact check of the newest renders: packet 12-26 (SOS = no own-carrier network, emergency calls via
   any carrier; FSPL at 10 m 60.1 dB at 2.4 GHz vs 66.8 dB at 5.2 GHz, 6.7 dB = 4.7x; IoT VLAN/ipaddress lab), nba 12-28 (2009 draft
   Rubio 5 / Flynn 6 / Curry 7; MVP 2015-16, unanimous 2016; 4,000 threes March 2025 vs Ray Allen 2,973; Finals 2-3-2 1985-2013 = 29

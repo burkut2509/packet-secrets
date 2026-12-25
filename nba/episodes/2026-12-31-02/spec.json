@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-31-02",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Triple-Double Ortalaması: 55 Sezon Kimse Yapamadı",
+  "categoryId": "17",
+  "description": "Triple-double kralı kim: Robertson mı, Westbrook mu, Jokić mi? Yorumlara yaz.\n\nOscar Robertson 1961-62 sezonunda Cincinnati Royals'ta maç başına 30,8 sayı, 12,5 ribaund ve 11,4 asist ortalamasıyla NBA tarihinde ilk kez bir sezonu triple-double ortalamasıyla bitirdi ve 41 triple-double yaptı. 55 sezon sonra, 2016-17'de Oklahoma City'de Russell Westbrook bunu tekrarladı ve 42 triple-double ile tek sezon rekorunu kırdı. Westbrook sezonu triple-double ortalamasıyla toplam 4 kez bitirdi.\n\n#nba #basketbol #shorts #tripledouble #oscarrobertson"
+ },
+ "highlight": [
+  "kimse",
+  "rekoru",
+  "otuz"
+ ],
+ "sources": [
+  "https://www.nba.com/history/top-moments/westbrook-triple-double-consecutive-seasons",
+  "https://www.basketball-reference.com/bbr-blog/2024/04/the-most-triple-doubles-in-a-single-season/",
+  "https://www.nba.com/article/2017/04/07/russell-westbrook-clinches-triple-double-average",
+  "https://andscape.com/features/oklahoma-city-russell-westbrook-oscar-robertson-triple-double-record/"
+ ],
+ "scenes": [
+  {
+   "type": "list",
+   "chip": "BİR SEZON, MAÇ BAŞINA",
+   "items": [
+    {
+     "text": "30,8 sayı",
+     "color": "orange"
+    },
+    {
+     "text": "12,5 ribaund",
+     "color": "blue"
+    },
+    {
+     "text": "11,4 asist",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.22,
+    0.4
+   ],
+   "say": "Bir sezon boyunca maç başına otuz sayı, on iki ribaund, on bir asist.",
+   "show": "Bir sezon boyunca maç başına 30 sayı, 12 ribaund, 11 asist."
+  },
+  {
+   "type": "compare",
+   "chip": "SEZON BOYU TRIPLE-DOUBLE",
+   "left": {
+    "head": "1961-62",
+    "big": "ROBERTSON",
+    "lines": [
+     "Cincinnati Royals",
+     "ilk kez"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "2016-17",
+    "big": "WESTBROOK",
+    "lines": [
+     "Oklahoma City",
+     "55 sezon sonra"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Bu bir tripıl dabıl ortalaması. İlk kez Oskır Robırtsın yaptı. Sonra elli beş sezon kimse yapamadı, ta ki Rasıl Uestbruk gelene kadar.",
+   "show": "Bu bir triple-double ortalaması. İlk kez Oscar Robertson yaptı. Sonra 55 sezon kimse yapamadı, ta ki Russell Westbrook gelene kadar."
+  },
+  {
+   "type": "stat",
+   "chip": "TEK SEZONDA TRIPLE-DOUBLE",
+   "name": "REKOR KIRILDI",
+   "sub": "55 sezon sonra",
+   "items": [
+    {
+     "value": "41",
+     "label": "Robertson · 1961-62",
+     "color": "orange"
+    },
+    {
+     "value": "42",
+     "label": "Westbrook · 2016-17",
+     "color": "blue"
+    },
+    {
+     "value": "55",
+     "label": "sezon arayla",
+     "color": "yellow"
+    }
+   ],
+   "say": "Robırtsın o sezon kırk bir tripıl dabıl yapmıştı. Uestbruk kırk ikiyle rekoru da kırdı.",
+   "show": "Robertson o sezon 41 triple-double yapmıştı. Westbrook 42'yle rekoru da kırdı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Triple-double kralı kim?",
+   "options": [
+    "Robertson",
+    "Westbrook",
+    "Jokić"
+   ],
+   "say": "Tripıl dabıl kralı kim? Robırtsın mı, Uestbruk mu, Yokiç mi?",
+   "show": "Triple-double kralı kim? Robertson mı, Westbrook mu, Jokić mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Rekorların hikâyesi için abone ol.",
+   "show": "Rekorların hikâyesi için abone ol."
+  }
+ ]
+}

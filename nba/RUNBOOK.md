@@ -66,6 +66,10 @@ card at most once per day; the opening scene type must differ from the previous 
 as 12-17-01, posted 12-17 (same facts, same three answer options), because nba/topics.json held the topic twice. Before writing a spec,
 grep the titles and topics of ALL earlier nba specs (`grep -h '"title"' nba/episodes/*/spec.json`) and `done` in nba/topics.json for the
 topic's key words (player, record, rule, object); a match means pick another topic. This applies to extra days and reserve drafts too.
+**Duplicate check tool (night studio 2026-12-25):** before writing a spec run `python3 nba/check_dupes.py --text "<topic key words>"`;
+`nba/render.py` also prints "WARNING: possible duplicate topic, shares X, Y with ..." before the voice step (2+ shared key words with
+any earlier nba spec title or `done` entry). A warning means: open that spec and decide; same player/record within 7 days or the same
+facts = pick another topic. It flags the same player too (Kobe 81 vs Adebayo 83, Curry twice), which is what the 7-day rule needs.
 **Same middle every day (daily review 2026-12-24):** 5 of the 6 newest Shorts (12-28-01/02/03, 12-29-01/02) use `list` + a two-card
 `compare` + `stat` before the question; 12-28-01 and 12-28-02 are almost the same sequence (list/compare/stat/compare vs
 compare/list/stat/compare). Per day: `compare` in at most 2 Shorts, `list` in at most 2, and no two Shorts of the day share 3 of their

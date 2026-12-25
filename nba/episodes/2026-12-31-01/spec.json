@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-31-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Yao Ming: Üniversite Oynamadan Draftın 1 Numarası",
+  "categoryId": "17",
+  "description": "En iyi yabancı pivot kim: Yao mu, Hakeem mi, Jokić mi? Yorumlara yaz.\n\nYao Ming 2002 NBA draftında Houston Rockets tarafından 1. sıradan seçildi: ABD'de hiç üniversite basketbolu oynamadan 1 numaradan seçilen ilk yabancı oyuncu oldu. 2,29 metrelik pivot 8 kez All-Star seçildi. Ayak ve bilek sakatlıkları yüzünden son 6 sezonunda maçların yarısından fazlasını kaçırdı ve 2011'de 30 yaşında basketbolu bıraktı. 2016'da Şöhretler Müzesi'ne (Hall of Fame) girdi.\n\n#nba #basketbol #shorts #yaoming #rockets"
+ },
+ "highlight": [
+  "hiç",
+  "fazlasını",
+  "sekiz",
+  "2,29"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yao_Ming",
+  "https://www.fiba.basketball/en/news/news-yao-ming-makes-history-as-first-fiba-player-selected-no-1-in-nba-draft",
+  "https://www.nba.com/news/legendary-moments-history-houston-rockets-draft-yao-ming-2002",
+  "https://abc13.com/post/yao-ming-to-be-inducted-into-hall-of-fame/1269237/",
+  "https://africa.espn.com/nba/story/_/id/15111255/yao-ming-11-things-know-soon-basketball-hall-famer"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "2002 DRAFTI",
+   "left": {
+    "head": "DRAFT",
+    "big": "1.",
+    "lines": [
+     "Yao Ming",
+     "Houston Rockets"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "ÜNİVERSİTE",
+    "big": "0 MAÇ",
+    "lines": [
+     "ABD'de hiç",
+     "oynamadı"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "Draftın bir numarası oldu ama Amerika'da hiç üniversite maçı oynamamıştı.",
+   "show": "Draft'ın 1 numarası oldu ama Amerika'da hiç üniversite maçı oynamamıştı."
+  },
+  {
+   "type": "player",
+   "surname": "YAO",
+   "number": 11,
+   "skin": "light",
+   "team": {
+    "abbr": "HOU",
+    "c1": [
+     206,
+     17,
+     65
+    ],
+    "c2": [
+     196,
+     206,
+     212
+    ]
+   },
+   "name": "2,29 METRE",
+   "sub": "Çin'den gelen pivot",
+   "say": "Yao Ming iki metre yirmi dokuz boyunda bir pivottu. İki bin ikide Hyustın onu ilk sırada seçti.",
+   "show": "Yao Ming 2,29 metre boyunda bir pivottu. 2002'de Houston onu ilk sırada seçti."
+  },
+  {
+   "type": "title",
+   "big": "6 SEZON",
+   "sub": "maçların yarısını kaçırdı",
+   "color": "orange",
+   "say": "Ama ayak sakatlıkları yüzünden son altı sezonunda maçların yarısından fazlasını kaçırdı.",
+   "show": "Ama ayak sakatlıkları yüzünden son 6 sezonunda maçların yarısından fazlasını kaçırdı."
+  },
+  {
+   "type": "stat",
+   "chip": "YAO MING · ROCKETS",
+   "name": "YİNE DE EFSANE",
+   "sub": "Houston Rockets",
+   "items": [
+    {
+     "value": "8",
+     "label": "All-Star",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "30",
+     "label": "yaşında veda (2011)",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2016",
+     "label": "Hall of Fame",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Otuz yaşında bıraktı. Yine de sekiz kez Ol Star oldu ve iki bin on altıda Şöhretler Müzesi'ne alındı.",
+   "show": "30 yaşında bıraktı. Yine de 8 kez All-Star oldu ve 2016'da Şöhretler Müzesi'ne alındı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi yabancı pivot kim?",
+   "options": [
+    "Yao",
+    "Hakeem",
+    "Jokić"
+   ],
+   "say": "En iyi yabancı pivot kim? Yao mu, Hakim mi, Yokiç mi?",
+   "show": "En iyi yabancı pivot kim? Yao mu, Hakeem mi, Jokić mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "say": "Her gün bir oyuncu hikâyesi için abone ol.",
+   "show": "Her gün bir oyuncu hikâyesi için abone ol.",
+   "bubble": "Yao mu, Hakeem mi, Jokić mi?"
+  }
+ ]
+}

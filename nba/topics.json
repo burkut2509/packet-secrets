@@ -432,7 +432,8 @@
    "topic": "Basketbol topu neden turuncu? (kahverengi deri, Tony Hinkle 1950'ler / 1958; ABA üç renkli top, Mikan)",
    "date": "2026-12-24",
    "id": "2026-12-29-02",
-   "title": "Basketbol Topu Neden Turuncu? Önce Kahverengiydi"
+   "title": "Basketbol Topu Neden Turuncu? Önce Kahverengiydi",
+   "note": "DUPLICATE of 2026-12-17-01 (posted 12-17); Buffer draft marked 'DUPLICATE - do not use' by the night studio 2026-12-25. Never give it a slot."
   },
   {
    "format": "Kural",
@@ -458,6 +459,27 @@
    "topic": "NBA All-Star maçı formatı neden sık sık değişiyor? (Elam ending, takım seçimi)",
    "date": "2026-12-25",
    "title": "NBA All-Star Maçı Neden Her Yıl Değişiyor?"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Yao Ming: 2002 draftında ABD'de üniversite oynamadan 1. sıra, 2,29 m, 8 All-Star, sakatlıklar, Hall of Fame 2016",
+   "date": "2026-12-25",
+   "id": "2026-12-31-01",
+   "title": "Yao Ming: Üniversite Oynamadan Draftın 1 Numarası"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Oscar Robertson 1961-62 sezon boyu triple-double ortalaması (41 TD), Westbrook 2016-17 (42)",
+   "date": "2026-12-25",
+   "id": "2026-12-31-02",
+   "title": "Triple-Double Ortalaması: 55 Sezon Kimse Yapamadı"
+  },
+  {
+   "format": "Neden?",
+   "topic": "NBA logosu neden Jerry West? (Alan Siegel 1969, dikey fotoğraf, lig resmen söylemedi)",
+   "date": "2026-12-25",
+   "id": "2026-12-31-03",
+   "title": "NBA Logosundaki Adam Kim? Lig Yıllarca Söylemedi"
   }
  ],
  "backlog": [
@@ -489,7 +511,7 @@
   {
    "format": "Neden?",
    "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
-   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26)"
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26); 2026-12-25 night studio: skipped, nba/check_dupes.py + grep: goaltending was already explained in 2026-12-12-01 'Goaltending Nedir? Bu Blok Neden Sayı Oldu?' (posted); only use with a clearly different angle (Kurland/Mikan history) and not the same rule explanation"
   },
   {
    "format": "Neden?",

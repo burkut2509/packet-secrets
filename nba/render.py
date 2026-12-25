@@ -921,6 +921,9 @@ def render(spec_path, only_preview=False):
             (outdir / f"lab_{sc['lab'][0]}.txt").write_text(out.stdout)
     for i, sc in enumerate(spec["scenes"]):  # cheap check before the slow voice step
         warn_phonetic(i, sc, caption_chunks(sc.get("show", sc["say"]), 10.0))
+    try:  # repeated topic (night studio 2026-12-25): warns only, the run decides
+        import check_dupes; check_dupes.warn(spec, spec_path.parent.name)
+    except Exception as e: print("check_dupes skipped:", e)
     durs = tts(spec, work)
     total = sum(durs)
     if only_preview:
