@@ -457,6 +457,17 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 7/10 scheduled after this run. Next Packet run: target 12-27, limit 12-28 00:37 (+47 min past W3, next calendar day); drift continues ~10-14 min/day.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-25 (Packet daily run, Fri 12-25 01:13)
+- Target day 2026-12-27 (12-24 23:59 sent; 12-26 00:13 [the 12-25 slot] and 12-27 00:27 [the 12-26 slot] scheduled; no slot on 12-25 can meet the
+  24 h 10 min rule). Limit 12-28 00:37 = 24 h 10 min after 12-27 00:27, past W3, so the slot is limit + 5 min:
+  01 "How Wi-Fi on a Plane Works (and Why It's Slow)" 12-28 00:42 (+52 min past W3; Dec 27, 18:42 ET).
+- 02 "Weak Security on iPhone Wi-Fi? What It Means" and 03 "Router Lights: Which One Means No Internet?" = reserve drafts (max 1 post/day).
+  Gave the slot to plane Wi-Fi: holiday return-travel weekend, and "how X carries the internet" (undersea cables 634) is a proven shape.
+  Topics: skipped API/VLAN/HTTP3 (abstract), "Connected, secured" (too close to 12-18-01) and Zoom unstable (12-18-02); 3 new practical topics added.
+- vidIQ: not called (0 credits in every recent run). No "From the field" case (only enterprise ones left).
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-28, limit 12-29 00:52 (+62 min past W3, next calendar day); drift continues.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
