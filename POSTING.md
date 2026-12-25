@@ -541,3 +541,15 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call (keyword_research "reply by eod") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
 - Org: 8/10 scheduled after this run. Next JOTF run: target 12-30, W1 or W2 of 12-30 (limit 12-30 13:56 = 24 h 15 min after 12-29 13:41).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-25 (nba1o1 daily run, Fri 12-25 03:36)
+- Target day 2026-12-26 (12-25 22:28 Curry is the only scheduled nba post). New Shorts in nba/episodes/2026-12-30-0x (12-26..12-29 ids taken).
+- 02 "NBA All-Star Maçı Neden Her Yıl Değişiyor?" scheduled 12-26 22:43 (limit 22:38 = 24 h 10 min after 12-25 22:28; W3 ends 20:50, drift +113 min,
+  still inside the +2 h 30 min stretch). Gave the slot to the Neden? Short: Curry (Oyuncu) goes out the day before, so Ben Wallace would be 2 Oyuncu in a row,
+  and the 2027 format (Phoenix, same USA-World) was announced 12-15, so the topic is current.
+- 01 "NBA'in En Çok Sayılı Maçı: 186-184, 3 Uzatma" and 03 "Ben Wallace: Draft Edilmedi, 4 Kez En İyi Savunmacı" = reserve drafts (max 1 post/day).
+- The night studio's Ginóbili draft (12-29-01, planned 12-26 22:39) was NOT scheduled: it stays a reserve draft.
+- vidIQ: the one call (keyword_research "all star maçı", TR) was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Drift warning: the nba slot moves ~10-15 min later every day; at this pace it passes the +2 h 30 min limit (23:20) in about 3-4 days. Kutay to decide (paid plan or a reset).
+- Org: 9/10 scheduled after this run. Next nba run: target 12-27, >= 22:53 (24 h 10 min after 12-26 22:43).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
