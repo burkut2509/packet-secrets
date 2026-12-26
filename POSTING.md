@@ -586,3 +586,14 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Same run: the duplicate draft nba 12-29-02 (orange ball) text now starts "DUPLICATE - do not use"; it stays a draft. Never schedule it.
 - As on 12-22..12-24, the nba daily run (12-26 03:36) will probably make its own 12-27 day; the night studio's days stay reserves while the org sits at 9/10.
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-26 (nba1o1 daily run, Sat 12-26 03:36)
+- Target day 2026-12-27 (12-26 22:43 All-Star is the only scheduled nba post). New Shorts in nba/episodes/2027-01-01-0x (12-27..12-31 ids taken).
+- 01 "Steve Nash: 50-40-90'a 4 Kez Giren Tek Oyuncu" scheduled 12-27 22:57 (limit 22:53 = 24 h 10 min after 12-26 22:43; W3 ends 20:50, drift +127 min,
+  still inside the +2 h 30 min stretch). Gave the slot to Nash: Oyuncu format, biggest name, and 12-26 is a Neden? Short (no two Neden? in a row).
+- 02 "NBA'de Neden 3 Hakem Var? Sebebi Kavgalar" and 03 "NBA Blok Rekoru: Tek Maçta 17, 53 Yıldır Duruyor" = reserve drafts (max 1 post/day).
+- The night studio's Yao Ming draft (12-31-01, planned 12-27 22:56) was NOT scheduled: it stays a reserve draft.
+- vidIQ: the one call (keyword_research "steve nash", TR) was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Drift warning (repeat): at ~10-15 min/day the nba slot passes the +2 h 30 min limit (23:20) in about 2 days (12-28/12-29). Kutay to decide (paid plan or a reset).
+- Org: 9/10 scheduled after this run. Next nba run: target 12-28, >= 12-28 23:07 (24 h 10 min after 12-27 22:57).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
