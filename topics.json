@@ -357,6 +357,24 @@
    "id": "2026-12-27-01",
    "title": "How Wi-Fi on a Plane Works (and Why It's Slow)",
    "topic": "How Wi-Fi on a plane works (satellite vs air-to-ground, why it's slow)"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "2026-12-28-03",
+   "title": "New Router? Keep Your Wi-Fi Name and Password",
+   "topic": "Why your phone forgets the Wi-Fi password after a router swap (SSID + password + security type must match)"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "2026-12-28-01",
+   "title": "Hotspot Slow on Your Laptop? Here's Why",
+   "topic": "Why your phone's hotspot is slower than your phone (sharing one mobile link)"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "2026-12-28-02",
+   "title": "Your Connection Is Not Private: What It Means",
+   "topic": "What 'Your connection is not private' really means (expired or wrong certificate)"
   }
  ],
  "backlog": [
@@ -373,24 +391,12 @@
    "keyword": "http3 quic"
   },
   {
-   "topic": "Why your phone forgets the Wi-Fi password after a router swap (SSID + password + security type must match)",
-   "keyword": "wifi saved password not working new router"
-  },
-  {
    "topic": "Why your laptop says 'Connected, secured' but pages won't load (captive portal vs DNS vs gateway)",
    "keyword": "connected secured no internet"
   },
   {
    "topic": "What happens to your Wi-Fi when you hit 'Forget this network'",
    "keyword": "forget wifi network"
-  },
-  {
-   "topic": "Why your phone's hotspot is slower than your phone (sharing one mobile link)",
-   "keyword": "hotspot slow"
-  },
-  {
-   "topic": "What 'Your connection is not private' really means (expired or wrong certificate)",
-   "keyword": "your connection is not private"
   },
   {
    "topic": "Why your phone's location works without GPS (Wi-Fi and cell tower positioning)",
@@ -411,6 +417,18 @@
   {
    "topic": "Why Bluetooth earbuds stutter when your phone is in your back pocket (2.4 GHz and your body)",
    "keyword": "bluetooth headphones cutting out"
+  },
+  {
+   "topic": "What the WPS button on your router does (and why many engineers turn it off)",
+   "keyword": "wps button router"
+  },
+  {
+   "topic": "How sharing Wi-Fi with a QR code works (the WIFI: string inside it)",
+   "keyword": "share wifi qr code"
+  },
+  {
+   "topic": "Why your phone shows 5G, 5G UC or LTE (what the icon says about your signal)",
+   "keyword": "5g uc meaning"
   }
  ]
 }

@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-28-02",
+ "youtube": {
+  "title": "Your Connection Is Not Private: What It Means",
+  "description": "\"Your connection is not private\" means your browser checked the site's certificate and one check failed: it is for another name, it is out of date, or no authority your device trusts signed it. In my lab, curl stops at the same check on an expired certificate. The usual causes are your device's clock, a certificate the site let expire, or a hotel Wi-Fi login page in the way. Check the clock first, and never click Proceed on a page where you log in.\n\n#cybersecurity #https #browser #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "certificate",
+  "expired",
+  "clock",
+  "Proceed"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "NOT PRIVATE?",
+   "icon": "lock",
+   "big": "Not private?",
+   "sub": "Your browser caught one of 3 things",
+   "color": "pink",
+   "say": "Your connection is not private? Here's what your browser caught."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHAT MY LAB SAW",
+   "title": "packet-secrets lab · shop.lab",
+   "lines": [
+    "$ curl https://shop.lab",
+    "curl: (60) SSL certificate problem: certificate has expired"
+   ],
+   "highlightLines": [
+    "certificate has expired"
+   ],
+   "typeUntil": 0.3,
+   "caption": "real output · my lab, curl",
+   "say": "In my lab, curl hits the same wall: certificate has expired.",
+   "size": 50
+  },
+  {
+   "type": "chain",
+   "chip": "3 CHECKS, EVERY SITE",
+   "nodes": [
+    {
+     "icon": "laptop",
+     "label": "Right name?",
+     "color": "cyan",
+     "note": "made for shop.lab"
+    },
+    {
+     "icon": "lock",
+     "label": "Still in date?",
+     "color": "orange",
+     "note": "not expired yet"
+    },
+    {
+     "icon": "server",
+     "label": "Trusted signer?",
+     "color": "green",
+     "note": "an authority you trust"
+    }
+   ],
+   "packet": {
+    "label": "cert",
+    "from": 0,
+    "to": 2,
+    "color": "yellow"
+   },
+   "say": "Before a page loads, your browser checks the certificate: is it for this name, is it still in date, and did a trusted authority sign it?"
+  },
+  {
+   "type": "list",
+   "chip": "WHY YOU SEE IT",
+   "delays": [
+    0.03,
+    0.27,
+    0.5,
+    0.7,
+    0.85
+   ],
+   "items": [
+    {
+     "text": "Your device's clock is wrong",
+     "color": "yellow"
+    },
+    {
+     "text": "The site let it expire",
+     "color": "orange"
+    },
+    {
+     "text": "Hotel Wi-Fi login page",
+     "color": "cyan"
+    },
+    {
+     "text": "Made for another name",
+     "color": "white"
+    },
+    {
+     "text": "Someone in the middle",
+     "color": "pink"
+    }
+   ],
+   "say": "Most often, your device's clock is wrong, or the site let its certificate expire. A hotel Wi-Fi login page can cause it, or a certificate made for another name. Rarely, someone really is in the middle."
+  },
+  {
+   "type": "flow",
+   "chip": "ON HOTEL WI-FI",
+   "left": {
+    "icon": "laptop",
+    "label": "Your laptop",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "ap",
+    "label": "Hotel Wi-Fi",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "https://shop",
+     "dir": "right",
+     "at": 0.05,
+     "color": "cyan",
+     "travel": 1.2
+    },
+    {
+     "label": "login page",
+     "dir": "left",
+     "at": 0.4,
+     "color": "pink",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "Log in first",
+    "at": 0.75,
+    "color": "green"
+   },
+   "say": "On hotel Wi-Fi, finish the login page first, then reload."
+  },
+  {
+   "type": "title",
+   "chip": "MY RULE",
+   "icon": "lock",
+   "big": "Don't click Proceed",
+   "sub": "on any page where you log in",
+   "color": "pink",
+   "say": "Check your clock first. And never click Proceed where you log in."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Name, date, signer: all must pass",
+    "Check your clock first",
+    "Never click Proceed to log in"
+   ],
+   "say": "Subscribe, and the next warning won't scare you."
+  }
+ ]
+}

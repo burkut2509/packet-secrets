@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-28-03",
+ "youtube": {
+  "title": "New Router? Keep Your Wi-Fi Name and Password",
+  "description": "Swapping your router? Your phone saved three things for your Wi-Fi: the exact name, the security type and the password, and all three must match for it to rejoin on its own. Names are case-sensitive, and WPA3-only mode locks out older gadgets, so pick WPA2/WPA3. In my lab, the WPA2 key computed from the same password comes out completely different for HomeWiFi and HomeWifi, because the name is part of the key.\n\n#router #wifi #homenetwork #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "name",
+  "WPA2",
+  "WPA3",
+  "key"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "NEW ROUTER, SAME PASSWORD?",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "New router",
+     "color": "orange",
+     "note": "HomeWifi"
+    },
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan",
+     "note": "saved: HomeWiFi"
+    }
+   ],
+   "packet": {
+    "label": "join?",
+    "from": 1,
+    "to": 0,
+    "color": "pink"
+   },
+   "say": "New router, same password, and nothing reconnects? Check one letter."
+  },
+  {
+   "type": "journey",
+   "chip": "WHAT YOUR PHONE SAVED",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "color": "cyan",
+     "note": "saved network"
+    },
+    {
+     "icon": "ap",
+     "label": "Wi-Fi name",
+     "color": "white",
+     "note": "exact, case too"
+    },
+    {
+     "icon": "lock",
+     "label": "Security type",
+     "color": "yellow",
+     "note": "WPA2 or WPA3"
+    },
+    {
+     "icon": "router",
+     "label": "Password",
+     "color": "green",
+     "note": "same as before"
+    }
+   ],
+   "packet": {
+    "label": "rejoin",
+    "from": 0,
+    "to": 3,
+    "color": "green"
+   },
+   "reveal": true,
+   "say": "Your phone saved three things: the exact Wi-Fi name, the security type, and the password. When I swap a router, I copy all three."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT TRIPS IT UP",
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Breaks auto-join",
+    "color": "pink",
+    "icon": "hacker",
+    "lines": [
+     "HomeWiFi vs HomeWifi",
+     "A space at the end",
+     "WPA3-only mode",
+     "A new password"
+    ]
+   },
+   "right": {
+    "head": "Rejoins by itself",
+    "color": "green",
+    "icon": "lock",
+    "lines": [
+     "Same name, same case",
+     "Same password",
+     "WPA2/WPA3 mode"
+    ]
+   },
+   "say": "Names are case-sensitive: HomeWiFi and HomeWifi are different networks. WPA3-only locks out older gadgets, so pick WPA2-WPA3 mode.",
+   "show": "Names are case-sensitive: HomeWiFi and HomeWifi are different networks. WPA3-only locks out older gadgets, so pick WPA2/WPA3 mode."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHY ONE LETTER MATTERS",
+   "title": "packet-secrets lab · WPA2 key math",
+   "lines": [
+    "$ python3 psk.py HomeWiFi sun42",
+    "key: 79ef9ed4abf236f1...",
+    "$ python3 psk.py HomeWifi sun42",
+    "key: 8d203e2f3b333c6b..."
+   ],
+   "highlightLines": [
+    "key: 79ef",
+    "key: 8d20"
+   ],
+   "typeUntil": 0.65,
+   "caption": "real output · my lab, PBKDF2 as in WPA2",
+   "say": "In WPA2, the name is part of the key. In my lab, the same password with one letter in lowercase gives a completely different key.",
+   "size": 50
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Copy the old name exactly.",
+   "say": "Subscribe for more home network secrets."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-28-01",
+ "youtube": {
+  "title": "Hotspot Slow on Your Laptop? Here's Why",
+  "description": "Your phone's hotspot feels slower on your laptop because the laptop's traffic goes over Wi-Fi to the phone first, then shares the phone's one mobile link, and many plans cap hotspot speed. In my lab the laptop's replies arrive with TTL 63 instead of the phone's 64: one hop more, which is one way carriers can spot hotspot traffic. Fixes: a USB cable, Maximize Compatibility off on iPhone for 5 GHz, pause updates and cloud sync, and check your plan's hotspot allowance.\n\n#hotspot #iphone #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "hotspot",
+  "TTL",
+  "USB",
+  "5 GHz"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "SAME PHONE, SLOWER LAPTOP",
+   "icon": "phone",
+   "big": "Hotspot slow?",
+   "sub": "Fast on the phone. Slow on the laptop.",
+   "color": "cyan",
+   "say": "Fast on your phone, slow on your laptop? Same signal."
+  },
+  {
+   "type": "compare",
+   "chip": "ONE EXTRA STOP",
+   "delays": [
+    0,
+    0.4
+   ],
+   "left": {
+    "head": "On the phone",
+    "color": "green",
+    "icon": "phone",
+    "lines": [
+     "Straight to the tower",
+     "The link to itself"
+    ]
+   },
+   "right": {
+    "head": "On the laptop",
+    "color": "orange",
+    "icon": "laptop",
+    "lines": [
+     "Wi-Fi to the phone",
+     "Shares one link",
+     "Hotspot speed cap"
+    ]
+   },
+   "say": "Your phone talks straight to the tower. Your laptop goes over Wi-Fi to the phone first, then shares the phone's one mobile link. And many plans cap hotspot speed."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHAT THE CARRIER SEES",
+   "title": "packet-secrets lab · tower, phone, laptop",
+   "lines": [
+    "$ ping -c1 phone | grep -o ttl=..",
+    "ttl=64",
+    "$ ping -c1 laptop | grep -o ttl=..",
+    "ttl=63"
+   ],
+   "highlightLines": [
+    "ttl=64",
+    "ttl=63"
+   ],
+   "typeUntil": 0.6,
+   "caption": "real output · my lab, Linux namespaces",
+   "say": "In my lab, the phone answers with T-T-L 64. The laptop behind it: 63, one hop more. That's one way carriers spot hotspot traffic.",
+   "show": "In my lab, the phone answers with TTL 64. The laptop behind it: 63, one hop more. That's one way carriers spot hotspot traffic.",
+   "size": 42
+  },
+  {
+   "type": "list",
+   "chip": "WHAT I'D DO",
+   "delays": [
+    0.03,
+    0.3,
+    0.6,
+    0.8
+   ],
+   "items": [
+    {
+     "text": "USB cable instead of Wi-Fi",
+     "color": "green"
+    },
+    {
+     "text": "iPhone: Maximize Compatibility off",
+     "color": "cyan"
+    },
+    {
+     "text": "Pause updates and cloud sync",
+     "color": "white"
+    },
+    {
+     "text": "Check your plan's hotspot cap",
+     "color": "yellow"
+    }
+   ],
+   "say": "My fixes: a USB cable skips the Wi-Fi hop. On iPhone, turn Maximize Compatibility off to use 5 gigahertz. Pause updates and cloud sync, and check your plan's hotspot limit.",
+   "show": "My fixes: a USB cable skips the Wi-Fi hop. On iPhone, turn Maximize Compatibility off to use 5 GHz. Pause updates and cloud sync, and check your plan's hotspot limit."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe, and your hotspot will thank you."
+  }
+ ]
+}
