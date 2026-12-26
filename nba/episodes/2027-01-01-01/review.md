@@ -1,0 +1,6 @@
+# Review — 2027-01-01-01 Steve Nash (Oyuncu) (nba daily run 2026-12-26, for 2026-12-27)
+- Preview (41.7 s): layout fine; over the 40 s target -> cut "tam" in the hook and shortened the 50-40-90 definition sentence.
+- Watch 1 (final 38.7 s; frames 0.3, 1.2, 5, 9, 14, 19, 24, 29, 33, 37; check_audio WER 0.10): hook player "4 KEZ 50-40-90" on at 0.3 s, badge at 1.2 s; compare/stat/question/classic end card clean. ASR wrote "üçlükte" as "3 whip'te" -> new take of scenes 1-2 ("take": 2).
+- Watch 2 (re-render 39.9 s, frames 0.3, 3.5, 30, 39; WER 0.05): scene 2 now transcribed word for word; "Bu şut" still written "Bushwood" by Whisper (şut is spelled in English by ASR, see check_audio ASR_SPELLING) — voice is clear. No "takip"/"follow".
+- Watch 3: title matches hook (4 kez 50-40-90 at 0.3 s), 39.9 s, end card ABONE OL. Done.
+- Facts: 4 × 50-40-90 (2005-06, 2007-08, 2008-09, 2009-10), most ever (Wikipedia + ESPN + 50-40-90 club article); only Bird and Durant have 2 (50-40-90 club article; ESPN 2015 pre-dates Durant's 2nd); 2006-07 FT 89.9%, one make short (ESPN + club article); 15th pick 1996 (Wikipedia + ESPN); MVP 2005, 2006 (Wikipedia + ESPN); HOF 2018 (Wikipedia + SI). Dropped: assist titles (5 vs 6 conflict), "only MVP under 6-6" (outdated after Curry).

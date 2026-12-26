@@ -1,0 +1,107 @@
+{
+ "id": "2027-01-01-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "NBA Blok Rekoru: Tek Maçta 17, 53 Yıldır Duruyor",
+  "categoryId": "17",
+  "description": "Sence Wilt Chamberlain bir maçta kaç blok yapardı: 15 mi, 20 mi, 25 mi? Yorumlara yaz.\n\nElmore Smith 28 Ekim 1973'te Los Angeles Lakers formasıyla Portland Trail Blazers'a karşı 17 blok yaptı; 12 sayı ve 16 ribaundla triple-double, Lakers 111-98 kazandı. NBA blokları ilk kez o 1973-74 sezonunda saymaya başladı, bu yüzden Wilt Chamberlain ve Bill Russell'ın resmi blok sayısı yok. En yakın gelenler 15'er blokla Manute Bol (1986, 1987) ve Shaquille O'Neal (1993).\n\n#nba #basketbol #shorts #blok #lakers"
+ },
+ "highlight": [
+  "on",
+  "yedi",
+  "ilk",
+  "hiç",
+  "beşer"
+ ],
+ "sources": [
+  "https://www.nba.com/news/the-most-blocks-by-a-player-in-an-nba-game",
+  "https://www.si.com/nba/what-s-the-nba-record-for-blocks-in-a-game",
+  "https://theanalyst.com/articles/most-blocks-in-regular-season-playoff-nba-finals-game"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "28 EKİM 1973 · LAKERS",
+   "name": "17 BLOK",
+   "sub": "Elmore Smith · NBA rekoru",
+   "items": [
+    {
+     "value": "17",
+     "label": "blok",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "12",
+     "label": "sayı",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "16",
+     "label": "ribaund",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Tek maçta on yedi blok! Elmor Smit bu rekoru bin dokuz yüz yetmiş üçte kırdı. Elli yılı aşkın süredir kimse geçemedi.",
+   "show": "Tek maçta 17 blok! Elmore Smith bu rekoru 1973'te kırdı. 50 yılı aşkın süredir kimse geçemedi."
+  },
+  {
+   "type": "title",
+   "big": "1973-74",
+   "sub": "bloklar ilk kez sayıldı",
+   "color": "orange",
+   "say": "Bloklar o sezon ilk kez sayılmaya başlamıştı. Yani Vilt Çembırleyn ve Bil Rasıl'ın blokları hiç kayda geçmedi.",
+   "show": "Bloklar o sezon ilk kez sayılmaya başlamıştı. Yani Wilt Chamberlain ve Bill Russell'ın blokları hiç kayda geçmedi."
+  },
+  {
+   "type": "list",
+   "chip": "TEK MAÇTA EN ÇOK BLOK",
+   "items": [
+    {
+     "text": "17 · Elmore Smith (1973)",
+     "color": "orange"
+    },
+    {
+     "text": "15 · Manute Bol (1986, 1987)",
+     "color": "blue"
+    },
+    {
+     "text": "15 · Shaquille O'Neal (1993)",
+     "color": "blue"
+    }
+   ],
+   "delays": [
+    0,
+    0.35,
+    0.65
+   ],
+   "say": "En yakın gelenler Manut Bol ve Şakil O Nil oldu: on beşer blok.",
+   "show": "En yakın gelenler Manute Bol ve Shaquille O'Neal oldu: 15'er blok."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Chamberlain kaç blok yapardı?",
+   "options": [
+    "15",
+    "20",
+    "25"
+   ],
+   "say": "Sence Çembırleyn kaç blok yapardı? On beş mi, yirmi mi, yirmi beş mi?",
+   "show": "Sence Chamberlain kaç blok yapardı? 15 mi, 20 mi, 25 mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "17 blok: Elmore Smith, 1973",
+    "Bloklar 1973-74'ten beri sayılıyor"
+   ],
+   "say": "Basketbol tarihini öğrenmek için abone ol.",
+   "show": "Basketbol tarihini öğrenmek için abone ol."
+  }
+ ]
+}

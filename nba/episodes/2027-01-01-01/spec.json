@@ -1,0 +1,161 @@
+{
+ "id": "2027-01-01-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Steve Nash: 50-40-90'a 4 Kez Giren Tek Oyuncu",
+  "categoryId": "17",
+  "description": "En iyi oyun kurucu kim: Nash mi, Stockton mu, Magic mi? Yorumlara yaz.\n\n50-40-90 kulübü: bir sezonda sahadan %50, üçlükte %40, serbest atışta %90 isabet. Steve Nash bunu 4 kez yaptı (2005-06, 2007-08, 2008-09, 2009-10), NBA tarihinde en çok. 2 kez yapan sadece Larry Bird ve Kevin Durant var. 2006-07'de serbest atışta %89,9 ile tek bir isabet eksik kaldı. 1996 draftında 15. sıradan seçilen Nash, 2005 ve 2006'da üst üste MVP oldu ve 2018'de Şöhretler Müzesi'ne girdi.\n\n#nba #basketbol #shorts #stevenash #suns"
+ },
+ "highlight": [
+  "dört",
+  "iki",
+  "tek",
+  "on",
+  "beşinci"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Steve_Nash",
+  "https://www.espn.com/blog/statsinfo/post/_/id/103956/nashs-career-highlighted-by-record-offense",
+  "https://wikiwand.com/en/articles/50%E2%80%9340%E2%80%9390_club",
+  "https://www.si.com/nba/2015/03/21/steve-nash-retires-hall-of-fame-career-lakers-suns-mavericks"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "NASH",
+   "number": 13,
+   "skin": "light",
+   "team": {
+    "abbr": "PHX",
+    "c1": [
+     29,
+     17,
+     96
+    ],
+    "c2": [
+     229,
+     95,
+     32
+    ]
+   },
+   "name": "4 KEZ 50-40-90",
+   "sub": "NBA tarihinde en çok",
+   "say": "Bu şut kulübüne bir kez girmek bile zor. Steve Neş dört kez girdi.",
+   "show": "Bu şut kulübüne bir kez girmek bile zor. Steve Nash 4 kez girdi.",
+   "take": 2
+  },
+  {
+   "type": "stat",
+   "chip": "50-40-90 KULÜBÜ",
+   "name": "TEK SEZONDA ÜÇÜ BİRDEN",
+   "sub": "isabet yüzdesi",
+   "items": [
+    {
+     "value": "%50",
+     "label": "sahadan",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "%40",
+     "label": "üçlükte",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "%90",
+     "label": "serbest atışta",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Bir sezonda sahadan yüzde elli, üçlükte kırk, serbest atışta doksan isabet.",
+   "show": "Bir sezonda sahadan yüzde 50, üçlükte 40, serbest atışta 90 isabet.",
+   "take": 2
+  },
+  {
+   "type": "compare",
+   "chip": "KİM KAÇ KEZ?",
+   "left": {
+    "head": "STEVE NASH",
+    "big": "4 KEZ",
+    "lines": [
+     "2006, 2008",
+     "2009, 2010"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "BIRD · DURANT",
+    "big": "2'ŞER",
+    "lines": [
+     "Larry Bird",
+     "Kevin Durant"
+    ],
+    "color": "blue"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Bunu iki kez yapan sadece Larry Börd ve Kevin Dürent var. Neş dört sezonda yaptı.",
+   "show": "Bunu 2 kez yapan sadece Larry Bird ve Kevin Durant var. Nash 4 sezonda yaptı."
+  },
+  {
+   "type": "title",
+   "big": "%89,9",
+   "sub": "beşinci sezon: tek bir isabet eksik",
+   "color": "orange",
+   "say": "Beşincisi de az kalsın geliyordu: iki bin yedide serbest atışta yüzde seksen dokuz virgül dokuz. Tek bir isabet eksik.",
+   "show": "Beşincisi de az kalsın geliyordu: 2007'de serbest atışta yüzde 89,9. Tek bir isabet eksik."
+  },
+  {
+   "type": "stat",
+   "chip": "STEVE NASH · SUNS",
+   "name": "15. SIRADAN 2 MVP'YE",
+   "sub": "Phoenix Suns",
+   "items": [
+    {
+     "value": "15.",
+     "label": "draft sırası (1996)",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "2",
+     "label": "MVP (2005, 2006)",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2018",
+     "label": "Hall of Fame",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Draftta on beşinci sıradan seçilmişti. Sonra üst üste iki kez MVP oldu.",
+   "show": "Draft'ta 15. sıradan seçilmişti. Sonra üst üste 2 kez MVP oldu."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi oyun kurucu kim?",
+   "options": [
+    "Nash",
+    "Stockton",
+    "Magic"
+   ],
+   "say": "En iyi oyun kurucu kim? Neş mi, Stakton mu, Mecik mi?",
+   "show": "En iyi oyun kurucu kim? Nash mi, Stockton mu, Magic mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolu öğrenmek için abone ol.",
+   "show": "Basketbolu öğrenmek için abone ol."
+  }
+ ]
+}

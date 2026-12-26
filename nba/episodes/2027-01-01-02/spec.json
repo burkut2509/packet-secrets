@@ -1,0 +1,87 @@
+{
+ "id": "2027-01-01-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "NBA'de Neden 3 Hakem Var? Sebebi Kavgalar",
+  "categoryId": "17",
+  "description": "Sence sahada kaç hakem olmalı: iki mi, üç mü, dört mü? Yorumlara yaz.\n\nNBA maçlarını uzun yıllar 2 hakem yönetti. 1978-79 sezonunda, artan şiddet yüzünden üçüncü hakem denendi; ama pahalı bulundu ve 1979-80'de yeniden 2 hakeme dönüldü. 1980'lerde kavgalar yine artınca üçüncü hakem 1988-89 sezonunda kalıcı oldu. Komiser David Stern'e göre çok şey gözden kaçıyordu, özellikle topun uzağında.\n\n#nba #basketbol #shorts #hakem #basketbolkuralları"
+ },
+ "highlight": ["üç", "kavgalar", "pahalı", "kalıcı", "uzağında"],
+ "sources": [
+  "https://vault.si.com/vault/1978/11/06/hey-look-ma-no-hands-with-a-third-official-on-the-floor-the-nba-is-using-a-tough-new-interpretation-of-its-old-rule-on-contact-there-is-some-dissatisfaction-but-the-early-results-look-good",
+  "https://vault.si.com/vault/1988/02/08/disorder-on-the-court-the-nba-may-put-a-third-referee-on-the-floor-if-large-fines-and-player-suspensions-dont-discourage-players-from-fighting",
+  "https://vault.si.com/vault/1988/11/07/opening-tips",
+  "https://en.wikipedia.org/wiki/1979%E2%80%9380_NBA_season",
+  "https://www.nba.com/news/nba-more-referees-trial-development-league"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "NEDEN 3 HAKEM?",
+   "players": [
+    {"x": 0.06, "y": 0.55, "team": "b", "label": "H"},
+    {"x": 0.94, "y": 0.25, "team": "b", "label": "H"},
+    {"x": 0.94, "y": 0.85, "team": "b", "label": "H"},
+    {"x": 0.42, "y": 0.62, "team": "a", "label": "7", "ball": true}
+   ],
+   "label": "3 HAKEM",
+   "labelColor": "orange",
+   "say": "En Bi Ey maçında neden üç hakem var? Cevap: kavgalar.",
+   "show": "NBA maçında neden 3 hakem var? Cevap: kavgalar."
+  },
+  {
+   "type": "compare",
+   "chip": "1978: İLK DENEME",
+   "left": {"head": "ESKİDEN", "big": "2 HAKEM", "lines": ["şiddet arttı"], "color": "blue"},
+   "right": {"head": "1978-79", "big": "3 HAKEM", "lines": ["lig harekete geçti"], "color": "orange"},
+   "vs": false,
+   "delays": [0, 0.45],
+   "say": "Maçları iki hakem yönetiyordu. Şiddet artınca lig bin dokuz yüz yetmiş sekizde üçüncü hakemi denedi.",
+   "show": "Maçları iki hakem yönetiyordu. Şiddet artınca lig 1978'de üçüncü hakemi denedi."
+  },
+  {
+   "type": "stat",
+   "chip": "GİT-GEL",
+   "name": "HAKEM SAYISI",
+   "sub": "NBA maçlarında",
+   "items": [
+    {"value": "3", "label": "1978-79: deneme", "color": "orange", "count": false},
+    {"value": "2", "label": "1979-80: pahalı bulundu", "color": "blue", "count": false},
+    {"value": "3", "label": "1988-89'dan beri", "color": "yellow", "count": false}
+   ],
+   "say": "Ama pahalı bulundu, bir sezon sonra yine iki hakeme dönüldü. Kavgalar yeniden artınca, bin dokuz yüz seksen sekizde üçüncü hakem kalıcı oldu.",
+   "show": "Ama pahalı bulundu, bir sezon sonra yine iki hakeme dönüldü. Kavgalar yeniden artınca, 1988'de üçüncü hakem kalıcı oldu."
+  },
+  {
+   "type": "court",
+   "chip": "TOPUN UZAĞINDA",
+   "players": [
+    {"x": 0.2, "y": 0.8, "team": "a", "label": "7", "ball": true},
+    {"x": 0.72, "y": 0.32, "team": "a", "label": "4"},
+    {"x": 0.8, "y": 0.36, "team": "b", "label": "9"},
+    {"x": 0.95, "y": 0.75, "team": "b", "label": "H"}
+   ],
+   "arrows": [{"from": [0.93, 0.7], "to": [0.8, 0.42], "at": 0.35, "color": "orange"}],
+   "label": "ÜÇÜNCÜ GÖZ",
+   "labelColor": "orange",
+   "say": "Komiser Deyvid Stern'e göre çok şey gözden kaçıyordu, özellikle topun uzağında.",
+   "show": "Komiser David Stern'e göre çok şey gözden kaçıyordu, özellikle topun uzağında."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Sahada kaç hakem olmalı?",
+   "options": ["İki", "Üç", "Dört"],
+   "say": "Sence kaç hakem olmalı? İki mi, üç mü, dört mü?",
+   "show": "Sence kaç hakem olmalı? İki mi, üç mü, dört mü?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "İki mi, üç mü, dört mü?",
+   "say": "Her gün bir basketbol sırrı için abone ol.",
+   "show": "Her gün bir basketbol sırrı için abone ol."
+  }
+ ]
+}

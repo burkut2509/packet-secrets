@@ -480,28 +480,49 @@
    "date": "2026-12-25",
    "id": "2026-12-31-03",
    "title": "NBA Logosundaki Adam Kim? Lig Yıllarca Söylemedi"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Steve Nash: 4 kez 50-40-90 (NBA rekoru), 2006-07 %89,9 ile kıl payı, 15. sıradan 2 MVP",
+   "date": "2026-12-26",
+   "id": "2027-01-01-01",
+   "title": "Steve Nash: 50-40-90'a 4 Kez Giren Tek Oyuncu"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Neden NBA'de 3 hakem var? 1978-79 deneme (şiddet), pahalı bulundu, 1988-89 kalıcı (kavgalar)",
+   "date": "2026-12-26",
+   "id": "2027-01-01-02",
+   "title": "NBA'de Neden 3 Hakem Var? Sebebi Kavgalar"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok blok: Elmore Smith 17 (28 Ekim 1973), bloklar 1973-74'ten beri sayılıyor",
+   "date": "2026-12-26",
+   "id": "2027-01-01-03",
+   "title": "NBA Blok Rekoru: Tek Maçta 17, 53 Yıldır Duruyor"
   }
  ],
  "backlog": [
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again; 2026-12-23: skipped again (height)"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again; 2026-12-23: skipped again (height); 2026-12-26: skipped (height)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source); 2026-12-23: skipped again (no WHY source)"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source); 2026-12-23: skipped again (no WHY source); 2026-12-26: skipped (no WHY source)"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
-   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one; 2026-12-23: skipped (needs same-day Jokić total)"
+   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one; 2026-12-23: skipped (needs same-day Jokić total); 2026-12-26: skipped (needs same-day Jokić total)"
   },
   {
    "format": "Oyuncu",
    "topic": "Tim Duncan: 19 sezon tek takım, 5 şampiyonluk",
-   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26)"
+   "note": "added 2026-12-19; 2026-12-23: skipped (Dirk 'tek takım' Short 12-21 too similar; wait 7 days); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26); 2026-12-26: skipped (Dirk 7-day spacing, target 12-27; OK from 12-28)"
   },
   {
    "format": "Neden?",
@@ -511,7 +532,7 @@
   {
    "format": "Neden?",
    "topic": "Goaltending neden yasak? (NCAA 1944, Bob Kurland / George Mikan)",
-   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26); 2026-12-25 night studio: skipped, nba/check_dupes.py + grep: goaltending was already explained in 2026-12-12-01 'Goaltending Nedir? Bu Blok Neden Sayı Oldu?' (posted); only use with a clearly different angle (Kurland/Mikan history) and not the same rule explanation"
+   "note": "added 2026-12-21; sources found: soonersports.com Kurland article, encyclopedia.com Kurland, Wikipedia Goaltending; do not run within 7 days of the 'smaç yasağı' Short (similar 'rule because of a big man' sub-format); 2026-12-23: skipped (smaç yasağı Short 12-20 is within 7 days; OK from 12-27); 2026-12-24: skipped (7-day spacing rule); 2026-12-25: skipped (7-day spacing, target 12-26); 2026-12-25 night studio: skipped, nba/check_dupes.py + grep: goaltending was already explained in 2026-12-12-01 'Goaltending Nedir? Bu Blok Neden Sayı Oldu?' (posted); only use with a clearly different angle (Kurland/Mikan history) and not the same rule explanation; 2026-12-26: skipped (big-man-rule sub-format, and goaltending already explained 12-12-01)"
   },
   {
    "format": "Neden?",
@@ -521,22 +542,32 @@
   {
    "format": "Oyuncu",
    "topic": "Kevin Garnett: 1995'te liseden doğrudan NBA'e (20 yıl sonra ilk)",
-   "note": "added 2026-12-24; verify the '20 years' claim and draft pick; 2026-12-24 night studio: skipped, '20 yıl sonra ilk' not confirmed (Wikipedia counts Shawn Kemp 1989 as a high-school draftee; NESN says 'nearly 20 years')"
-  },
-  {
-   "format": "Rekor",
-   "topic": "Tek maçta en çok blok: Elmore Smith 17 (1973) ve blokların 1973-74'ten beri sayılması",
-   "note": "added 2026-12-25; verify date/opponent on B-Ref; old game: no modern court"
+   "note": "added 2026-12-24; verify the '20 years' claim and draft pick; 2026-12-24 night studio: skipped, '20 yıl sonra ilk' not confirmed (Wikipedia counts Shawn Kemp 1989 as a high-school draftee; NESN says 'nearly 20 years'); 2026-12-26: skipped (Yao 'üniversite oynamadan' draft Short 12-31-01 too similar; 7 days)"
   },
   {
    "format": "Oyuncu",
    "topic": "Chauncey Billups: 5 takım gezdikten sonra 2004 Finaller MVP'si",
-   "note": "added 2026-12-25; not within 7 days of the Ben Wallace Short (same 2004 Pistons)"
+   "note": "added 2026-12-25; not within 7 days of the Ben Wallace Short (same 2004 Pistons); 2026-12-26: skipped (Ben Wallace 12-30-03 same 2004 Pistons, 7 days)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de serbest atış çizgisi 15 feet (4,57 m)?",
    "note": "added 2026-12-25; needs a historical source for the WHY"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Boyalı alan neden bu kadar geniş? 1951'de George Mikan yüzünden 6'dan 12 feet'e, 1964'te Wilt yüzünden 16 feet'e",
+   "note": "added 2026-12-26; big-man-rule sub-format: keep 7 days from Hack-a-Shaq/smaç yasağı/goaltending; verify both widenings with 2 sources; modern court only to show today's paint"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Tony Parker: 28. sıradan 2007 Finaller MVP'si olan ilk Avrupalı",
+   "note": "added 2026-12-26; not within 7 days of the Ginóbili Short (12-29-01, Spurs); verify 'first European Finals MVP'"
+  },
+  {
+   "format": "Rekor",
+   "topic": "Tek maçta en çok asist: Scott Skiles 30 (1990)",
+   "note": "added 2026-12-26; check against 2026-12-11 'Tek Maçta 30 Asist, 55 Ribaund' Short first (probably already covered: then drop)"
   }
  ]
 }
