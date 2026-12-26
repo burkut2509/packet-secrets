@@ -468,6 +468,19 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 7/10 scheduled after this run. Next Packet run: target 12-28, limit 12-29 00:52 (+62 min past W3, next calendar day); drift continues.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-26 (Packet daily run, Sat 12-26 01:13)
+- Target day 2026-12-28 (12-26 00:13 [the 12-25 slot] sent; 12-27 00:27 [12-26 slot] and 12-28 00:42 [12-27 slot] scheduled; no calendar slot on 12-26/12-27 can
+  meet the 24 h 10 min rule). Limit 12-29 00:52 = 24 h 10 min after 12-28 00:42, past W3, so the slot is limit + 5 min:
+  01 "Hotspot Slow on Your Laptop? Here's Why" 12-29 00:57 (+67 min past W3; Dec 28, 18:57 ET).
+- 02 "Your Connection Is Not Private: What It Means" and 03 "New Router? Keep Your Wi-Fi Name and Password" = reserve drafts (max 1 post/day).
+  Gave the slot to the hotspot Short: phone + laptop (topic weighting), holiday-travel week, real lab (TTL 64 vs 63 through a forwarding phone).
+  Topics: skipped API/VLAN/HTTP3 (abstract), "Connected, secured" and NCSI (too close to 12-18-01); 3 new practical topics added (WPS, Wi-Fi QR code, 5G UC icon).
+- Lab note: iproute2 is not installed in the run's image; `apt-get install -y iproute2` works and network namespaces are allowed (used for the hotspot lab).
+- vidIQ: not called (0 credits in every recent run). No "From the field" case (only enterprise ones left).
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-29, limit 12-30 01:07 (+77 min past W3); drift continues and passes the +60 min mark
+  for Packet; still inside the +2 h 30 min stretch. Slot vs views evidence is for the Monday 12-28 weekly review (Kutay's call).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
