@@ -503,6 +503,16 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   (per "Channel priority under the cap": skip to W1/W2 of 12-29, i.e. 12-28 gets no JOTF post).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-26 (Just One Tiny Fix daily run, Sat 12-26 02:24)
+- JOTF posts in Buffer before this run: 12-26 00:58 (sent), 12-27 01:17, 12-28 01:37, 12-29 13:41 (scheduled). First calendar day with no JOTF post: 2026-12-30.
+  01 "Password Expired: The New Rules Got Ridiculous" scheduled 12-30 14:09 (W1 13:00-14:20; limit 13:56 = 24 h 15 min after 12-29 13:41). Drift 0.
+  Gave the slot to the password Short: the most searchable, universal office pain of the three, and Dev loses (12-29 EOD ends with Dev winning).
+- 02 "Coworker Microwaves Fish Every Day. I Fought Back" and 03 "New Office Chair Needs a 40-Page Certification" = reserve drafts (max 1 post/day). JOTF now has 32 reserve drafts.
+- Premise-family check (last 14 titles): no thief, survey/meeting, reply-all or out-of-office premise used.
+- vidIQ: not called (0 credits in recent runs). Org: 8/10 scheduled after this run.
+- Next JOTF run: target 12-31, limit 12-31 14:24 (+4 min past W1) -> use W2 (17:40-19:00) of 12-31.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
 - Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
 - 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
