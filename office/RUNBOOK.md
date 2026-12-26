@@ -43,3 +43,11 @@ fills the frame; an empty set is never on screen for more than 1 s. 12-26-03 (st
 Dev's bag) repeats the structure of the lunch-thief Short posted 12-17 (labels -> hidden camera -> twist culprit). The same premise
 family (thief hunt, survey/meeting overload, reply-all, out-of-office) leads a scheduled Short at most once in 14 days: check the
 last 14 posted titles in Buffer before giving a draft the slot.
+**Same arc in one day (daily review 2026-12-26):** 12-30-01 (password) and 12-30-03 (chair exam) run the same arc on the same picture:
+Dev alone at the desk, laptop goes blue -> red "FAILED/USED" -> green with arms up at the orange window -> twist. The "arms up + green
+laptop" success beat at most once per day, and the 3 Shorts of a day use 3 different arcs (e.g. escalation at the desk, meeting/whiteboard
+battle, two-person standoff, reveal on a prop).
+**Premise weighting (daily review 2026-12-26, Buffer 12-19..12-26):** everyday office-life premises do best: pizza instead of raises
+1,122 views, 4,000 reply-all emails 980, "the boss said it 214 times" 891, optional holiday party 537 (2 days); IT/tech premises do worst:
+AI note-taker 185, phishing test 106. Of every 3 Shorts at least 2 are about pay/perks, meetings, email, bosses, parties or office
+rules; at most 1 is about a tech/IT tool. Re-check after another week.

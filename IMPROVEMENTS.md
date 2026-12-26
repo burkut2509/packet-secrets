@@ -10,8 +10,10 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 4 days in a row,
-  not picked: please do this one next). Newest renders still do it on almost every Short: packet 12-27 "PLANE WI-FI CAN", "YOUR PHONE
+- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 5 days in a row,
+  not picked; no night-studio commit at all on the night of 12-26: please do this one next). 12-26 renders again: packet 12-28 "YOUR
+  PHONE TALKS", "OVER WI-FI TO", "PROCEED WHERE", "OR A CERTIFICATE", "THE NAME IS", "PASSWORD WITH ONE"; nba 2027-01-01 "NBA MAÇINDA
+  NEDEN", "ELMORE SMİTH BU", "BLOKLAR O", "YANİ WİLT", "SENCE KAÇ". Packet 12-27 "PLANE WI-FI CAN", "YOUR PHONE
   JOINS", "THE PAGE COMES", "YOUR IPHONE SAYS", "YOUR ROUTER ANNOUNCES", "AND THE", "YOUR ROUTER'S", "I READ THE", "THE PROBLEM IS";
   nba 12-30/12-31 "ALL-STAR MAÇI NEDEN", "DRAFT'TA HİÇBİR TAKIM", "MUTOMBO VE", "BİR TAKIMIN", "İKİ REKOR DA", "HER GÜN BİR", "TA Kİ";
   earlier: packet 12-23..12-26 "ASKS DNS FOR", "YOUR SMART", "THROUGH ANY", "SSH CHECKS THE"; nba 12-24..12-29 "SENCE EN SERT",
@@ -24,9 +26,11 @@ long-term investments that are specific to it.
   ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
   it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
   ~5.6 s). (d) framing leftovers: standing ops covers the desk prop; 3-person meeting table cuts outer arms; "Zzz" cut on the right
-  seat. (e) `talk` set needs 2-3 wall/prop variants. Smallest useful fix first: (a) + (b). Note: JOTF has the most views of the
+  seat. (e) `talk` set needs 2-3 wall/prop variants. Smallest useful fix first: (a) + (b). Still in all three 12-30 renders (floor
+  ~35% of every frame; laptop text "MUST HAVE: 1 EMOJI", "CERTIFIED LEVEL 1" ~40 px; whiteboard "MICROWAVE RULES" lines ~36 px). Note: JOTF has the most views of the
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
-- [ ] PRIORITY 3 packet long static beats on half-empty frames: a slow push-in on every scene longer than 4 s, plus optional `steps`
+- [ ] PRIORITY 3 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
+  ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
   `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
   12-25-02 "ON THE JOB" `title` (router icon + 1 line) ~30-35 s; earlier 2-node `flow` 11-12 s (12-21), cold-open terminal ~14 s (12-22-02).
@@ -36,6 +40,8 @@ long-term investments that are specific to it.
   is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
   full-height box): let the box grow with its lines. (4) short output: 12-26-02 "THE MATH", 12-26-03 "WHY IT WORKS", 12-27-02 "SAME
   BEACON, FIXED" (3 rows) leave ~2/3 of the band empty: centre a short terminal and scale its font up when it has <= 5 rows.
+  (3)+(4) again in every 12-28 Short: 12-28-01 TTL lab (4 rows, ~15-26 s), 12-28-02 curl (3 rows, ~4-11 s), 12-28-03 psk.py (4 rows,
+  ~24-35 s) all sit in the top fifth of the band with ~2/3 empty below; the terminal is now the weakest-looking packet scene.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
 - [ ] nba `stat` count-up shows false in-between values long enough to read: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
@@ -61,6 +67,14 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-26 (daily review) watched the new renders packet 12-28, office 12-30, nba 2027-01-01 (10 frames each + question-card
+  timing on nba 01-01-03: all 3 cards on by ~22.5 s, fine) and fact-checked them: packet 12-28 (hotspot TTL 64 vs 63 one hop more;
+  curl (60) expired certificate, 3 checks name/date/signer; WPA2 PSK = PBKDF2 with the SSID as salt, so "HomeWiFi" vs "HomeWifi" is
+  a different key), nba 01-01 (Nash 4 x 50-40-90 2006/08/09/10, 89.9% FT in 2006-07, 15th pick 1996, MVP 2005-06, HOF 2018; 3 referees
+  tried 1978-79, back to 2 in 1979-80, permanent 1988-89; Elmore Smith 17 blocks 28 Oct 1973, blocks counted from 1973-74, Manute Bol
+  15 twice, Shaq 15 in 1993): nothing wrong. No failed Buffer post (12-19..12-26). Packet metrics again only refreshed 12-25 23:26
+  (others 12-26 14:13). Backlog evidence refreshed (captions, office camera, terminal); P3 widened to nba `title`; office rules added
+  (same-day arc repeat, premise weighting from Buffer views).
 - [x] 2026-12-25 (daily review) watched packet 12-25 + 12-27, office 12-25 + 12-29, nba 12-25 + 12-30 + 12-31 (10 frames each) and
   fact-checked the newest renders: packet 12-27 (GEO 35,786 km, 4 legs at light speed = 477 ms vs LEO 550 km 7.3 ms; Apple "Weak
   Security" for WEP/WPA/TKIP/WPA-WPA2 mixed; carrier/operstate lab), nba 12-30 (Pistons 186-184 Nuggets 13 Dec 1983, 3 OT, 370 total,
