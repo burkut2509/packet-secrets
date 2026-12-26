@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-30-02",
+ "youtube": {
+  "title": "Coworker Microwaves Fish Every Day. I Fought Back",
+  "description": "Ops microwaves fish every day. Dev printed a sign. Then the boss made a new microwave rule. Dev misses the fish now.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "12:01",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FISH.",
+     "AGAIN."
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Fish day!",
+     "speed": 1.25
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "12:02",
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    },
+    "coworker": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "EVERY",
+     "SINGLE",
+     "DAY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Every day! The whole floor smells like a harbor."
+    },
+    {
+     "who": "coworker",
+     "text": "Fresh harbor."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "12:10",
+   "coffee": 1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SIGN:\nNO FISH",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "THE",
+     "SIGN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "I printed a sign. Problem solved.",
+     "speed": 1.0
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "12:30",
+   "coffee": 1,
+   "laptop": {
+    "mode": "text",
+    "text": "NO\nFISH",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOILED",
+     "EGGS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Okay. No fish. Today: boiled eggs."
+    },
+    {
+     "who": "dev",
+     "text": "In the microwave?!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "15:00",
+   "sfx": [
+    "whoosh"
+   ],
+   "board": [
+    "MICROWAVE RULES",
+    "1. No fish",
+    "2. No eggs",
+    "3. No food"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "sad"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO",
+     "FOOD"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "New rule. No food in the microwave."
+    },
+    {
+     "who": "dev",
+     "text": "Finally!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": [
+    "15:01",
+    "16:00"
+   ],
+   "sfx": [
+    "alarm"
+   ],
+   "board": [
+    "MICROWAVE RULES",
+    "Boss popcorn only",
+    "Every hour"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "BURNT",
+     "POPCORN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Only my popcorn. Extra burnt. Every hour."
+    },
+    {
+     "who": "dev",
+     "text": "I miss the fish. Subscribe."
+    }
+   ]
+  }
+ ]
+}

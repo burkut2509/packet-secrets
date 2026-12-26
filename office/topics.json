@@ -289,20 +289,36 @@
    "premise": "Dev's laptop fan sounds like a jet engine every time he shares his screen",
    "date": "2026-12-29",
    "title": "My Laptop Fan Sounds Like a Jet Engine"
+  },
+  {
+   "premise": "Password expired again: the new password rules get more absurd until it's accepted",
+   "date": "2026-12-30",
+   "title": "Password Expired: The New Rules Got Ridiculous"
+  },
+  {
+   "premise": "The coworker who microwaves fish",
+   "date": "2026-12-30",
+   "title": "Coworker Microwaves Fish Every Day. I Fought Back"
+  },
+  {
+   "premise": "The ergonomic chair that needs a 40-page manual and a certification",
+   "date": "2026-12-30",
+   "title": "New Office Chair Needs a 40-Page Certification"
   }
  ],
  "backlog": [
-  "The coworker who microwaves fish",
   "Daily stand-up that is actually a sit-down for an hour",
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
-  "The ergonomic chair that needs a 40-page manual and a certification",
   "The standing desk stuck at the highest setting during an all-day call",
   "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
   "The 'camera on' all-hands where Dev's cat attends instead",
   "Dev's 'two-minute' standup update becomes a TED talk by the boss",
   "The farewell card for a coworker who isn't actually leaving",
   "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
-  "The office kettle with a passive-aggressive sign-up sheet"
+  "The office kettle with a passive-aggressive sign-up sheet",
+  "Auto-correct changes 'Best regards' to something worse in the client email",
+  "Dev's second monitor request approved: it's 6 inches wide",
+  "The office's 'quiet zone' where the boss takes speakerphone calls"
  ]
 }

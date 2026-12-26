@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-30-01",
+ "youtube": {
+  "title": "Password Expired: The New Rules Got Ridiculous",
+  "description": "Dev's password expired. Again. One emoji, no words, no rhymes, not one of the last 24. He finally made it. Then this happened.\n\n#officehumor #password #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "coffee": 1,
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PASSWORD\nEXPIRED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "phone",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "PASSWORD",
+     "EXPIRED"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Expired? Again?!",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:02",
+   "coffee": 1,
+   "lineStart": 0.1,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "MUST HAVE:\n1 EMOJI",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "EMOJI"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Twelve characters. A number. An emoji."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": [
+    "09:10",
+    "09:40"
+   ],
+   "coffee": [
+    1,
+    2
+   ],
+   "mess": [
+    0.2,
+    0.6
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "USED IN\nLAST 24",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "NOT",
+     "YOUR",
+     "LAST",
+     "24"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It can't be any of my last twenty four?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:15",
+   "coffee": 2,
+   "mess": 0.6,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO",
+     "RHYMING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Security update. No real words. And it can't rhyme."
+    },
+    {
+     "who": "dev",
+     "text": "Why would it rhyme?!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>sunset",
+   "clock": [
+    "15:30",
+    "16:55"
+   ],
+   "coffee": [
+    3,
+    5
+   ],
+   "mess": [
+    0.6,
+    1.0
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PASSWORD\nACCEPTED",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "40",
+     "CHARACTERS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Accepted! Forty characters. I'll never forget it."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "16:56",
+   "coffee": 5,
+   "mess": 1.0,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "USERNAME\nEXPIRED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "USERNAME",
+     "EXPIRED"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Username expired. Subscribe while I cry."
+    }
+   ]
+  }
+ ]
+}

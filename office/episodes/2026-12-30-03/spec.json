@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-30-03",
+ "youtube": {
+  "title": "New Office Chair Needs a 40-Page Certification",
+  "description": "New office chairs: 40-page manual, exam on Friday. Dev failed, then passed. Now the boss's chair is stuck and Dev is the only certified one.\n\n#officehumor #corporatelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "dur": 0.9,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "NEW CHAIRS",
+    "Manual: 40 pages",
+    "Exam: Friday"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "CHAIR",
+     "EXAM"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Chair exam!",
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:30",
+   "coffee": 1,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "MANUAL\nPAGE 1/40",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "PAGE",
+     "1",
+     "OF",
+     "40"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Page one. How to sit down."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "16:00",
+   "coffee": 3,
+   "mess": 0.5,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "EXAM:\nFAILED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "FAILED"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Failed. Question nine: which way is down?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:30",
+   "coffee": 4,
+   "mess": 0.7,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "CERTIFIED\nLEVEL 1",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "CERTIFIED!"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Certified! I may now lean back."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:45",
+   "coffee": 4,
+   "mess": 0.7,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "idle",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "IS",
+     "STUCK"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "My chair is stuck at the bottom. Nobody else passed."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "clock": "17:46",
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "angry"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "$5",
+     "PER",
+     "LEVER"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "How much?"
+    },
+    {
+     "who": "dev",
+     "text": "Five dollars. Per lever. Subscribe."
+    }
+   ]
+  }
+ ]
+}
