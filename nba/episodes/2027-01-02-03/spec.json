@@ -1,0 +1,175 @@
+{
+ "id": "2027-01-02-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Serbest Atışı Neden Faul Yiyen Oyuncu Atar?",
+  "categoryId": "17",
+  "description": "Tek bir atıcı seçecek olsan kim: Curry mi, Durant mı, Dirk mi? Yorumlara yaz.\n\nBasketbolun ilk yıllarında serbest atışları takımın seçtiği tek bir oyuncu kullanırdı. Naismith'e göre bu atıcılar o kadar iyileşti ki faul neredeyse sayı kadar değerli oldu. 1924'ten beri faulü yiyen oyuncu atışlarını kendisi kullanıyor. Bugün NBA'de faulü yiyen oyuncu sakatlanırsa, yerine atış kullanacak oyuncuyu rakip koç yedek kulübesinden seçer (NBA Kural 9).\n\n#nba #basketbol #shorts #serbestatış #kural"
+ },
+ "highlight": [
+  "tek",
+  "rakip",
+  "koç",
+  "faulü",
+  "sayı"
+ ],
+ "sources": [
+  "https://www.active.com/basketball/articles/the-history-of-the-free-throw",
+  "https://basketball.realgm.com/wiretap-amp/240511/Foul-Shots-Werent-Part-Of-James-Naismiths-Original-Rules",
+  "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_basketball_RB/Rules_History.pdf",
+  "https://official.nba.com/rule-no-9-free-throws-and-penalties",
+  "https://en.wikipedia.org/wiki/Free_throw"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "1924'TEN ÖNCE",
+   "players": [
+    {
+     "x": 0.3,
+     "y": 0.3,
+     "team": "a",
+     "label": "5"
+    },
+    {
+     "x": 0.38,
+     "y": 0.32,
+     "team": "b",
+     "label": "12"
+    },
+    {
+     "x": 0.82,
+     "y": 0.85,
+     "team": "a",
+     "label": "9",
+     "ball": true,
+     "to": [
+      0.5,
+      0.48
+     ],
+     "at": 0.1,
+     "travel": 1.8
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.78,
+      0.8
+     ],
+     "to": [
+      0.54,
+      0.52
+     ],
+     "at": 0.0,
+     "color": "yellow"
+    }
+   ],
+   "label": "FAULÜ 5 YEDİ, ATIŞI 9 ATIYOR",
+   "labelColor": "yellow",
+   "say": "Faulü sen yedin, ama serbest atışı takım arkadaşın atıyor. Eskiden kural buydu.",
+   "show": "Faulü sen yedin, ama serbest atışı takım arkadaşın atıyor. Eskiden kural buydu."
+  },
+  {
+   "type": "compare",
+   "chip": "SERBEST ATIŞI KİM ATAR?",
+   "left": {
+    "head": "1924'TEN ÖNCE",
+    "big": "TEK ATICI",
+    "lines": [
+     "takım seçerdi"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "1924'TEN BERİ",
+    "big": "FAULÜ YİYEN",
+    "lines": [
+     "kendisi atar"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.55
+   ],
+   "say": "Takımlar her atışı en iyi atıcılarına kullandırırdı. Bin dokuz yüz yirmi dörtte bu yasaklandı.",
+   "show": "Takımlar her atışı en iyi atıcılarına kullandırırdı. 1924'te bu yasaklandı."
+  },
+  {
+   "type": "title",
+   "big": "NEREDEYSE SAYI",
+   "sub": "Naismith'e göre bir faul",
+   "color": "orange",
+   "say": "Çünkü bu atıcılar çok iyileşmişti. Neysmit'e göre faul neredeyse sayı kadar değerliydi.",
+   "show": "Çünkü bu atıcılar çok iyileşmişti. Naismith'e göre faul neredeyse sayı kadar değerliydi."
+  },
+  {
+   "type": "court",
+   "chip": "NBA KURAL 9",
+   "players": [
+    {
+     "x": 0.42,
+     "y": 0.3,
+     "team": "a",
+     "label": "5"
+    },
+    {
+     "x": 0.12,
+     "y": 0.92,
+     "team": "a",
+     "label": "14",
+     "to": [
+      0.5,
+      0.48
+     ],
+     "at": 0.35,
+     "travel": 1.6
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.16,
+      0.88
+     ],
+     "to": [
+      0.46,
+      0.52
+     ],
+     "at": 0.3,
+     "color": "orange"
+    }
+   ],
+   "label": "SAKATSA: ATICIYI RAKİP KOÇ SEÇER",
+   "labelColor": "orange",
+   "say": "Bugün faul yapılan oyuncu sakatlanırsa, yerine atacak oyuncuyu rakip koç seçer. Hem de yedek kulübesinden.",
+   "show": "Bugün faul yapılan oyuncu sakatlanırsa, yerine atacak oyuncuyu rakip koç seçer. Hem de yedek kulübesinden."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Tek atıcın kim olurdu?",
+   "options": [
+    "Curry",
+    "Durant",
+    "Dirk"
+   ],
+   "say": "Tek atıcın kim olurdu? Kari mi, Dürent mi, Dirk mi?",
+   "show": "Tek atıcın kim olurdu? Curry mi, Durant mı, Dirk mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "1924'e kadar: takım seçerdi",
+    "Bugün: faulü yiyen atar",
+    "Sakatsa: rakip koç seçer"
+   ],
+   "say": "Kuralların hikâyesi için abone ol.",
+   "show": "Kuralların hikâyesi için abone ol."
+  }
+ ]
+}

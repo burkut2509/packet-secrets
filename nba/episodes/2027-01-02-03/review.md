@@ -1,0 +1,6 @@
+# Review — 2027-01-02-03 Serbest atışı kim atar? (Neden?) (nba daily run 2026-12-27, for 2026-12-28)
+- Preview (33.3 s): "FAUL = SAYI" overstated the quote -> big "NEREDEYSE SAYI", sub "Naismith'e göre bir faul".
+- Watch 1 (final 33.3 s; frames 0.3, 1.2, 3.7, 7.4, 11.1, 14.8, 18.5, 22.2, 26.0, 29.7, 32.9; check_audio WER 0.14): court hook with the label "FAULÜ 5 YEDİ, ATIŞI 9 ATIYOR" at 0.3 s, 9 walks to the line; compare right card lights on "1924"; question, recap end card. ASR heard "faulü yiyen" in scene 4 as "Faolu Yen" -> rephrased to "faul yapılan oyuncu".
+- Watch 2 (re-render 33.9 s; frames 0.3, 20, 23, 33.4; WER 0.11): scene 4 now transcribed word for word; 14 walks from the bench side to the line under "SAKATSA: ATICIYI RAKİP KOÇ SEÇER". No "takip"/"follow".
+- Watch 3: title matches the hook, 33.9 s, end card ABONE OL. Done.
+- Facts: before 1924 a team picked one shooter for all its free throws (active.com + RealGM + NCAA Rules History 1923-24); Naismith: the specialist made a foul "practically as good as a goal" (active.com, quoting Naismith's book; shown as "Naismith'e göre"); NBA Rule 9 II: the fouled player shoots, if injured the opposing coach picks the replacement from the bench (official.nba.com + Wikipedia Free throw). Dropped: free-throw line 20->15 ft year (sources conflict).

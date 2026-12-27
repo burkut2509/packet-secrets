@@ -1,0 +1,80 @@
+{
+ "id": "2027-01-02-02",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Tim Duncan: Yüzücü Olacaktı, Kasırga Havuzu Yıktı",
+  "categoryId": "17",
+  "description": "En iyi uzun forvet kim: Duncan mı, Dirk mi, Garnett mı? Yorumlara yaz.\n\nTim Duncan, ABD Virjin Adaları'ndaki St. Croix'da yüzücü olarak büyüdü; ablası Tricia 1988 Olimpiyatları'nda yüzmüştü. 1989'da Hugo Kasırgası adadaki tek olimpik havuzu kullanılamaz hale getirdi ve Duncan 14 yaşında basketbola başladı. 1997 draftında 1. sıradan seçildi, 19 sezonun hepsini San Antonio Spurs'te geçirdi: 5 şampiyonluk, 3 Finaller MVP'si (1999, 2003, 2005), 2 MVP (2002, 2003). 2020'de Şöhretler Müzesi'ne girdi.\n\n#nba #basketbol #shorts #timduncan #spurs"
+ },
+ "highlight": ["yüzücü", "kasırgası", "on", "bir", "beş"],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tim_Duncan",
+  "https://www.foxsports.com/stories/nba/how-a-hurricane-helped-get-tim-duncan-to-wake-forest-and-into-basketball-history",
+  "https://www.nba.com/news/examining-nba-impact-of-international-players-tim-duncan",
+  "https://www.nba.com/spurs/duncanhof"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "TIM DUNCAN",
+   "left": {"head": "YÜZME", "big": "HEDEF", "lines": ["Olimpiyat"], "color": "blue"},
+   "right": {"head": "BASKETBOL", "big": "14 YAŞ", "lines": ["ilk kez top"], "color": "orange"},
+   "vs": true,
+   "delays": [0, 0.5],
+   "say": "Tim Dankın yüzücü olacaktı. Basketbola ancak on dört yaşında başladı.",
+   "show": "Tim Duncan yüzücü olacaktı. Basketbola ancak 14 yaşında başladı."
+  },
+  {
+   "type": "stat",
+   "chip": "ST. CROIX · VİRJİN ADALARI",
+   "name": "HAVUZ GİDİNCE",
+   "sub": "bir kasırga her şeyi değiştirdi",
+   "items": [
+    {"value": "1988", "label": "ablası olimpiyatta yüzdü", "color": "blue", "count": false},
+    {"value": "1989", "label": "Hugo kasırgası havuzu yıktı", "color": "orange", "count": false},
+    {"value": "14", "unit": "yaş", "label": "ilk basketbol", "color": "yellow", "count": false}
+   ],
+   "say": "Ablası olimpiyatlarda yüzmüştü. Ama bin dokuz yüz seksen dokuzda Hugo kasırgası adadaki olimpik havuzu yıktı.",
+   "show": "Ablası olimpiyatlarda yüzmüştü. Ama 1989'da Hugo kasırgası adadaki olimpik havuzu yıktı."
+  },
+  {
+   "type": "player",
+   "surname": "DUNCAN",
+   "number": 21,
+   "skin": "dark",
+   "team": {"abbr": "SAS", "c1": [25, 25, 25], "c2": [196, 206, 212]},
+   "name": "1997 · 1 NUMARA",
+   "sub": "draftın ilk seçimi",
+   "say": "Havuz gidince basketbola geçti. Sekiz yıl sonra draftın bir numarası oldu.",
+   "show": "Havuz gidince basketbola geçti. 8 yıl sonra draftın 1 numarası oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "SAN ANTONIO SPURS",
+   "name": "19 SEZON, TEK TAKIM",
+   "sub": "1997 – 2016",
+   "items": [
+    {"value": "5", "label": "şampiyonluk", "color": "orange", "count": false},
+    {"value": "3", "label": "Finaller MVP'si", "color": "yellow", "count": false},
+    {"value": "2", "label": "MVP (2002, 2003)", "color": "blue", "count": false}
+   ],
+   "say": "On dokuz sezonun hepsi Spörs'te. Beş şampiyonluk, üç Finaller MVP'si, iki MVP.",
+   "show": "19 sezonun hepsi Spurs'te. 5 şampiyonluk, 3 Finaller MVP'si, 2 MVP."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi uzun forvet kim?",
+   "options": ["Duncan", "Dirk", "Garnett"],
+   "say": "En iyi uzun forvet kim? Dankın mı, Dirk mi, Garnet mi?",
+   "show": "En iyi uzun forvet kim? Duncan mı, Dirk mi, Garnett mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Her gün bir basketbol hikâyesi için abone ol.",
+   "show": "Her gün bir basketbol hikâyesi için abone ol."
+  }
+ ]
+}

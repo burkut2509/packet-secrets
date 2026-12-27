@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-02-01",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "A.C. Green: 1.192 Maç Üst Üste, Dişi Kırılsa Bile",
+  "categoryId": "17",
+  "description": "Hangi rekor daha zor kırılır: 1.192 maç mı, 100 sayı mı, 33 galibiyet mi? Yorumlara yaz.\n\nA.C. Green 19 Kasım 1986'dan 18 Nisan 2001'e, kariyerinin son maçına kadar 1.192 normal sezon maçında üst üste forma giydi: NBA rekoru. Eski rekor Randy Smith'in 906 maçıydı; Green onu 20 Kasım 1997'de Dallas formasıyla geçti. 1996'da Phoenix'teyken bir dirsek iki dişini kırdı, ertesi maçlara maskeyle çıktı. Seri Lakers, Suns, Mavericks ve Heat formalarıyla sürdü; Lakers'la 3 şampiyonluk kazandı.\n\n#nba #basketbol #shorts #acgreen #rekor"
+ },
+ "highlight": [
+  "bin",
+  "dokuz",
+  "maskeyle",
+  "dört",
+  "üç"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/A._C._Green",
+  "https://www.nba.com/mavs/greentalksironman",
+  "https://en.wikipedia.org/wiki/List_of_NBA_players_with_500_consecutive_games_played",
+  "https://fadeawayworld.net/a-c-green-the-nbas-iron-man"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "big": "1.192",
+   "sub": "maç üst üste · hiç kaçırmadı",
+   "color": "orange",
+   "say": "Bin yüz doksan iki maç üst üste. Ei Si Grin on dört yıl boyunca tek maç kaçırmadı.",
+   "show": "1.192 maç üst üste. A.C. Green 14 yıl boyunca tek maç kaçırmadı."
+  },
+  {
+   "type": "list",
+   "chip": "EN UZUN SERİLER",
+   "items": [
+    {
+     "text": "A.C. Green · 1.192",
+     "color": "orange"
+    },
+    {
+     "text": "R. Smith · 906",
+     "color": "white"
+    },
+    {
+     "text": "Red Kerr · 844",
+     "color": "white"
+    }
+   ],
+   "delays": [
+    0,
+    0.35,
+    0.6
+   ],
+   "say": "Eski rekor Rendi Smit'in dokuz yüz altı maçıydı. Grin onu bin dokuz yüz doksan yedide geçti.",
+   "show": "Eski rekor Randy Smith'in 906 maçıydı. Green onu 1997'de geçti."
+  },
+  {
+   "type": "player",
+   "surname": "GREEN",
+   "number": 45,
+   "skin": "dark",
+   "team": {
+    "abbr": "PHX",
+    "c1": [
+     29,
+     17,
+     96
+    ],
+    "c2": [
+     229,
+     95,
+     32
+    ]
+   },
+   "name": "MASKEYLE DEVAM",
+   "sub": "1996 · iki dişi kırıldı",
+   "say": "Bin dokuz yüz doksan altıda bir dirsek iki dişini kırdı. Grin sonraki maçlara maskeyle çıktı.",
+   "show": "1996'da bir dirsek iki dişini kırdı. Green sonraki maçlara maskeyle çıktı."
+  },
+  {
+   "type": "stat",
+   "chip": "A.C. GREEN",
+   "name": "SERİ HİÇ BOZULMADI",
+   "sub": "1986 – 2001",
+   "items": [
+    {
+     "value": "4",
+     "label": "farklı takım",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "3",
+     "label": "şampiyonluk (Lakers)",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "2001",
+     "label": "son maç = serinin sonu",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Seri dört farklı takımda sürdü. Ancak kariyerinin son maçında bitti.",
+   "show": "Seri 4 farklı takımda sürdü. Ancak kariyerinin son maçında bitti."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Hangisi daha zor kırılır?",
+   "options": [
+    "1.192 maç",
+    "100 sayı",
+    "33 galibiyet"
+   ],
+   "say": "Hangisi daha zor? Seri mi, yüz sayı mı, otuz üç galibiyet mi?",
+   "show": "Hangisi daha zor? Seri mi, 100 sayı mı, 33 galibiyet mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "1.192 mi, 100 mü, 33 mü?",
+   "say": "Kırılmayan rekorlar için abone ol.",
+   "show": "Kırılmayan rekorlar için abone ol."
+  }
+ ]
+}

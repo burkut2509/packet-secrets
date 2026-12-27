@@ -1,0 +1,5 @@
+# Review — 2027-01-02-01 A.C. Green 1.192 (Rekor) (nba daily run 2026-12-27, for 2026-12-28)
+- Preview (31.7 s): list rows "2. Randy Smith · 906" wrapped to 2 lines -> shortened rows (list already numbers them).
+- Watch 1 (final 31.7 s; frames 0.3, 1.2, 3.5, 7.0, 10.6, 14.1, 17.6, 21.1, 24.7, 28.2, 31.2; check_audio WER 0.04): hook "1.192" on at 0.3 s and matches the title; list rows fit; player GREEN 45 PHX + "1996 · iki dişi kırıldı"; stat 3 rows; question A/B/C, card C lit while spoken; side end card with bubble, ABONE OL. No issues.
+- Watch 2: nothing to fix (transcript word for word except "Rendi Smith"); no "takip"/"follow". Watch 3 not needed.
+- Facts: 1,192 consecutive games 19.11.1986-18.04.2001 (Wikipedia + NBA.com Mavs); Randy Smith 906, broken 20.11.1997 (Wikipedia + NBA.com Mavs); Red Kerr 844 (Wikipedia list); two teeth knocked out by an elbow 25.02.1996, played on with a mask (NBA.com Mavs + Fadeaway World + Wikipedia); 4 teams (Lakers, Suns, Mavericks, Heat), 3 titles with the Lakers (Wikipedia + Fadeaway). Dropped: Mikal Bridges' active streak (current count not confirmable today).
