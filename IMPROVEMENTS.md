@@ -10,8 +10,11 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 5 days in a row,
-  not picked; no night-studio commit at all on the night of 12-26: please do this one next). 12-26 renders again: packet 12-28 "YOUR
+- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 6 days in a row,
+  not picked; no night-studio commit at all on the nights of 12-25/26 and 12-26/27 (last one 12-25 05:28): please do this one next).
+  12-27 renders: packet 12-29 "PRESS YOUR ROUTER'S", "IT SENDS THEIR", "THAT'S OFTEN WITHIN", "I SCANNED A", "AND IF", "ROUTERS LOCK",
+  "AND ANDROID DROPPED", "THAT IN HOURS,"; nba 2027-01-02 "AMA SERBEST ATIŞI TAKIM", "BUGÜN FAUL YAPILAN", "OYUNCUYU RAKİP",
+  "BASKETBOLA ANCAK", "ABLASI OLİMPİYATLARDA", "EN İYİ", "GREEN SONRAKİ MAÇLARA", "EN İYİ ATICILARINA". 12-26 renders again: packet 12-28 "YOUR
   PHONE TALKS", "OVER WI-FI TO", "PROCEED WHERE", "OR A CERTIFICATE", "THE NAME IS", "PASSWORD WITH ONE"; nba 2027-01-01 "NBA MAÇINDA
   NEDEN", "ELMORE SMİTH BU", "BLOKLAR O", "YANİ WİLT", "SENCE KAÇ". Packet 12-27 "PLANE WI-FI CAN", "YOUR PHONE
   JOINS", "THE PAGE COMES", "YOUR IPHONE SAYS", "YOUR ROUTER ANNOUNCES", "AND THE", "YOUR ROUTER'S", "I READ THE", "THE PROBLEM IS";
@@ -27,13 +30,18 @@ long-term investments that are specific to it.
   it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
   ~5.6 s). (d) framing leftovers: standing ops covers the desk prop; 3-person meeting table cuts outer arms; "Zzz" cut on the right
   seat. (e) `talk` set needs 2-3 wall/prop variants. Smallest useful fix first: (a) + (b). Still in all three 12-30 renders (floor
-  ~35% of every frame; laptop text "MUST HAVE: 1 EMOJI", "CERTIFIED LEVEL 1" ~40 px; whiteboard "MICROWAVE RULES" lines ~36 px). Note: JOTF has the most views of the
+  ~35% of every frame; laptop text "MUST HAVE: 1 EMOJI", "CERTIFIED LEVEL 1" ~40 px; whiteboard "MICROWAVE RULES" lines ~36 px), and in all
+  three 12-31 renders (floor ~35%; laptop "QUIET ZONE", "NOISE: 92 dB", "SIGN GONE", "BOSS: SOUP" ~40 px; whiteboard "KETTLE RULES" ~36 px). Note: JOTF has the most views of the
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
 - [ ] PRIORITY 3 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
   `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
   12-25-02 "ON THE JOB" `title` (router icon + 1 line) ~30-35 s; earlier 2-node `flow` 11-12 s (12-21), cold-open terminal ~14 s (12-22-02).
+  12-29 renders: 12-29-01 `journey` ~4-17 s, 12-29-02 `compare` ~16-28 s (only the 2nd card lights up), 12-29-03 4-row `list` ~21-37 s;
+  nba 2027-01-02-01 hook `title` "1.192" ~0-7 s and 01-02-03 "NEREDEYSE SAYI" ~15-19 s (text in the top third, rest empty).
+  Packet `title` hook: 12-29-01 opens on a ~150 px phone icon + one line, ~2/3 of the frame empty at 0.3 s (same in 12-28-01/02): a
+  `title` scene needs a big subject drawing (icon >= 40% of the band width) — in scope here.
 - [ ] packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
   colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
   `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
@@ -52,9 +60,6 @@ long-term investments that are specific to it.
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
   per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS",
   "WİLLİAM" in captions (12-27-02/03); keep-case them.
-- [ ] office: no-character frames. 12-26-01 shows the whiteboard alone ~4.9-9 s and then an empty room at ~9.4 s. Until the camera
-  item lands: whiteboard/prop beats show at least one character (or a prop close-up that fills the frame), never an empty set (rule
-  in office/RUNBOOK.md). The 12-29 renders follow it.
 - [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics. Would have replaced stacked stat
   rows in 12-12-02, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row), 12-25-01 (Kareem MVPs 1971-1980) and
   12-30-02 (All-Star 2024 / 2025 / 2026 formats).
@@ -67,6 +72,14 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-27 (daily review) watched the new renders packet 12-29, office 12-31, nba 2027-01-02 (11 frames each) and fact-checked
+  them: packet 12-29 (Wi-Fi positioning via Apple/Google, tens of m vs cell hundreds of m, `_nomap` opt-out; WIFI:T:WPA;S:;P:; QR
+  format; WPS PIN 8 digits with checksum = 10^7, halves 10^4 + 10^3 = 11,000, Viehböck 2011, iOS never had WPS, Android 9 removed it),
+  nba 01-02 (A.C. Green 1,192 games 19 Nov 1986 - 18 Apr 2001, passed Randy Smith's 906 on 20 Nov 1997, Red Kerr 844, 4 teams, 3 Lakers
+  rings, teeth lost to a J.R. Reid elbow early 1996 and played masked; Duncan: sister in the 1988 Olympics, Hurricane Hugo 1989, 1997
+  no. 1 pick, 19 seasons, 5 rings, 3 Finals MVP, MVP 2002/2003; fouled player shoots since 1924, injured shooter's replacement chosen
+  by the opposing coach): nothing wrong. Office no-character item closed: 12-29..12-31 keep a face in every beat (rule stays in
+  office/RUNBOOK.md). No failed Buffer post (12-20..12-27). Evidence added to P1/P2/P3; packet `title`-hook note added to P3.
 - [x] 2026-12-26 (daily review) watched the new renders packet 12-28, office 12-30, nba 2027-01-01 (10 frames each + question-card
   timing on nba 01-01-03: all 3 cards on by ~22.5 s, fine) and fact-checked them: packet 12-28 (hotspot TTL 64 vs 63 one hop more;
   curl (60) expired certificate, 3 checks name/date/signer; WPA2 PSK = PBKDF2 with the SSID as salt, so "HomeWiFi" vs "HomeWifi" is

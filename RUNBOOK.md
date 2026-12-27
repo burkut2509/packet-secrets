@@ -102,3 +102,10 @@ to 23:37-00:14. Both topics and slot changed at once, so no topic rule change ye
 IP conflict 87), while the topics stayed practical and viewer-side. JOTF and nba kept 400-1,100 in the same days. Evidence now points at the
 late slot rather than the topics: for the Monday 12-28 weekly review (Kutay's call, posting windows are not changed here). Packet metrics in
 Buffer were last refreshed 12-24 18:57, so judge 12-24/12-25 posts only after they update.
+**Views by slot, counter-example (daily review 2026-12-27, Buffer refreshed 12-27 04:16):** the best Packet post of the week went out
+at 23:59 Belgrade (12-24, speed test Mbps vs MB/s: 252 views, 1 comment), while IP conflict (23:48) has 125, mobile data 41, smart plug
+33 (2 days). So the late slot is not the whole story: "the number on your screen looks wrong" topics (bits vs bytes, 255.255.255.0)
+seem to pull more. For the 12-28 weekly review: compare slot and topic type together before moving the window.
+**Title openings (daily review 2026-12-27):** 5 of the last 12 Shorts open on a `title` (12-26-01, 12-27-01, 12-28-01, 12-28-02,
+12-29-01), and these are the emptiest hook frames (a ~150 px icon + one line, ~2/3 of the frame empty at 0.3 s). Open on `title` in at
+most one Short per day; when you do, the first line must name a number or the viewer's own device and the scene lasts <= 4 s.
