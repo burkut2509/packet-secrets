@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-31-01",
+ "youtube": {
+  "title": "Use It or Lose It PTO: 14 Days Left on Dec 31",
+  "description": "Dev has 14 vacation days and one afternoon to use them. The boss found a way to save them. For himself.\n\n#officehumor #pto #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "16:00",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "14",
+     "DAYS",
+     "LEFT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Vacation days!",
+     "speed": 1.2
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "16:00",
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "cast": {
+    "boss": {
+     "pose": "point",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "14",
+     "DAYS",
+     "LEFT"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "They expire tonight!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "16:05",
+   "day": "Dec 31",
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "REQUEST:\n14 DAYS",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "REQUEST",
+     "SENT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fourteen days off. Starting now."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "16:10",
+   "sfx": [
+    "alarm"
+   ],
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "DENIED",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "point",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "DENIED"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Denied. You need two weeks notice."
+    },
+    {
+     "who": "dev",
+     "text": "That is two weeks!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "sunset",
+   "clock": "16:15",
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "shrug",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "ROLL",
+     "OVER?"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "So I just lose them?"
+    },
+    {
+     "who": "boss",
+     "text": "No! Unused days roll over."
+    },
+    {
+     "who": "dev",
+     "text": "Really?"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "16:20",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "PTO ROLLOVER",
+    "Dev: 0 days",
+    "Boss: 74 days"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS:",
+     "74",
+     "DAYS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Into my account. See you in March!"
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "16:20",
+   "board": [
+    "PTO ROLLOVER",
+    "Dev: 0 days",
+    "Boss: 74 days"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS:",
+     "74",
+     "DAYS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Happy New Year. Subscribe."
+    }
+   ],
+   "lineStart": 0.1,
+   "dur": 1.0
+  }
+ ]
+}

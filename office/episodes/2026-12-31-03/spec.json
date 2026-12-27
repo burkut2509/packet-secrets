@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-31-03",
+ "youtube": {
+  "title": "Boss on Speakerphone in the Quiet Zone",
+  "description": "The boss takes every call on speakerphone. In the quiet zone. So Dev moved the quiet zone sign.\n\n#officehumor #officerules #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "phone"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "QUIET\nZONE",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "phone",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "QUIET",
+     "ZONE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hello?!",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "QUIET\nZONE",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "boss": {
+     "pose": "phone",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "QUIET",
+     "ZONE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Can you hear me?!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:01",
+   "flash": true,
+   "laptop": {
+    "mode": "text",
+    "text": "NOISE:\n92 dB",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "phone",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "92",
+     "DECIBELS"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'm on speaker! Much clearer!"
+    },
+    {
+     "who": "dev",
+     "text": "Ninety two decibels. In the quiet zone."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:05",
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "shrug",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "ZONE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Could you take calls somewhere else?"
+    },
+    {
+     "who": "boss",
+     "text": "The quiet zone is for you. I'm the boss."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "12:30",
+   "sfx": [
+    "whoosh"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SIGN\nGONE",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "MOVED",
+     "THE",
+     "SIGN"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Did you move the quiet zone sign?",
+     "speed": 1.0
+    },
+    {
+     "who": "dev",
+     "text": "Into his office. Rules are rules."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "13:00",
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "QUIET\n:)",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "boss": {
+     "pose": "phone",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "FINALLY",
+     "QUIET"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hello? I can't talk. Quiet zone.",
+     "speed": 0.95
+    },
+    {
+     "who": "dev",
+     "text": "Best rule ever. Subscribe."
+    }
+   ]
+  }
+ ]
+}

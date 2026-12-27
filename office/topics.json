@@ -304,6 +304,21 @@
    "premise": "The ergonomic chair that needs a 40-page manual and a certification",
    "date": "2026-12-30",
    "title": "New Office Chair Needs a 40-Page Certification"
+  },
+  {
+   "premise": "Use-it-or-lose-it PTO: 14 vacation days expire on Dec 31",
+   "date": "2026-12-31",
+   "title": "Use It or Lose It PTO: 14 Days Left on Dec 31"
+  },
+  {
+   "premise": "The office kettle with a passive-aggressive sign-up sheet",
+   "date": "2026-12-31",
+   "title": "Office Kettle Sign-Up Sheet: Next Slot Is June"
+  },
+  {
+   "premise": "The office's 'quiet zone' where the boss takes speakerphone calls",
+   "date": "2026-12-31",
+   "title": "Boss on Speakerphone in the Quiet Zone"
   }
  ],
  "backlog": [
@@ -316,9 +331,9 @@
   "Dev's 'two-minute' standup update becomes a TED talk by the boss",
   "The farewell card for a coworker who isn't actually leaving",
   "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
-  "The office kettle with a passive-aggressive sign-up sheet",
   "Auto-correct changes 'Best regards' to something worse in the client email",
   "Dev's second monitor request approved: it's 6 inches wide",
-  "The office's 'quiet zone' where the boss takes speakerphone calls"
+  "'Unlimited PTO' policy: nobody has taken a single day off",
+  "The boss's New Year's resolution is more one-on-ones"
  ]
 }

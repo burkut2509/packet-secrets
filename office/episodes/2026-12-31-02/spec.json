@@ -1,0 +1,256 @@
+{
+ "id": "2026-12-31-02",
+ "youtube": {
+  "title": "Office Kettle Sign-Up Sheet: Next Slot Is June",
+  "description": "Ops made a sign-up sheet for the kettle. Then rules. Then the boss booked every afternoon. Dev just wanted tea.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "08:55",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "KETTLE SIGN-UP",
+    "9:00 Ops",
+    "9:05 Boss",
+    "9:10 ____"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "point",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "KETTLE",
+     "SIGN-UP"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "New kettle rule!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "08:55",
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "board": [
+    "KETTLE SIGN-UP",
+    "9:00 Ops",
+    "9:05 Boss",
+    "9:10 ____"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "KETTLE",
+     "SIGN-UP"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Sign up. Pick a slot.",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "08:56",
+   "board": [
+    "KETTLE RULES",
+    "1. One cup max",
+    "2. No refills",
+    "3. Wait 15 min"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "15-MINUTE",
+     "COOLDOWN"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "A sign-up sheet. For hot water?"
+    },
+    {
+     "who": "coworker",
+     "text": "And rules. Rule three: wait fifteen minutes."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:30",
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "NEXT SLOT:\nJUNE",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEXT",
+     "SLOT:",
+     "JUNE"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Next free slot... June?!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "laptop": {
+    "mode": "text",
+    "text": "BOSS:\nSOUP",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "BOSS",
+     "SOUP",
+     "TIME"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "The boss booked every afternoon. For soup."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:05",
+   "sfx": [
+    "whoosh"
+   ],
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "tired"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WATER",
+     "COOLER",
+     "SIGN-UP"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Fine. I'll drink cold water."
+    },
+    {
+     "who": "coworker",
+     "text": "Water cooler sign-up starts Monday."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "clock": "10:05",
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "WATER",
+     "COOLER",
+     "SIGN-UP"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Subscribe. I'm thirsty."
+    }
+   ],
+   "lineStart": 0.1,
+   "dur": 1.0
+  }
+ ]
+}
