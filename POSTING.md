@@ -527,6 +527,17 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Next JOTF run: target 12-31, limit 12-31 14:24 (+4 min past W1) -> use W2 (17:40-19:00) of 12-31.
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-27 (Just One Tiny Fix daily run, Sun 12-27 02:24)
+- JOTF posts in Buffer before this run: 12-27 01:17 (sent), 12-28 01:37, 12-29 13:41, 12-30 14:09 (scheduled). First calendar day with no JOTF post: 2026-12-31.
+  01 "Use It or Lose It PTO: 14 Days Left on Dec 31" scheduled 12-31 18:17 (W2 17:40-19:00; W1 unreachable: limit 14:24 = 24 h 15 min after 12-30 14:09). Drift 0.
+  Gave the slot to the PTO Short: it goes out on Dec 31 itself (use-it-or-lose-it deadline day), pay/perks premise, and the boss wins (12-30 ends with Dev losing to a username, 12-29 with Dev winning).
+- 02 "Office Kettle Sign-Up Sheet: Next Slot Is June" and 03 "Boss on Speakerphone in the Quiet Zone" = reserve drafts (max 1 post/day). JOTF now has 34 reserve drafts.
+- Premise-family check (last 14 titles): no thief, survey/meeting, reply-all or out-of-office premise used. All 3 are non-tech (perks / office rules / bosses).
+- vidIQ: the one call (keyword_research "use it or lose it pto") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- faster-whisper was not installed in this image: installed it (pip) before the watch loop.
+- Org: 8/10 scheduled after this run. Next JOTF run: target 01-01, limit 01-01 18:32 (inside W2).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
 - Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
 - 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
