@@ -375,6 +375,24 @@
    "id": "2026-12-28-02",
    "title": "Your Connection Is Not Private: What It Means",
    "topic": "What 'Your connection is not private' really means (expired or wrong certificate)"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "2026-12-29-01",
+   "title": "Phone Location Without GPS? Your Wi-Fi Did It",
+   "topic": "Why your phone's location works without GPS (Wi-Fi and cell tower positioning)"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "2026-12-29-03",
+   "title": "WPS Button on Your Router: Why I Turn It Off",
+   "topic": "What the WPS button on your router does (and why many engineers turn it off)"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "2026-12-29-02",
+   "title": "Wi-Fi QR Code: Your Password Is Inside",
+   "topic": "How sharing Wi-Fi with a QR code works (the WIFI: string inside it)"
   }
  ],
  "backlog": [
@@ -399,10 +417,6 @@
    "keyword": "forget wifi network"
   },
   {
-   "topic": "Why your phone's location works without GPS (Wi-Fi and cell tower positioning)",
-   "keyword": "location without gps"
-  },
-  {
    "topic": "Why Zoom says 'Your internet connection is unstable' (jitter and packet loss, not speed)",
    "keyword": "zoom unstable internet connection"
   },
@@ -419,16 +433,20 @@
    "keyword": "bluetooth headphones cutting out"
   },
   {
-   "topic": "What the WPS button on your router does (and why many engineers turn it off)",
-   "keyword": "wps button router"
-  },
-  {
-   "topic": "How sharing Wi-Fi with a QR code works (the WIFI: string inside it)",
-   "keyword": "share wifi qr code"
-  },
-  {
    "topic": "Why your phone shows 5G, 5G UC or LTE (what the icon says about your signal)",
    "keyword": "5g uc meaning"
+  },
+  {
+   "topic": "What 'Smart Connect' / band steering on your router does (one Wi-Fi name for 2.4 and 5 GHz)",
+   "keyword": "smart connect router"
+  },
+  {
+   "topic": "Why Wi-Fi signal is measured in dBm (-30 is great, -80 is bad, and why it's negative)",
+   "keyword": "wifi signal strength dbm"
+  },
+  {
+   "topic": "What Airplane mode actually turns off (and why Wi-Fi and Bluetooth can stay on)",
+   "keyword": "airplane mode wifi"
   }
  ]
 }

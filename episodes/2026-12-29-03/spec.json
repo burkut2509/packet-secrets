@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-29-03",
+ "youtube": {
+  "title": "WPS Button on Your Router: Why I Turn It Off",
+  "description": "WPS (Wi-Fi Protected Setup) lets a device join without the password: press the button and for about two minutes a device can join. It also has an 8-digit PIN, and the router checks each half on its own. The last digit is a checksum, so 10 million possible PINs become 10,000 + 1,000 = 11,000 guesses (the 2011 WPS flaw); free tools did it in hours and then got the Wi-Fi password. Many newer routers lock out repeated tries, but iPhones never used WPS and Android dropped it in version 9, so I turn it off.\n\n#wps #router #wifi #security #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "WPS",
+  "PIN",
+  "11,000",
+  "off"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "THE WPS BUTTON",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "2-minute window",
+     "color": "orange"
+    },
+    {
+     "icon": "laptop",
+     "label": "Any device",
+     "note": "no password",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "join",
+    "from": 0.15,
+    "to": 0.75,
+    "color": "green"
+   },
+   "say": "Press your router's WPS button, and devices join without the password."
+  },
+  {
+   "type": "flow",
+   "chip": "THE 8-DIGIT PIN",
+   "left": {
+    "icon": "hacker",
+    "label": "Guessing device",
+    "color": "pink"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Your router",
+    "color": "orange"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "PIN 1234····",
+     "dir": "right",
+     "at": 0.08,
+     "color": "pink",
+     "travel": 1.0
+    },
+    {
+     "label": "1st half OK",
+     "dir": "left",
+     "at": 0.55,
+     "color": "green",
+     "travel": 1.0
+    }
+   ],
+   "say": "Its eight-digit PIN has a flaw: the router checks each half separately."
+  },
+  {
+   "type": "terminal",
+   "chip": "DO THE MATH",
+   "title": "packet-secrets lab · bash",
+   "lines": [
+    "$ echo $((10**7))",
+    "10000000",
+    "$ echo $((10**4 + 10**3))",
+    "11000"
+   ],
+   "highlightLines": [
+    "10000000",
+    "11000"
+   ],
+   "typeUntil": 0.75,
+   "caption": "real output · bash, my lab",
+   "say": "The last digit is a checksum, so ten million possible PINs. Checked in halves: ten thousand, plus a thousand. Eleven thousand guesses.",
+   "show": "The last digit is a checksum: 10 million possible PINs. Checked in halves: 10,000 + 1,000. 11,000 guesses."
+  },
+  {
+   "type": "list",
+   "chip": "WHY I TURN IT OFF",
+   "delays": [
+    0.03,
+    0.27,
+    0.55,
+    0.8
+   ],
+   "items": [
+    {
+     "text": "Cracked in hours (2011)",
+     "color": "pink"
+    },
+    {
+     "text": "Then: your Wi-Fi password",
+     "color": "pink"
+    },
+    {
+     "text": "iPhone and Android 9+ skip it",
+     "color": "cyan"
+    },
+    {
+     "text": "Router settings: WPS off",
+     "color": "green"
+    }
+   ],
+   "say": "In 2011, free tools did that in hours, then read out the Wi-Fi password. Many newer routers lock out repeated tries, but iPhones never used WPS, and Android dropped it in version nine. So on every router I set up, WPS is off.",
+   "show": "In 2011, free tools did that in hours, then read out the Wi-Fi password. Many newer routers lock out repeated tries, but iPhones never used WPS, and Android dropped it in version 9. So on every router I set up, WPS is off."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more router settings worth a second look."
+  }
+ ]
+}

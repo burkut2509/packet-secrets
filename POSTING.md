@@ -481,6 +481,20 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   for Packet; still inside the +2 h 30 min stretch. Slot vs views evidence is for the Monday 12-28 weekly review (Kutay's call).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-27 (Packet daily run, Sun 12-27 01:13)
+- Target day 2026-12-29 (12-27 00:27 [the 12-26 slot] sent; 12-28 00:42 [12-27 slot] and 12-29 00:57 [12-28 slot] scheduled; no slot on 12-27/12-28 meets the
+  24 h 10 min rule). Limit 12-30 01:07 = 24 h 10 min after 12-29 00:57, past W3, so the slot is limit + 4 min:
+  01 "Phone Location Without GPS? Your Wi-Fi Did It" 12-30 01:11 (+81 min past W3; Dec 29, 19:11 ET).
+- 02 "Wi-Fi QR Code: Your Password Is Inside" and 03 "WPS Button on Your Router: Why I Turn It Off" = reserve drafts (max 1 post/day).
+  Gave the slot to the location Short: the viewer's own phone, a curiosity question, and not a threat topic (03 is the day's one threat topic).
+  Topics: skipped API/VLAN/HTTP3 (abstract), "Connected, secured"/NCSI (close to 12-18-01), Zoom (12-18-02), smart TV (WPA3-only overlaps 12-28-03),
+  Forget network (close to 12-28-03), Bluetooth (third 2.4 GHz topic in a week). 3 new practical topics added (Smart Connect, dBm, Airplane mode).
+- vidIQ: the one call (keyword_research "tv wont connect to wifi") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Lab note: `apt-get update` is needed before `apt-get install qrencode zbar-tools` in the run's image.
+- Org: 7/10 scheduled after this run. Next Packet run: target 12-30, limit 12-31 01:21 (+91 min past W3). The slot is ~1 h 20 min past W3 and the 12-25
+  daily review points at the late slot for the view drop: for the Monday 12-28 weekly review (Kutay's call).
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:

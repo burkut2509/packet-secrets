@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-29-02",
+ "youtube": {
+  "title": "Wi-Fi QR Code: Your Password Is Inside",
+  "description": "A Wi-Fi QR code is just text: WIFI:T:WPA;S:name;P:password;; where T is the security type, S the network name, P the password in plain text, and H marks a hidden network. In my lab I made one with qrencode and read it back with zbarimg. Your camera reads that text and joins as if you typed it, so anyone who photographs the code has your password. For visitors, make the QR code for a guest network, and if a code leaks, change the password: every old copy stops working.\n\n#wifi #qrcode #password #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "QR",
+  "password",
+  "plain text",
+  "guest"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "INSIDE A WI-FI QR CODE",
+   "title": "packet-secrets lab · zbarimg",
+   "lines": [
+    "$ zbarimg --raw qr.png",
+    "WIFI:T:WPA;S:HomeNet;P:sunflower42;;"
+   ],
+   "highlightLines": [
+    "P:sunflower42"
+   ],
+   "typeUntil": 0,
+   "caption": "real output · my lab, qrencode + zbarimg",
+   "say": "I scanned a Wi-Fi QR code in my lab. See the password?",
+   "size": 56
+  },
+  {
+   "type": "list",
+   "chip": "FOUR FIELDS",
+   "delays": [
+    0.12,
+    0.3,
+    0.48,
+    0.78
+   ],
+   "items": [
+    {
+     "text": "T: security type (WPA)",
+     "color": "cyan"
+    },
+    {
+     "text": "S: network name",
+     "color": "white"
+    },
+    {
+     "text": "P: password, plain text",
+     "color": "pink"
+    },
+    {
+     "text": "H: hidden network (optional)",
+     "color": "yellow"
+    }
+   ],
+   "say": "It's just text. T is the security type, S the network name, and P the password, in plain text. H marks a hidden network."
+  },
+  {
+   "type": "flow",
+   "chip": "SCAN AND JOIN",
+   "left": {
+    "icon": "phone",
+    "label": "Your camera",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "router",
+    "label": "HomeNet",
+    "color": "white"
+   },
+   "wire": "green",
+   "packets": [
+    {
+     "label": "name + password",
+     "dir": "right",
+     "at": 0.1,
+     "color": "green",
+     "travel": 1.2
+    }
+   ],
+   "result": {
+    "text": "JOINED",
+    "at": 0.6,
+    "color": "green"
+   },
+   "say": "Your camera reads that text and joins, as if you typed it."
+  },
+  {
+   "type": "compare",
+   "chip": "WHAT I PRINT FOR GUESTS",
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Main Wi-Fi QR",
+    "color": "pink",
+    "icon": "hacker",
+    "lines": [
+     "Real password inside",
+     "One photo shares it",
+     "Reaches your devices"
+    ]
+   },
+   "right": {
+    "head": "Guest Wi-Fi QR",
+    "color": "green",
+    "icon": "lock",
+    "lines": [
+     "Its own password",
+     "Kept off your devices",
+     "Change it anytime"
+    ]
+   },
+   "say": "So anyone who photographs the code on your fridge has your password. For visitors, I make the QR code for a guest network. And if a code leaks, change the password: every old copy stops working."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Guest network, guest QR.",
+   "say": "Subscribe, and scan a little smarter."
+  }
+ ]
+}

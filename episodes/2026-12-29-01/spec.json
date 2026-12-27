@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-29-01",
+ "youtube": {
+  "title": "Phone Location Without GPS? Your Wi-Fi Did It",
+  "description": "With GPS off or deep indoors, your phone can still find your street: it scans the Wi-Fi routers around you, even ones you never joined, and sends their hardware IDs (BSSIDs) and signal strengths to Apple's or Google's location service, which knows where those routers are. Wi-Fi often gets within tens of meters; cell towers alone give hundreds of meters or more. The database is built by phones with GPS reporting the routers they see. To opt your router out, end its Wi-Fi name with _nomap (your devices will need to rejoin the renamed network).\n\n#location #gps #wifi #privacy #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": ["GPS", "Wi-Fi", "_nomap", "tens of meters"],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "GPS OFF · INDOORS",
+   "icon": "phone",
+   "big": "No GPS. Still found.",
+   "sub": "Your phone knows your street.",
+   "color": "cyan",
+   "say": "GPS off, deep indoors, and your phone still knows your street?"
+  },
+  {
+   "type": "journey",
+   "chip": "WHAT YOUR PHONE SENDS",
+   "nodes": [
+    {"icon": "phone", "label": "Your phone", "note": "scans Wi-Fi", "color": "cyan"},
+    {"icon": "ap", "label": "Nearby routers", "note": "IDs + signal", "color": "white"},
+    {"icon": "cloud", "label": "Location service", "note": "Apple or Google", "color": "orange"}
+   ],
+   "packet": {"label": "router IDs", "from": 0.08, "to": 0.95, "color": "orange", "back": true, "backLabel": "you're here", "backColor": "green"},
+   "say": "Your phone scans for nearby Wi-Fi routers, even ones you never joined. It sends their IDs and signal strengths to Apple's or Google's location service, and gets back where you are."
+  },
+  {
+   "type": "compare",
+   "chip": "HOW CLOSE IT GETS",
+   "delays": [0, 0.45],
+   "left": {"head": "Wi-Fi", "color": "green", "icon": "ap", "lines": ["Router IDs nearby", "Often tens of meters"]},
+   "right": {"head": "Cell towers", "color": "orange", "icon": "phone", "lines": ["Tower IDs only", "Hundreds of meters+"]},
+   "say": "With Wi-Fi, that's often within tens of meters. With only cell towers, it's hundreds of meters or more."
+  },
+  {
+   "type": "chain",
+   "chip": "WHO MAPPED YOUR ROUTER",
+   "nodes": [
+    {"icon": "phone", "label": "Phones with GPS", "note": "location on", "color": "cyan"},
+    {"icon": "router", "label": "Your router", "note": "seen nearby", "color": "white"},
+    {"icon": "cloud", "label": "Database", "note": "router = this spot", "color": "orange"}
+   ],
+   "packet": {"label": "ID + GPS", "from": 0.3, "to": 0.85, "color": "orange"},
+   "say": "But how do they know where your router is? Phones with GPS and location on report the routers they see. So the database learns: this router, this spot."
+  },
+  {
+   "type": "title",
+   "chip": "WHAT I'D DO",
+   "icon": "lock",
+   "big": "HomeNet_nomap",
+   "sub": "Google and Apple leave it out",
+   "color": "green",
+   "say": "Don't want it mapped? End the Wi-Fi name with underscore no map.",
+   "show": "Don't want it mapped? End the Wi-Fi name with _nomap."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": ["Nearby Wi-Fi gives your location", "Cell towers: a rougher fix", "_nomap opts your router out"],
+   "say": "Subscribe for more of what your phone does quietly."
+  }
+ ]
+}
