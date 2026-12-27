@@ -622,3 +622,13 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Drift warning (repeat): at ~10-15 min/day the nba slot passes the +2 h 30 min limit (23:20) in about 2 days (12-28/12-29). Kutay to decide (paid plan or a reset).
 - Org: 9/10 scheduled after this run. Next nba run: target 12-28, >= 12-28 23:07 (24 h 10 min after 12-27 22:57).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-27 (nba1o1 daily run, Sun 12-27 03:36)
+- Target day 2026-12-28 (12-27 22:57 Nash is the only scheduled nba post). New Shorts in nba/episodes/2027-01-02-0x (12-28..01-01 ids taken).
+- 03 "Serbest Atışı Neden Faul Yiyen Oyuncu Atar?" scheduled 12-28 23:14 (limit 23:07 = 24 h 10 min after 12-27 22:57; W3 ends 20:50, drift +144 min,
+  still inside the +2 h 30 min stretch). Gave the slot to the Neden? Short: Nash (Oyuncu) goes out the day before (no two formats in a row).
+- 01 "A.C. Green: 1.192 Maç Üst Üste, Dişi Kırılsa Bile" and 02 "Tim Duncan: Yüzücü Olacaktı, Kasırga Havuzu Yıktı" = reserve drafts (max 1 post/day).
+- vidIQ: the one call (keyword_research "tim duncan", TR) was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- DRIFT LIMIT REACHED: the next nba slot (>= 12-29 23:24) passes the +2 h 30 min stretch (23:20). Kutay to decide (paid plan, or a one-time reset day).
+- Monday 12-28: the weekly review video (20:00) would fall inside 24 h of the 12-27 22:57 post and Buffer allows 1 post/day: it cannot be added without moving 03.
+- Org: 9/10 scheduled after this run. Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
