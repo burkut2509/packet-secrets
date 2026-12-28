@@ -5,6 +5,14 @@ Mon 28 Dec, Wed 30, Fri 1 Jan, Sun 3, Tue 5, … (days since 2026-12-28 is even)
 Upload: NOT via Buffer. When both are finished, send Kutay the files (video, thumbnail, a text file with title,
 description, chapters, tags) and a short note; he uploads them together with Claude in YouTube Studio.
 
+Extra night run (Kutay, 2026-12-29): every night at 05:17 Istanbul an extra episode per channel is made for the
+reserve (longform/RESERVE.md), max 4 unuploaded reserve episodes per channel. Two tasks share the topic lists, so:
+CLAIM a topic first — move it from "next" to "claimed" with date + task name in topics.json, commit and push
+immediately (pull --rebase and pick another topic if the push races). Never take a claimed topic.
+
+Long jobs: a background process is killed a few minutes after the reply ends. Run tts/frames in the background
+but keep the turn alive (poll with sleep loops ≤ 9 min per call) until everything is finished and sent.
+
 ## Engine (longform/engine)
 - `script.json` per episode → `python3 longform/engine/build.py <ep> tts|qa|prev|frames|asm|thumb`.
   Cards: title, chapter, big, stats, bullets, term, topo, compare, timeline, player (see page.html).
@@ -32,7 +40,13 @@ description, chapters, tags) and a short note; he uploads them together with Cla
 - 8–10 min career documentary in natural Turkish. Every number/date verified by two independent sources
   (list them in script.json "sources"); drop anything single-sourced. No logos, photos or footage: player card
   (back view, team colours), stats, timeline, compare cards. Avoid politics and private life.
-- Structure: hook → 5–7 chapters → legacy → a specific question for comments → subscribe. 750–950 words.
+- Structure: hook → 5–7 chapters → legacy → a specific question for comments → subscribe. 1,050–1,300 words
+  (the voice runs ~170 words/min after pacing, so this gives 7–9 min).
+- Pacing (Kutay found the first video too pausy): every nba script.json must contain
+  "squeeze": 0.16, "tempo": 1.06, "gap": [0.04, 0.12]. After asm, check gaps > 0.4 s are < 40.
+- QA: whisper misspells foreign names (Sacramento→Sakramento etc.); only re-voice clips where words are missing,
+  wrong or garbled, not spelling-only differences. If a seed fails twice, rephrase the sentence.
+- Thumbnail claims must be true on their own (e.g. not "İLK TÜRK NBA FİNALİ": Mehmet Okur played the 2004 Finals).
 - Next topics: longform/nba/topics.json.
 
 ## Upload text (upload.txt per episode)
