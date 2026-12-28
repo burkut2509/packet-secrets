@@ -134,9 +134,21 @@ def asm(ep, S, segs, cards):
         if sr != SR: a = librosa.resample(a, orig_sr=sr, target_sr=SR)
         _, ix = librosa.effects.trim(a, top_db=38, frame_length=1024, hop_length=256)
         a = a[max(0, ix[0] - int(.05 * SR)):ix[1] + int(.08 * SR)].copy()
+        if S.get("squeeze"):  # cap pauses inside a sentence
+            iv = librosa.effects.split(a, top_db=35, frame_length=1024, hop_length=256); mg = int(S["squeeze"] * SR); parts = []
+            for j, (b, e) in enumerate(iv):
+                parts.append(a[b:e])
+                if j + 1 < len(iv): g = a[e:iv[j + 1][0]]; parts.append(g[:mg // 2] if len(g) <= mg else np.concatenate([g[:mg // 2], g[-(mg - mg // 2):]]))
+            a = np.concatenate([a[:iv[0][0]]] + parts + [a[iv[-1][1]:]])
+        if S.get("tempo", 1) != 1:
+            import tempfile
+            with tempfile.TemporaryDirectory() as td:
+                sf.write(td + "/i.wav", a, SR); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", td + "/i.wav", "-af", f"atempo={S['tempo']}", td + "/o.wav"], check=True)
+                a, _ = sf.read(td + "/o.wav", dtype="float32")
         r = np.sqrt(np.mean(a[np.abs(a) > .01] ** 2)) if np.any(np.abs(a) > .01) else 1; a *= .1 / r; a = np.tanh(a * 1.1) / 1.1
         n = int(.02 * SR); a[:n] *= np.linspace(0, 1, n); a[-2 * n:] *= np.linspace(1, 0, 2 * n)
-        k = s["card"]["k"]; pre, post = {"chapter": (.5, .8), "title": (.4, .9)}.get(k, (.15, .35))
+        k = s["card"]["k"]; pre, post = {"chapter": (.5, .8), "title": (.4, .9)}.get(k, tuple(S.get("gap", (.15, .35))))
+        if S.get("gap") and k == "chapter": pre, post = .3, .55
         if s.get("hold"): post += s["hold"]
         if i == len(segs) - 1: post = 2.5
         f = round((pre + len(a) / SR + post) * FPS); buf = np.zeros(round(f * SR / FPS), dtype="float32"); p = int(pre * SR)

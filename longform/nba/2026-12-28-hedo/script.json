@@ -1201,5 +1201,11 @@
     "sub": "Efsaneler serisi devam ediyor"
    }
   }
+ ],
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
  ]
 }
