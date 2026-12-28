@@ -10,21 +10,7 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 packet + nba captions: chunks still end on a word that needs the next one (open since 12-21, top item 6 days in a row,
-  not picked; no night-studio commit at all on the nights of 12-25/26 and 12-26/27 (last one 12-25 05:28): please do this one next).
-  12-27 renders: packet 12-29 "PRESS YOUR ROUTER'S", "IT SENDS THEIR", "THAT'S OFTEN WITHIN", "I SCANNED A", "AND IF", "ROUTERS LOCK",
-  "AND ANDROID DROPPED", "THAT IN HOURS,"; nba 2027-01-02 "AMA SERBEST ATIŞI TAKIM", "BUGÜN FAUL YAPILAN", "OYUNCUYU RAKİP",
-  "BASKETBOLA ANCAK", "ABLASI OLİMPİYATLARDA", "EN İYİ", "GREEN SONRAKİ MAÇLARA", "EN İYİ ATICILARINA". 12-26 renders again: packet 12-28 "YOUR
-  PHONE TALKS", "OVER WI-FI TO", "PROCEED WHERE", "OR A CERTIFICATE", "THE NAME IS", "PASSWORD WITH ONE"; nba 2027-01-01 "NBA MAÇINDA
-  NEDEN", "ELMORE SMİTH BU", "BLOKLAR O", "YANİ WİLT", "SENCE KAÇ". Packet 12-27 "PLANE WI-FI CAN", "YOUR PHONE
-  JOINS", "THE PAGE COMES", "YOUR IPHONE SAYS", "YOUR ROUTER ANNOUNCES", "AND THE", "YOUR ROUTER'S", "I READ THE", "THE PROBLEM IS";
-  nba 12-30/12-31 "ALL-STAR MAÇI NEDEN", "DRAFT'TA HİÇBİR TAKIM", "MUTOMBO VE", "BİR TAKIMIN", "İKİ REKOR DA", "HER GÜN BİR", "TA Kİ";
-  earlier: packet 12-23..12-26 "ASKS DNS FOR", "YOUR SMART", "THROUGH ANY", "SSH CHECKS THE"; nba 12-24..12-29 "SENCE EN SERT",
-  "TARİHİN EN", "NOEL'DE EN ÇOK", "2008'DE YILIN". In pipeline/captions.py add a cost for a chunk that ENDS on an article/determiner/
-  preposition/possessive/auxiliary/conjunction/subject pronoun or a bare subject before its verb (the, a, an, your, my, its, in, on,
-  of, to, at, for, and, or, did, is, was, can, I; Turkish en, bir, çok, daha, sence, oysa, ve, ile, her, ta, da/de as a separate word)
-  so it moves to the next chunk. Check old vs new chunks on all packet + nba specs as on 12-21; muted viewers read only these.
-- [ ] PRIORITY 2 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
+- [ ] PRIORITY 1 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
   12-26 and 12-29 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px
   ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
   it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
@@ -33,7 +19,7 @@ long-term investments that are specific to it.
   ~35% of every frame; laptop text "MUST HAVE: 1 EMOJI", "CERTIFIED LEVEL 1" ~40 px; whiteboard "MICROWAVE RULES" lines ~36 px), and in all
   three 12-31 renders (floor ~35%; laptop "QUIET ZONE", "NOISE: 92 dB", "SIGN GONE", "BOSS: SOUP" ~40 px; whiteboard "KETTLE RULES" ~36 px). Note: JOTF has the most views of the
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
-- [ ] PRIORITY 3 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
+- [ ] PRIORITY 2 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
   `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
@@ -72,6 +58,18 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-28 (night studio) PRIORITY packet + nba captions: chunks no longer end on a word that needs the next one. pipeline/captions.py
+  (shared by pipeline/render.py and nba/render.py) adds (d) a cost for a chunk that ends inside a sentence on an article/determiner/
+  possessive ('s)/preposition/conjunction/subject pronoun/auxiliary or object-taking verb (the, a, your, its, in, of, to, with, and, if, I,
+  is, can, says, sends...), on a bare number before its unit, and in Turkish on en, bir, çok, daha, sence, ve, ile, her, da/de, ki, bu/şu/o,
+  neden, kaç, ancak, sonraki... (soft cost for -ki/-dığı/genitive/-an participles); Turkish postpositions (sonra, önce, için, gibi, kadar,
+  göre...) stay with the word before them; an acronym keeps its noun ("IP | addresses", "NBA | maçında") and a split name costs more
+  ("RANDY | SMITH'İN"). Old vs new chunks on all packet + nba specs: chunks ending on such a word inside a sentence 780 -> 242 (packet,
+  the rest are mostly forced by the 900 px / 4-word limit) and 158 -> 28 (nba); e.g. "I SCANNED A | WI-FI QR CODE" -> "I SCANNED | A WI-FI
+  QR CODE", "IT SENDS THEIR | IDS AND SIGNAL | STRENGTHS TO" -> "IT SENDS THEIR IDS | AND SIGNAL STRENGTHS | TO APPLE'S OR GOOGLE'S",
+  "HER GÜN BİR | BASKETBOL HİKÂYESİ | İÇİN ABONE OL" -> "HER GÜN BİR BASKETBOL | HİKÂYESİ İÇİN ABONE OL". One-word chunks 5 -> 28 (packet)
+  and 31 -> 36 (nba), nearly all after a comma/full stop ("SUBSCRIBE, |", "NEXT, |"). Still allowed to fit the width. Test previews of all 3
+  channels fine (office not affected). Takes effect from the next renders; nothing already rendered was re-rendered.
 - [x] 2026-12-27 (daily review) watched the new renders packet 12-29, office 12-31, nba 2027-01-02 (11 frames each) and fact-checked
   them: packet 12-29 (Wi-Fi positioning via Apple/Google, tens of m vs cell hundreds of m, `_nomap` opt-out; WIFI:T:WPA;S:;P:; QR
   format; WPS PIN 8 digits with checksum = 10^7, halves 10^4 + 10^3 = 11,000, Viehböck 2011, iOS never had WPS, Android 9 removed it),
