@@ -2,7 +2,7 @@
 - Preview (32.8 s): the `hoop` scene showed the 3,05 m ruler (height is not the point here) and no spectators: added `ruler: false` and
   `fans: true` to scene_hoop (nba/render.py, own drawing: 4 fans behind the balcony rail, one reaching for the ball over the basket);
   first try had the heads behind the top rail, moved them between the rails.
-- Watch 1 (final 32.8 s; frames 0.3, 1.0, 3.6, 7.3, 10.9, 14.6, 18.2, 21.8, 25.5, 29.1, 32.2; check_audio WER 0.13): YOK / CAM cards both on
+- Watch 1 (final 32.8 s; frames 0.3, 1.0, 3.6, 7.3, 10.9, 14.6, 18.2, 21.8, 25.5, 29.1, 32.2; check_audio WER 0.12): YOK / CAM cards both on
   at 0.3 s with "POTANIN ARKASINDAKİ"; balcony fans + swatting arm while "balkondaki seyirciler" is spoken; list rows tel / tahta / cam light
   up on their words; "SEYİRCİYE KARŞI" payoff; question lights Jokić on its name; side end card with bubble. ASR: "candan" for "camdan" once
   (caption correct), names Duncan/Dirk/Jokić heard as "Dunk'ın / Dilk / Yok iç" (phonetic spellings as in earlier Shorts).

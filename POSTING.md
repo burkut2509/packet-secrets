@@ -685,5 +685,5 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   03 "2 Dakika 43 Saniyede 6 Faul: Rodman Planı" (Rekor) -> draft 6b31e3c2 carries dueAt 12-30 23:41 (limit 23:37 = 24 h 10 min after 12-29 23:27;
   drift +171 min, past the +2 h 30 min stretch like 12-29). Picked for the slot: 12-29 is an Oyuncu Short (Luka), so not Wade; Rekor adds format variety.
   01 "Dwyane Wade: 0-2 Gerideydi, Finaller MVP'si Oldu" (draft 6b31e3c3ff) and 02 "Pota Arkasındaki Panya Neden Var? Seyirci Yüzünden" (draft 6b31e3c3463) = reserve drafts (no dueAt).
-- check_dupes: Lakers 33-game streak idea rejected (already 2026-12-13-01). check_audio WER 0.12 / 0.13 / ~0.1, all exit 0.
+- check_dupes: Lakers 33-game streak idea rejected (already 2026-12-13-01). check_audio WER 0.09 / 0.12 / 0.13, all exit 0.
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
