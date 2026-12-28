@@ -1,0 +1,80 @@
+{
+ "id": "2027-01-03-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Luka Dončić: Hawks Onu Takas Etti, Ona 73 Attı",
+  "categoryId": "17",
+  "description": "Hangisi daha büyük hata: Hawks 2018 mi, Dallas 2025 mi? Yorumlara yaz.\n\nLuka Dončić, Real Madrid'de 16 yaşında oynamaya başladı ve 2018'de 19 yaşında EuroLeague tarihinin en genç MVP'si oldu. 2018 draftında Atlanta Hawks onu 3. sıradan seçti ve aynı gece 5. sıradaki Trae Young ile bir ilk tur hakkı karşılığında Dallas'a verdi. Dallas'ta Yılın Çaylağı (2019) ve sayı kralı (2023-24, 33,9) oldu; 26 Ocak 2024'te Hawks'a 73 sayı attı. 2 Şubat 2025'te Dallas da onu Anthony Davis karşılığında Lakers'a takas etti.\n\n#nba #basketbol #shorts #lukadoncic #lakers"
+ },
+ "highlight": ["takas", "yetmiş", "üç", "on", "dokuz"],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+  "https://www.nba.com/news/dallas-mavericks-acquire-luka-doncic-atlanta-hawks-trae-young-pick",
+  "https://www.nbcsports.com/nba/news/luka-doncic-named-euroleague-mvp-at-age-19",
+  "https://www.euroleaguebasketball.net/euroleague/news/2017-18-turkish-airlines-euroleague-mvp-luka-doncic-real-madrid",
+  "https://www.nba.com/news/luka-doncic-mavericks-record-73-points",
+  "https://www.nba.com/news/report-lakers-to-acquire-luka-doncic-from-mavericks-for-anthony-davis-others",
+  "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87%E2%80%93Anthony_Davis_trade"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "DONČIĆ",
+   "number": 77,
+   "skin": "light",
+   "team": {"abbr": "DAL", "c1": [0, 83, 188], "c2": [187, 196, 202]},
+   "name": "HAWKS ONU TAKAS ETTİ",
+   "sub": "6 yıl sonra onlara 73 attı",
+   "say": "Hoks, Luka Donçiç'i draftta seçti ve aynı gece takas etti. Altı yıl sonra Luka onlara yetmiş üç sayı attı.",
+   "show": "Hawks, Luka Dončić'i draftta seçti ve aynı gece takas etti. 6 yıl sonra Luka onlara 73 sayı attı."
+  },
+  {
+   "type": "compare",
+   "chip": "AVRUPA'DA",
+   "left": {"head": "REAL MADRID", "big": "16 YAŞ", "lines": ["ilk maç (2015)"], "color": "blue"},
+   "right": {"head": "EUROLEAGUE", "big": "19 YAŞ", "lines": ["en genç MVP (2018)"], "color": "orange"},
+   "vs": false,
+   "delays": [0, 0.45],
+   "say": "Real Madrit'te on altı yaşında oynamaya başladı. On dokuz yaşında Avrupa Ligi'nin en genç MVP'si oldu.",
+   "show": "Real Madrid'de 16 yaşında oynamaya başladı. 19 yaşında EuroLeague'in en genç MVP'si oldu."
+  },
+  {
+   "type": "stat",
+   "chip": "DALLAS MAVERICKS",
+   "name": "DALLAS YILLARI",
+   "sub": "Hawks karşılığında Trae Young'ı aldı",
+   "items": [
+    {"value": "2019", "label": "Yılın Çaylağı", "color": "blue", "count": false},
+    {"value": "33,9", "label": "sayı ortalaması, sayı kralı (2023-24)", "color": "yellow", "count": false},
+    {"value": "73", "label": "sayı, Hawks'a (Ocak 2024)", "color": "orange"}
+   ],
+   "say": "Dallas'ta yılın çaylağı oldu, sonra sayı kralı. Ocak iki bin yirmi dörtte de eski takımı Hoks'a yetmiş üç sayı attı.",
+   "show": "Dallas'ta Yılın Çaylağı oldu, sonra sayı kralı. Ocak 2024'te de eski takımı Hawks'a 73 sayı attı."
+  },
+  {
+   "type": "title",
+   "chip": "2 ŞUBAT 2025",
+   "big": "YİNE TAKAS",
+   "sub": "Dallas onu Lakers'a gönderdi",
+   "color": "orange",
+   "say": "Sonra büyük sürpriz: Şubat iki bin yirmi beşte Dallas da onu takas etti. Yeni adresi Leykırs.",
+   "show": "Sonra büyük sürpriz: Şubat 2025'te Dallas da onu takas etti. Yeni adresi Lakers."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Hangisi daha büyük hata?",
+   "options": ["Hawks 2018", "Dallas 2025"],
+   "say": "Hangisi daha büyük hata? Hoks mu, Dallas mı?",
+   "show": "Hangisi daha büyük hata? Hawks mı, Dallas mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Hawks mı, Dallas mı?",
+   "say": "Basketbolun en ilginç hikâyeleri için abone ol.",
+   "show": "Basketbolun en ilginç hikâyeleri için abone ol."
+  }
+ ]
+}

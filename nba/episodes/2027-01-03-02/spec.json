@@ -1,0 +1,150 @@
+{
+ "id": "2027-01-03-02",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "Muggsy Bogues: 1,60 Boyla NBA'de 14 Sezon",
+  "categoryId": "17",
+  "description": "En iyi kısa oyuncu kim: Bogues mu, Iverson mı, Isaiah Thomas mı? Yorumlara yaz.\n\nMuggsy Bogues 1,60 m ile NBA tarihinin en kısa oyuncusu. 1987 draftında 12. sıradan seçildi ve 1987-2001 arasında 14 sezon oynadı: 6.726 asist, 39 blok (biri 2,13'lük Patrick Ewing'e). Charlotte Hornets'ın asist (5.557) ve top çalma (1.067) rekorları hâlâ onda; Hornets 1 numaralı formasını 11 Şubat 2027'de emekliye ayıracak.\n\n#nba #basketbol #shorts #muggsybogues #hornets"
+ },
+ "highlight": [
+  "en",
+  "kısa",
+  "on",
+  "dört",
+  "otuz",
+  "dokuz"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Muggsy_Bogues",
+  "https://www.mentalfloss.com/sports/basketball/muggsy-bogues-shortest-nba-player",
+  "https://www.npr.org/2014/10/25/358358540/the-nbas-shortest-player-never-gave-up",
+  "https://www.statmuse.com/nba/ask/muggsy-blocks",
+  "https://www.foxcarolina.com/2026/10/27/charlotte-hornets-retire-jersey-franchise-legend-muggsy-bogues/",
+  "https://www.wsoctv.com/news/local/charlotte-hornets-retire-muggsy-bogues-no-1-jersey/6CZBXBT6MJCKDM7MOJZYZSB734/"
+ ],
+ "scenes": [
+  {
+   "type": "hoop",
+   "kind": "rim",
+   "chip": "NBA'İN EN KISASI",
+   "personFt": 5.25,
+   "number": 1,
+   "skin": "dark",
+   "personColors": [
+    [
+     0,
+     120,
+     140
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "label": "MUGGSY BOGUES · 1,60 m",
+   "say": "En Bi Ey tarihinin en kısa oyuncusu: bir altmışlık Magsi Bogs. Pota onun neredeyse iki katı yüksekte.",
+   "show": "NBA tarihinin en kısa oyuncusu: 1,60'lık Muggsy Bogues. Pota onun neredeyse iki katı yüksekte."
+  },
+  {
+   "type": "stat",
+   "chip": "1987 – 2001",
+   "name": "14 SEZON",
+   "sub": "draftta 12. sıradan seçildi",
+   "items": [
+    {
+     "value": "14",
+     "label": "sezon NBA'de",
+     "color": "orange"
+    },
+    {
+     "value": "6.726",
+     "label": "asist (kariyer)",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "39",
+     "label": "blok (kariyer)",
+     "color": "blue"
+    }
+   ],
+   "say": "Buna rağmen on dört sezon oynadı. Altı bin yedi yüz yirmi altı asist yaptı, ve otuz dokuz blok.",
+   "show": "Buna rağmen 14 sezon oynadı. 6.726 asist yaptı, ve 39 blok."
+  },
+  {
+   "type": "compare",
+   "chip": "EN ÜNLÜ BLOK",
+   "left": {
+    "head": "BOGUES",
+    "big": "1,60",
+    "lines": [
+     "blokladı"
+    ],
+    "color": "orange"
+   },
+   "right": {
+    "head": "EWING",
+    "big": "2,13",
+    "lines": [
+     "bloklandı"
+    ],
+    "color": "blue"
+   },
+   "vs": true,
+   "delays": [
+    0,
+    0.45
+   ],
+   "say": "O bloklardan biri iki on üçlük Patrik Yuing'e geldi.",
+   "show": "O bloklardan biri 2,13'lük Patrick Ewing'e geldi."
+  },
+  {
+   "type": "stat",
+   "chip": "CHARLOTTE HORNETS",
+   "name": "REKORLAR HÂLÂ ONDA",
+   "sub": "takımın tüm zamanlar lideri",
+   "items": [
+    {
+     "value": "5.557",
+     "label": "asist",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "1.067",
+     "label": "top çalma",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "1",
+     "label": "numaralı forma emekli ediliyor (2027)",
+     "color": "blue",
+     "count": false
+    }
+   ],
+   "say": "Hornıts'ın asist ve top çalma rekorları hâlâ onda. Takım bir numaralı formasını emekliye ayırıyor.",
+   "show": "Hornets'ın asist ve top çalma rekorları hâlâ onda. Takım 1 numaralı formasını emekliye ayırıyor."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En iyi kısa oyuncu kim?",
+   "options": [
+    "Bogues",
+    "Iverson",
+    "Isaiah Thomas"
+   ],
+   "say": "En iyi kısa oyuncu kim? Bogs mu, Ayvırsın mı, Ayzeya Tamıs mı?",
+   "show": "En iyi kısa oyuncu kim? Bogues mu, Iverson mı, Isaiah Thomas mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Her gün bir En Bi Ey rekoru için abone ol.",
+   "show": "Her gün bir NBA rekoru için abone ol."
+  }
+ ]
+}

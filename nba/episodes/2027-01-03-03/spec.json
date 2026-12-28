@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-03-03",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Boyalı Alan Neden Bu Kadar Geniş? 2 Pivot Yüzünden",
+  "categoryId": "17",
+  "description": "Alanı yine kim genişletirdi: Jokić mi, Wemby mi, Giannis mi? Yorumlara yaz.\n\nNBA'de boyalı alan önce yaklaşık 1,8 metre (6 feet) genişliğindeydi. 1951-52 sezonunda George Mikan'ın pota altındaki üstünlüğünü azaltmak için 3,7 metreye (12 feet) çıkarıldı; Mikan'a göre bu ona yaradı, çünkü alan açıldı ve onu savunmak zorlaştı. 1964-65 sezonunda Wilt Chamberlain ve Bill Russell gibi pivotlar yüzünden 4,9 metreye (16 feet) genişletildi. NBA'de alan bugün de bu genişlikte.\n\n#nba #basketbol #shorts #basketboltarihi #georgemikan"
+ },
+ "highlight": [
+  "iki",
+  "katına",
+  "dört",
+  "virgül",
+  "dokuz"
+ ],
+ "sources": [
+  "https://www.nba.com/history/season-recap/1951-52",
+  "https://www.nba.com/history/season-recap/1964-65",
+  "https://en.wikipedia.org/wiki/Key_(basketball)"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "NEDEN?",
+   "name": "BOYALI ALAN",
+   "sub": "iki kez büyütüldü",
+   "items": [
+    {
+     "value": "1,8 m",
+     "label": "ilk genişlik",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "3,7 m",
+     "label": "1951'den sonra",
+     "color": "yellow",
+     "count": false
+    },
+    {
+     "value": "4,9 m",
+     "label": "1964'ten beri",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Boyalı alan neden bu kadar geniş? Çünkü En Bi Ey onu iki kez büyüttü, iki pivot yüzünden.",
+   "show": "Boyalı alan neden bu kadar geniş? Çünkü NBA onu iki kez büyüttü, iki pivot yüzünden."
+  },
+  {
+   "type": "court",
+   "chip": "1951-52 SEZONU",
+   "nothree": true,
+   "highlight": "paint",
+   "paint": {
+    "from": 6,
+    "to": 12,
+    "at": 0.45
+   },
+   "label": "1,8 m → 3,7 m",
+   "labelColor": "yellow",
+   "say": "İlk alan bir virgül sekiz metreydi. Bin dokuz yüz elli birde iki katına çıktı.",
+   "show": "İlk alan 1,8 metreydi. 1951'de iki katına çıktı."
+  },
+  {
+   "type": "player",
+   "surname": "MIKAN",
+   "number": 99,
+   "skin": "light",
+   "team": {
+    "abbr": "MPL",
+    "c1": [
+     0,
+     70,
+     150
+    ],
+    "c2": [
+     250,
+     190,
+     40
+    ]
+   },
+   "name": "GEORGE MIKAN",
+   "sub": "amaç onu durdurmaktı",
+   "say": "Amaç Corç Maykın'ı durdurmaktı. Ama Maykın'a göre alan açıldı ve onu savunmak zorlaştı.",
+   "show": "Amaç George Mikan'ı durdurmaktı. Ama Mikan'a göre alan açıldı ve onu savunmak zorlaştı."
+  },
+  {
+   "type": "court",
+   "chip": "1964-65 SEZONU",
+   "nothree": true,
+   "highlight": "paint",
+   "paint": {
+    "from": 12,
+    "to": 16,
+    "at": 0.4
+   },
+   "label": "3,7 m → 4,9 m",
+   "labelColor": "orange",
+   "say": "Bin dokuz yüz altmış dörtte sıra Vilt Çembırlen'deydi. Alan dört virgül dokuz metre oldu ve öyle kaldı.",
+   "show": "1964'te sıra Wilt Chamberlain'deydi. Alan 4,9 metre oldu ve öyle kaldı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Alanı yine kim genişletirdi?",
+   "options": [
+    "Jokić",
+    "Wemby",
+    "Giannis"
+   ],
+   "say": "Alanı yine kim genişletirdi? Yokiç mi, Vembi mi, Yanis mi?",
+   "show": "Alanı yine kim genişletirdi? Jokić mi, Wemby mi, Giannis mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Başta 1,8 m",
+    "1951 · Mikan: 3,7 m",
+    "1964 · Wilt: 4,9 m"
+   ],
+   "say": "Basketbolu öğrenmek için abone ol.",
+   "show": "Basketbolu öğrenmek için abone ol."
+  }
+ ]
+}

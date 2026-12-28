@@ -662,3 +662,19 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - DRIFT LIMIT REACHED: the next nba slot (>= 12-29 23:24) passes the +2 h 30 min stretch (23:20). Kutay to decide (paid plan, or a one-time reset day).
 - Monday 12-28: the weekly review video (20:00) would fall inside 24 h of the 12-27 22:57 post and Buffer allows 1 post/day: it cannot be added without moving 03.
 - Org: 9/10 scheduled after this run. Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
+### Update 2026-12-28 (nba1o1 daily run, Mon 12-28 03:36)
+- Target day 2026-12-29 (12-28 23:14 serbest atış is the only scheduled nba post). New Shorts in nba/episodes/2027-01-03-0x (12-29..01-02 ids taken).
+- 01 "Luka Dončić: Hawks Onu Takas Etti, Ona 73 Attı" scheduled 12-29 23:27 (limit 23:24 = 24 h 10 min after 12-28 23:14; W3 ends 20:50, drift +157 min).
+  DRIFT LIMIT EXCEEDED by 7 min (+2 h 30 min stretch ends 23:20). Scheduled anyway (no gap, per Kutay's no-gap rule); reported to Kutay: a paid plan or a one-time reset day is needed.
+  Gave the slot to Luka: Oyuncu format after the 12-28 Neden? Short, biggest current name of the three.
+- 02 "Muggsy Bogues: 1,60 Boyla NBA'de 14 Sezon" and 03 "Boyalı Alan Neden Bu Kadar Geniş? 2 Pivot Yüzünden" = reserve drafts (max 1 post/day).
+- Renderer: new `court.paint` (animated paint width in feet), `court.nothree` (pre-1979 court) and `hoop.personFt`/`personColors`/`skin` (figure at a real height).
+- vidIQ: the one call (keyword_research "luka doncic", TR) was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- Weekly nba1o1 window review (Buffer views, sent posts 12-09..12-26): W1 ~11:13-11:59 = 1108, 1090 (n=2); W2 ~16:38-17:52 = 1186, 1152, 534, 1293, 1046, 1099
+  (avg ~1050, n=6); W3 inside the window 19:46-20:58 = 1152, 1070, 1244, 1292, 992, 998, 1066, 1026, 448 (avg ~1030, n=9); drifted slots 21:14-22:43
+  (23:14-00:43 TR) = 694, 136, 907, 785, 854, 768, 667 (avg ~690, n=7, all 2+ days old). The three windows perform about the same -> windows NOT changed.
+  The posts after midnight TR get ~1/3 fewer views than in-window posts: more evidence for a reset back into W2/W3 (Kutay's call).
+- No weekly review video was added for Mon 12-28 (no slot: 12-28 23:14 is inside 24 h of 12-27 22:57).
+- Org: 9/10 scheduled after this run. Next nba run: target 12-30, >= 12-30 23:37 (24 h 10 min after 12-29 23:27).
+- The cap rule and Shorts per day NOT changed.

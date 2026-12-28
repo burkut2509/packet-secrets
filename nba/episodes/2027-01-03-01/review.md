@@ -1,0 +1,5 @@
+# Review — 2027-01-03-01 Luka Dončić (Oyuncu) (nba daily run 2026-12-28, for 2026-12-29)
+- Preview (37.5 s): layout fine, no overlaps; DAL badge, 77, light skin.
+- Watch 1 (final 37.5 s; frames 0.3, 1.0, 4, 8, 12, 16, 20, 24, 28, 31, 34; check_audio WER 0.11): hook player card + "HAWKS ONU TAKAS ETTİ" on screen at 0.3 s, matches the title; compare 16 YAŞ / 19 YAŞ lights up as spoken; stat rows 2019 / 33,9 / 73 reveal on cue; YİNE TAKAS title; 2-option question; side end card with bubble. ASR hears "takaz" for "takas" (minor), names correct.
+- Watch 2: nothing to fix. Watch 3 not needed.
+- Facts: Real Madrid debut at 16 (2015) (Wikipedia); youngest EuroLeague MVP at 19, 2018 (NBC Sports + EuroLeague + Wikipedia); 3rd pick by Hawks, traded on draft night for 5th pick Trae Young + protected 2019 1st (NBA.com + Wikipedia); ROY 2019; scoring title 2023-24 33,9 (Wikipedia); 73 pts vs Hawks 26 Jan 2024 (NBA.com + NBC/CBS); traded to Lakers 2 Feb 2025 for Anthony Davis (NBA.com + Wikipedia). Dropped: "4th most in history" (no longer true after Adebayo 83), 2025-26 scoring title (one source).

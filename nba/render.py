@@ -501,15 +501,20 @@ def scene_court(d, sc, t, dur):
     for x in range(x0, x1, 60): d.line([(x, y0), (x, y1)], fill=WOOD2, width=3)
     hl = sc.get("highlight"); flash = 0.55 + 0.45 * math.sin(t * 6)
     kx0, kx1, ky1 = 370, 710, 520 + 380
+    if sc.get("paint"):  # paint width in feet, animated (daily run 2026-12-28): {"from": 6, "to": 12, "at": 0.4}; 16 ft = today's drawn width
+        pw = sc["paint"]; fw = pw.get("from", 16)
+        if "to" in pw: fw = lerp(fw, pw["to"], ease((t - pw.get("at", 0.4) * dur) / 1.2))
+        half = 170 * fw / 16; kx0, kx1 = 540 - half, 540 + half
     if hl == "paint": d.rectangle((kx0, y0, kx1, ky1), fill=lerp_c((214, 160, 100), (230, 70, 50), flash))
-    if hl == "three":
+    if hl == "three" and not sc.get("nothree"):
         d.rectangle((x0, y0, x1, y1), fill=lerp_c(WOOD, (90, 150, 230), 0.35 * flash))
         d.pieslice((x0 + 40, y0 - 380, x1 - 40, y0 + 480), 0, 180, fill=WOOD)
     d.rectangle((x0, y0, x1, y1), outline=LINEC, width=8)
     d.rectangle((kx0, y0, kx1, ky1), outline=LINEC, width=7)
     d.ellipse((440, ky1 - 100, 640, ky1 + 100), outline=LINEC, width=7)
-    d.arc((x0 + 40, y0 - 380, x1 - 40, y0 + 480), 0, 180, fill=LINEC, width=7)
-    d.line([(x0 + 40, y0), (x0 + 40, y0 + 50)], fill=LINEC, width=7); d.line([(x1 - 40, y0), (x1 - 40, y0 + 50)], fill=LINEC, width=7)
+    if not sc.get("nothree"):  # nothree: true = court before 1979-80 (no three-point line)
+        d.arc((x0 + 40, y0 - 380, x1 - 40, y0 + 480), 0, 180, fill=LINEC, width=7)
+        d.line([(x0 + 40, y0), (x0 + 40, y0 + 50)], fill=LINEC, width=7); d.line([(x1 - 40, y0), (x1 - 40, y0 + 50)], fill=LINEC, width=7)
     if sc.get("ra"):  # restricted area arc (charge/block); drawn a little larger than scale so it reads on a phone
         r = 105; cx0, cy0 = 540, y0 + 86
         f = lerp_c(WOOD, (90, 190, 120), 0.45 + 0.35 * flash) if sc["ra"] == "flash" else WOOD
@@ -677,7 +682,10 @@ def scene_hoop(d, sc, t, dur):
         for k in (1, 2, 3): d.line([(hx - 66 + k * 9, hy + 8 + k * 26), (hx + 66 - k * 9, hy + 8 + k * 26)], fill=WHITE, width=4)
         d.ellipse((hx - 72, hy - 12, hx + 72, hy + 16), outline=(240, 90, 40), width=10)
     if sc.get("person", True):
-        player_back(d, 250, base - 345, 0.45, "", sc.get("number", ""), (236, 232, 220) if old else (70, 120, 220), (90, 90, 90) if old else WHITE, "light" if old else "medium")
+        pf = sc.get("personFt", 6.5) / 6.5  # personFt: the figure's real height in feet (daily run 2026-12-28)
+        pc1 = tuple(sc["personColors"][0]) if sc.get("personColors") else ((236, 232, 220) if old else (70, 120, 220))
+        pc2 = tuple(sc["personColors"][1]) if sc.get("personColors") else ((90, 90, 90) if old else WHITE)
+        player_back(d, 250, base - 345 * pf, 0.45 * pf, "", sc.get("number", ""), pc1, pc2, sc.get("skin", "light" if old else "medium"))
     if sc.get("shot"):
         miss = sc["shot"] == "miss"; q = (t % 1.5) / 1.5
         if q < 0.68: k = q / 0.68; bx, by = lerp(300, hx - (64 if miss else 0), k), lerp(base - 330, hy - 20, k) - 170 * math.sin(math.pi * k) * (1 if ft < 11 else 0.7)
