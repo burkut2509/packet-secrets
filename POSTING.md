@@ -678,3 +678,12 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - No weekly review video was added for Mon 12-28 (no slot: 12-28 23:14 is inside 24 h of 12-27 22:57).
 - Org: 9/10 scheduled after this run. Next nba run: target 12-30, >= 12-30 23:37 (24 h 10 min after 12-29 23:27).
 - The cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-28 (night studio, Mon 12-28 ~05:20): extra day for nba1o1 — saved as DRAFTS (org cap)
+- Scheduled posts before this run: JOTF 4, Packet 3, nba1o1 2 (org 9/10) -> extra day for nba1o1, target day 2026-12-30 (first day without an nba post).
+  New Shorts in nba/episodes/2027-01-04-0x (12-30..01-03 ids taken). Org at 9/10 ("never queue more than 9"), so all three are Buffer DRAFTS:
+  03 "2 Dakika 43 Saniyede 6 Faul: Rodman Planı" (Rekor) -> draft 6b31e3c2 carries dueAt 12-30 23:41 (limit 23:37 = 24 h 10 min after 12-29 23:27;
+  drift +171 min, past the +2 h 30 min stretch like 12-29). Picked for the slot: 12-29 is an Oyuncu Short (Luka), so not Wade; Rekor adds format variety.
+  01 "Dwyane Wade: 0-2 Gerideydi, Finaller MVP'si Oldu" (draft 6b31e3c3ff) and 02 "Pota Arkasındaki Panya Neden Var? Seyirci Yüzünden" (draft 6b31e3c3463) = reserve drafts (no dueAt).
+- check_dupes: Lakers 33-game streak idea rejected (already 2026-12-13-01). check_audio WER 0.12 / 0.13 / ~0.1, all exit 0.
+- vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
