@@ -7,7 +7,7 @@
   "kicker": "EFSANELER #1",
   "title": "HİDAYET<br>TÜRKOĞLU",
   "sub": "nba1o1",
-  "right": "İLK TÜRK\nNBA FİNALİ\nMIP 2008\n11.022 SAYI",
+  "right": "MIP 2008\n2009 FİNALİ\n997 MAÇ\n11.022 SAYI",
   "rfont": "Anton",
   "rsize": 78,
   "size": 120
@@ -711,7 +711,7 @@
    }
   },
   {
-   "say": "Finalde rakip Los Angeles Lakers'tı.",
+   "say": "Finaldeki rakip ise Los Angeles Lakers oldu.",
    "card": {
     "k": "compare",
     "head": "2009 NBA FİNALLERİ",
