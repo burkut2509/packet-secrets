@@ -652,7 +652,8 @@ def scene_balls(d, sc, t, dur):
 
 def scene_hoop(d, sc, t, dur):
     """Front view of a hoop with a height ruler. kind: basket (peach basket nailed to a balcony rail, 1891) | rim (plain board + rim).
-    ft: hoop height in feet (default 10); raise: {at, to} moves it; person: false hides the figure; shot: in | miss (looping ball); label."""
+    ft: hoop height in feet (default 10); raise: {at, to} moves it; person: false hides the figure; shot: in | miss (looping ball); label;
+    ruler: false hides the height ruler; fans: true (basket only) draws spectators on the balcony, one reaching down to the basket."""
     x0, x1, top, floor, u = 60, 1020, 460, 1300, 53  # u = px per foot
     old = sc.get("kind", "basket") == "basket"
     d.rectangle((x0, top, x1, floor), fill=(92, 58, 44) if old else (44, 52, 78))
@@ -665,6 +666,13 @@ def scene_hoop(d, sc, t, dur):
     if sc.get("raise"):
         r = sc["raise"]; ft = lerp(ft, r["to"], ease((t - r.get("at", 0.4) * dur) / 1.2))
     hy = base - ft * u; hx = 540; ink = (30, 18, 12)
+    fans = old and sc.get("fans")
+    if fans:  # spectators behind the balcony rail (drawn before the balusters)
+        for k, (fx, sk, sh) in enumerate([(hx - 330, (236, 196, 160), (60, 90, 150)), (hx - 190, (150, 100, 70), (150, 60, 50)),
+                                          (hx + 200, (220, 176, 140), (70, 120, 80)), (hx + 340, (110, 72, 50), (120, 100, 60))]):
+            bob = 6 * math.sin(t * 3 + k)
+            rr(d, (fx - 50, hy - 70 + bob, fx + 50, hy + 10), 26, fill=sh)
+            d.ellipse((fx - 38, hy - 150 + bob, fx + 38, hy - 74 + bob), fill=sk, outline=(30, 18, 12), width=4)
     if old:  # balcony: lower rail at hoop height, balusters, top rail
         for x in range(x0 + 20, x1, 60): d.rectangle((x, hy - 170, x + 14, hy), fill=(150, 104, 66))
         d.rectangle((x0, hy - 190, x1, hy - 160), fill=(176, 124, 80), outline=ink, width=3)
@@ -674,6 +682,12 @@ def scene_hoop(d, sc, t, dur):
             y = hy + k * 24; w = 82 - 24 * (k * 24 / 120); d.line([(hx - w, y), (hx + w, y)], fill=(160, 116, 58), width=5)
         for k in range(-3, 4): d.line([(hx + k * 24, hy), (hx + k * 17, hy + 120)], fill=(160, 116, 58), width=4)
         d.ellipse((hx - 86, hy - 18, hx + 86, hy + 18), fill=(120, 80, 40), outline=ink, width=6)
+        if fans:  # the fan next to the basket leans over the rail and swats at the ball above the basket
+            reach = 0.5 + 0.5 * math.sin(t * 4)
+            sx, sy = hx - 190, hy - 50; ex, ey = lerp(hx - 150, hx - 40, reach), lerp(hy - 60, hy - 110, reach)
+            d.line([(sx, sy), (ex, ey)], fill=(150, 100, 70), width=26)
+            d.ellipse((ex - 22, ey - 22, ex + 22, ey + 22), fill=(150, 100, 70), outline=ink, width=3)
+            ball(d, hx + 10, hy - 150 + 30 * reach, 40, "brown", t * 90)
     else:
         d.rectangle((hx - 10, hy + 30, hx + 10, base), fill=(96, 106, 140))
         rr(d, (hx - 168, hy - 168, hx + 168, hy + 28), 12, fill=(232, 236, 246), outline=ink, width=6)
@@ -691,13 +705,14 @@ def scene_hoop(d, sc, t, dur):
         if q < 0.68: k = q / 0.68; bx, by = lerp(300, hx - (64 if miss else 0), k), lerp(base - 330, hy - 20, k) - 170 * math.sin(math.pi * k) * (1 if ft < 11 else 0.7)
         else: k = (q - 0.68) / 0.32; bx, by = hx - (64 + 110 * k if miss else 0), hy - 20 + 230 * k * k
         ball(d, bx, max(by, top + 46), 42, "brown" if old else "orange", -t * 240)
-    rx = 800; g = COLORS["yellow"]  # ruler
-    d.line([(rx, hy), (rx, base)], fill=g, width=10)
-    for y in (hy, base): d.line([(rx - 34, y), (rx + 34, y)], fill=g, width=10)
-    d.line([(hx + 96, hy), (rx - 44, hy)], fill=g, width=4)
-    txt = f"{ft * 0.3048:.2f}".replace(".", ",") + " m"; my = (hy + base) / 2
-    rr(d, (rx - 170, my - 70, rx + 170, my + 70), 30, fill=BG, outline=g, width=6)
-    ctext(d, (rx, my), txt, font("Inter-Black.otf", 84), g)
+    if sc.get("ruler", True):
+        rx = 800; g = COLORS["yellow"]  # ruler
+        d.line([(rx, hy), (rx, base)], fill=g, width=10)
+        for y in (hy, base): d.line([(rx - 34, y), (rx + 34, y)], fill=g, width=10)
+        d.line([(hx + 96, hy), (rx - 44, hy)], fill=g, width=4)
+        txt = f"{ft * 0.3048:.2f}".replace(".", ",") + " m"; my = (hy + base) / 2
+        rr(d, (rx - 170, my - 70, rx + 170, my + 70), 30, fill=BG, outline=g, width=6)
+        ctext(d, (rx, my), txt, font("Inter-Black.otf", 84), g)
     d.rectangle((x0, top, x1, floor), outline=(245, 235, 220), width=8)
     if sc.get("label"):
         ctext(d, (W / 2, 1375), sc["label"], fit_font(d, sc["label"], "Inter-ExtraBold.otf", 56, 960), col(sc.get("labelColor"), "orange"))

@@ -1,0 +1,81 @@
+{
+ "id": "2027-01-04-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "2 Dakika 43 Saniyede 6 Faul: Rodman Planı",
+  "categoryId": "17",
+  "description": "Bu taktiği bugün kime denerdin: Giannis mi, Gobert mi, Simmons mı? Yorumlara yaz.\n\n29 Aralık 1997'de Dallas Mavericks'in çaylağı Bubba Wells, Chicago Bulls maçında 2 dakika 43 saniyede 6 faul yaptı ve oyundan çıktı: NBA'de faul limitine en hızlı ulaşma rekoru. Koç Don Nelson onu, serbest atışta zayıf Dennis Rodman'a topsuz faul yapsın diye oyuna sokmuştu. Rodman 12 atışın 9'unu soktu ve Bulls maçı 111-105 kazandı. Eski rekor, Dick Farley'nin 1956'daki 5 dakikasıydı.\n\n#nba #basketbol #shorts #nbarekor #dennisrodman"
+ },
+ "highlight": ["altı", "faul", "dokuzunu", "beş"],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bubba_Wells",
+  "https://onthisdayinsports.blogspot.com/2013/12/december-29-1997-bubba-wells-fouls-out.html",
+  "https://www.sportscasting.com/?p=1157662",
+  "https://www.sportskeeda.com/basketball/news-top-5-surprising-nba-records-even-know-existed"
+ ],
+ "scenes": [
+  {
+   "type": "court",
+   "chip": "29 ARALIK 1997",
+   "label": "2 DK 43 SN'DE 6 FAUL",
+   "labelColor": "pink",
+   "players": [
+    {"x": 0.5, "y": 0.8, "team": "a", "label": "1", "ball": true},
+    {"x": 0.3, "y": 0.35, "team": "a", "label": "91"},
+    {"x": 0.7, "y": 0.45, "team": "b", "label": "W", "to": [0.35, 0.37], "at": 0.1, "travel": 1.2}
+   ],
+   "say": "İki dakika kırk üç saniyede altı faul. En Bi Ey'de kimse faulle bu kadar hızlı oyundan çıkmadı.",
+   "show": "2 dakika 43 saniyede 6 faul. NBA'de kimse faulle bu kadar hızlı oyundan çıkmadı."
+  },
+  {
+   "type": "list",
+   "chip": "DALLAS'IN PLANI",
+   "items": [
+    {"text": "Rodman serbest atışta zayıf", "color": "white"},
+    {"text": "Çaylak Bubba Wells oyuna girer", "color": "white"},
+    {"text": "Topsuz Rodman'a bilerek faul", "color": "pink"}
+   ],
+   "delays": [0, 0.35, 0.6],
+   "say": "Koç Don Nelsın'ın planı basitti. Rodmın serbest atışta zayıftı. Çaylak Babba Vels ona, topu yokken bilerek faul yapacaktı.",
+   "show": "Koç Don Nelson'ın planı basitti. Rodman serbest atışta zayıftı. Çaylak Bubba Wells ona, topu yokken bilerek faul yapacaktı."
+  },
+  {
+   "type": "stat",
+   "chip": "SONUÇ",
+   "name": "PLAN TERS TEPTİ",
+   "sub": "Chicago Bulls - Dallas",
+   "items": [
+    {"value": "6", "label": "faul, Wells", "color": "pink", "count": false},
+    {"value": "9/12", "label": "serbest atış, Rodman", "color": "blue", "count": false},
+    {"value": "111-105", "label": "Bulls kazandı", "color": "orange", "count": false}
+   ],
+   "say": "Vels altı faulü hemen doldurdu. Ama Rodmın on iki atışın dokuzunu soktu ve Buls maçı kazandı.",
+   "show": "Wells 6 faulü hemen doldurdu. Ama Rodman 12 atışın 9'unu soktu ve Bulls maçı kazandı."
+  },
+  {
+   "type": "title",
+   "chip": "ESKİ REKOR",
+   "big": "5 DAKİKA",
+   "sub": "Dick Farley, 1956",
+   "color": "yellow",
+   "say": "Eski rekor, bin dokuz yüz elli altıda Dik Farli'nin beş dakikasıydı.",
+   "show": "Eski rekor, 1956'da Dick Farley'nin 5 dakikasıydı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Bugün kime denerdin?",
+   "options": ["Giannis", "Gobert", "Simmons"],
+   "say": "Bu taktiği bugün kime denerdin? Yanis mi, Gober mi, Simmıns mı?",
+   "show": "Bu taktiği bugün kime denerdin? Giannis mi, Gobert mi, Simmons mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": ["2:43'te 6 faul: rekor", "Rodman 12 atışta 9 soktu"],
+   "say": "Basketbolun tuhaf rekorları için abone ol.",
+   "show": "Basketbolun tuhaf rekorları için abone ol."
+  }
+ ]
+}

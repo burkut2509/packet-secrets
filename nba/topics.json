@@ -543,6 +543,29 @@
    "topic": "Boyalı alan neden bu kadar geniş? 1951'de George Mikan yüzünden 6'dan 12 feet'e, 1964'te Wilt yüzünden 16 feet'e",
    "title": "Boyalı Alan Neden Bu Kadar Geniş? 2 Pivot Yüzünden",
    "id": "2027-01-03-03"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Pota arkasındaki panya neden var? (1890'lar, balkondaki seyirciler şutlara karışıyordu)",
+   "note": "added 2026-12-27; years conflict (1895 vs 1896-97): verify; keep apart from 'Pota neden 3,05 m' (balcony) angle; 2026-12-28 night studio: made without a year (sources conflict), chip 1890'LAR",
+   "date": "2026-12-28",
+   "title": "Pota Arkasındaki Panya Neden Var? Seyirci Yüzünden",
+   "id": "2027-01-04-02"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dwyane Wade: 2006 Finaller MVP'si, 5. sıradan seçildi",
+   "note": "added 2026-12-28; verify draft pick and Finals stats",
+   "date": "2026-12-28",
+   "title": "Dwyane Wade: 0-2 Gerideydi, Finaller MVP'si Oldu",
+   "id": "2027-01-04-01"
+  },
+  {
+   "format": "Rekor",
+   "topic": "En hızlı faulle oyundan çıkma: Bubba Wells 2:43'te 6 faul (29 Aralık 1997, Rodman'a bilerek faul)",
+   "date": "2026-12-28",
+   "title": "2 Dakika 43 Saniyede 6 Faul: Rodman Planı",
+   "id": "2027-01-04-03"
   }
  ],
  "backlog": [
@@ -602,11 +625,6 @@
    "note": "added 2026-12-27; verify with 2 sources; not within 7 days of the free-throw Short 2027-01-02-03; 2026-12-28: skipped (free-throw Short posts 12-28; 7 days)"
   },
   {
-   "format": "Neden?",
-   "topic": "Pota arkasındaki panya neden var? (1890'lar, balkondaki seyirciler şutlara karışıyordu)",
-   "note": "added 2026-12-27; years conflict (1895 vs 1896-97): verify; keep apart from 'Pota neden 3,05 m' (balcony) angle"
-  },
-  {
    "format": "Oyuncu",
    "topic": "Kawhi Leonard: 2 takımla Finaller MVP'si (2014 Spurs, 2019 Raptors)",
    "note": "added 2026-12-27; not within 7 days of Duncan (Spurs); 2026-12-28: skipped (Duncan/Spurs 7-day spacing)"
@@ -625,11 +643,6 @@
    "format": "Rekor",
    "topic": "En uzun oyuncu: Gheorghe Mureșan ve Manute Bol (2,31 m)",
    "note": "added 2026-12-28; heights conflict across sources (7'6\"/7'7\"): only use what 2 sources agree on; not within 7 days of the Bogues Short 2027-01-03-02 (height theme)"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Dwyane Wade: 2006 Finaller MVP'si, 5. sıradan seçildi",
-   "note": "added 2026-12-28; verify draft pick and Finals stats"
   }
  ]
 }

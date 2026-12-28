@@ -1,0 +1,132 @@
+{
+ "id": "2027-01-04-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Dwyane Wade: 0-2 Gerideydi, Finaller MVP'si Oldu",
+  "categoryId": "17",
+  "description": "En büyük Finaller şovu hangisi: Wade 2006 mı, LeBron 2016 mı, Jordan 1998 mi? Yorumlara yaz.\n\nDwyane Wade, 2003 draftında LeBron James, Darko Miličić, Carmelo Anthony ve Chris Bosh'tan sonra 5. sıradan Miami Heat'e seçildi. 2006 NBA Finalleri'nde Miami, Dallas'a karşı ilk iki maçı kaybetti. 3. maçta son 6 dakikada 13 sayı gerideyken geri döndü ve 98-96 kazandı; sonra seriyi 4-2 aldı. Wade seride maç başı 34,7 sayı attı ve Finaller MVP'si seçildi.\n\n#nba #basketbol #shorts #dwyanewade #miamiheat"
+ },
+ "highlight": [
+  "sıfır-iki",
+  "on",
+  "üç",
+  "otuz",
+  "dört",
+  "MVP'si"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/2006_NBA_Finals",
+  "https://www.nba.com/news/history-top-moments-dwyane-wade-heat-title-2006",
+  "https://en.wikipedia.org/wiki/2003_NBA_draft",
+  "https://www.si.com/nba/heat/miami-news/twenty-years-ago-dwayne-wade-was-selected-no-5-by-miami-heat-in-historic-2003-nba-draft"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "2006 FİNALLERİ",
+   "big": "0-2 GERİDE",
+   "sub": "Miami, Dallas'a karşı",
+   "color": "orange",
+   "say": "Mayami finalde sıfır-iki gerideydi. Sonra Dueyn Ueyd'le dört maç üst üste kazandı.",
+   "show": "Miami finalde 0-2 gerideydi. Sonra Dwyane Wade'le 4 maç üst üste kazandı."
+  },
+  {
+   "type": "player",
+   "surname": "WADE",
+   "number": 3,
+   "skin": "dark",
+   "team": {
+    "abbr": "MIA",
+    "c1": [
+     152,
+     0,
+     46
+    ],
+    "c2": [
+     249,
+     160,
+     27
+    ]
+   },
+   "name": "5. SIRADAN SEÇİLDİ",
+   "sub": "2003 draftı",
+   "say": "Ueyd, iki bin üç draftında beşinci sıradan seçilmişti. Önünde Lebron, Darko, Karmelo ve Boş vardı.",
+   "show": "Wade, 2003 draftında 5. sıradan seçilmişti. Önünde LeBron, Darko, Carmelo ve Bosh vardı."
+  },
+  {
+   "type": "stat",
+   "chip": "3. MAÇ",
+   "name": "GERİ DÖNÜŞ",
+   "sub": "Miami - Dallas",
+   "items": [
+    {
+     "value": "6",
+     "label": "dakika kalmıştı",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "13",
+     "label": "sayı gerideydiler",
+     "color": "pink",
+     "count": false
+    },
+    {
+     "value": "98-96",
+     "label": "Miami kazandı",
+     "color": "orange",
+     "count": false
+    }
+   ],
+   "say": "Üçüncü maçta altı dakika kala on üç sayı gerideydiler. Mayami maçı doksan sekize doksan altı aldı.",
+   "show": "3. maçta 6 dakika kala 13 sayı gerideydiler. Miami maçı 98-96 aldı."
+  },
+  {
+   "type": "compare",
+   "chip": "SERİ 4-2",
+   "left": {
+    "head": "İLK 2 MAÇ",
+    "big": "0-2",
+    "lines": [
+     "Dallas kazandı"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "SON 4 MAÇ",
+    "big": "4-0",
+    "lines": [
+     "Miami kazandı",
+     "Finaller MVP'si: Wade"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.35
+   ],
+   "say": "İlk iki maçı Dallas almıştı, son dördü Mayami. Ueyd seride maç başı otuz dört virgül yedi sayı attı ve Finaller MVP'si oldu.",
+   "show": "İlk iki maçı Dallas almıştı, son dördü Miami. Wade seride maç başı 34,7 sayı attı ve Finaller MVP'si oldu."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "En büyük Finaller şovu?",
+   "options": [
+    "Wade 2006",
+    "LeBron 2016",
+    "Jordan 1998"
+   ],
+   "say": "En büyük Finaller şovu hangisi? Ueyd mi, Lebron mu, Cordın mı?",
+   "show": "En büyük Finaller şovu hangisi? Wade mi, LeBron mu, Jordan mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Basketbolun en büyük dönüşleri için abone ol.",
+   "show": "Basketbolun en büyük dönüşleri için abone ol."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-04-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Pota Arkasındaki Panya Neden Var? Seyirci Yüzünden",
+  "categoryId": "17",
+  "description": "Panyadan en iyi kim atar: Duncan mı, Dirk mi, Jokić mi? Yorumlara yaz.\n\nİlk basketbolda panya yoktu: sepet salonun balkon korkuluğuna ya da bir direğe asılıydı. 1890'larda balkondaki seyirciler uzanıp şutlara elle karışıyordu. Bunu durdurmak için sepetin arkasına panya kondu. İlk panyalar tel örgüydü, sonra tahtadan yapıldı; bugün camdan, böylece arkadaki seyirci de maçı görebiliyor.\n\n#nba #basketbol #shorts #basketboltarihi #panya"
+ },
+ "highlight": [
+  "seyirciler",
+  "tel",
+  "tahtadan",
+  "camdan"
+ ],
+ "sources": [
+  "https://www.saturdayeveningpost.com/2015/03/hey-ncaa-nix-those-backboards/",
+  "https://sportshistorynetwork.com/basketball/rule-changes-first-50-years",
+  "https://dailysportshistory.substack.com/p/when-titans-shattered-glass-the-evolution"
+ ],
+ "scenes": [
+  {
+   "type": "compare",
+   "chip": "NEDEN?",
+   "left": {
+    "head": "İLK OYUN",
+    "big": "YOK",
+    "lines": [
+     "panya yoktu"
+    ],
+    "color": "blue"
+   },
+   "right": {
+    "head": "BUGÜN",
+    "big": "CAM",
+    "lines": [
+     "her potada"
+    ],
+    "color": "orange"
+   },
+   "vs": false,
+   "delays": [
+    0,
+    0.5
+   ],
+   "say": "Potanın arkasındaki panya neden var? İlk basketbolda yoktu.",
+   "show": "Potanın arkasındaki panya neden var? İlk basketbolda yoktu."
+  },
+  {
+   "type": "hoop",
+   "kind": "basket",
+   "chip": "1890'LAR",
+   "label": "SEYİRCİ TOPA UZANIYORDU",
+   "say": "Sepet, salonun balkon korkuluğuna asılıydı. Balkondaki seyirciler uzanıp şutlara elle karışıyordu.",
+   "show": "Sepet, salonun balkon korkuluğuna asılıydı. Balkondaki seyirciler uzanıp şutlara elle karışıyordu.",
+   "ruler": false,
+   "fans": true
+  },
+  {
+   "type": "list",
+   "chip": "ÇÖZÜM",
+   "items": [
+    {
+     "text": "Sepetin arkasına bir panya",
+     "color": "orange"
+    },
+    {
+     "text": "Önce tel örgü",
+     "color": "white"
+    },
+    {
+     "text": "Sonra tahta",
+     "color": "white"
+    },
+    {
+     "text": "Bugün cam: arkadaki de görsün",
+     "color": "green"
+    }
+   ],
+   "delays": [
+    0,
+    0.3,
+    0.5,
+    0.68
+   ],
+   "say": "Çözüm, sepetin arkasına bir panya koymaktı. İlk panyalar tel örgüydü, sonra tahtadan yapıldı. Bugün camdan, ki arkadaki seyirci de görebilsin.",
+   "show": "Çözüm, sepetin arkasına bir panya koymaktı. İlk panyalar tel örgüydü, sonra tahtadan yapıldı. Bugün camdan, ki arkadaki seyirci de görebilsin."
+  },
+  {
+   "type": "title",
+   "chip": "YANİ",
+   "big": "SEYİRCİYE KARŞI",
+   "sub": "şuta yardım için değil",
+   "color": "orange",
+   "say": "Yani panya şuta yardım için değil, seyirciye karşı kondu.",
+   "show": "Yani panya şuta yardım için değil, seyirciye karşı kondu."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Panyadan en iyi kim atar?",
+   "options": [
+    "Tim Duncan",
+    "Dirk Nowitzki",
+    "Nikola Jokić"
+   ],
+   "say": "Panyadan en iyi kim atar? Dankın mı, Dirk mi, Yokiç mi?",
+   "show": "Panyadan en iyi kim atar? Duncan mı, Dirk mi, Jokić mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Duncan mı, Dirk mi, Jokić mi?",
+   "say": "Basketbolun gizli sebepleri için abone ol.",
+   "show": "Basketbolun gizli sebepleri için abone ol."
+  }
+ ]
+}
