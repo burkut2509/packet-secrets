@@ -603,7 +603,7 @@
    "say": "And here is what the router actually gave out. Not just an address: a lease time, a subnet mask, a default gateway and a DNS server.",
    "card": {
     "k": "term",
-    "cmd": "grep 3673465609 dnsmasq.log | grep -E 'option: ?(51|58|59| 1| 6| 3) ' | tail -6 | cut -d' ' -f6-",
+    "cmd": "grep 3673465609 dnsmasq.log \\\n  | grep -E 'option: ?(51|58|59| 1| 6| 3) ' \\\n  | tail -6 | cut -d' ' -f6-",
     "out": [
      "sent size:  4 option: 51 lease-time  12h",
      "sent size:  4 option: 58 T1  6h",
@@ -658,6 +658,38 @@
     "head": "PHONE",
     "hl": [
      "192.168.1.127/24"
+    ]
+   }
+  },
+  {
+   "say": "Both addresses end in slash twenty four. That is the subnet mask, two five five dot two five five dot two five five dot zero.",
+   "card": {
+    "k": "big",
+    "head": "SUBNET",
+    "big": "/24 = 255.255.255.0"
+   },
+   "show": "Both addresses end in /24. That is the subnet mask, 255.255.255.0."
+  },
+  {
+   "say": "It means the first three numbers name the network, and the last number names the device, so this house has room for two hundred and fifty four devices.",
+   "card": {
+    "k": "stats",
+    "head": "192.168.1.0/24",
+    "items": [
+     {
+      "v": "192.168.1",
+      "l": "the network",
+      "nocount": true
+     },
+     {
+      "v": ".1 – .254",
+      "l": "devices",
+      "nocount": true
+     },
+     {
+      "v": "254",
+      "l": "usable addresses"
+     }
     ]
    }
   },
@@ -1030,6 +1062,33 @@
    }
   },
   {
+   "say": "One more detail in that ping: TTL sixty two. Linux starts at sixty four, and every router on the way subtracts one.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 198.51.100.80",
+    "out": [
+     "PING 198.51.100.80 (198.51.100.80) 56(84) bytes of data.",
+     "64 bytes from 198.51.100.80: icmp_seq=1 ttl=62 time=0.063 ms",
+     "64 bytes from 198.51.100.80: icmp_seq=2 ttl=62 time=0.094 ms"
+    ],
+    "head": "TTL TELLS THE HOPS",
+    "prompt": "laptop$",
+    "hl": [
+     "ttl=62"
+    ]
+   },
+   "show": "One more detail: ttl=62. Linux starts at 64 and every router on the way subtracts one."
+  },
+  {
+   "say": "Two routers, our home router and the provider. You can count hops in real life with the same trick.",
+   "card": {
+    "k": "big",
+    "head": "64 − 62",
+    "big": "2 ROUTERS",
+    "sub": "home router + ISP"
+   }
+  },
+  {
    "say": "The internet now sees two oh three dot oh dot one one three dot two, the router, and the reply comes back to that address.",
    "card": {
     "k": "topo",
@@ -1172,8 +1231,8 @@
     "k": "term",
     "cmd": "conntrack -L -p tcp",
     "out": [
-     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
-     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1"
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37624 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37624 [ASSURED] mark=0 use=1"
     ],
     "prompt": "router#",
     "head": "HALF ONE: ORIGINAL",
@@ -1188,8 +1247,8 @@
     "k": "term",
     "cmd": "conntrack -L -p tcp",
     "out": [
-     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
-     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1"
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37624 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37624 [ASSURED] mark=0 use=1"
     ],
     "prompt": "router#",
     "head": "HALF TWO: REPLY",
@@ -1197,6 +1256,50 @@
      "dst=203.0.113.2"
     ]
    }
+  },
+  {
+   "say": "Look at the ports too. The laptop used source port three seven six two four, and the router kept the same port on the outside.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37624 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37624 [ASSURED] mark=0 use=1"
+    ],
+    "head": "PORTS",
+    "prompt": "router#",
+    "hl": [
+     "sport=37624",
+     "dport=37624"
+    ]
+   },
+   "show": "Look at the ports: the laptop used source port 37624, and the router kept the same port outside."
+  },
+  {
+   "say": "If two devices ever pick the same port, the router quietly changes one of them. That is why this is also called port address translation, or PAT.",
+   "card": {
+    "k": "big",
+    "head": "ALSO CALLED",
+    "big": "PAT",
+    "sub": "port address translation"
+   }
+  },
+  {
+   "say": "And TIME WAIT means the connection already finished. The router keeps the entry for a short time, in case a late packet arrives.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37624 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37624 [ASSURED] mark=0 use=1"
+    ],
+    "head": "TIME_WAIT",
+    "prompt": "router#",
+    "hl": [
+     "TIME_WAIT"
+    ]
+   },
+   "show": "TIME_WAIT means the connection already finished; the router keeps the entry briefly for late packets."
   },
   {
    "say": "When the reply arrives, the router matches it to this entry and rewrites the destination back to the laptop.",
@@ -1377,6 +1480,22 @@
    "show": "The answer is the web server's address, and the router answered on port 53."
   },
   {
+   "say": "The zero before IN A is the TTL of the answer: how many seconds it may be cached. Our lab server says, don't cache it at all.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +noall +answer myserver.lab",
+    "out": [
+     "myserver.lab.\t\t0\tIN\tA\t198.51.100.80"
+    ],
+    "head": "DNS TTL",
+    "prompt": "laptop$",
+    "hl": [
+     "0"
+    ]
+   },
+   "show": "The 0 before IN A is the answer's TTL: how long it may be cached. Our lab server says: don't cache it."
+  },
+  {
    "say": "Now the browser can use a name instead of a number.",
    "card": {
     "k": "term",
@@ -1398,6 +1517,33 @@
     "head": "IN A REAL HOME",
     "big": "FORWARD + CACHE",
     "sub": "router → provider DNS"
+   }
+  },
+  {
+   "say": "And in the real world there is often one more layer. Some providers run NAT again on their side, called carrier grade NAT, because public IPv4 addresses ran out.",
+   "card": {
+    "k": "big",
+    "head": "REAL WORLD",
+    "big": "CARRIER-GRADE NAT",
+    "sub": "NAT at the provider too"
+   },
+   "show": "In the real world, some providers run NAT again on their side (carrier-grade NAT), because public IPv4 addresses ran out."
+  },
+  {
+   "say": "That is one reason some home connections can't host a game server without extra work.",
+   "card": {
+    "k": "big",
+    "head": "SIDE EFFECT",
+    "big": "NO INBOUND CONNECTIONS"
+   }
+  },
+  {
+   "say": "IPv6 changes the picture: there are enough addresses for every device to have its own public one, so NAT is not needed just to share an address.",
+   "card": {
+    "k": "big",
+    "head": "IPV6",
+    "big": "NO NEED TO SHARE",
+    "sub": "enough addresses for every device"
    }
   },
   {
@@ -1610,5 +1756,6 @@
     "sub": "a new lab every couple of days"
    }
   }
- ]
+ ],
+ "speed": 1.0
 }

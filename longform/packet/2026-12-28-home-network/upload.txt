@@ -1,0 +1,28 @@
+TITLE
+Build a Home Network From Scratch: DHCP, NAT and DNS (Real Linux Lab)
+
+DESCRIPTION
+What actually happens when your laptop joins Wi-Fi and opens a website? We build a whole home network in a real Linux lab — router, laptop, phone, an internet provider and a web server — and capture every step: the DHCP handshake (DORA), why private IPs die on the internet, how NAT shares one public IP with the whole house, and how DNS turns names into numbers.
+
+All outputs in this video come from a real lab (Linux network namespaces, dnsmasq, iptables, conntrack, tcpdump). Addresses use documentation ranges (198.51.100.0/24, 203.0.113.0/24).
+
+Chapters
+0:00 Intro
+0:26 The lab
+1:11 Plugging in
+1:29 DHCP: getting an address
+3:23 Why private IPs fail
+4:05 NAT: one public IP for the house
+6:01 DNS: names into numbers
+7:05 The engineer's checklist
+
+#networking #dhcp #nat #dns #ccna #linux #homelab
+
+Voiceover is AI-generated (synthetic voice); script, lab and editing by Packet Secrets.
+
+TAGS
+home network, how a router works, dhcp explained, dora dhcp, nat explained, pat, port address translation, dns explained, private ip, public ip, ccna, linux network namespace, dnsmasq, iptables masquerade, conntrack, tcpdump, networking lab, homelab
+
+SETTINGS
+Category: Science & Technology (28) · Language: English · Not made for kids
+Altered or synthetic content: YES (AI voice) · Thumbnail: thumbnail.jpg

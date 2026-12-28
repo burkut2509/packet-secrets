@@ -44,7 +44,7 @@ def plan(S, segs):
 # ------------------------------------------------------------------ TTS
 VOICE_BLENDS = {"packet": {"am_onyx": 0.5, "am_fenrir": 0.35, "am_michael": 0.15}}
 
-def tts_en(ep, segs):
+def tts_en(ep, segs, speed=1.0):
     from kokoro_onnx import Kokoro
     k = Kokoro(str(MODELS / "kokoro.onnx"), str(MODELS / "voices.bin"))
     v = sum(k.get_voice_style(n) * w for n, w in VOICE_BLENDS["packet"].items()).astype(np.float32)
@@ -52,7 +52,7 @@ def tts_en(ep, segs):
     for i, s in enumerate(segs):
         p = ep / "wav" / f"{i:03d}.wav"
         if p.exists(): continue
-        a, sr = k.create(s["say"], voice=v, speed=1.05, lang="en-us")
+        a, sr = k.create(s["say"], voice=v, speed=speed, lang="en-us")
         sf.write(ep / "wav" / "raw.wav", a, sr)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ep / "wav" / "raw.wav"), "-af",
                         f"asetrate={int(sr*0.95)},aresample=24000,atempo={1/0.95:.5f}", "-ar", "24000", str(p)], check=True)
@@ -185,7 +185,7 @@ def thumb(ep, S):
 if __name__ == "__main__":
     ep = Path(sys.argv[1]).resolve(); step = sys.argv[2]; ids = list(map(int, sys.argv[3:]))
     S, segs = load(ep); cards = plan(S, segs)
-    if step in ("tts", "all"): (tts_tr if S["channel"] == "nba" else tts_en)(ep, segs)
+    if step in ("tts", "all"): (tts_tr(ep, segs) if S["channel"] == "nba" else tts_en(ep, segs, S.get("speed", 1.0)))
     if step == "qa": qa(ep, segs, ids or None)
     if step == "prev": prev(ep, cards, ids)
     if step in ("frames", "all"): frames(ep, cards, ids or None)
