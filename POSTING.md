@@ -553,6 +553,21 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 8/10 scheduled after this run. Next JOTF run: target 01-01, limit 01-01 18:32 (inside W2).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-28 (Just One Tiny Fix daily run, Mon 12-28 02:24)
+- JOTF posts in Buffer before this run: 12-28 01:37 (sent), 12-29 13:41, 12-30 14:09, 12-31 18:17 (scheduled). First calendar day with no JOTF post: 2027-01-01.
+  01 "New Year's Resolution: Daily One-on-Ones" scheduled 01-01 18:44 (W2 17:40-19:00; limit 18:32 = 24 h 15 min after 12-31 18:17). Drift 0.
+  Gave the slot to the resolution Short: it goes out on New Year's Day, boss/meetings premise, and Dev wins (12-31 ends with the boss winning).
+- 02 "Second Monitor Approved... It's 6 Inches Wide" and 03 "Hot Desking: Someone Always Beats Me to My Desk" = reserve drafts (max 1 post/day). JOTF now has 36 reserve drafts.
+- Premise-family check (last 14 titles): no thief, survey/meeting overload, reply-all or out-of-office premise used. All 3 are non-tech (meetings/bosses, perks, office rules).
+- vidIQ: the one call (keyword_research "new year's resolution") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- faster-whisper was not installed again: installed it; its PyAV decoder failed (metadata_errors), so audio was decoded with ffmpeg and passed as an array.
+- Weekly JOTF window review (Buffer views, sent posts 12-09..12-27): W1 ~13:52-14:13 = 1294, 1086, 888 (avg ~1090, n=3); W2 ~18:11-19:49 = 1369, 1195, 1103,
+  1089, 891, 378, 237, 106 (avg ~800, n=8); W3 ~23:26-01:37 = 1265, 1255, 1220, 1214, 1195, 1125, 980, 550, 544, 245, 215, 187, 7 (avg ~770, n=13, the 12-26/12-27
+  posts are only 1-2 days old). The spread inside each window (106-1369) is driven by the premise (IT/tech low, pay/perks high), not the hour; W1 looks best but n=3.
+  No clear window effect -> windows NOT changed. Re-check next Monday when the 12-29/12-30 W1 posts have a week of views.
+- Org: 8/10 scheduled after this run. Next JOTF run: target 01-02, limit 01-02 18:59 (24 h 15 min after 01-01 18:44; inside W2, ends 19:00).
+- The cap rule and Shorts per day NOT changed.
+
 ### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
 - Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
 - 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
