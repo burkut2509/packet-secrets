@@ -1,0 +1,1205 @@
+{
+ "channel": "nba",
+ "title": "Hidayet Türkoğlu: Türk Basketbolunun NBA Hikâyesi",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER #1",
+ "thumb": {
+  "kicker": "EFSANELER #1",
+  "title": "HİDAYET<br>TÜRKOĞLU",
+  "sub": "nba1o1",
+  "right": "İLK TÜRK\nNBA FİNALİ\nMIP 2008\n11.022 SAYI",
+  "rfont": "Anton",
+  "rsize": 78,
+  "size": 120
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hedo_T%C3%BCrko%C4%9Flu",
+  "https://www.nba.com/magic/news/hedo-turkoglu-announces-retirement-nba",
+  "https://www.nba.com/kings/blog/kings-reflect-hedo-turkoglus-retirement",
+  "https://basketball.realgm.com/player/Hedo-Turkoglu/Timeline/526",
+  "https://www.statscrew.com/basketball/stats/p-turkohe01",
+  "https://statmuse.com/nba/ask/hedo-turkoglu-stats-in-the-2009-playoffs",
+  "https://www.landofbasketball.com/nba_players_playoff_series/by_pts/hedo_turkoglu.htm",
+  "https://basketball-reference.com/boxscores/200905280CLE.html",
+  "https://www.nba.com/suns/news/turkoglu_signing_100714.html",
+  "https://www.nba.com/magic/news/orlando-magic-35th-anniversary-spotlight-hedo-turkoglu",
+  "https://www.fanatik.com.tr/basketbol/fiba-hidayet-turkoglunu-onur-listesine-secti-2605603",
+  "https://www.diken.com.tr/?p=1670322",
+  "https://www.cnnturk.com/spor/nba/dirk-nowitzkiden-hidayet-turkogluna-ovgu-o-sutu-asla-unutmayacagim-2419385",
+  "https://www.haberturk.com/berlin-de-hidayet-turkoglu-na-buyuk-onur-3879190-spor"
+ ],
+ "segments": [
+  {
+   "say": "Bir Türk basketbolcu, dünyanın en büyük ligine gitti, yıldız oldu ve NBA finallerinde oynadı.",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "HİDAYET<br>TÜRKOĞLU",
+    "sub": "Türk basketbolunun NBA hikâyesi"
+   }
+  },
+  {
+   "say": "Bu video, Hidayet Türkoğlu'nun hikâyesi.",
+   "card": {
+    "k": "player",
+    "head": "EFSANELER",
+    "name": "Hidayet Türkoğlu",
+    "surname": "TÜRKOĞLU",
+    "num": "15",
+    "team": "ORL",
+    "c1": "#0B77BD",
+    "c2": "#E6EBEF",
+    "skin": "light",
+    "sub": "\"Hedo\" · 1979, İstanbul"
+   }
+  },
+  {
+   "say": "On beş yıl, altı takım, NBA'de on bir binden fazla sayı.",
+   "card": {
+    "k": "stats",
+    "head": "NBA KARİYERİ",
+    "items": [
+     {
+      "v": "15",
+      "l": "sezon"
+     },
+     {
+      "v": "6",
+      "l": "takım"
+     },
+     {
+      "v": "11.022",
+      "l": "sayı"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve bütün bunlar, İstanbul'da başladı.",
+   "card": {
+    "k": "big",
+    "head": "BAŞLANGIÇ",
+    "big": "İSTANBUL",
+    "sub": "19 Mart 1979"
+   }
+  },
+  {
+   "say": "Birinci bölüm: İstanbul'dan Efes'e.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "İSTANBUL'DAN<br>EFES'E"
+   }
+  },
+  {
+   "say": "Hidayet Türkoğlu, 19 Mart 1979'da İstanbul Gaziosmanpaşa'da doğdu.",
+   "card": {
+    "k": "big",
+    "head": "DOĞUM",
+    "big": "19 MART 1979",
+    "sub": "Gaziosmanpaşa, İstanbul"
+   }
+  },
+  {
+   "say": "Boyu iki metre sekiz santimdi, ama bir uzun gibi değil, top süren bir forvet gibi oynuyordu.",
+   "card": {
+    "k": "stats",
+    "head": "FİZİK",
+    "items": [
+     {
+      "v": "2,08 m",
+      "l": "boy"
+     },
+     {
+      "v": "SF",
+      "l": "pozisyon: forvet"
+     }
+    ]
+   }
+  },
+  {
+   "say": "O yıllarda Avrupa'da bu boyda bir oyuncunun topu sürmesi, oyun kurması pek alışılmış bir şey değildi.",
+   "card": {
+    "k": "big",
+    "head": "FARK",
+    "big": "UZUN AMA ÇEVİK"
+   }
+  },
+  {
+   "say": "Hidayet ise hem şut atabiliyor, hem pas verebiliyor, hem de topu yerden çıkarabiliyordu.",
+   "card": {
+    "k": "bullets",
+    "head": "ÇOK YÖNLÜ",
+    "items": [
+     "Şut",
+     "Pas",
+     "Top sürme"
+    ]
+   }
+  },
+  {
+   "say": "Profesyonel kariyerine bin dokuz yüz doksan altıda Efes Pilsen'de başladı.",
+   "card": {
+    "k": "big",
+    "head": "İLK KULÜP",
+    "big": "EFES PİLSEN",
+    "sub": "1996 – 2000"
+   }
+  },
+  {
+   "say": "Efes'le Türkiye ligini ve iki kez Türkiye Kupası'nı kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "EFES YILLARI",
+    "items": [
+     {
+      "v": "1",
+      "l": "Türkiye Ligi şampiyonluğu"
+     },
+     {
+      "v": "2",
+      "l": "Türkiye Kupası"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin yılında Efes'i Avrupa Ligi'nde Final Four'a taşıyan kadronun parçasıydı.",
+   "card": {
+    "k": "big",
+    "head": "2000",
+    "big": "FINAL FOUR",
+    "sub": "EuroLeague"
+   }
+  },
+  {
+   "say": "Ve aynı yaz, NBA'den bir telefon geldi.",
+   "card": {
+    "k": "big",
+    "head": "2000 YAZI",
+    "big": "NBA ARIYOR"
+   }
+  },
+  {
+   "say": "O dönemde bir Türk oyuncunun NBA'e gitmesi neredeyse hayal gibiydi.",
+   "card": {
+    "k": "big",
+    "head": "2000",
+    "big": "BİR HAYAL"
+   }
+  },
+  {
+   "say": "Avrupa'dan NBA'e giden oyuncular vardı ama Türkiye'den hiç yoktu.",
+   "card": {
+    "k": "big",
+    "head": "O GÜNE KADAR",
+    "big": "HİÇ TÜRK YOKTU"
+   }
+  },
+  {
+   "say": "İkinci bölüm: Sacramento ve ilk Türk.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "SACRAMENTO<br>VE İLK TÜRK"
+   }
+  },
+  {
+   "say": "2000 NBA draftında Sacramento Kings, Hidayet'i ilk turda, 16. sıradan seçti.",
+   "card": {
+    "k": "stats",
+    "head": "2000 NBA DRAFTI",
+    "items": [
+     {
+      "v": "1.",
+      "l": "tur"
+     },
+     {
+      "v": "16.",
+      "l": "sıra"
+     },
+     {
+      "v": "SAC",
+      "l": "Sacramento Kings"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu seçimle Türkiye'de doğmuş ilk NBA oyuncusu oldu.",
+   "card": {
+    "k": "big",
+    "head": "TARİHTE İLK",
+    "big": "İLK TÜRK",
+    "sub": "Türkiye doğumlu ilk NBA oyuncusu"
+   }
+  },
+  {
+   "say": "Sacramento o yıllarda Avrupa yıldızlarıyla dolu, çok iyi bir takımdı.",
+   "card": {
+    "k": "bullets",
+    "head": "SACRAMENTO KINGS",
+    "items": [
+     "Vlade Divac",
+     "Peja Stojakovic",
+     "Chris Webber"
+    ]
+   }
+  },
+  {
+   "say": "Hidayet, Vlade Divac ve Peja Stojakovic gibi isimlerle aynı soyunma odasını paylaştı.",
+   "card": {
+    "k": "bullets",
+    "head": "TAKIM ARKADAŞLARI",
+    "items": [
+     "Vlade Divac",
+     "Peja Stojakovic"
+    ]
+   }
+  },
+  {
+   "say": "Sacramento'da ona Brother Hedo diyorlardı.",
+   "card": {
+    "k": "big",
+    "head": "LAKAP",
+    "big": "\"BROTHER HEDO\"",
+    "sub": "Sacramento yılları"
+   }
+  },
+  {
+   "say": "İlk sezonunda maç başına 5,3 sayı attı ve çaylaklar ikinci beşine seçildi.",
+   "card": {
+    "k": "stats",
+    "head": "ÇAYLAK SEZONU · 2000-01",
+    "items": [
+     {
+      "v": "5,3",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "2.",
+      "l": "All-Rookie beşi"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İkinci sezonunda sayı ortalamasını ikiye katlayıp 10,1'e çıkardı.",
+   "card": {
+    "k": "stats",
+    "head": "2001-02",
+    "items": [
+     {
+      "v": "10,1",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "4,5",
+      "l": "ribaunt / maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama asıl patlama için daha birkaç yıl beklemesi gerekecekti.",
+   "card": {
+    "k": "big",
+    "head": "SONRA",
+    "big": "BEKLEYİŞ"
+   }
+  },
+  {
+   "say": "Sacramento güçlü bir kadroya sahipti, bu yüzden genç Hidayet'in dakikaları sınırlıydı.",
+   "card": {
+    "k": "big",
+    "head": "SACRAMENTO",
+    "big": "DAKİKA SAVAŞI"
+   }
+  },
+  {
+   "say": "Üçüncü sezonunda ortalaması 6,7 sayıya geriledi.",
+   "card": {
+    "k": "stats",
+    "head": "2002-03",
+    "items": [
+     {
+      "v": "6,7",
+      "l": "sayı / maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin üç yazında büyük bir takasla San Antonio Spurs'e gitti.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 2
+   }
+  },
+  {
+   "say": "Spurs'te tek sezon oynadı ve kariyerinin en yüksek üçlük yüzdesine ulaştı.",
+   "card": {
+    "k": "big",
+    "head": "2003-04",
+    "big": "SAN ANTONIO",
+    "sub": "tek sezon, kariyerinin en iyi üçlük yüzdesi"
+   }
+  },
+  {
+   "say": "İki bin dört yazında ise kariyerini değiştirecek takıma geldi: Orlando Magic.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: Orlando'da bir yıldız doğuyor.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "ORLANDO'DA<br>YILDIZ DOĞUYOR"
+   }
+  },
+  {
+   "say": "Orlando'da Hidayet'e top verildi, oyunu kurma görevi verildi.",
+   "card": {
+    "k": "big",
+    "head": "ORLANDO MAGIC",
+    "big": "TOP ONDA",
+    "sub": "forvet ama oyun kurucu gibi"
+   }
+  },
+  {
+   "say": "Boyu bir forvetin, oyunu ise bir oyun kurucunun oyunuydu.",
+   "card": {
+    "k": "compare",
+    "head": "OYUN TARZI",
+    "a": {
+     "t": "FORVET",
+     "lines": [
+      "2,08 m boy",
+      "uzaktan şut",
+      "post oyunu"
+     ]
+    },
+    "b": {
+     "t": "OYUN KURUCU",
+     "lines": [
+      "top sürme",
+      "pick and roll",
+      "son topları alan oyuncu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Dwight Howard ve Rashard Lewis'le birlikte Doğu'nun en tehlikeli üçlülerinden birini kurdular.",
+   "card": {
+    "k": "bullets",
+    "head": "ORLANDO ÜÇLÜSÜ",
+    "items": [
+     "Dwight Howard",
+     "Rashard Lewis",
+     "Hidayet Türkoğlu"
+    ]
+   }
+  },
+  {
+   "say": "Bu üçlünün en sevdiği silah pick and roll'du.",
+   "card": {
+    "k": "big",
+    "head": "SİLAH",
+    "big": "PICK & ROLL"
+   }
+  },
+  {
+   "say": "Hidayet topu sürüyor, Howard perdeyi koyup potaya koşuyordu.",
+   "card": {
+    "k": "bullets",
+    "head": "PICK & ROLL",
+    "items": [
+     "Hidayet topu sürer",
+     "Howard perde koyar",
+     "Howard potaya koşar",
+     "Ya pas, ya şut"
+    ]
+   }
+  },
+  {
+   "say": "Savunma Howard'a kayarsa Hidayet şutu kendisi alıyordu, Hidayet'e kayarsa pas Howard'a gidiyordu.",
+   "card": {
+    "k": "compare",
+    "head": "SAVUNMANIN İKİLEMİ",
+    "a": {
+     "t": "HOWARD'A KAY",
+     "lines": [
+      "Hidayet şutu atar"
+     ]
+    },
+    "b": {
+     "t": "HİDAYET'E KAY",
+     "lines": [
+      "Pas Howard'a gider"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Maçın son anlarında top genellikle onun elindeydi.",
+   "card": {
+    "k": "big",
+    "head": "KRİTİK ANLAR",
+    "big": "TOP ONDA"
+   }
+  },
+  {
+   "say": "İki bin yedi iki bin sekiz sezonu, kariyerinin zirvesiydi.",
+   "card": {
+    "k": "big",
+    "head": "2007-08",
+    "big": "ZİRVE SEZONU"
+   }
+  },
+  {
+   "say": "Seksen iki maçın hepsinde ilk beşte başladı.",
+   "card": {
+    "k": "stats",
+    "head": "2007-08",
+    "items": [
+     {
+      "v": "82",
+      "l": "maç"
+     },
+     {
+      "v": "82",
+      "l": "ilk beş"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Maç başına 19,5 sayı, 5,7 ribaunt ve 5 asist ortalaması yakaladı.",
+   "card": {
+    "k": "stats",
+    "head": "2007-08 · KARİYER ZİRVESİ",
+    "items": [
+     {
+      "v": "19,5",
+      "l": "sayı"
+     },
+     {
+      "v": "5,7",
+      "l": "ribaunt"
+     },
+     {
+      "v": "5,0",
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Orlando o sezon elli iki maç kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "ORLANDO MAGIC 2007-08",
+    "items": [
+     {
+      "v": "52",
+      "l": "galibiyet"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Orlando pleyofların ilk turunda Toronto Raptors'ı geçti.",
+   "card": {
+    "k": "big",
+    "head": "2008 PLAYOFF",
+    "big": "1. TUR GEÇİLDİ",
+    "sub": "Orlando – Toronto"
+   }
+  },
+  {
+   "say": "Ve iki bin sekiz Nisanında, NBA'in En Çok Gelişen Oyuncusu seçildi.",
+   "card": {
+    "k": "big",
+    "head": "28 NİSAN 2008",
+    "big": "EN ÇOK GELİŞEN OYUNCU",
+    "sub": "Most Improved Player"
+   }
+  },
+  {
+   "say": "Bu ödülü kazanan ilk Türk oyuncu oldu.",
+   "card": {
+    "k": "big",
+    "head": "ÖDÜL",
+    "big": "İLK TÜRK",
+    "sub": "En Çok Gelişen Oyuncu"
+   }
+  },
+  {
+   "say": "Ama bir sonraki sezon, çok daha büyük bir sahne bekliyordu.",
+   "card": {
+    "k": "big",
+    "head": "SIRADAKİ",
+    "big": "2009"
+   }
+  },
+  {
+   "say": "Dördüncü bölüm: 2009, finallere giden yol.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "2009:<br>FİNALLERE GİDEN YOL"
+   }
+  },
+  {
+   "say": "İki bin dokuz pleyoflarında Hidayet, yirmi dört maçta 15,8 sayı ve 4,8 asist ortalaması yakaladı.",
+   "card": {
+    "k": "stats",
+    "head": "2009 PLAYOFF",
+    "items": [
+     {
+      "v": "24",
+      "l": "maç"
+     },
+     {
+      "v": "15,8",
+      "l": "sayı"
+     },
+     {
+      "v": "4,8",
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Orlando, Doğu Konferansı finalinde LeBron James'li Cleveland Cavaliers'la karşılaştı.",
+   "card": {
+    "k": "compare",
+    "head": "DOĞU KONFERANSI FİNALİ",
+    "a": {
+     "t": "ORLANDO",
+     "lines": [
+      "Howard",
+      "Lewis",
+      "Türkoğlu"
+     ]
+    },
+    "b": {
+     "t": "CLEVELAND",
+     "lines": [
+      "LeBron James",
+      "1. seri başı"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Cleveland, normal sezonu Doğu'nun birincisi olarak bitirmişti ve favori oydu.",
+   "card": {
+    "k": "big",
+    "head": "FAVORİ",
+    "big": "CLEVELAND",
+    "sub": "Doğu'nun 1 numarası"
+   }
+  },
+  {
+   "say": "Ama Orlando seriyi dörde iki kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "SERİ SONUCU",
+    "items": [
+     {
+      "v": "4",
+      "l": "Orlando"
+     },
+     {
+      "v": "2",
+      "l": "Cleveland"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Serinin beşinci maçında Hidayet 29 sayı attı, bu onun pleyoflardaki en yüksek skoruydu.",
+   "card": {
+    "k": "stats",
+    "head": "5. MAÇ · 28 MAYIS 2009",
+    "items": [
+     {
+      "v": "29",
+      "l": "sayı"
+     },
+     {
+      "v": "10/18",
+      "l": "saha içi"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve Orlando, NBA finallerine yükseldi.",
+   "card": {
+    "k": "big",
+    "head": "HAZİRAN 2009",
+    "big": "NBA FİNALLERİ"
+   }
+  },
+  {
+   "say": "Finalde rakip Los Angeles Lakers'tı.",
+   "card": {
+    "k": "compare",
+    "head": "2009 NBA FİNALLERİ",
+    "a": {
+     "t": "ORLANDO",
+     "lines": [
+      "Doğu şampiyonu"
+     ]
+    },
+    "b": {
+     "t": "LA LAKERS",
+     "lines": [
+      "Batı şampiyonu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Hidayet final serisinde maç başına 18 sayı attı ama Lakers seriyi kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "2009 FİNAL SERİSİ",
+    "items": [
+     {
+      "v": "18,0",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "5",
+      "l": "maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lakers'ın karşısında, Orlando'nun ilk şampiyonluk umudu tam beş maç sürdü.",
+   "card": {
+    "k": "big",
+    "head": "2009 FİNALİ",
+    "big": "5 MAÇ"
+   }
+  },
+  {
+   "say": "Şampiyonluk gelmedi, ama bir Türk oyuncunun NBA finallerinde başrol oynadığı görülmüştü.",
+   "card": {
+    "k": "big",
+    "head": "MİRAS",
+    "big": "FİNALDE BİR TÜRK"
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Toronto, Phoenix ve eve dönüş.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "TORONTO, PHOENIX<br>VE EVE DÖNÜŞ"
+   }
+  },
+  {
+   "say": "İki bin dokuz yazında Hidayet, uzun süreli büyük bir sözleşmeyle Toronto Raptors'a gitti.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Ama Toronto'da işler beklendiği gibi gitmedi.",
+   "card": {
+    "k": "big",
+    "head": "2009-10",
+    "big": "TORONTO",
+    "sub": "beklenen olmadı"
+   }
+  },
+  {
+   "say": "Takımdaki rolü Orlando'dakinden farklıydı ve sayıları düştü.",
+   "card": {
+    "k": "big",
+    "head": "TORONTO",
+    "big": "FARKLI ROL"
+   }
+  },
+  {
+   "say": "Tek sezon sonra Phoenix Suns'a takas edildi.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "Phoenix'teki durağı da kısa sürdü.",
+   "card": {
+    "k": "big",
+    "head": "2010",
+    "big": "PHOENIX",
+    "sub": "birkaç ay"
+   }
+  },
+  {
+   "say": "Ve 18 Aralık 2010'da Orlando, onu büyük bir takasla geri aldı.",
+   "card": {
+    "k": "big",
+    "head": "18 ARALIK 2010",
+    "big": "EVE DÖNÜŞ",
+    "sub": "Orlando Magic"
+   }
+  },
+  {
+   "say": "Orlando taraftarı için bu, sevilen bir oyuncunun eve dönüşüydü.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 6
+   }
+  },
+  {
+   "say": "Kariyerinin son durağı Los Angeles Clippers oldu.",
+   "card": {
+    "k": "timeline",
+    "head": "YOL HARİTASI",
+    "items": [
+     {
+      "y": "2000",
+      "t": "Sacramento"
+     },
+     {
+      "y": "2003",
+      "t": "San Antonio"
+     },
+     {
+      "y": "2004",
+      "t": "Orlando"
+     },
+     {
+      "y": "2009",
+      "t": "Toronto"
+     },
+     {
+      "y": "2010",
+      "t": "Phoenix"
+     },
+     {
+      "y": "2010",
+      "t": "Orlando"
+     },
+     {
+      "y": "2014",
+      "t": "LA Clippers"
+     }
+    ],
+    "on": 7
+   }
+  },
+  {
+   "say": "Ve Kasım 2015'te on beş yıllık NBA kariyerini noktaladı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER SONU · KASIM 2015",
+    "items": [
+     {
+      "v": "15",
+      "l": "NBA sezonu"
+     },
+     {
+      "v": "997",
+      "l": "maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Orlando, emekliliğinin ardından onu özel bir törenle onurlandırdı.",
+   "card": {
+    "k": "big",
+    "head": "ORLANDO MAGIC",
+    "big": "TEŞEKKÜRLER HEDO"
+   }
+  },
+  {
+   "say": "Altıncı bölüm: 12 Dev Adam.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "12 DEV ADAM"
+   }
+  },
+  {
+   "say": "Hidayet milli formayı tüm yaş gruplarında üç yüz dokuz kez giydi.",
+   "card": {
+    "k": "stats",
+    "head": "MİLLİ TAKIM",
+    "items": [
+     {
+      "v": "309",
+      "l": "maç"
+     },
+     {
+      "v": "3.475",
+      "l": "sayı"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Milli takımda ilk Avrupa Şampiyonası heyecanını bin dokuz yüz doksan dokuzda yaşadı.",
+   "card": {
+    "k": "big",
+    "head": "İLK TURNUVA",
+    "big": "EUROBASKET 1999"
+   }
+  },
+  {
+   "say": "Sekiz Avrupa Şampiyonası ve iki Dünya Şampiyonası'nda ay yıldızlı formayı giydi.",
+   "card": {
+    "k": "stats",
+    "head": "MİLLİ TAKIM",
+    "items": [
+     {
+      "v": "8",
+      "l": "Avrupa Şampiyonası"
+     },
+     {
+      "v": "2",
+      "l": "Dünya Şampiyonası"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin bir Avrupa Şampiyonası İstanbul'da oynandı.",
+   "card": {
+    "k": "big",
+    "head": "EUROBASKET 2001",
+    "big": "İSTANBUL"
+   }
+  },
+  {
+   "say": "Yarı finalde Almanya'ya karşı attığı kritik basket, maçı uzatmaya götürdü.",
+   "card": {
+    "k": "big",
+    "head": "YARI FİNAL",
+    "big": "ALMANYA",
+    "sub": "uzatmaya götüren basket"
+   }
+  },
+  {
+   "say": "Dirk Nowitzki yıllar sonra o şutu asla unutmayacağını söyledi.",
+   "card": {
+    "k": "big",
+    "head": "DIRK NOWITZKI",
+    "big": "\"O ŞUTU UNUTMAYACAĞIM\""
+   }
+  },
+  {
+   "say": "Türkiye uzatmada kazandı ve finale yükseldi, finalde Yugoslavya'ya kaybedip gümüş madalya aldı.",
+   "card": {
+    "k": "stats",
+    "head": "EUROBASKET 2001",
+    "items": [
+     {
+      "v": "2.",
+      "l": "sıra"
+     },
+     {
+      "v": "GÜMÜŞ",
+      "l": "madalya"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dokuz yıl sonra, 2010 Dünya Şampiyonası yine Türkiye'deydi.",
+   "card": {
+    "k": "big",
+    "head": "2010",
+    "big": "DÜNYA ŞAMPİYONASI",
+    "sub": "Türkiye"
+   }
+  },
+  {
+   "say": "Hidayet maç başına 12,3 sayı, 4,2 ribaunt ve 3,4 asist ortalaması yakaladı.",
+   "card": {
+    "k": "stats",
+    "head": "2010 DÜNYA ŞAMPİYONASI",
+    "items": [
+     {
+      "v": "12,3",
+      "l": "sayı"
+     },
+     {
+      "v": "4,2",
+      "l": "ribaunt"
+     },
+     {
+      "v": "3,4",
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Turnuvanın en iyi beşine seçildi ve 12 Dev Adam dünya ikincisi oldu.",
+   "card": {
+    "k": "stats",
+    "head": "2010",
+    "items": [
+     {
+      "v": "2.",
+      "l": "dünyada"
+     },
+     {
+      "v": "EN İYİ 5",
+      "l": "turnuva"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Yedinci bölüm: Miras.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "MİRAS"
+   }
+  },
+  {
+   "say": "Hidayet, NBA'de on bin sayı barajını geçen tek Türk oyuncu.",
+   "card": {
+    "k": "stats",
+    "head": "NBA",
+    "items": [
+     {
+      "v": "11.022",
+      "l": "sayı"
+     },
+     {
+      "v": "10.000+",
+      "l": "tek Türk"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin on altıdan beri Türkiye Basketbol Federasyonu'nun başkanı.",
+   "card": {
+    "k": "big",
+    "head": "2016 →",
+    "big": "TBF BAŞKANI"
+   }
+  },
+  {
+   "say": "Ve 2026'da FIBA Onur Listesi'ne seçilen ilk Türk sporcu oldu.",
+   "card": {
+    "k": "big",
+    "head": "2026",
+    "big": "FIBA ONUR LİSTESİ",
+    "sub": "seçilen ilk Türk sporcu"
+   }
+  },
+  {
+   "say": "Sacramento'nun Brother Hedo'su, Orlando'nun yıldızı, 12 Dev Adam'ın kaptanı.",
+   "card": {
+    "k": "bullets",
+    "head": "HİDAYET TÜRKOĞLU",
+    "items": [
+     "Sacramento: Brother Hedo",
+     "Orlando: yıldız",
+     "12 Dev Adam: kaptan"
+    ]
+   }
+  },
+  {
+   "say": "Bugün NBA'de oynayan Türk oyuncular, onun açtığı yoldan yürüyor.",
+   "card": {
+    "k": "big",
+    "head": "BUGÜN",
+    "big": "AÇILAN YOL"
+   }
+  },
+  {
+   "say": "Sence Hidayet'in en büyük anı hangisiydi: 2009 finali mi, yoksa 2001'deki o basket mi? Yorumlara yaz.",
+   "card": {
+    "k": "big",
+    "head": "SENCE?",
+    "big": "2009 FİNALİ Mİ,<br>2001 BASKETİ Mİ?",
+    "sub": "yorumlara yaz"
+   }
+  },
+  {
+   "say": "Efsaneler serisinin devamı için kanala abone ol.",
+   "card": {
+    "k": "big",
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}

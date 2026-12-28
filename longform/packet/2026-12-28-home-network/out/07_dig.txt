@@ -1,0 +1,6 @@
+myserver.lab.		0	IN	A	198.51.100.80
+;; Query time: 0 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Mon Dec 28 15:24:34 CET 2026
+;; MSG SIZE  rcvd: 57
+

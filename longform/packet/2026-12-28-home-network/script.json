@@ -1,0 +1,1614 @@
+{
+ "channel": "packet",
+ "title": "Build a Home Network From Scratch: DHCP, NAT and DNS (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "LAB #1",
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "HOW YOUR<br>ROUTER<br>WORKS",
+  "sub": "Packet Secrets",
+  "right": "DHCP  ✓\nNAT   ✓\nDNS   ✓",
+  "rsize": 88,
+  "size": 112
+ },
+ "segments": [
+  {
+   "say": "Your home router does three jobs, thousands of times a day, and you never see any of them.",
+   "card": {
+    "k": "title",
+    "kicker": "PACKET SECRETS · LAB",
+    "title": "Build a Home<br>Network From<br>Scratch",
+    "sub": "DHCP · NAT · DNS — real Linux lab"
+   }
+  },
+  {
+   "say": "It hands out addresses, it hides your whole house behind one public IP, and it turns names into numbers.",
+   "card": {
+    "k": "bullets",
+    "head": "YOUR ROUTER, EVERY DAY",
+    "items": [
+     "Hands out addresses (DHCP)",
+     "Hides your house behind one IP (NAT)",
+     "Turns names into numbers (DNS)"
+    ]
+   }
+  },
+  {
+   "say": "Today we build that router from nothing, on a real Linux machine, and watch every one of those jobs happen.",
+   "card": {
+    "k": "big",
+    "head": "TODAY",
+    "big": "BUILD IT FROM ZERO",
+    "sub": "every output on screen is real"
+   }
+  },
+  {
+   "say": "No simulator and no screenshots from the internet. Every line of output you will see comes from the lab.",
+   "card": {
+    "k": "big",
+    "head": "RULE",
+    "big": "REAL OUTPUT ONLY",
+    "sub": "Linux network namespaces"
+   }
+  },
+  {
+   "say": "Part one: the lab.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "The lab"
+   }
+  },
+  {
+   "say": "Here is the network. On the right is the internet: an internet provider and a web server.",
+   "card": {
+    "k": "topo",
+    "head": "THE TOPOLOGY",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "?",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "?",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "web",
+     "isp"
+    ],
+    "pkts": []
+   }
+  },
+  {
+   "say": "In the middle is our home router. It has two sides: a WAN side facing the provider, and a LAN side facing the house.",
+   "card": {
+    "k": "topo",
+    "head": "THE TOPOLOGY",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "?",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "?",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "router",
+     "br"
+    ],
+    "pkts": []
+   }
+  },
+  {
+   "say": "On the left are two devices, a laptop and a phone. Right now, they have no address at all.",
+   "card": {
+    "k": "topo",
+    "head": "THE TOPOLOGY",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "?",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "?",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "phone"
+    ],
+    "pkts": []
+   }
+  },
+  {
+   "say": "Each box is a Linux network namespace: an isolated network stack with its own interfaces, routes and firewall, just like a separate machine.",
+   "card": {
+    "k": "big",
+    "head": "HOW",
+    "big": "NETWORK NAMESPACES",
+    "sub": "one Linux kernel, many isolated network stacks"
+   }
+  },
+  {
+   "say": "The cables are virtual ethernet pairs, and the house switch is a Linux bridge.",
+   "card": {
+    "k": "bullets",
+    "head": "THE PARTS",
+    "items": [
+     "Boxes = network namespaces",
+     "Cables = veth pairs",
+     "Home switch = Linux bridge",
+     "Router software = dnsmasq + iptables"
+    ]
+   }
+  },
+  {
+   "say": "The addresses on the internet side come from ranges reserved for documentation, so nothing here touches a real network.",
+   "card": {
+    "k": "big",
+    "head": "SAFE ADDRESSES",
+    "big": "203.0.113.0/24 · 198.51.100.0/24",
+    "sub": "reserved for documentation (RFC 5737)"
+   }
+  },
+  {
+   "say": "Part two: plugging in.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "Plugging in"
+   }
+  },
+  {
+   "say": "Let's plug the laptop in and look at its interface.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -br addr show eth0",
+    "out": [
+     "eth0@if4         UP"
+    ],
+    "prompt": "laptop$",
+    "head": "LAPTOP, JUST PLUGGED IN"
+   }
+  },
+  {
+   "say": "The link is up, but there is no IP address. The laptop can't talk to anyone yet, not even the router.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -br addr show eth0",
+    "out": [
+     "eth0@if4         UP"
+    ],
+    "prompt": "laptop$",
+    "head": "LAPTOP, JUST PLUGGED IN",
+    "hl": [
+     "UP"
+    ]
+   }
+  },
+  {
+   "say": "So how does a brand new device get an address on a network it has never seen? It asks.",
+   "card": {
+    "k": "big",
+    "head": "THE QUESTION",
+    "big": "WHO GIVES ME AN IP?"
+   }
+  },
+  {
+   "say": "Part three: DHCP.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "DHCP: getting an address"
+   }
+  },
+  {
+   "say": "DHCP is a four step conversation, often called DORA: Discover, Offer, Request, Acknowledge.",
+   "card": {
+    "k": "bullets",
+    "head": "DORA",
+    "items": [
+     "Discover — \"is there a DHCP server?\"",
+     "Offer — \"you can have this address\"",
+     "Request — \"yes, I want that one\"",
+     "Acknowledge — \"it is yours\""
+    ]
+   }
+  },
+  {
+   "say": "The laptop doesn't know who the server is, so its first message is a broadcast to everyone on the LAN.",
+   "card": {
+    "k": "topo",
+    "head": "DISCOVER = BROADCAST",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "?",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "?",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "br"
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "br",
+      "DISC"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Here is the real conversation, from the laptop's DHCP client.",
+   "card": {
+    "k": "term",
+    "cmd": "dhclient -v eth0",
+    "out": [
+     "DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xdaf4a309)",
+     "DHCPOFFER of 192.168.1.110 from 192.168.1.1",
+     "DHCPREQUEST for 192.168.1.110 on eth0 to 255.255.255.255 port 67 (xid=0x9a3f4da)",
+     "DHCPACK of 192.168.1.110 from 192.168.1.1 (xid=0xdaf4a309)",
+     "bound to 192.168.1.110 -- renewal in 20889 seconds."
+    ],
+    "prompt": "laptop$",
+    "head": "DHCP CLIENT (LAPTOP)",
+    "hl": [
+     "DHCPDISCOVER",
+     "DHCPOFFER",
+     "DHCPREQUEST",
+     "DHCPACK"
+    ]
+   }
+  },
+  {
+   "say": "Discover, then an offer of one ninety two dot one sixty eight dot one dot one ten from the router, a request for that address, and the acknowledgement. The whole exchange took a few milliseconds.",
+   "card": {
+    "k": "term",
+    "cmd": "dhclient -v eth0",
+    "out": [
+     "DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xdaf4a309)",
+     "DHCPOFFER of 192.168.1.110 from 192.168.1.1",
+     "DHCPREQUEST for 192.168.1.110 on eth0 to 255.255.255.255 port 67 (xid=0x9a3f4da)",
+     "DHCPACK of 192.168.1.110 from 192.168.1.1 (xid=0xdaf4a309)",
+     "bound to 192.168.1.110 -- renewal in 20889 seconds."
+    ],
+    "prompt": "laptop$",
+    "head": "DHCP CLIENT (LAPTOP)",
+    "hl": [
+     "192.168.1.110"
+    ]
+   },
+   "show": "Discover, an offer of 192.168.1.110 from the router, a request, and the acknowledgement — in a few milliseconds."
+  },
+  {
+   "say": "Now the same conversation, seen from the router's side with a packet capture on the LAN. Look at the timestamps: four packets in about four milliseconds.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i br0 port 67 or port 68",
+    "out": [
+     "15:24:09.563431 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from",
+     "   02:00:00:00:00:11, length 300",
+     "15:24:09.563584 IP 192.168.1.1.67 > 192.168.1.110.68: BOOTP/DHCP, Reply, length 300",
+     "15:24:09.563619 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from",
+     "   02:00:00:00:00:11, length 300",
+     "15:24:09.567377 IP 192.168.1.1.67 > 192.168.1.110.68: BOOTP/DHCP, Reply, length 300"
+    ],
+    "prompt": "router#",
+    "head": "CAPTURE ON THE ROUTER LAN",
+    "hl": [
+     "0.0.0.0.68",
+     "255.255.255.255.67",
+     "192.168.1.1.67"
+    ]
+   }
+  },
+  {
+   "say": "The requests come from zero dot zero dot zero dot zero, because the laptop has no address yet, and they go to the broadcast address.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i br0 port 67 or port 68",
+    "out": [
+     "15:24:09.563431 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from",
+     "   02:00:00:00:00:11, length 300",
+     "15:24:09.563584 IP 192.168.1.1.67 > 192.168.1.110.68: BOOTP/DHCP, Reply, length 300",
+     "15:24:09.563619 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from",
+     "   02:00:00:00:00:11, length 300",
+     "15:24:09.567377 IP 192.168.1.1.67 > 192.168.1.110.68: BOOTP/DHCP, Reply, length 300"
+    ],
+    "prompt": "router#",
+    "head": "NO ADDRESS YET",
+    "hl": [
+     "0.0.0.0.68",
+     "255.255.255.255.67"
+    ]
+   },
+   "show": "Requests come from 0.0.0.0 (no address yet) to the broadcast address 255.255.255.255."
+  },
+  {
+   "say": "The router identifies the laptop by its MAC address, which you can see in every request.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i br0 port 67 or port 68",
+    "out": [
+     "15:24:09.563431 IP 0.0.0.0.68 > 255.255.255.255.67: BOOTP/DHCP, Request from",
+     "   02:00:00:00:00:11, length 300",
+     "15:24:09.563584 IP 192.168.1.1.67 > 192.168.1.110.68: BOOTP/DHCP, Reply, length 300"
+    ],
+    "prompt": "router#",
+    "head": "WHO IS ASKING?",
+    "hl": [
+     "02:00:00:00:00:11"
+    ]
+   }
+  },
+  {
+   "say": "And here is what the router actually gave out. Not just an address: a lease time, a subnet mask, a default gateway and a DNS server.",
+   "card": {
+    "k": "term",
+    "cmd": "grep 3673465609 dnsmasq.log | grep -E 'option: ?(51|58|59| 1| 6| 3) ' | tail -6 | cut -d' ' -f6-",
+    "out": [
+     "sent size:  4 option: 51 lease-time  12h",
+     "sent size:  4 option: 58 T1  6h",
+     "sent size:  4 option: 59 T2  10h30m",
+     "sent size:  4 option:  1 netmask  255.255.255.0",
+     "sent size:  4 option:  6 dns-server  192.168.1.1",
+     "sent size:  4 option:  3 router  192.168.1.1"
+    ],
+    "prompt": "router#",
+    "head": "WHAT THE ROUTER HANDS OUT",
+    "hl": [
+     "lease-time  12h",
+     "netmask  255.255.255.0",
+     "router  192.168.1.1",
+     "dns-server  192.168.1.1"
+    ]
+   }
+  },
+  {
+   "say": "The lease is twelve hours. Halfway through, the device quietly asks to renew it.",
+   "card": {
+    "k": "big",
+    "head": "LEASE",
+    "big": "12 HOURS",
+    "sub": "renew at 6 h (T1), rebind at 10.5 h (T2)"
+   }
+  },
+  {
+   "say": "Let's check the result on both devices.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -br addr show eth0",
+    "out": [
+     "eth0@if4         UP             192.168.1.110/24"
+    ],
+    "prompt": "laptop$",
+    "head": "LAPTOP",
+    "hl": [
+     "192.168.1.110/24"
+    ]
+   }
+  },
+  {
+   "say": "The phone got the next address from the pool. Two devices, two unique addresses, no configuration typed by anyone.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -br addr show eth0",
+    "out": [
+     "eth0@if5         UP             192.168.1.127/24"
+    ],
+    "prompt": "phone$",
+    "head": "PHONE",
+    "hl": [
+     "192.168.1.127/24"
+    ]
+   }
+  },
+  {
+   "say": "The laptop also learned its default gateway, the router, so anything outside the house goes there.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route",
+    "out": [
+     "default via 192.168.1.1 dev eth0",
+     "192.168.1.0/24 dev eth0 proto kernel scope link src 192.168.1.110"
+    ],
+    "prompt": "laptop$",
+    "head": "LAPTOP ROUTES",
+    "hl": [
+     "default via 192.168.1.1"
+    ]
+   }
+  },
+  {
+   "say": "And its DNS server, which is also the router.",
+   "card": {
+    "k": "term",
+    "cmd": "cat /etc/resolv.conf",
+    "out": [
+     "nameserver 192.168.1.1"
+    ],
+    "prompt": "laptop$",
+    "head": "LAPTOP DNS",
+    "hl": [
+     "192.168.1.1"
+    ]
+   }
+  },
+  {
+   "say": "The house is now a working network. But can it reach the internet?",
+   "card": {
+    "k": "topo",
+    "head": "AFTER DHCP",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "192.168.1.110",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "192.168.1.127",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "phone",
+     "br"
+    ],
+    "pkts": []
+   }
+  },
+  {
+   "say": "Part four: the problem with private addresses.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "Why private IPs fail"
+   }
+  },
+  {
+   "say": "Let's try to load the web page from the laptop, before the router does any translation.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -m 3 http://198.51.100.80/",
+    "out": [
+     "exit=28"
+    ],
+    "prompt": "laptop$",
+    "head": "NO NAT YET",
+    "hl": [
+     "exit=28"
+    ]
+   }
+  },
+  {
+   "say": "Exit code twenty eight means a timeout. Nothing came back.",
+   "card": {
+    "k": "big",
+    "head": "RESULT",
+    "big": "TIMEOUT",
+    "sub": "curl exit code 28"
+   }
+  },
+  {
+   "say": "Ping tells the same story: two packets sent, zero received.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 198.51.100.80",
+    "out": [
+     "PING 198.51.100.80 (198.51.100.80) 56(84) bytes of data.",
+     "--- 198.51.100.80 ping statistics ---",
+     "2 packets transmitted, 0 received, 100% packet loss, time 1030ms"
+    ],
+    "prompt": "laptop$",
+    "head": "NO NAT YET",
+    "hl": [
+     "100% packet loss"
+    ]
+   }
+  },
+  {
+   "say": "So where did the packets go? Let's capture on the internet provider's side.",
+   "card": {
+    "k": "topo",
+    "head": "WHERE DID IT GO?",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "192.168.1.110",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "192.168.1.127",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "isp",
+     "router"
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "br",
+      "ICMP"
+     ],
+     [
+      "router",
+      "isp",
+      "ICMP"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "The request did leave the house, but look at the source address: one ninety two dot one sixty eight dot one dot one ten.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i i0 icmp",
+    "out": [
+     "15:22:22.809435 IP 192.168.1.110 > 198.51.100.80: ICMP echo request, id 15052, seq",
+     "   1, length 64",
+     "15:22:23.839180 IP 192.168.1.110 > 198.51.100.80: ICMP echo request, id 15052, seq",
+     "   2, length 64"
+    ],
+    "prompt": "isp#",
+    "head": "CAPTURE AT THE ISP",
+    "hl": [
+     "192.168.1.110"
+    ]
+   },
+   "show": "The request left the house, but the source address is 192.168.1.110."
+  },
+  {
+   "say": "That is a private address. Millions of homes use the same range, so the internet has no idea where to send the reply.",
+   "card": {
+    "k": "big",
+    "head": "THE PROBLEM",
+    "big": "192.168.x.x IS EVERYWHERE",
+    "sub": "private ranges are not routed on the internet"
+   }
+  },
+  {
+   "say": "The web server answered nobody, and the laptop waited until it gave up.",
+   "card": {
+    "k": "big",
+    "head": "RESULT",
+    "big": "NO WAY BACK"
+   }
+  },
+  {
+   "say": "Part five: NAT.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "NAT: one public IP for the house"
+   }
+  },
+  {
+   "say": "The fix is one firewall rule on the router: masquerade everything that leaves through the WAN interface.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -t nat -S POSTROUTING",
+    "out": [
+     "-P POSTROUTING ACCEPT",
+     "-A POSTROUTING -o wan0 -j MASQUERADE"
+    ],
+    "prompt": "router#",
+    "head": "ONE RULE",
+    "hl": [
+     "MASQUERADE",
+     "-o wan0"
+    ]
+   }
+  },
+  {
+   "say": "Masquerade means: replace the private source address with the router's own public address on the way out.",
+   "card": {
+    "k": "big",
+    "head": "MASQUERADE",
+    "big": "192.168.1.110 → 203.0.113.2",
+    "sub": "source NAT using the WAN address"
+   }
+  },
+  {
+   "say": "Same ping, same laptop.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 198.51.100.80",
+    "out": [
+     "PING 198.51.100.80 (198.51.100.80) 56(84) bytes of data.",
+     "64 bytes from 198.51.100.80: icmp_seq=1 ttl=62 time=0.074 ms",
+     "64 bytes from 198.51.100.80: icmp_seq=2 ttl=62 time=0.078 ms",
+     "--- 198.51.100.80 ping statistics ---",
+     "2 packets transmitted, 2 received, 0% packet loss, time 1026ms",
+     "rtt min/avg/max/mdev = 0.074/0.076/0.078/0.002 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "WITH NAT",
+    "hl": [
+     "0% packet loss"
+    ]
+   }
+  },
+  {
+   "say": "Two sent, two received. Now look at the provider's side again.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i i0 icmp",
+    "out": [
+     "15:22:29.853028 IP 203.0.113.2 > 198.51.100.80: ICMP echo request, id 15060, seq 1,",
+     "   length 64",
+     "15:22:29.853046 IP 198.51.100.80 > 203.0.113.2: ICMP echo reply, id 15060, seq 1,",
+     "   length 64"
+    ],
+    "prompt": "isp#",
+    "head": "CAPTURE AT THE ISP",
+    "hl": [
+     "203.0.113.2"
+    ]
+   }
+  },
+  {
+   "say": "The internet now sees two oh three dot oh dot one one three dot two, the router, and the reply comes back to that address.",
+   "card": {
+    "k": "topo",
+    "head": "WHAT THE INTERNET SEES",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "192.168.1.110",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "192.168.1.127",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "router",
+     "isp",
+     "web"
+    ],
+    "pkts": [
+     [
+      "router",
+      "web",
+      "203.0.113.2"
+     ],
+     [
+      "web",
+      "router",
+      "REPLY"
+     ]
+    ]
+   },
+   "show": "The internet now sees 203.0.113.2, the router, and the reply comes back to it."
+  },
+  {
+   "say": "And the web page loads.",
+   "card": {
+    "k": "term",
+    "cmd": "curl http://198.51.100.80/",
+    "out": [
+     "Hello from 198.51.100.80"
+    ],
+    "prompt": "laptop$",
+    "head": "WITH NAT",
+    "hl": [
+     "Hello"
+    ]
+   }
+  },
+  {
+   "say": "But here is the clever part. The reply arrives at the router. How does the router know which device in the house it belongs to?",
+   "card": {
+    "k": "big",
+    "head": "THE CLEVER PART",
+    "big": "WHO GETS THE REPLY?"
+   }
+  },
+  {
+   "say": "It keeps a table. On Linux you can read it with conntrack.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1",
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44966 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44966 [ASSURED] mark=0 use=1",
+     "tcp      6 118 TIME_WAIT src=192.168.1.127 dst=198.51.100.80 sport=44698 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44698 [ASSURED] mark=0 use=1"
+    ],
+    "prompt": "router#",
+    "head": "THE NAT TABLE"
+   }
+  },
+  {
+   "say": "Each line has two halves. The first half is the connection as the laptop sees it.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1"
+    ],
+    "prompt": "router#",
+    "head": "HALF ONE: ORIGINAL",
+    "hl": [
+     "src=192.168.1.110 dst=198.51.100.80"
+    ]
+   }
+  },
+  {
+   "say": "The second half is the reply as the internet sees it, addressed to the router's public IP.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1"
+    ],
+    "prompt": "router#",
+    "head": "HALF TWO: REPLY",
+    "hl": [
+     "dst=203.0.113.2"
+    ]
+   }
+  },
+  {
+   "say": "When the reply arrives, the router matches it to this entry and rewrites the destination back to the laptop.",
+   "card": {
+    "k": "big",
+    "head": "MATCH & REWRITE",
+    "big": "203.0.113.2 → 192.168.1.110",
+    "sub": "using the connection table"
+   }
+  },
+  {
+   "say": "And notice the phone in the same table, with its own entry. Both devices share one public address at the same time.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44958 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44958 [ASSURED] mark=0 use=1",
+     "tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=44966 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44966 [ASSURED] mark=0 use=1",
+     "tcp      6 118 TIME_WAIT src=192.168.1.127 dst=198.51.100.80 sport=44698 dport=80",
+     "   src=198.51.100.80 dst=203.0.113.2 sport=80 dport=44698 [ASSURED] mark=0 use=1"
+    ],
+    "prompt": "router#",
+    "head": "TWO DEVICES, ONE PUBLIC IP",
+    "hl": [
+     "src=192.168.1.127",
+     "src=192.168.1.110"
+    ]
+   }
+  },
+  {
+   "say": "That is why your whole house, every phone, laptop and TV, can share a single IP from your provider.",
+   "card": {
+    "k": "big",
+    "head": "THAT IS WHY",
+    "big": "ONE IP, WHOLE HOUSE"
+   }
+  },
+  {
+   "say": "Part six: DNS.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "DNS: names into numbers"
+   }
+  },
+  {
+   "say": "Nobody types IP addresses. So the router also runs a small DNS server, and the laptop learned to ask it.",
+   "card": {
+    "k": "topo",
+    "head": "DNS",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "192.168.1.110",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "192.168.1.127",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "br"
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "br",
+      "DNS?"
+     ],
+     [
+      "br",
+      "laptop",
+      "A"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Let's ask for the address of myserver dot lab.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +noall +answer +stats myserver.lab",
+    "out": [
+     "myserver.lab.\t\t0\tIN\tA\t198.51.100.80",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)"
+    ],
+    "prompt": "laptop$",
+    "head": "DNS LOOKUP",
+    "hl": [
+     "198.51.100.80",
+     "192.168.1.1#53"
+    ]
+   },
+   "show": "Let's ask for the address of myserver.lab."
+  },
+  {
+   "say": "The answer is the web server's address, and the server that answered is the router, on port fifty three.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +noall +answer +stats myserver.lab",
+    "out": [
+     "myserver.lab.\t\t0\tIN\tA\t198.51.100.80",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)"
+    ],
+    "prompt": "laptop$",
+    "head": "WHO ANSWERED?",
+    "hl": [
+     "SERVER: 192.168.1.1#53"
+    ]
+   },
+   "show": "The answer is the web server's address, and the router answered on port 53."
+  },
+  {
+   "say": "Now the browser can use a name instead of a number.",
+   "card": {
+    "k": "term",
+    "cmd": "curl http://myserver.lab/",
+    "out": [
+     "Hello from 198.51.100.80"
+    ],
+    "prompt": "laptop$",
+    "head": "BY NAME",
+    "hl": [
+     "Hello"
+    ]
+   }
+  },
+  {
+   "say": "In a real home, your router usually forwards these questions to your provider's DNS servers and caches the answers.",
+   "card": {
+    "k": "big",
+    "head": "IN A REAL HOME",
+    "big": "FORWARD + CACHE",
+    "sub": "router → provider DNS"
+   }
+  },
+  {
+   "say": "Part seven: what a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "The engineer's checklist"
+   }
+  },
+  {
+   "say": "Everything we built maps to a simple order of checks when someone says the internet is down.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE INTERNET IS DOWN\"",
+    "items": [
+     "Do I have an IP? (not 169.254.x.x)",
+     "Do I have a default gateway?",
+     "Can I reach the gateway?",
+     "Does traffic leave with NAT?",
+     "Does DNS answer?"
+    ],
+    "on": 0
+   }
+  },
+  {
+   "say": "First: does the device have an address at all? An address starting with one sixty nine dot two five four means DHCP failed.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE INTERNET IS DOWN\"",
+    "items": [
+     "Do I have an IP? (not 169.254.x.x)",
+     "Do I have a default gateway?",
+     "Can I reach the gateway?",
+     "Does traffic leave with NAT?",
+     "Does DNS answer?"
+    ],
+    "on": 1
+   },
+   "show": "First: does the device have an address? An address starting with 169.254 means DHCP failed."
+  },
+  {
+   "say": "Second and third: is there a default gateway, and can you ping it?",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE INTERNET IS DOWN\"",
+    "items": [
+     "Do I have an IP? (not 169.254.x.x)",
+     "Do I have a default gateway?",
+     "Can I reach the gateway?",
+     "Does traffic leave with NAT?",
+     "Does DNS answer?"
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Fourth: can you reach an IP address on the internet? If yes, routing and NAT work.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE INTERNET IS DOWN\"",
+    "items": [
+     "Do I have an IP? (not 169.254.x.x)",
+     "Do I have a default gateway?",
+     "Can I reach the gateway?",
+     "Does traffic leave with NAT?",
+     "Does DNS answer?"
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "And fifth: if IP addresses work but names don't, it's DNS. In my experience that last one surprises people the most.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE INTERNET IS DOWN\"",
+    "items": [
+     "Do I have an IP? (not 169.254.x.x)",
+     "Do I have a default gateway?",
+     "Can I reach the gateway?",
+     "Does traffic leave with NAT?",
+     "Does DNS answer?"
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "Each step tests one layer, so you always know which job of the router broke.",
+   "card": {
+    "k": "big",
+    "head": "WHY THIS ORDER",
+    "big": "ONE LAYER AT A TIME"
+   }
+  },
+  {
+   "say": "So, three jobs: DHCP gave every device an address, NAT shared one public IP, and DNS turned names into numbers.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "DHCP: an address for every device",
+     "NAT: one public IP for the house",
+     "DNS: names into numbers"
+    ]
+   }
+  },
+  {
+   "say": "All of it with a few commands, and all of it happening in your home router right now.",
+   "card": {
+    "k": "topo",
+    "head": "THE WHOLE HOUSE",
+    "nodes": [
+     {
+      "id": "web",
+      "x": 1480,
+      "y": 80,
+      "label": "web server",
+      "sub": "198.51.100.80",
+      "w": 300
+     },
+     {
+      "id": "isp",
+      "x": 1480,
+      "y": 330,
+      "label": "ISP",
+      "sub": "203.0.113.1",
+      "w": 260
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 330,
+      "label": "home router",
+      "sub": "WAN 203.0.113.2",
+      "w": 330
+     },
+     {
+      "id": "br",
+      "x": 850,
+      "y": 500,
+      "label": "LAN 192.168.1.1",
+      "w": 320
+     },
+     {
+      "id": "laptop",
+      "x": 250,
+      "y": 400,
+      "label": "laptop",
+      "sub": "192.168.1.110",
+      "w": 260
+     },
+     {
+      "id": "phone",
+      "x": 250,
+      "y": 570,
+      "label": "phone",
+      "sub": "192.168.1.127",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "web",
+      "isp"
+     ],
+     [
+      "isp",
+      "router",
+      "internet"
+     ],
+     [
+      "router",
+      "br"
+     ],
+     [
+      "br",
+      "laptop"
+     ],
+     [
+      "br",
+      "phone"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "phone",
+     "br",
+     "router",
+     "isp",
+     "web"
+    ],
+    "pkts": []
+   }
+  },
+  {
+   "say": "Which part should we take apart next: Wi-Fi, VLANs, or a firewall? Tell me in the comments.",
+   "card": {
+    "k": "big",
+    "head": "YOUR CALL",
+    "big": "WI-FI, VLANS OR FIREWALL?",
+    "sub": "next lab"
+   }
+  },
+  {
+   "say": "And subscribe to Packet Secrets for a new lab every couple of days.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "sub": "a new lab every couple of days"
+   }
+  }
+ ]
+}

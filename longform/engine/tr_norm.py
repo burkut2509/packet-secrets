@@ -1,0 +1,47 @@
+"""Turkish spoken-text normalisation for Chatterbox: names via sozluk, numbers to words.
+Write `say` with suffixed numbers already in words (e.g. "iki bin dokuzda"); plain numbers, years, 19,5 and %40 are handled here."""
+import re
+from sozluk import D
+D = dict(D)
+D.update({"Hedo": "Hedo", "Orlando": "Orlando", "Magic": "Mecik", "Kings": "Kings", "Sacramento": "Sakramento",
+          "Raptors": "Reptırs", "Suns": "Sans", "Clippers": "Klipırs", "Thunder": "Tandır", "Lakers": "Leykırs",
+          "Stan Van Gundy": "Sten Ven Gandi", "Dwight Howard": "Dvayt Havırd", "Rashard Lewis": "Raşard Luis",
+          "Jameer Nelson": "Camir Nelsın", "Peja Stojakovic": "Peya Stoyakoviç", "Chris Webber": "Kris Vebır",
+          "Most Improved Player": "Most İmpruvd Pleyır", "All-Star": "Ol Star", "playoff": "pleyof", "Playoff": "Pleyof",
+          "Fenerbahçe": "Fenerbahçe", "Efes": "Efes", "point forward": "poynt forvırd", "Mike Bibby": "Mayk Bibi",
+          "Vlade Divac": "Vlade Divaç", "Los Angeles": "Los Encılıs", "Dirk Nowitzki": "Dirk Novitski", "Howard": "Havırd", "FIBA": "Fiba", "Rashard Lewis": "Raşard Luis", "Lewis": "Luis", "EuroLeague": "Yurolig", "Final Four": "Faynıl For", "Brother Hedo": "Bradır Hedo", "Amway": "Emvey", "Spurs": "Spörs", "San Antonio": "San Antonyo", "Cleveland": "Klivlınd", "LeBron": "Lebron", "Celtics": "Seltiks"})
+KS = sorted(D, key=len, reverse=True)
+RX = re.compile("|".join(r"(?<!\w)" + re.escape(k) + r"(?!\w)" for k in KS))
+B = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+O = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+def n(i):
+    i = int(i)
+    if i == 0: return "sıfır"
+    out = []
+    if i >= 1000:
+        k = i // 1000; out.append("bin" if k == 1 else n(k) + " bin"); i %= 1000
+    if i >= 100:
+        h = i // 100; out.append("yüz" if h == 1 else B[h] + " yüz"); i %= 100
+    if i >= 10: out.append(O[i // 10]); i %= 10
+    if i: out.append(B[i])
+    return " ".join(out)
+ORD = {"bir": "birinci", "iki": "ikinci", "üç": "üçüncü", "dört": "dördüncü", "beş": "beşinci", "altı": "altıncı", "yedi": "yedinci",
+       "sekiz": "sekizinci", "dokuz": "dokuzuncu", "on": "onuncu", "yirmi": "yirminci", "otuz": "otuzuncu", "kırk": "kırkıncı",
+       "elli": "ellinci", "altmış": "altmışıncı", "yetmiş": "yetmişinci", "seksen": "sekseninci", "doksan": "doksanıncı", "yüz": "yüzüncü", "bin": "bininci"}
+def ordn(i):
+    w = n(i).split(); w[-1] = ORD[w[-1]]; return " ".join(w)
+def nums(t):
+    t = re.sub(r"%(\d+),(\d+)", lambda m: f"yüzde {n(m[1])} virgül {n(m[2])}", t)
+    t = re.sub(r"%(\d+)", lambda m: "yüzde " + n(m[1]), t)
+    t = re.sub(r"(\d+)\.(\d{3})\b", r"\1\2", t)
+    t = re.sub(r"(\d+),(\d+)", lambda m: f"{n(m[1])} virgül {n(m[2])}", t)
+    t = re.sub(r"(\d+)\.(?=\s+[a-zçğıöşü])", lambda m: ordn(m[1]), t)
+    t = re.sub(r"(\d+)-(\d+)", lambda m: f"{n(m[1])} {n(m[2])}", t)
+    t = re.sub(r"(\d+)'(?=[a-zçğıöşü])", lambda m: n(m[1]), t)
+    return re.sub(r"\d+", lambda m: n(m[0]), t)
+def spoken(t):
+    t = RX.sub(lambda m: D[m[0]], t); t = nums(t)
+    t = t.replace("’", "'").replace("“", "").replace("”", "").replace(";", ",")
+    return re.sub(r"\s+", " ", t).strip()
+def flat(t):
+    return re.sub(r"[^a-zçğıöşü]", "", nums(t).replace("I", "ı").replace("İ", "i").lower())

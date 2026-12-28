@@ -1,0 +1,4 @@
+tcp      6 118 TIME_WAIT src=192.168.1.127 dst=198.51.100.80 sport=49226 dport=80 src=198.51.100.80 dst=203.0.113.2 sport=80 dport=49226 [ASSURED] mark=0 use=1
+tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37624 dport=80 src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37624 [ASSURED] mark=0 use=1
+tcp      6 118 TIME_WAIT src=192.168.1.110 dst=198.51.100.80 sport=37610 dport=80 src=198.51.100.80 dst=203.0.113.2 sport=80 dport=37610 [ASSURED] mark=0 use=1
+icmp     1 23 src=192.168.1.110 dst=198.51.100.80 type=8 code=0 id=15477 src=198.51.100.80 dst=203.0.113.2 type=0 code=0 id=15477 mark=0 use=1

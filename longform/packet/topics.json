@@ -1,0 +1,10 @@
+{"next":[
+ {"id":"vlans","title":"VLANs from scratch: one switch, separate networks (guest Wi-Fi explained)"},
+ {"id":"firewall","title":"Build a home firewall: allow, drop, and why replies still get in (stateful)"},
+ {"id":"port-forwarding","title":"Port forwarding: how to reach a server inside your home (and the risks)"},
+ {"id":"ospf","title":"How routers find paths: OSPF in a real 3-router lab (FRRouting)"},
+ {"id":"dns-deep","title":"What really happens in a DNS lookup: recursive resolver, root, TLD, authoritative"},
+ {"id":"wireshark-tcp","title":"TCP handshake and retransmissions under packet loss (tc netem lab)"},
+ {"id":"bgp","title":"BGP between two 'ISPs': how the internet glues networks together (FRRouting)"},
+ {"id":"vpn","title":"Build a VPN tunnel with WireGuard between two sites"}],
+ "done":[{"id":"home-network","date":"2026-12-28","title":"Build a Home Network From Scratch: DHCP, NAT and DNS"}]}

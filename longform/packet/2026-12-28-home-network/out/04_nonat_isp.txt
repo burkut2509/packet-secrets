@@ -1,0 +1,2 @@
+15:24:20.783918 IP 192.168.1.110 > 198.51.100.80: ICMP echo request, id 15469, seq 1, length 64
+15:24:21.791231 IP 192.168.1.110 > 198.51.100.80: ICMP echo request, id 15469, seq 2, length 64

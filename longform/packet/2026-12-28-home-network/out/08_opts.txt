@@ -1,0 +1,6 @@
+sent size:  4 option: 51 lease-time  12h
+sent size:  4 option: 58 T1  6h
+sent size:  4 option: 59 T2  10h30m
+sent size:  4 option:  1 netmask  255.255.255.0
+sent size:  4 option:  6 dns-server  192.168.1.1
+sent size:  4 option:  3 router  192.168.1.1

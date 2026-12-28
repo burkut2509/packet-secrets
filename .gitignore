@@ -4,3 +4,10 @@ __pycache__/
 
 .work/
 audio.wav
+longform/**/wav/
+longform/**/fr/
+longform/**/mp/
+longform/**/*.mp4
+longform/**/*.wav
+longform/**/p[0-9][0-9][0-9].jpg
+longform/**/*.log
