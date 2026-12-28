@@ -1,0 +1,245 @@
+{
+ "id": "2027-01-01-03",
+ "youtube": {
+  "title": "Hot Desking: Someone Always Beats Me to My Desk",
+  "description": "New hot-desking rule: first come, first served. Dev came in at 7. Then at 5. Ops was already there. Every time. Now he knows why.\n\n#officehumor #hotdesking #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "talk",
+   "sky": "day",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "whoosh"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    }
+   },
+   "caption": {
+    "words": [
+     "MY",
+     "DESK!"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "That's my desk!",
+     "speed": 1.3
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "lineStart": 0.1,
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "FIRST",
+     "COME,",
+     "FIRST",
+     "SERVED"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Hot desking. First come, first served."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "night>day",
+   "mess": 0.3,
+   "sfx": [
+    "pop"
+   ],
+   "cast": {
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "TUESDAY",
+     "7",
+     "AM"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Seven a.m. Tuesday. It's mine!"
+    },
+    {
+     "who": "coworker",
+     "text": "Morning!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "05:00",
+   "day": "Wed",
+   "mess": 0.6,
+   "coffee": 2,
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "DESK:\nMINE!",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "5",
+     "AM"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Five a.m. Nobody's here. Finally."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "night",
+   "clock": "05:01",
+   "mess": 0.6,
+   "coffee": 2,
+   "sfx": [
+    "pop"
+   ],
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    },
+    "coworker": {
+     "pose": "sleep",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "SHE",
+     "NEVER",
+     "LEFT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Mm. Morning. You're on my pillow."
+    },
+    {
+     "who": "dev",
+     "text": "You sleep here?!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "night>day",
+   "mess": 0.6,
+   "plant": "alive",
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "NO",
+     "RENT"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Hot desking. No commute. No rent."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "mess": 0.6,
+   "plant": "alive",
+   "lineStart": 0.1,
+   "cast": {
+    "coworker": {
+     "pose": "idle",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "DESK",
+     "NEXT",
+     "DOOR?"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Is the desk next to yours free? Subscribe."
+    }
+   ]
+  }
+ ]
+}

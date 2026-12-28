@@ -1,0 +1,5 @@
+# Review 2027-01-01-01 (daily run, 12-28)
+- Preview 1: boss visitor covered the red "1:1 BOSS MON-FRI" laptop text in the agenda beat -> laptop set to code there. Clocks 09:00 -> 09:00 -> 09:05 -> 09:30 -> 09:31 -> 09:35..17:00 (Friday) -> 17:05 -> 17:05.
+- Watch 1 (final, frames 0.3, 1.2, 2.8-24.5 s + base.en, VAD): "New year, new me" heard as "No year, no me" (speed 1.2); first two frames identical (picture change ~2.0 s > 1.5 s); agenda beat held one two-person frame ~7 s -> hook split into "New year!" + "New me! One-on-ones...", agenda beat split in two (pose change, caption SAME TIME TOMORROW); re-rendered.
+- Watch 2 (frames 0.3, 1.2, 2.8-25.0 s + base.en): "New year!" still heard "No year" -> changed to "Happy New Year!"; re-rendered; picture change then at ~2.0 s -> line speed 1.4, re-rendered.
+- Watch 3 (frames 1.0/1.3/1.6 s + full transcript): "Happy New Year" heard correctly, picture changes at ~1.5 s, every line matches its beat, punchline on the whiteboard (FEWER one-on-ones). 25.4 s. Dev wins. No "follow" in the spec.

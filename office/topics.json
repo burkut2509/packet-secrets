@@ -319,6 +319,21 @@
    "premise": "The office's 'quiet zone' where the boss takes speakerphone calls",
    "date": "2026-12-31",
    "title": "Boss on Speakerphone in the Quiet Zone"
+  },
+  {
+   "premise": "The boss's New Year's resolution is more one-on-ones",
+   "date": "2027-01-01",
+   "title": "New Year's Resolution: Daily One-on-Ones"
+  },
+  {
+   "premise": "Dev's second monitor request approved: it's 6 inches wide",
+   "date": "2027-01-01",
+   "title": "Second Monitor Approved... It's 6 Inches Wide"
+  },
+  {
+   "premise": "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
+   "date": "2027-01-01",
+   "title": "Hot Desking: Someone Always Beats Me to My Desk"
   }
  ],
  "backlog": [
@@ -326,14 +341,15 @@
   "The new hire who is better at the job on day one",
   "Mandatory fun: the team-building escape room",
   "The standing desk stuck at the highest setting during an all-day call",
-  "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
   "The 'camera on' all-hands where Dev's cat attends instead",
   "Dev's 'two-minute' standup update becomes a TED talk by the boss",
   "The farewell card for a coworker who isn't actually leaving",
   "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
   "Auto-correct changes 'Best regards' to something worse in the client email",
-  "Dev's second monitor request approved: it's 6 inches wide",
   "'Unlimited PTO' policy: nobody has taken a single day off",
-  "The boss's New Year's resolution is more one-on-ones"
+  "The boss replies-all 'please stop replying all'... and becomes the problem",
+  "Payday falls on a holiday: the 'early pay' arrives a day late",
+  "The office fridge clean-out Friday: Dev's lunch gets labeled 'evidence'",
+  "Mandatory 'wellness' step challenge: the boss walks his phone on a ceiling fan"
  ]
 }

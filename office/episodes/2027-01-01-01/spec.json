@@ -1,0 +1,301 @@
+{
+ "id": "2027-01-01-01",
+ "youtube": {
+  "title": "New Year's Resolution: Daily One-on-Ones",
+  "description": "The boss's New Year's resolution: a one-on-one with Dev. Every single day. Dev had nothing to say. Then he had everything to say.\n\n#officehumor #newyearsresolution #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "board": [
+    "2027 RESOLUTION",
+    "More one-on-ones!"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "arms_up",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   },
+   "caption": {
+    "words": [
+     "NEW",
+     "YEAR,",
+     "MORE",
+     "1:1s"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Happy New Year!",
+     "speed": 1.4
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "09:00",
+   "lineStart": 0.1,
+   "board": [
+    "2027 RESOLUTION",
+    "More one-on-ones!",
+    "Every. Single. Day."
+   ],
+   "cast": {
+    "boss": {
+     "pose": "point",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "EVERY",
+     "SINGLE",
+     "DAY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "New me! One-on-ones. Every single day!",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:05",
+   "sfx": [
+    "phone"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "1:1 BOSS\nMON-FRI",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "5",
+     "A",
+     "WEEK"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Five a week. We have nothing to talk about."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:30",
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "shrug",
+     "expr": "neutral"
+    },
+    "boss": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "AGENDA:",
+     "HOW",
+     "ARE",
+     "YOU?"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Today's agenda. How are you?"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:31",
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "idle",
+     "expr": "tired"
+    },
+    "boss": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "SAME",
+     "TIME",
+     "TOMORROW"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Same as yesterday."
+    },
+    {
+     "who": "boss",
+     "text": "Great. Same time tomorrow!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "09:35",
+    "17:00"
+   ],
+   "day": "Friday",
+   "mess": [
+    0.1,
+    0.7
+   ],
+   "coffee": [
+    1,
+    6
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "TOPICS:\nEVERYTHING",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "I",
+     "TOLD",
+     "HIM",
+     "EVERYTHING"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "By Friday he knew my dreams, my fears, and my podcast."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:05",
+   "sfx": [
+    "pop"
+   ],
+   "board": [
+    "2027 RESOLUTION",
+    "FEWER one-on-ones",
+    "(Dev talks a lot)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "facepalm",
+     "expr": "tired"
+    },
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FEWER",
+     "1:1s"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "New resolution. Fewer one-on-ones. You talk too much."
+    }
+   ]
+  },
+  {
+   "set": "meeting",
+   "clock": "17:05",
+   "dur": 1.0,
+   "lineStart": 0.1,
+   "board": [
+    "2027 RESOLUTION",
+    "FEWER one-on-ones",
+    "(Dev talks a lot)"
+   ],
+   "cast": {
+    "boss": {
+     "pose": "idle",
+     "expr": "sad"
+    },
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "FEWER",
+     "1:1s"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Best resolution ever. Subscribe."
+    }
+   ]
+  }
+ ]
+}

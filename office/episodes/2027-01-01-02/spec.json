@@ -1,0 +1,241 @@
+{
+ "id": "2027-01-01-02",
+ "youtube": {
+  "title": "Second Monitor Approved... It's 6 Inches Wide",
+  "description": "Dev finally got his second monitor approved. Budget size: six inches. It fits exactly one thing. Turns out it's the only thing he needed.\n\n#officehumor #officelife #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:00",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "MONITOR\nAPPROVED",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "arms_up",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "2ND",
+     "MONITOR",
+     "APPROVED"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Approved!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:01",
+   "lineStart": 0.1,
+   "sfx": [
+    "sad"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "SIZE:\n6 INCHES",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "6",
+     "INCHES"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Six inches?!",
+     "speed": 1.1
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "cast": {
+    "boss": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "BUDGET",
+     "SIZE"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Budget cuts. Inches are expensive."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:05",
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "HELLO",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "ONE",
+     "WORD",
+     "FITS"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "It fits one word. Hello. That's it."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "plant": "alive",
+   "cast": {
+    "coworker": {
+     "pose": "point",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   },
+   "caption": {
+    "words": [
+     "IS",
+     "IT",
+     "A",
+     "CALCULATOR?"
+    ],
+    "hl": 3
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Cute. Is that a calculator?"
+    },
+    {
+     "who": "dev",
+     "text": "It's a dual monitor setup."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": [
+    "16:58",
+    "16:59"
+   ],
+   "coffee": 3,
+   "laptop": {
+    "mode": "text",
+    "text": "16:59",
+    "color": "dark"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "IT",
+     "SHOWS",
+     "ONE",
+     "THING"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Then I found its purpose. It shows one thing."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "sunset",
+   "clock": "17:00",
+   "coffee": 3,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "17:00",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "17:00"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Five o'clock. Best monitor ever. Subscribe."
+    }
+   ]
+  }
+ ]
+}
