@@ -109,3 +109,7 @@ seem to pull more. For the 12-28 weekly review: compare slot and topic type toge
 **Title openings (daily review 2026-12-27):** 5 of the last 12 Shorts open on a `title` (12-26-01, 12-27-01, 12-28-01, 12-28-02,
 12-29-01), and these are the emptiest hook frames (a ~150 px icon + one line, ~2/3 of the frame empty at 0.3 s). Open on `title` in at
 most one Short per day; when you do, the first line must name a number or the viewer's own device and the scene lasts <= 4 s.
+**Views, week to 12-28 (daily review 2026-12-28, Buffer refreshed 12-28 09:29):** 7 posts, 665 views in all; speed test Mbps vs MB/s
+280 (1 comment) and IP conflict 126 lead, while smart plug 48, mobile data on Wi-Fi 41 and SOS 67 trail. The "a number on your screen
+looks wrong / what does this icon mean" family keeps winning: at least 1 of every 3 Shorts is such a topic (the 12-31 day — dBm, 5G icon,
+airplane mode — is the model). Do not judge plane Wi-Fi (12-27, 6 views after ~10 h) before 12-30.

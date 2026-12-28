@@ -17,7 +17,8 @@ long-term investments that are specific to it.
   ~5.6 s). (d) framing leftovers: standing ops covers the desk prop; 3-person meeting table cuts outer arms; "Zzz" cut on the right
   seat. (e) `talk` set needs 2-3 wall/prop variants. Smallest useful fix first: (a) + (b). Still in all three 12-30 renders (floor
   ~35% of every frame; laptop text "MUST HAVE: 1 EMOJI", "CERTIFIED LEVEL 1" ~40 px; whiteboard "MICROWAVE RULES" lines ~36 px), and in all
-  three 12-31 renders (floor ~35%; laptop "QUIET ZONE", "NOISE: 92 dB", "SIGN GONE", "BOSS: SOUP" ~40 px; whiteboard "KETTLE RULES" ~36 px). Note: JOTF has the most views of the
+  three 12-31 renders (floor ~35%; laptop "QUIET ZONE", "NOISE: 92 dB", "SIGN GONE", "BOSS: SOUP" ~40 px; whiteboard "KETTLE RULES" ~36 px). Again in all three 2027-01-01 renders (floor ~30% of every frame; laptop "1:1 BOSS MON-FRI", "TOPICS: EVERYTHING",
+  "SIZE: 6 INCHES", "DESK: MINE!" ~40 px; it is the punchline text in 01-01-02 and 01-01-03). Note: JOTF has the most views of the
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
 - [ ] PRIORITY 2 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
@@ -28,7 +29,10 @@ long-term investments that are specific to it.
   nba 2027-01-02-01 hook `title` "1.192" ~0-7 s and 01-02-03 "NEREDEYSE SAYI" ~15-19 s (text in the top third, rest empty).
   Packet `title` hook: 12-29-01 opens on a ~150 px phone icon + one line, ~2/3 of the frame empty at 0.3 s (same in 12-28-01/02): a
   `title` scene needs a big subject drawing (icon >= 40% of the band width) — in scope here.
-- [ ] packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
+  12-31 renders: 12-31-01 `journey` "WALK THROUGH YOUR HOME" ~24-38 s (only the signal tag moves, 4 rooms static), 12-31-02 4-row
+  `list` ~25-38 s; nba 2027-01-04-01 hook `title` "0-2 GERİDE" ~0-7.8 s (one line + subtitle, lower 2/3 empty) and 01-03-01
+  "YİNE TAKAS" ~24-29 s.
+- [ ] PRIORITY 3 packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
   colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
   `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
   is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
@@ -36,6 +40,8 @@ long-term investments that are specific to it.
   BEACON, FIXED" (3 rows) leave ~2/3 of the band empty: centre a short terminal and scale its font up when it has <= 5 rows.
   (3)+(4) again in every 12-28 Short: 12-28-01 TTL lab (4 rows, ~15-26 s), 12-28-02 curl (3 rows, ~4-11 s), 12-28-03 psk.py (4 rows,
   ~24-35 s) all sit in the top fifth of the band with ~2/3 empty below; the terminal is now the weakest-looking packet scene.
+  Again in 12-31-01: the HOOK is a 2-row terminal ("-67 dBm = 0.0000002 mW") in the top fifth at 0.3 s, ~3/4 of the frame empty, and
+  the 5-row "THE REAL NUMBERS" terminal ~12-20 s fills only the upper third. Smallest useful fix: (4) centre + scale up short terminals.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
 - [ ] nba `stat` count-up shows false in-between values long enough to read: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
@@ -58,6 +64,17 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-28 (daily review) watched the new renders packet 12-31, office 2027-01-01, nba 2027-01-03 + 01-04 (10 frames each) and
+  fact-checked them: packet 12-31 (-67 dBm = 2e-7 mW, +20 dBm = 100 mW, 3 dB ~ half / 10 dB = tenth; 5G UC / UW / 5G+ = mid-band/mmWave,
+  "5G" icon over an LTE-anchored link; airplane mode: cellular off, Wi-Fi/Bluetooth may go back on, GPS only receives), nba 01-03 (Dončić:
+  Real Madrid debut at 16 in 2015, EuroLeague MVP at 19 in 2018, drafted 3rd by Atlanta and traded for Trae Young, ROY 2019, 33.9 ppg
+  2023-24, 73 vs Hawks Jan 2024, traded to the Lakers 2 Feb 2025; Bogues 1.60 m, 12th pick 1987, 14 seasons, 6,726 ast, 39 blk incl.
+  Ewing, Hornets records 5,557 ast / 1,067 stl, no. 1 retirement per the spec's 2026 news sources; lane 6 ft -> 12 ft 1951 (Mikan) ->
+  16 ft 1964 (Wilt)) and nba 01-04 (Wade 5th pick 2003, 2006 Finals 0-2 then 4-0, G3 down 13 with ~6 min left, 98-96, 34.7 ppg, Finals
+  MVP; backboards against balcony fans, wire then wood then glass; Bubba Wells 6 fouls in 2:43 on 29 Dec 1997, Don Nelson's hack-a-Rodman,
+  Rodman 9/12 FT, Bulls 111-105, Dick Farley 5 min 1956): nothing wrong. No failed Buffer post (12-21..12-28; 1 post/day/channel).
+  Packet's 12-28 post is due 00:57 Belgrade (67 min past W3; inside the +2 h 30 stretch, and the 12-28 Packet run moved 12-31 back to W2).
+  Evidence added to P1/P2; packet terminal promoted to PRIORITY 3 (it is now the hook of 12-31-01).
 - [x] 2026-12-28 (night studio) PRIORITY packet + nba captions: chunks no longer end on a word that needs the next one. pipeline/captions.py
   (shared by pipeline/render.py and nba/render.py) adds (d) a cost for a chunk that ends inside a sentence on an article/determiner/
   possessive ('s)/preposition/conjunction/subject pronoun/auxiliary or object-taking verb (the, a, your, its, in, of, to, with, and, if, I,

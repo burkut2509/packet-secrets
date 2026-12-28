@@ -51,3 +51,6 @@ battle, two-person standoff, reveal on a prop).
 1,122 views, 4,000 reply-all emails 980, "the boss said it 214 times" 891, optional holiday party 537 (2 days); IT/tech premises do worst:
 AI note-taker 185, phishing test 106. Of every 3 Shorts at least 2 are about pay/perks, meetings, email, bosses, parties or office
 rules; at most 1 is about a tech/IT tool. Re-check after another week.
+**Views, week to 12-28 (daily review 2026-12-28, Buffer refreshed 12-27 19:13):** pizza instead of raises 1,125 and 4,000 reply-all 980
+(posted ~00:00-00:30 Belgrade) vs Secret Santa 215, out-of-office 245, AI note-taker 187 (00:58-01:17 or tech). Everyday pay/email
+premises still win; holiday-only premises did not. Keep the premise weighting; seasonal premises at most 1 per day.

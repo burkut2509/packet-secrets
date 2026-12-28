@@ -78,3 +78,7 @@ first 4 scene types. Use `court`, `player`, `hoop`/`balls` (once a day, see abov
 picture (one ball on brick), and 12-30-02 opens the All-Star Short on three balls: two of the three newest openings use `balls` as a
 filler. The first frame must show what the hook is about (the person as a `player` jersey with "?" for a "kim bu?" hook, the score as
 `stat`/`compare` for a game, the court for a rule). Use `balls` only when the ball itself is the topic. Facts of 12-30/12-31 checked: correct.
+**Comments (daily review 2026-12-28, Buffer 12-21..12-27):** views steady (667-907 per post once mature) but still 0 comments on every
+post and engagement 0.22-0.45%, with options named in the question and the description. Keep the question cards; make the ask a real
+disagreement with a reason ("Hangisi daha büyük hata: Hawks 2018 mi, Dallas 2025 mi?" in 2027-01-03-01 is the model) rather than a
+"best ever" poll (en iyi pivot / üçlükçü / oyun kurucu were 3 of the last 7). Re-check when the card Shorts (rendered from 12-27) have posted.
