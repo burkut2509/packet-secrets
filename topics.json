@@ -393,6 +393,24 @@
    "id": "2026-12-29-02",
    "title": "Wi-Fi QR Code: Your Password Is Inside",
    "topic": "How sharing Wi-Fi with a QR code works (the WIFI: string inside it)"
+  },
+  {
+   "date": "2026-12-31",
+   "id": "2026-12-31-02",
+   "title": "5G UC Meaning: Why Your Phone Icon Keeps Changing",
+   "topic": "Why your phone shows 5G, 5G UC or LTE (what the icon says about your signal)"
+  },
+  {
+   "date": "2026-12-31",
+   "id": "2026-12-31-01",
+   "title": "Wi-Fi Signal Strength in dBm: Why It's Negative",
+   "topic": "Why Wi-Fi signal is measured in dBm (-30 is great, -80 is bad, and why it's negative)"
+  },
+  {
+   "date": "2026-12-31",
+   "id": "2026-12-31-03",
+   "title": "Airplane Mode: What It Really Turns Off",
+   "topic": "What Airplane mode actually turns off (and why Wi-Fi and Bluetooth can stay on)"
   }
  ],
  "backlog": [
@@ -433,20 +451,16 @@
    "keyword": "bluetooth headphones cutting out"
   },
   {
-   "topic": "Why your phone shows 5G, 5G UC or LTE (what the icon says about your signal)",
-   "keyword": "5g uc meaning"
-  },
-  {
    "topic": "What 'Smart Connect' / band steering on your router does (one Wi-Fi name for 2.4 and 5 GHz)",
    "keyword": "smart connect router"
   },
   {
-   "topic": "Why Wi-Fi signal is measured in dBm (-30 is great, -80 is bad, and why it's negative)",
-   "keyword": "wifi signal strength dbm"
+   "topic": "What 'Limit IP Address Tracking' on iPhone Wi-Fi actually hides",
+   "keyword": "limit ip address tracking"
   },
   {
-   "topic": "What Airplane mode actually turns off (and why Wi-Fi and Bluetooth can stay on)",
-   "keyword": "airplane mode wifi"
+   "topic": "Why a Wi-Fi extender can halve your speed (one radio, two hops)",
+   "keyword": "wifi extender slow"
   }
  ]
 }

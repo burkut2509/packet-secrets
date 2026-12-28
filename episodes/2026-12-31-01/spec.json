@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-31-01",
+ "youtube": {
+  "title": "Wi-Fi Signal Strength in dBm: Why It's Negative",
+  "description": "Your Wi-Fi signal shows something like -67 dBm. dBm means decibels compared with one milliwatt: 0 dBm is 1 mW, and a home router sends roughly +20 dBm (100 mW). Walls and distance eat almost all of it, so what reaches your phone is a tiny fraction of a milliwatt, and the number goes below zero. In my lab, -67 dBm works out to 0.0000002 mW. Every 3 dB less is half the power, every 10 dB less is a tenth. Rough guide: -30 to -50 excellent, -67 the level I plan for calls and video, -80 and below drops out. On a Mac, Option-click the Wi-Fi icon to see your RSSI in dBm.\n\n#wifi #dbm #wifisignal #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "dBm",
+  "-67",
+  "milliwatt",
+  "half",
+  "tenth"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "WHAT -67 REALLY IS",
+   "title": "packet-secrets lab · python3",
+   "lines": [
+    "$ python3 dbm.py -67",
+    "-67 dBm = 0.0000002 mW"
+   ],
+   "highlightLines": [
+    "0.0000002 mW"
+   ],
+   "typeUntil": 0,
+   "size": 62,
+   "caption": "real output · my lab",
+   "say": "Your Wi-Fi signal says minus sixty-seven. Why is it negative?",
+   "show": "Your Wi-Fi signal says -67. Why is it negative?"
+  },
+  {
+   "type": "chain",
+   "chip": "FROM ROUTER TO PHONE",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "+20 dBm = 100 mW",
+     "color": "green"
+    },
+    {
+     "icon": "cable",
+     "label": "Walls + distance",
+     "note": "eat almost all of it",
+     "color": "dim"
+    },
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "-67 dBm",
+     "color": "orange"
+    }
+   ],
+   "packet": {
+    "label": "signal",
+    "from": 0.25,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "D B m compares power to one milliwatt. Your router sends about a hundred. Walls and distance eat almost all of it.",
+   "show": "dBm compares power to one milliwatt. Your router sends about 100. Walls and distance eat almost all of it."
+  },
+  {
+   "type": "terminal",
+   "chip": "THE REAL NUMBERS",
+   "title": "packet-secrets lab · python3",
+   "lines": [
+    "$ python3 dbm.py 20 0 -30 -67",
+    "+20 dBm = 100.0000000 mW",
+    "0 dBm = 1.0000000 mW",
+    "-30 dBm = 0.0010000 mW",
+    "-67 dBm = 0.0000002 mW"
+   ],
+   "highlightLines": [
+    "0 dBm = 1.0000000 mW",
+    "-67 dBm"
+   ],
+   "typeUntil": 0.7,
+   "caption": "real output · my lab",
+   "say": "Below one milliwatt, the number goes negative. What reaches your phone is about five hundred million times weaker than what left the router."
+  },
+  {
+   "type": "compare",
+   "chip": "HOW TO READ IT",
+   "delays": [
+    0,
+    0.45
+   ],
+   "left": {
+    "head": "Half",
+    "color": "yellow",
+    "icon": "ap",
+    "lines": [
+     "-3 dB",
+     "Still fine"
+    ]
+   },
+   "right": {
+    "head": "A tenth",
+    "color": "pink",
+    "icon": "ap",
+    "lines": [
+     "-10 dB",
+     "You'll notice"
+    ]
+   },
+   "say": "Every three D B less is half the power. Every ten less is a tenth.",
+   "show": "Every 3 dB less is half the power. Every 10 less is a tenth."
+  },
+  {
+   "type": "journey",
+   "chip": "WALK THROUGH YOUR HOME",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Next to router",
+     "note": "-35 excellent",
+     "color": "green"
+    },
+    {
+     "icon": "laptop",
+     "label": "Living room",
+     "note": "-55 great",
+     "color": "green"
+    },
+    {
+     "icon": "phone",
+     "label": "Bedroom",
+     "note": "-67 calls OK",
+     "color": "yellow"
+    },
+    {
+     "icon": "phone",
+     "label": "Garden",
+     "note": "-82 drops",
+     "color": "pink"
+    }
+   ],
+   "packet": {
+    "label": "signal",
+    "from": 0,
+    "to": 3,
+    "color": "cyan",
+    "stop": 3
+   },
+   "reveal": true,
+   "say": "Closer to zero is stronger. Next to the router, minus thirty-five. The bedroom, minus sixty-seven. The garden, minus eighty-two, and calls break up. When I plan Wi-Fi, I aim for minus sixty-seven or better in every room.",
+   "show": "Closer to zero is stronger. Next to the router, -35. The bedroom, -67. The garden, -82, and calls break up. When I plan Wi-Fi, I aim for -67 or better in every room."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Closer to zero = stronger.",
+   "say": "Subscribe for more numbers your phone never explains."
+  }
+ ]
+}

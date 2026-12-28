@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-31-02",
+ "youtube": {
+  "title": "5G UC Meaning: Why Your Phone Icon Keeps Changing",
+  "description": "LTE, 5G, 5G UC: the icon tells you which kind of network your phone is on. LTE is 4G. Plain 5G is often low-band, which reaches far but can feel close to LTE speed. 5G UC (T-Mobile), 5G UW (Verizon) and 5G+ (AT&T) mark the faster mid-band or millimeter-wave 5G, which carries far more data over shorter distances. On many networks the 5G icon can even show while your data still runs over 4G: the 4G cell you're on is able to add 5G. So don't trust the icon alone: a speed test tells you what you really get.\n\n#5g #5guc #lte #iphone #android #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "5G UC",
+  "low-band",
+  "mid-band",
+  "4G",
+  "speed test"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "SAME PHONE, 3 ICONS",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "LTE",
+     "note": "4G",
+     "color": "white"
+    },
+    {
+     "icon": "phone",
+     "label": "5G",
+     "note": "often slow 5G",
+     "color": "yellow"
+    },
+    {
+     "icon": "phone",
+     "label": "5G UC",
+     "note": "the fast kind",
+     "color": "green"
+    }
+   ],
+   "packet": {
+    "label": "you",
+    "from": 0.2,
+    "to": 0.9,
+    "color": "cyan"
+   },
+   "say": "LTE, 5G, 5G U-C. Same phone. Why does the icon keep changing?",
+   "show": "LTE, 5G, 5G UC. Same phone. Why does the icon keep changing?"
+  },
+  {
+   "type": "compare",
+   "chip": "NOT ALL 5G IS THE SAME",
+   "delays": [
+    0,
+    0.5
+   ],
+   "left": {
+    "head": "Low-band 5G",
+    "color": "yellow",
+    "icon": "cloud",
+    "lines": [
+     "Reaches far",
+     "Goes through walls",
+     "Often near LTE speed"
+    ]
+   },
+   "right": {
+    "head": "Mid-band / mmWave",
+    "color": "green",
+    "icon": "server",
+    "lines": [
+     "Shorter reach",
+     "Far more capacity",
+     "The really fast 5G"
+    ]
+   },
+   "say": "Plain 5G is often low-band: it reaches far, but can feel like LTE. Higher bands carry far more data, over shorter distances."
+  },
+  {
+   "type": "journey",
+   "chip": "5G ICON, 4G DATA",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "shows 5G",
+     "color": "cyan"
+    },
+    {
+     "icon": "router",
+     "label": "4G cell",
+     "note": "can add 5G",
+     "color": "white"
+    },
+    {
+     "icon": "cloud",
+     "label": "5G link",
+     "note": "not added yet",
+     "color": "dim"
+    }
+   ],
+   "packet": {
+    "label": "your data",
+    "from": 0,
+    "to": 2,
+    "color": "orange",
+    "stop": 2
+   },
+   "reveal": true,
+   "say": "And on many networks, the 5G icon shows while your data still runs on 4G. The 4G cell you're on is able to add 5G, so the phone shows it."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT EACH ICON MEANS",
+   "delays": [
+    0,
+    0.12,
+    0.3,
+    0.68
+   ],
+   "items": [
+    {
+     "text": "LTE: the 4G network",
+     "color": "white"
+    },
+    {
+     "text": "5G: often low-band",
+     "color": "yellow"
+    },
+    {
+     "text": "5G UC / UW / 5G+: fast bands",
+     "color": "green"
+    },
+    {
+     "text": "What I check: a speed test",
+     "color": "cyan"
+    }
+   ],
+   "say": "So: LTE is 4G. 5G is often low-band. 5G U-C, U-W, or plus mark the fast bands, depending on your carrier. And I never trust the icon alone: a speed test tells you what you really get.",
+   "show": "So: LTE is 4G. 5G is often low-band. 5G UC, UW or 5G+ mark the fast bands, depending on your carrier. And I never trust the icon alone: a speed test tells you what you really get."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more of what your status bar is telling you."
+  }
+ ]
+}

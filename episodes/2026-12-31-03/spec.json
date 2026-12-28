@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-31-03",
+ "youtube": {
+  "title": "Airplane Mode: What It Really Turns Off",
+  "description": "Airplane mode switches off your phone's radios that transmit: cellular, Wi-Fi and Bluetooth. But you can turn Wi-Fi and Bluetooth back on, and iPhones and many Android phones remember that the next time. Why the cell radio matters most: the old worry was the ground network, because from the air one phone can reach many towers at once. Wi-Fi and Bluetooth are allowed on most flights, which is how plane Wi-Fi and wireless earbuds work. GPS only receives, so on many phones location can still work in airplane mode. And my first fix for a phone stuck on no service: airplane mode on for about ten seconds, then off, so it searches and registers with the network again.\n\n#airplanemode #iphone #android #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": ["cellular", "Wi-Fi", "Bluetooth", "GPS", "ten seconds"],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "MYTH VS FACT",
+   "icon": "phone",
+   "big": "Airplane mode ON",
+   "sub": "...and your Wi-Fi still works?",
+   "color": "cyan",
+   "subColor": "yellow",
+   "say": "Your phone is in airplane mode, and Wi-Fi still works?"
+  },
+  {
+   "type": "list",
+   "chip": "WHAT IT TURNS OFF",
+   "delays": [0.05, 0.3, 0.5, 0.74],
+   "items": [
+    {"text": "Cellular: off", "color": "pink"},
+    {"text": "Wi-Fi: off, can go back on", "color": "yellow"},
+    {"text": "Bluetooth: off, can go back on", "color": "yellow"},
+    {"text": "GPS: only listens", "color": "green"}
+   ],
+   "say": "It turns off the radios that transmit. Cellular stays off. Wi-Fi and Bluetooth you can turn back on, and many phones remember that next time. GPS only listens, so location can still work."
+  },
+  {
+   "type": "chain",
+   "chip": "WHY THE CELL RADIO",
+   "nodes": [
+    {"icon": "phone", "label": "Phone in the air", "note": "10 km up", "color": "cyan"},
+    {"icon": "router", "label": "Tower 1", "note": "hears it", "color": "white"},
+    {"icon": "router", "label": "Tower 2", "note": "hears it", "color": "white"},
+    {"icon": "router", "label": "Tower 3", "note": "hears it too", "color": "white"}
+   ],
+   "packet": {"label": "searching", "from": 0.15, "to": 0.9, "color": "orange"},
+   "say": "Myth: it stops the plane from crashing. The old worry was the ground network: from the air, one phone can reach many towers at once."
+  },
+  {
+   "type": "flow",
+   "chip": "FACT",
+   "left": {"icon": "phone", "label": "Your phone", "color": "cyan"},
+   "right": {"icon": "ap", "label": "Plane Wi-Fi", "color": "green"},
+   "wire": "green",
+   "packets": [
+    {"label": "Wi-Fi back on", "dir": "right", "at": 0.15, "color": "green", "travel": 1.2}
+   ],
+   "result": {"text": "ALLOWED", "at": 0.55, "color": "green"},
+   "say": "Wi-Fi and Bluetooth are fine on most flights."
+  },
+  {
+   "type": "title",
+   "chip": "MY FIRST FIX",
+   "icon": "phone",
+   "big": "ON · 10 s · OFF",
+   "sub": "Stuck on no service? It searches again.",
+   "color": "green",
+   "say": "My first fix for no service: airplane mode on, ten seconds, off.",
+   "show": "My first fix for no service: airplane mode on, 10 seconds, off."
+  },
+  {
+   "type": "cta",
+   "layout": "teaser",
+   "next": "Why Wi-Fi signal is negative (dBm)",
+   "say": "Subscribe, and next: why your Wi-Fi signal is a negative number."
+  }
+ ]
+}

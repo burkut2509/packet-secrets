@@ -495,6 +495,21 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   daily review points at the late slot for the view drop: for the Monday 12-28 weekly review (Kutay's call).
 - Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
 
+### Update 2026-12-28 (Packet daily run, Mon 12-28 01:13): slot back inside W2, no gap day
+- Packet posts by Belgrade calendar day: 12-28 00:42 (sent), 12-29 00:57, 12-30 01:11 (scheduled). First calendar day with no Packet post: 2026-12-31.
+  The 24 h 10 min limit (12-31 01:21) is far before W2 of 12-31, so the post goes INSIDE the window: 01 "Wi-Fi Signal Strength in dBm: Why It's Negative"
+  12-31 18:41 (W2 18:10-19:50; 12:41 ET). Every calendar day still has a Packet post (12-30 01:11, 12-31 18:41), so this resets the drift without a gap day.
+  Next Packet run: target 01-01, limit 01-01 18:51 (inside W2); drift starts again from W2 (~10 min/day).
+- 02 "5G UC Meaning: Why Your Phone Icon Keeps Changing" and 03 "Airplane Mode: What It Really Turns Off" = reserve drafts (max 1 post/day).
+  Gave the slot to dBm: "the number on your screen looks wrong" topics pull the most (bits vs bytes 252). 03's teaser points at 01 (already made).
+  Topics: the three newest practical backlog items (5G UC, dBm, Airplane mode); skipped API/VLAN/HTTP3 (abstract) and the items that overlap recent Shorts. 2 new topics added.
+- Weekly Packet window review (Buffer views, refreshed 12-27 04:16): W2 posts 12-09..12-19 (19:05-20:37) = 311, 482, 139, 343, 465, 288, 147, 233, 238 (avg ~294);
+  W3 posts 12-09..12-24 (22:38-23:59) = 635, 533, 313, 385, 147, 56, 94, 41, 125, 252 (avg ~258); past-midnight drift posts 12-26 00:13 = 33, 12-27 00:27 = 16 (young).
+  No clear W2-vs-W3 gap inside the windows; the weak posts are the late-W3/after-midnight drift ones (also newer, fewer days to collect views). Windows UNCHANGED;
+  the drift fix above is the change. Re-check next Monday: if the 12-31+ W2 posts beat the 12-21..12-30 ones, keep Packet in W2.
+- vidIQ: the one call (keyword_research "wifi signal strength dbm") was refused (0 credits; claiming the daily credits would have been a 2nd call).
+- Org: 8/10 scheduled after this run. Cap rule and Shorts per day NOT changed.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
