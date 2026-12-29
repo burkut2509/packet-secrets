@@ -716,3 +716,16 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
   01 "Dwyane Wade: 0-2 Gerideydi, Finaller MVP'si Oldu" (draft 6b31e3c3ff) and 02 "Pota Arkasındaki Panya Neden Var? Seyirci Yüzünden" (draft 6b31e3c3463) = reserve drafts (no dueAt).
 - check_dupes: Lakers 33-game streak idea rejected (already 2026-12-13-01). check_audio WER 0.09 / 0.12 / 0.13, all exit 0.
 - vidIQ: not called. Windows, the cap rule and Shorts per day NOT changed.
+
+### Update 2026-12-29 (nba1o1 daily run, Tue 12-29 03:36): BUFFER REFUSED THE NBA SLOT TOO ("max ... in a day (0)")
+- nba posts in Buffer before this run: 12-29 23:27 Luka (scheduled, the only one). The 12-28 23:14 serbest atış post FAILED at send time ("would go over this
+  channel's daily posting limit"), like Packet 12-28/29. Target day 2026-12-30. New Shorts in nba/episodes/2027-01-05-0x (12-30..01-04 ids taken).
+- Planned slot: 02 "Rüya Takım Neden 1992'de Kuruldu? ABD Hayır Demişti" 12-30 23:44 (limit 23:37 = 24 h 10 min after 12-29 23:27; drift +174 min).
+  create_post was REFUSED: "You have already scheduled the maximum number of posts YouTube allows in a day (0)" (same as Packet 01:13 and JOTF 02:24).
+  Saved as a Buffer DRAFT carrying dueAt 12-30 23:44 (draft 6b3325af5a6a). Gave the slot to the Neden? Short: 12-29 is Luka (Oyuncu).
+- 01 "Dražen Petrović: 112 Sayı Attı, NBA 60. Sıradan Aldı" (draft 6b3325bd2e0f) and 03 "John Stockton: 15.806 Asist, Kimse Yaklaşamıyor" (draft 6b3325be7cf4) = reserve drafts.
+- check_audio WER 0.08 / 0.06 / 0.06 (01 failed once at 0.15, rephrased). Lengths 38.1 / 33.7 / 35.3 s. Raw URLs 200.
+- vidIQ: the one call (keyword_research "rüya takım", TR) was refused (0 credits). No keyword check.
+- Needs Kutay: Buffer now refuses every YouTube post on all 3 channels (limit 0) and scheduled posts fail at send time: check the Buffer plan / YouTube
+  connection. The 12-29 23:27 Luka post may fail too. Once Buffer accepts YouTube posts again, schedule draft 6b3325af5a6a (Rüya Takım) first.
+- Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
