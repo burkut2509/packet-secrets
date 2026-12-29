@@ -1,8 +1,9 @@
 {
  "next": [
   {
-   "id": "firewall",
-   "title": "Build a home firewall: allow, drop, and why replies still get in (stateful)"
+   "id": "vlans",
+   "title": "VLANs from scratch: one switch, separate networks (guest Wi-Fi explained)",
+   "note": "cloud kernel has no CONFIG_VLAN_8021Q (no vlan devices, no bridge vlan_filtering) — needs a machine with 802.1Q; skipped 2026-12-29"
   },
   {
    "id": "port-forwarding",
@@ -18,7 +19,8 @@
   },
   {
    "id": "wireshark-tcp",
-   "title": "TCP handshake and retransmissions under packet loss (tc netem lab)"
+   "title": "TCP handshake and retransmissions under packet loss (tc netem lab)",
+   "note": "cloud kernel has no sch_netem (tc netem) — check before claiming"
   },
   {
    "id": "bgp",
@@ -38,8 +40,8 @@
  ],
  "claimed": [
   {
-   "id": "vlans",
-   "title": "VLANs from scratch: one switch, separate networks (guest Wi-Fi explained)",
+   "id": "firewall",
+   "title": "Build a home firewall: allow, drop, and why replies still get in (stateful)",
    "date": "2026-12-29",
    "task": "extra night run"
   }
