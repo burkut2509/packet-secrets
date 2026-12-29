@@ -1,0 +1,1735 @@
+{
+ "channel": "packet",
+ "title": "Home Firewall From Scratch: Why Replies Get In (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "FIREWALL:<br>WHY<br>REPLIES<br>GET IN",
+  "sub": "Packet Secrets",
+  "right": "NEW         DROP\nESTABLISHED ACCEPT",
+  "rsize": 44,
+  "size": 104
+ },
+ "segments": [
+  {
+   "say": "A firewall that blocks everything coming in should also block the answers to your own downloads. So why doesn't it?",
+   "card": {
+    "k": "title",
+    "kicker": "PACKET SECRETS · LAB",
+    "title": "Build a Home<br>Firewall",
+    "sub": "allow, drop, and why replies still get in",
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Today we build one on a small home server, break it on purpose, and fix it with one line that every real firewall depends on.",
+   "card": {
+    "k": "bullets",
+    "head": "TODAY",
+    "items": [
+     "Find what is open",
+     "Allow only what we need",
+     "Break it (the classic mistake)",
+     "Fix it: stateful firewall"
+    ],
+    "art": "router"
+   }
+  },
+  {
+   "say": "Everything you see on screen comes from a real Linux lab. No simulator, and no output typed by hand.",
+   "card": {
+    "k": "big",
+    "head": "RULE",
+    "big": "REAL OUTPUT<br>ONLY",
+    "sub": "Linux network namespaces · iptables · conntrack",
+    "art": "laptop",
+    "size": 1
+   }
+  },
+  {
+   "say": "Part one: the lab.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "The lab",
+    "art": "router"
+   }
+  },
+  {
+   "say": "Here is the house. A home router in the middle, with a small home server below it. Think of a Raspberry Pi with your photo gallery on it.",
+   "card": {
+    "k": "topo",
+    "head": "THE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 260,
+      "y": 150,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 300
+     },
+     {
+      "id": "tv",
+      "x": 260,
+      "y": 450,
+      "label": "smart TV",
+      "sub": "192.168.1.50",
+      "w": 300
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 300,
+      "label": "home router",
+      "sub": "192.168.1.1 · DNS",
+      "w": 340
+     },
+     {
+      "id": "pi",
+      "x": 850,
+      "y": 580,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 360
+     },
+     {
+      "id": "net",
+      "x": 1450,
+      "y": 300,
+      "label": "update server",
+      "sub": "198.51.100.80",
+      "w": 330
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "tv",
+      "router"
+     ],
+     [
+      "router",
+      "pi"
+     ],
+     [
+      "router",
+      "net",
+      "internet (NAT)"
+     ]
+    ],
+    "hl": [
+     "pi"
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "router",
+      "DATA"
+     ],
+     [
+      "router",
+      "pi",
+      "DATA"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "On the left are two devices on the same network: your laptop, and a smart TV.",
+   "card": {
+    "k": "topo",
+    "head": "THE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 260,
+      "y": 150,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 300
+     },
+     {
+      "id": "tv",
+      "x": 260,
+      "y": 450,
+      "label": "smart TV",
+      "sub": "192.168.1.50",
+      "w": 300
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 300,
+      "label": "home router",
+      "sub": "192.168.1.1 · DNS",
+      "w": 340
+     },
+     {
+      "id": "pi",
+      "x": 850,
+      "y": 580,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 360
+     },
+     {
+      "id": "net",
+      "x": 1450,
+      "y": 300,
+      "label": "update server",
+      "sub": "198.51.100.80",
+      "w": 330
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "tv",
+      "router"
+     ],
+     [
+      "router",
+      "pi"
+     ],
+     [
+      "router",
+      "net",
+      "internet (NAT)"
+     ]
+    ],
+    "hl": [
+     "laptop",
+     "tv"
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "router",
+      "DATA"
+     ],
+     [
+      "tv",
+      "router",
+      "DATA"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "And on the right, out on the internet, an update server that the Pi downloads from.",
+   "card": {
+    "k": "topo",
+    "head": "THE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 260,
+      "y": 150,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 300
+     },
+     {
+      "id": "tv",
+      "x": 260,
+      "y": 450,
+      "label": "smart TV",
+      "sub": "192.168.1.50",
+      "w": 300
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 300,
+      "label": "home router",
+      "sub": "192.168.1.1 · DNS",
+      "w": 340
+     },
+     {
+      "id": "pi",
+      "x": 850,
+      "y": 580,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 360
+     },
+     {
+      "id": "net",
+      "x": 1450,
+      "y": 300,
+      "label": "update server",
+      "sub": "198.51.100.80",
+      "w": 330
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "tv",
+      "router"
+     ],
+     [
+      "router",
+      "pi"
+     ],
+     [
+      "router",
+      "net",
+      "internet (NAT)"
+     ]
+    ],
+    "hl": [
+     "net"
+    ],
+    "pkts": [
+     [
+      "pi",
+      "router",
+      "GET"
+     ],
+     [
+      "router",
+      "net",
+      "GET"
+     ],
+     [
+      "net",
+      "router",
+      "DATA"
+     ],
+     [
+      "router",
+      "pi",
+      "DATA"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Each box is a Linux network namespace, a separate network stack, just like a separate machine. The internet addresses come from ranges reserved for documentation.",
+   "card": {
+    "k": "bullets",
+    "head": "THE PARTS",
+    "items": [
+     "Boxes = network namespaces",
+     "Home switch = Linux bridge",
+     "Router = NAT + small DNS server",
+     "Firewall = iptables on the Pi"
+    ],
+    "art": "server"
+   }
+  },
+  {
+   "say": "Why worry about the TV? Because cheap smart devices rarely get security updates. If one gets taken over, it sits inside your network, right next to your server.",
+   "card": {
+    "k": "big",
+    "head": "THE THREAT",
+    "big": "THE DEVICE<br>NEXT DOOR",
+    "sub": "not every attack comes from the internet",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Part two: what is open?",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "What is open?",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "First, let's ask the Pi which ports are listening for connections.",
+   "card": {
+    "k": "term",
+    "cmd": "ss -ltn",
+    "out": [
+     "State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess",
+     "LISTEN 0      8            0.0.0.0:5432      0.0.0.0:*          ",
+     "LISTEN 0      8            0.0.0.0:22        0.0.0.0:*          ",
+     "LISTEN 0      5            0.0.0.0:80        0.0.0.0:*          "
+    ],
+    "prompt": "pi$",
+    "head": "LISTENING PORTS",
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Three ports. Eighty is the web page for the photo gallery. Twenty two stands in for SSH, the remote login. And fifty four thirty two stands in for a database.",
+   "card": {
+    "k": "term",
+    "cmd": "ss -ltn",
+    "out": [
+     "State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess",
+     "LISTEN 0      8            0.0.0.0:5432      0.0.0.0:*          ",
+     "LISTEN 0      8            0.0.0.0:22        0.0.0.0:*          ",
+     "LISTEN 0      5            0.0.0.0:80        0.0.0.0:*          "
+    ],
+    "prompt": "pi$",
+    "head": "LISTENING PORTS",
+    "hl": [
+     "0.0.0.0:80",
+     "0.0.0.0:22",
+     "0.0.0.0:5432"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "show": "Three ports. 80 is the photo gallery web page. 22 stands in for SSH (remote login). 5432 stands in for a database.",
+   "hold": 1.0
+  },
+  {
+   "say": "And notice the address in front of each one: zero dot zero dot zero dot zero. That means listen on every interface, for anyone.",
+   "card": {
+    "k": "term",
+    "cmd": "ss -ltn",
+    "out": [
+     "State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess",
+     "LISTEN 0      8            0.0.0.0:5432      0.0.0.0:*          ",
+     "LISTEN 0      8            0.0.0.0:22        0.0.0.0:*          ",
+     "LISTEN 0      5            0.0.0.0:80        0.0.0.0:*          "
+    ],
+    "prompt": "pi$",
+    "head": "LISTENING ON EVERYTHING",
+    "hl": [
+     "0.0.0.0"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "show": "Notice the address: 0.0.0.0 means listen on every interface, for anyone.",
+   "hold": 1.0
+  },
+  {
+   "say": "Is there a firewall? The rule list is empty, and every policy says accept.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -S",
+    "out": [
+     "-P INPUT ACCEPT",
+     "-P FORWARD ACCEPT",
+     "-P OUTPUT ACCEPT"
+    ],
+    "prompt": "pi$",
+    "head": "FIREWALL RULES",
+    "hl": [
+     "ACCEPT"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "So let's play the smart TV and try to connect to each port.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "Connection to 192.168.1.20 22 port [tcp/ssh] succeeded!",
+     "Connection to 192.168.1.20 80 port [tcp/http] succeeded!",
+     "Connection to 192.168.1.20 5432 port [tcp/postgresql] succeeded!"
+    ],
+    "prompt": "tv$",
+    "head": "THE TV TRIES EVERY PORT",
+    "where": {
+     "on": "tv",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "All three succeed. The TV can reach the login and the database, not just the photo gallery.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "Connection to 192.168.1.20 22 port [tcp/ssh] succeeded!",
+     "Connection to 192.168.1.20 80 port [tcp/http] succeeded!",
+     "Connection to 192.168.1.20 5432 port [tcp/postgresql] succeeded!"
+    ],
+    "prompt": "tv$",
+    "head": "THE TV TRIES EVERY PORT",
+    "hl": [
+     "succeeded!"
+    ],
+    "where": {
+     "on": "tv",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "That's the problem we're fixing. Nothing on this network has a reason to talk to the database, and only the laptop should log in.",
+   "card": {
+    "k": "bullets",
+    "head": "WHAT WE WANT",
+    "items": [
+     "Web (80): anyone at home",
+     "SSH (22): only the laptop",
+     "Database (5432): nobody from outside"
+    ],
+    "art": "server"
+   }
+  },
+  {
+   "say": "Part three: an allow list.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "An allow list",
+    "art": "shield"
+   }
+  },
+  {
+   "say": "A good firewall starts from no, and then says yes to a short list. In iptables, incoming packets for the Pi itself go through the INPUT chain.",
+   "card": {
+    "k": "big",
+    "head": "THE IDEA",
+    "big": "DEFAULT DENY",
+    "sub": "say no to everything, then allow a short list",
+    "art": "lock"
+   }
+  },
+  {
+   "say": "Here are our rules. Allow the loopback interface. Allow port eighty from the home network. Allow port twenty two only from the laptop. And then set the policy to drop.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -S INPUT",
+    "out": [
+     "-P INPUT DROP",
+     "-A INPUT -i lo -j ACCEPT",
+     "-A INPUT -s 192.168.1.0/24 -p tcp -m tcp --dport 80 -j ACCEPT",
+     "-A INPUT -s 192.168.1.10/32 -p tcp -m tcp --dport 22 -j ACCEPT"
+    ],
+    "prompt": "pi$",
+    "head": "THE FIRST RULES",
+    "hl": [
+     "-P INPUT DROP",
+     "--dport 80",
+     "--dport 22"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "show": "Our rules: allow loopback, allow port 80 from the home network, allow port 22 only from the laptop, and set the policy to DROP.",
+   "hold": 1.0
+  },
+  {
+   "say": "The rules are checked from top to bottom, and the first match wins. If nothing matches, the policy decides, and the policy is drop.",
+   "card": {
+    "k": "bullets",
+    "head": "HOW IT IS READ",
+    "items": [
+     "Top to bottom",
+     "First match wins",
+     "No match → policy (DROP)"
+    ],
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Let's try the TV again.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "nc: connect to 192.168.1.20 port 22 (tcp) timed out: Operation now in progress",
+     "Connection to 192.168.1.20 80 port [tcp/http] succeeded!",
+     "nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress"
+    ],
+    "prompt": "tv$",
+    "head": "THE TV, AFTER THE RULES"
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The web page still works. SSH and the database now time out. The TV gets no answer at all.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "nc: connect to 192.168.1.20 port 22 (tcp) timed out: Operation now in progress",
+     "Connection to 192.168.1.20 80 port [tcp/http] succeeded!",
+     "nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress"
+    ],
+    "prompt": "tv$",
+    "head": "THE TV, AFTER THE RULES",
+    "hl": [
+     "timed out",
+     "succeeded!"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "And the laptop? It can log in and see the web page, and like everyone else, it can't touch the database.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "Connection to 192.168.1.20 22 port [tcp/ssh] succeeded!",
+     "Connection to 192.168.1.20 80 port [tcp/http] succeeded!",
+     "nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress"
+    ],
+    "prompt": "laptop$",
+    "head": "THE LAPTOP",
+    "hl": [
+     "port [tcp/ssh] succeeded!",
+     "timed out"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "It looks perfect. Exactly what we wanted. But there is a problem hiding in these four lines.",
+   "card": {
+    "k": "big",
+    "head": "LOOKS DONE",
+    "big": "BUT…",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Part four: the classic mistake.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "The classic mistake",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "The Pi itself needs to check for updates. First it asks the router's DNS server for the address of updates dot example.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +time=2 +tries=1 updates.example",
+    "out": [
+     ";; communications error to 192.168.1.1#53: timed out",
+     "; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> +time=2 +tries=1 updates.example",
+     ";; global options: +cmd",
+     ";; no servers could be reached"
+    ],
+    "prompt": "pi$",
+    "head": "THE PI LOOKS UP A NAME"
+   },
+   "show": "First it asks the router's DNS server for the address of updates.example.",
+   "hold": 1.0
+  },
+  {
+   "say": "Timed out. No servers could be reached. The router is right there, one hop away.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +time=2 +tries=1 updates.example",
+    "out": [
+     ";; communications error to 192.168.1.1#53: timed out",
+     "; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> +time=2 +tries=1 updates.example",
+     ";; global options: +cmd",
+     ";; no servers could be reached"
+    ],
+    "prompt": "pi$",
+    "head": "DNS IS BROKEN",
+    "hl": [
+     "timed out",
+     "no servers could be reached"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Maybe it's just DNS. Let's skip the name and download the update list straight from the IP address.",
+   "card": {
+    "k": "term",
+    "cmd": "time curl -sS -m 4 http://198.51.100.80/updates.txt",
+    "out": [
+     "curl: (28) Connection timed out after 4002 milliseconds",
+     "real    0m4.014s",
+     "user    0m0.006s",
+     "sys     0m0.000s"
+    ],
+    "prompt": "pi$",
+    "head": "DOWNLOAD BY IP",
+    "hl": [
+     "timed out"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Same thing: the connection times out after four seconds. The Pi can't reach the internet at all.",
+   "card": {
+    "k": "big",
+    "head": "SYMPTOM",
+    "big": "NOTHING WORKS",
+    "sub": "DNS and HTTP both time out",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Here's the trick question. We only wrote rules for incoming packets. Outgoing traffic is still allowed. So what is being dropped?",
+   "card": {
+    "k": "seq",
+    "head": "What is being dropped?",
+    "hosts": [
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     },
+     {
+      "t": "Home router",
+      "s": "192.168.1.1"
+     },
+     {
+      "t": "Update server",
+      "s": "198.51.100.80"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 2,
+      "l": "request: allowed out"
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "reply: ?",
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Let's capture on the Pi's interface while it tries again, and only show packets coming back from the update server.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 2 'tcp port 80 and src host 198.51.100.80'",
+    "out": [
+     "05:42:21.828467 IP 198.51.100.80.80 > 192.168.1.20.36702: Flags [S.], seq ",
+     "2669576258, ack 2428884207, win 65160, options [mss 1460,sackOK,TS val 3743596254 ",
+     "ecr 3710731085,nop,wscale 10], length 0",
+     "05:42:22.400640 IP 198.51.100.80.80 > 192.168.1.20.51644: Flags [S.], seq ",
+     "3289236681, ack 3329683363, win 65160, options [mss 1460,sackOK,TS val 840566517 ecr",
+     " 233270314,nop,wscale 10], length 0"
+    ],
+    "prompt": "pi$",
+    "head": "CAPTURE ON THE PI"
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "There they are. The server answers with S dot, that's SYN ACK: yes, let's talk. The reply makes it all the way to the Pi's network card.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 2 'tcp port 80 and src host 198.51.100.80'",
+    "out": [
+     "05:42:21.828467 IP 198.51.100.80.80 > 192.168.1.20.36702: Flags [S.], seq ",
+     "2669576258, ack 2428884207, win 65160, options [mss 1460,sackOK,TS val 3743596254 ",
+     "ecr 3710731085,nop,wscale 10], length 0",
+     "05:42:22.400640 IP 198.51.100.80.80 > 192.168.1.20.51644: Flags [S.], seq ",
+     "3289236681, ack 3329683363, win 65160, options [mss 1460,sackOK,TS val 840566517 ecr",
+     " 233270314,nop,wscale 10], length 0"
+    ],
+    "prompt": "pi$",
+    "head": "THE REPLIES ARRIVE",
+    "hl": [
+     "Flags [S.]",
+     "198.51.100.80.80 > 192.168.1.20"
+    ]
+   },
+   "show": "There they are. The server answers with [S.], that's SYN-ACK: yes, let's talk. The reply reaches the Pi's network card.",
+   "hold": 1.0
+  },
+  {
+   "say": "And then the firewall throws it away. The reply comes from port eighty on the internet, to a random port on the Pi. No rule allows that, so the policy drops it.",
+   "card": {
+    "k": "seq",
+    "head": "The reply is dropped",
+    "hosts": [
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     },
+     {
+      "t": "Home router",
+      "s": "192.168.1.1"
+     },
+     {
+      "t": "Update server",
+      "s": "198.51.100.80"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 2,
+      "l": "SYN  to port 80"
+     },
+     {
+      "f": 2,
+      "t": 1,
+      "l": "SYN-ACK  from port 80",
+      "hl": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "no rule → DROP",
+      "drop": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "The counters prove it. The policy line shows the packets that matched no rule and were dropped. Among them, our DNS answers and these replies.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L INPUT -v -n",
+    "out": [
+     "Chain INPUT (policy DROP 12 packets, 748 bytes)",
+     " pkts bytes target     prot opt in     out     source               destination         ",
+     "    0     0 ACCEPT     0    --  lo     *       0.0.0.0/0            0.0.0.0/0           ",
+     "    8   432 ACCEPT     6    --  *      *       192.168.1.0/24       0.0.0.0/0            tcp dpt:80",
+     "    3   164 ACCEPT     6    --  *      *       192.168.1.10         0.0.0.0/0            tcp dpt:22"
+    ],
+    "prompt": "pi$",
+    "head": "THE COUNTERS",
+    "hl": [
+     "policy DROP 12 packets"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "To a simple filter, a reply is just another incoming packet. It doesn't remember that the Pi asked for it.",
+   "card": {
+    "k": "pkt",
+    "head": "A reply is also input",
+    "hl": [
+     1,
+     2
+    ],
+    "fields": [
+     {
+      "n": "ETHERNET",
+      "v": [
+       "router → pi"
+      ]
+     },
+     {
+      "n": "IP",
+      "v": [
+       "198.51.100.80",
+       "→ 192.168.1.20"
+      ],
+      "w": 1.5
+     },
+     {
+      "n": "TCP",
+      "v": [
+       "port 80",
+       "→ random port"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "FLAGS",
+      "v": [
+       "SYN, ACK"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Part five: the stateful fix.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "The stateful fix",
+    "art": "shield"
+   }
+  },
+  {
+   "say": "The fix is one rule at the top: accept any packet that belongs to a connection that is already established, or related to one.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -S INPUT",
+    "out": [
+     "-P INPUT DROP",
+     "-A INPUT -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT",
+     "-A INPUT -i lo -j ACCEPT",
+     "-A INPUT -s 192.168.1.0/24 -p tcp -m tcp --dport 80 -j ACCEPT",
+     "-A INPUT -s 192.168.1.10/32 -p tcp -m tcp --dport 22 -j ACCEPT"
+    ],
+    "prompt": "pi$",
+    "head": "ONE NEW RULE",
+    "hl": [
+     "--ctstate RELATED,ESTABLISHED -j ACCEPT"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The Linux kernel keeps a table of every connection it has seen. It's called connection tracking, or conntrack. When the Pi sends a request, the kernel writes it down.",
+   "card": {
+    "k": "big",
+    "head": "CONNTRACK",
+    "big": "THE KERNEL<br>REMEMBERS",
+    "sub": "every connection, both directions",
+    "art": "server"
+   }
+  },
+  {
+   "say": "Wait, DNS uses UDP, and UDP has no connections at all. Conntrack tracks it anyway: a question and the answer that comes back within a short time are treated as one conversation.",
+   "card": {
+    "k": "seq",
+    "head": "UDP: a question and its answer",
+    "hosts": [
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     },
+     {
+      "t": "Router DNS",
+      "s": "192.168.1.1"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "DNS question (UDP 53)"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "DNS answer = same conversation",
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now DNS answers again.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +time=2 +tries=1 +noall +answer updates.example",
+    "out": [
+     "updates.example.        0       IN      A       198.51.100.80"
+    ],
+    "prompt": "pi$",
+    "head": "DNS WORKS",
+    "hl": [
+     "198.51.100.80"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "And the update list downloads, this time by name.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 4 http://updates.example/updates.txt",
+    "out": [
+     "update list v42"
+    ],
+    "prompt": "pi$",
+    "head": "DOWNLOAD WORKS",
+    "hl": [
+     "update list v42"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Let's look inside the table while a connection is open.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp --dport 80",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.20 dst=198.51.100.80 sport=36706 dport=80 ",
+     "src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36706 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=192.168.1.20 dst=198.51.100.80 sport=36712 ",
+     "dport=80 src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36712 [ASSURED] mark=0 ",
+     "use=1"
+    ],
+    "prompt": "pi$",
+    "head": "THE CONNECTION TABLE"
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Each entry is written twice: the original direction, from the Pi to the server, and the reply direction, from the server back to the Pi.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp --dport 80",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.20 dst=198.51.100.80 sport=36706 dport=80 ",
+     "src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36706 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=192.168.1.20 dst=198.51.100.80 sport=36712 ",
+     "dport=80 src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36712 [ASSURED] mark=0 ",
+     "use=1"
+    ],
+    "prompt": "pi$",
+    "head": "BOTH DIRECTIONS",
+    "hl": [
+     "src=192.168.1.20 dst=198.51.100.80",
+     "src=198.51.100.80 dst=192.168.1.20"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "When a packet arrives that matches the reply direction, it is part of an established connection, and our first rule lets it in.",
+   "card": {
+    "k": "seq",
+    "head": "The reply matches the table",
+    "hosts": [
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     },
+     {
+      "t": "Home router",
+      "s": "192.168.1.1"
+     },
+     {
+      "t": "Update server",
+      "s": "198.51.100.80"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 2,
+      "l": "SYN: written into conntrack"
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "SYN-ACK: ESTABLISHED → ACCEPT",
+      "hl": 1
+     }
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The other entry is a finished download, waiting in TIME WAIT before it is forgotten.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp --dport 80",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=192.168.1.20 dst=198.51.100.80 sport=36706 dport=80 ",
+     "src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36706 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=192.168.1.20 dst=198.51.100.80 sport=36712 ",
+     "dport=80 src=198.51.100.80 dst=192.168.1.20 sport=80 dport=36712 [ASSURED] mark=0 ",
+     "use=1"
+    ],
+    "prompt": "pi$",
+    "head": "FINISHED",
+    "hl": [
+     "TIME_WAIT"
+    ]
+   },
+   "show": "The other entry is a finished download, waiting in TIME_WAIT before it is forgotten.",
+   "hold": 1.0
+  },
+  {
+   "say": "Does this open a hole for the TV? No. The TV starting a new connection is not established, so it still hits the drop.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 5432; do nc -zv -w 2 192.168.1.20 $p; done",
+    "out": [
+     "nc: connect to 192.168.1.20 port 22 (tcp) timed out: Operation now in progress",
+     "nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress"
+    ],
+    "prompt": "tv$",
+    "head": "THE TV, AFTER THE FIX",
+    "hl": [
+     "timed out"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "That's what stateful means. Replies to what you asked for come in. New conversations need a rule.",
+   "card": {
+    "k": "compare",
+    "head": "STATEFUL FIREWALL",
+    "a": {
+     "t": "ALLOWED",
+     "lines": [
+      "Replies to the Pi's requests",
+      "Web from home (rule)",
+      "SSH from the laptop (rule)"
+     ]
+    },
+    "b": {
+     "t": "DROPPED",
+     "lines": [
+      "New connections without a rule",
+      "The TV to SSH or the database"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Your home router does the same thing for the whole house. That's why your downloads work, while strangers on the internet can't open connections to your laptop.",
+   "card": {
+    "k": "big",
+    "head": "IN YOUR ROUTER",
+    "big": "SAME IDEA",
+    "sub": "replies in, unsolicited connections out",
+    "art": "router"
+   }
+  },
+  {
+   "say": "Part six: drop or reject?",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "Drop or reject?",
+    "art": "lock"
+   }
+  },
+  {
+   "say": "There are two ways to say no. Drop throws the packet away silently. The TV waits for the full timeout, here three seconds.",
+   "card": {
+    "k": "term",
+    "cmd": "time nc -zv -w 3 192.168.1.20 5432",
+    "out": [
+     "nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress",
+     "real    0m3.005s",
+     "user    0m0.002s",
+     "sys     0m0.000s"
+    ],
+    "prompt": "tv$",
+    "head": "DROP",
+    "hl": [
+     "timed out",
+     "real    0m3.005s"
+    ],
+    "art": null
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Reject answers immediately with a reset. Connection refused, in two milliseconds.",
+   "card": {
+    "k": "term",
+    "cmd": "time nc -zv -w 3 192.168.1.20 5432",
+    "out": [
+     "nc: connect to 192.168.1.20 port 5432 (tcp) failed: Connection refused",
+     "real    0m0.002s",
+     "user    0m0.000s",
+     "sys     0m0.001s"
+    ],
+    "prompt": "tv$",
+    "head": "REJECT",
+    "hl": [
+     "Connection refused",
+     "real    0m0.002s"
+    ],
+    "where": {
+     "on": "tv",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "tv",
+       "t": "smart TV",
+       "s": "192.168.1.50"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "192.168.1.1"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Reject is friendlier for your own network, because broken things fail fast. Drop gives a scanner less to work with, and that's why it is the usual choice facing the internet.",
+   "card": {
+    "k": "compare",
+    "head": "WHICH ONE?",
+    "a": {
+     "t": "DROP",
+     "lines": [
+      "Silent, sender waits",
+      "Less information for scanners",
+      "Common facing the internet"
+     ]
+    },
+    "b": {
+     "t": "REJECT",
+     "lines": [
+      "Instant 'refused'",
+      "Faster troubleshooting",
+      "Fine inside your own network"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Part seven: what a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "The engineer's checklist",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "When someone says the firewall broke something, here's the order I check things in.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE FIREWALL BROKE IT\"",
+    "items": [
+     "What is listening? (ss -ltn)",
+     "What are the rules, in order?",
+     "Is ESTABLISHED,RELATED near the top?",
+     "Which counters go up?",
+     "Test from the right place"
+    ],
+    "on": 0,
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "First, what is actually listening? You can't protect a port you don't know is open.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE FIREWALL BROKE IT\"",
+    "items": [
+     "What is listening? (ss -ltn)",
+     "What are the rules, in order?",
+     "Is ESTABLISHED,RELATED near the top?",
+     "Which counters go up?",
+     "Test from the right place"
+    ],
+    "on": 1,
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Second and third: read the rules in order, and make sure the established rule is near the top. Missing it is the classic mistake we just made.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE FIREWALL BROKE IT\"",
+    "items": [
+     "What is listening? (ss -ltn)",
+     "What are the rules, in order?",
+     "Is ESTABLISHED,RELATED near the top?",
+     "Which counters go up?",
+     "Test from the right place"
+    ],
+    "on": 3,
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Fourth: watch the counters. Run the test, list the rules again, and see which line counted your packets.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE FIREWALL BROKE IT\"",
+    "items": [
+     "What is listening? (ss -ltn)",
+     "What are the rules, in order?",
+     "Is ESTABLISHED,RELATED near the top?",
+     "Which counters go up?",
+     "Test from the right place"
+    ],
+    "on": 4,
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Here are the final counters. The established rule has counted the replies it let in, and the policy line shows what was dropped.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L INPUT -v -n --line-numbers",
+    "out": [
+     "Chain INPUT (policy DROP 28 packets, 1708 bytes)",
+     "num   pkts bytes target     prot opt in     out     source               destination         ",
+     "1        9   748 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate ",
+     "RELATED,ESTABLISHED",
+     "2        0     0 ACCEPT     0    --  lo     *       0.0.0.0/0            0.0.0.0/0           ",
+     "3        8   432 ACCEPT     6    --  *      *       192.168.1.0/24       0.0.0.0/0            tcp dpt:80",
+     "4        3   164 ACCEPT     6    --  *      *       192.168.1.10         0.0.0.0/0            tcp dpt:22"
+    ],
+    "prompt": "pi$",
+    "head": "FINAL COUNTERS",
+    "hl": [
+     "ctstate RELATED,ESTABLISHED",
+     "policy DROP 28 packets"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "And fifth: test from the right place. A rule that works from the laptop can still block the TV, and that might be exactly what you want.",
+   "card": {
+    "k": "bullets",
+    "head": "WHEN \"THE FIREWALL BROKE IT\"",
+    "items": [
+     "What is listening? (ss -ltn)",
+     "What are the rules, in order?",
+     "Is ESTABLISHED,RELATED near the top?",
+     "Which counters go up?",
+     "Test from the right place"
+    ],
+    "on": 5,
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Tools like ufw on Ubuntu or firewalld write rules like these for you. Underneath, it's the same kernel, the same chains and the same connection tracking.",
+   "card": {
+    "k": "big",
+    "head": "EVERYDAY TOOLS",
+    "big": "UFW ·<br>FIREWALLD",
+    "sub": "same kernel, same connection tracking underneath",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "One more practical tip: when you set a drop policy on a remote server, add the SSH rule first. Otherwise the next packet that gets dropped is your own login.",
+   "card": {
+    "k": "big",
+    "head": "PRO TIP",
+    "big": "ALLOW SSH<br>FIRST",
+    "sub": "or you lock yourself out",
+    "art": {
+     "k": "lock",
+     "open": true
+    }
+   }
+  },
+  {
+   "say": "So, the recap. Start from no, allow a short list, and always let established replies back in.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Default policy: DROP",
+     "Allow only what you need",
+     "ESTABLISHED,RELATED: replies get in",
+     "DROP is silent, REJECT is fast"
+    ],
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Four lines on a little home server, and the same idea runs in every home router and every cloud firewall.",
+   "card": {
+    "k": "topo",
+    "head": "THE WHOLE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 260,
+      "y": 150,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 300
+     },
+     {
+      "id": "tv",
+      "x": 260,
+      "y": 450,
+      "label": "smart TV",
+      "sub": "192.168.1.50",
+      "w": 300
+     },
+     {
+      "id": "router",
+      "x": 850,
+      "y": 300,
+      "label": "home router",
+      "sub": "192.168.1.1 · DNS",
+      "w": 340
+     },
+     {
+      "id": "pi",
+      "x": 850,
+      "y": 580,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 360
+     },
+     {
+      "id": "net",
+      "x": 1450,
+      "y": 300,
+      "label": "update server",
+      "sub": "198.51.100.80",
+      "w": 330
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "tv",
+      "router"
+     ],
+     [
+      "router",
+      "pi"
+     ],
+     [
+      "router",
+      "net",
+      "internet (NAT)"
+     ]
+    ],
+    "hl": [
+     "pi",
+     "router"
+    ],
+    "pkts": [
+     [
+      "net",
+      "router",
+      "DATA"
+     ],
+     [
+      "router",
+      "pi",
+      "DATA"
+     ],
+     [
+      "tv",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN",
+      "drop"
+     ]
+    ]
+   }
+  },
+  {
+   "say": "Which device in your home would you put behind its own firewall first? Tell me in the comments.",
+   "card": {
+    "k": "big",
+    "head": "YOUR CALL",
+    "big": "WHICH DEVICE<br>FIRST?",
+    "sub": "tell me in the comments",
+    "art": "router"
+   }
+  },
+  {
+   "say": "And subscribe to Packet Secrets for a new lab every couple of days.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "sub": "a new lab every couple of days",
+    "art": "globe"
+   }
+  }
+ ],
+ "engine": 2,
+ "seed": 1
+}

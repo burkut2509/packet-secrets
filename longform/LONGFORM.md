@@ -29,7 +29,7 @@ player object = {team, num, surname, skin: light|medium|dark (match the real pla
   `walk` {player, away} (arrival / farewell) · `bench` {player} · `roster` {items: [player + name, role]} · `trophies` {items:[{y,t}], on,
   ring} · `bars` {items:[{v,l,hl}], dec} (season averages, comparisons) · `route` {stops:[{x,y,t,s}]} (cities; x 250-1650, y 380-680) ·
   `clock` {from,to} · `bat`. board = {a,b,sa,sb,clock:[3,0],per,at}; a score that changes is [before, after].
-- packet: `term` + `where` {on, nodes:[{id,t,s}]} (which machine we are typing on; font grows by itself, ≥ 25 px or wrap) ·
+- packet: `term` + `where` {on, nodes:[{id,t,s}], link: true only if they really form a chain} (which machine we are typing on; font grows by itself, ≥ 25 px or wrap) ·
   `seq` {hosts:[{t,s}], msgs:[{f,t,l,hl,drop}], on} (packet ladder; use it whenever two machines talk) · `pkt` {fields:[{n,v,w}], hl}
   (inside a packet) · `topo` with `pkts` [[from,to,label,"drop"?]] (they keep travelling).
 - any text card (big, stats, bullets) needs `art`: trophy ring ball medal{t} calendar{m,d,y} jersey{team,name,num} mic star q |
