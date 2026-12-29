@@ -581,6 +581,22 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - Org: 8/10 scheduled after this run. Next JOTF run: target 01-02, limit 01-02 18:59 (24 h 15 min after 01-01 18:44; inside W2, ends 19:00).
 - The cap rule and Shorts per day NOT changed.
 
+### Update 2026-12-29 (Just One Tiny Fix daily run, Tue 12-29 02:24): BUFFER REFUSED THE JOTF SLOT TOO ("max ... in a day (0)")
+- JOTF posts in Buffer before this run: 12-29 13:41, 12-30 14:09, 12-31 18:17, 01-01 18:44 (scheduled). First calendar day with no JOTF post: 2027-01-02.
+  Planned slot: 01 "Payday on a Holiday: Early Pay Came a Day Late" 01-02 23:27 (W3 23:00-00:40; 28 h 43 min after 01-01 18:44, wider than 24 h 15 min
+  because the Packet 24 h 15 min post failed at send time on 12-29). create_post was REFUSED: "You have already scheduled the maximum number of posts
+  YouTube allows in a day (0)" (same as the Packet run at 01:13). Saved as a Buffer DRAFT carrying dueAt 01-02 23:27 (draft 6b330dea7cf4).
+  Gave the slot to the payday Short: pay premise (best performer), goes out right after the Jan 1 holiday, coworker wins (01-01 ends with Dev winning).
+- 02 "Office Step Challenge: I Won. Big Mistake" (draft 6b330dea58dd) and 03 "Office Fridge Clean-Out: No Label, It Goes" (draft 6b330deb5a6a) = reserve drafts.
+  JOTF now has 38 reserve drafts (+ the payday draft).
+- The 4 already-scheduled JOTF posts (12-29 13:41 ... 01-01 18:44) may fail at send time like Packet 12-29 00:57: watch them. Needs Kutay: check the Buffer plan /
+  YouTube connection; once Buffer accepts YouTube posts again, schedule draft 6b330dea7cf4 (payday) for 01-02 W2/W3.
+- Premise-family check (last 14 titles): no thief, survey/meeting overload, reply-all or out-of-office premise. All 3 non-tech (pay, perks/wellness, office rules).
+  4 new premises added to office/topics.json (15 in the backlog).
+- vidIQ: the one call (keyword_research "payday holiday") was refused (0 credits; claiming the daily credits would have been a 2nd call). No keyword check.
+- faster-whisper was not installed again: installed it (pip); audio decoded with ffmpeg and passed as an array.
+- Org: 7/10 scheduled (unchanged). Windows, the cap rule and Shorts per day NOT changed. Not Monday: no weekly window review.
+
 ### Update 2026-12-23 (nba1o1 daily run, Wed 12-23 03:37)
 - Target day 2026-12-24 (12-23 22:01 Kareem is the only scheduled nba post). New Shorts in nba/episodes/2026-12-26-0x (12-24/12-25 ids taken).
 - 01 "NBA Noel Rekoru: 60 Sayı Attı, Maçı Kaybetti" scheduled 12-24 22:14 (limit 22:11 = 24 h 10 min after 12-23 22:01; W3 ends 20:50, drift +84 min,
