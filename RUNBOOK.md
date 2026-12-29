@@ -113,3 +113,8 @@ most one Short per day; when you do, the first line must name a number or the vi
 280 (1 comment) and IP conflict 126 lead, while smart plug 48, mobile data on Wi-Fi 41 and SOS 67 trail. The "a number on your screen
 looks wrong / what does this icon mean" family keeps winning: at least 1 of every 3 Shorts is such a topic (the 12-31 day — dBm, 5G icon,
 airplane mode — is the model). Do not judge plane Wi-Fi (12-27, 6 views after ~10 h) before 12-30.
+**Simulated labs (daily review 2026-12-29):** 2027-01-01-01 shows "189 / 94.8 Mbits/sec" for an extender with the caption "real output · my lab",
+but the lab is network namespaces with one 200 Mbit/s htb standing in for a Wi-Fi radio (its review.md says so; the description half-says it).
+The output is real, the extender is not. When a lab models radio or hardware with netns/tc/a script, the terminal caption says what it is
+("simulated in my lab", "my lab model", "calculated") and the voice/description must not imply a real device was measured. Keep
+"real output · my lab" for real tools on real interfaces (dig, curl, iperf3 over a real link, ip, tcpdump).

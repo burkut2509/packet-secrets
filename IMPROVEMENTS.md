@@ -10,7 +10,18 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
+- [ ] PRIORITY 1 studio queue: 3 finished Shorts are in NO queue. Their Buffer posts failed (limit) and studio/plan.py dropped them
+  (its inventory must have counted the failed post as posted): packet 2026-12-28-01 "hotspot" (Buffer 6b2f0934, error 12-28 23:57),
+  office 2026-12-29-01 "reply by EOD" (Buffer 6b2dc7a4, error 12-29 12:41 UTC), nba 2027-01-02-03 "serbest atış" (Buffer 6b307fb7,
+  error 12-28 22:14 UTC). Append them to studio/queue.json at the END of each channel's queue (next free slot of that channel's
+  SLOTS after its last entry; never move an entry that is already `done`), and make plan.py treat a post with status `error` as
+  not posted. Do not touch the Buffer posts. (daily review 2026-12-29)
+- [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
+  2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
+  12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
+  `count: false` the default (final value at once + a short pulse), keep count-up only with an explicit `count: true` and <= 0.5 s,
+  never in scene 1. Rule added to nba/RUNBOOK.md meanwhile.
+- [ ] PRIORITY 3 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
   12-26 and 12-29 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px
   ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
   it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
@@ -20,7 +31,9 @@ long-term investments that are specific to it.
   three 12-31 renders (floor ~35%; laptop "QUIET ZONE", "NOISE: 92 dB", "SIGN GONE", "BOSS: SOUP" ~40 px; whiteboard "KETTLE RULES" ~36 px). Again in all three 2027-01-01 renders (floor ~30% of every frame; laptop "1:1 BOSS MON-FRI", "TOPICS: EVERYTHING",
   "SIZE: 6 INCHES", "DESK: MINE!" ~40 px; it is the punchline text in 01-01-02 and 01-01-03). Note: JOTF has the most views of the
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
-- [ ] PRIORITY 2 packet + nba long static beats on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
+  Again in all three 2027-01-02 renders (floor ~30-35%; laptop "PAYDAY = HOLIDAY", "BALANCE: $3.12", "PHONE ON CEILING FAN", "LABEL:
+  BUILDING" ~40 px - the last two are punchlines). Smallest useful fix still (a) + (b).
+- [ ] packet + nba long static beats (next after the 3 PRIORITY items) on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
   `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
@@ -31,8 +44,9 @@ long-term investments that are specific to it.
   `title` scene needs a big subject drawing (icon >= 40% of the band width) — in scope here.
   12-31 renders: 12-31-01 `journey` "WALK THROUGH YOUR HOME" ~24-38 s (only the signal tag moves, 4 rooms static), 12-31-02 4-row
   `list` ~25-38 s; nba 2027-01-04-01 hook `title` "0-2 GERİDE" ~0-7.8 s (one line + subtitle, lower 2/3 empty) and 01-03-01
-  "YİNE TAKAS" ~24-29 s.
-- [ ] PRIORITY 3 packet terminal: (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
+  "YİNE TAKAS" ~24-29 s. 2027-01-05-02 `title` "NBA'CİLER YASAK" ~8 s static (its review.md "accepted" it); 2027-01-05-01 "ALL-NBA üçüncü
+  takım" one line in the top third.
+- [ ] packet terminal (next after long static beats): (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
   colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
   `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
   is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
@@ -41,13 +55,10 @@ long-term investments that are specific to it.
   (3)+(4) again in every 12-28 Short: 12-28-01 TTL lab (4 rows, ~15-26 s), 12-28-02 curl (3 rows, ~4-11 s), 12-28-03 psk.py (4 rows,
   ~24-35 s) all sit in the top fifth of the band with ~2/3 empty below; the terminal is now the weakest-looking packet scene.
   Again in 12-31-01: the HOOK is a 2-row terminal ("-67 dBm = 0.0000002 mW") in the top fifth at 0.3 s, ~3/4 of the frame empty, and
-  the 5-row "THE REAL NUMBERS" terminal ~12-20 s fills only the upper third. Smallest useful fix: (4) centre + scale up short terminals.
+  the 5-row "THE REAL NUMBERS" terminal ~12-20 s fills only the upper third. Again 2027-01-01-01 (hook iperf3 4 rows in the top third,
+  lower half empty at 0.3 s), 01-01-02 band.py and 01-01-03 hop.py (4 rows, ~2/3 of the band empty). Smallest useful fix: (4) centre + scale up short terminals.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
-- [ ] nba `stat` count-up shows false in-between values long enough to read: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
-  12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. A paused or muted viewer
-  reads a wrong fact. Make the count-up <= 0.5 s, or show the final value at once and pulse it (`count: false` is already possible
-  per row; the night studio may simply make it the default for values > 99).
 - [ ] packet: forced upper-case breaks technical names: compare heads "IPV4/IPV6" (12-15-01), "SNMPV2C/SNMPV3" (12-16-03), caption
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
   per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS",
@@ -64,6 +75,16 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-29 (daily review) watched the new renders packet 2027-01-01, office 2027-01-02, nba 2027-01-05 (11 frames each) and
+  fact-checked them: packet 01-01 (single-radio repeater halves throughput; ch 6 = 2437 MHz, 36 = 5180, 149 = 5745; classic Bluetooth
+  79 x 1 MHz 2402-2480 MHz, 1600 hops/s, Wi-Fi ch 6 covers 21 of them), nba 01-05 (Petrović 112 pts for Cibona 1985, 60th pick 1986,
+  7.6 ppg first Portland year, 22.3 ppg Nets 1992-93, All-NBA 3rd team 1993, died 7 June 1993 at 28, no. 3 retired; FIBA April 1989
+  vote 56-13 with the US against, Seoul 1988 bronze after 82-76 to the USSR, Barcelona 8-0 and 117-85 final; Stockton 15,806 ast,
+  3,265 stl, 9 straight assist titles, 1,504 games, all games in 17 of 19 seasons): nothing wrong. Problems: nba 01-05-02 hook frame
+  shows count-up values 18/2 instead of 56/13 (count-up item -> PRIORITY 2); packet 01-01-01 calls a netns/htb simulation of an
+  extender "real output · my lab" (rule added to RUNBOOK.md). Posting moved from Buffer to YouTube Studio (studio/queue.json);
+  Buffer now has no scheduled post and 3 failed ones (packet 12-28, nba 12-28, office 12-29) that are in no queue (new PRIORITY 1).
+  All 9 review.md files list Watch 1/2/3 (all 3 packet stopped after Watch 1: "not needed").
 - [x] 2026-12-28 (daily review) watched the new renders packet 12-31, office 2027-01-01, nba 2027-01-03 + 01-04 (10 frames each) and
   fact-checked them: packet 12-31 (-67 dBm = 2e-7 mW, +20 dBm = 100 mW, 3 dB ~ half / 10 dB = tenth; 5G UC / UW / 5G+ = mid-band/mmWave,
   "5G" icon over an LTE-anchored link; airplane mode: cellular off, Wi-Fi/Bluetooth may go back on, GPS only receives), nba 01-03 (Dončić:

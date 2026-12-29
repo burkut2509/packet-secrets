@@ -82,3 +82,6 @@ filler. The first frame must show what the hook is about (the person as a `playe
 post and engagement 0.22-0.45%, with options named in the question and the description. Keep the question cards; make the ask a real
 disagreement with a reason ("Hangisi daha büyük hata: Hawks 2018 mi, Dallas 2025 mi?" in 2027-01-03-01 is the model) rather than a
 "best ever" poll (en iyi pivot / üçlükçü / oyun kurucu were 3 of the last 7). Re-check when the card Shorts (rendered from 12-27) have posted.
+**No count-up on the hook (daily review 2026-12-29):** 2027-01-05-02 opens on "18 evet oyu / 2 hayır oyu" at 0.3 s while the real vote was
+56-13: the `stat` count-up shows wrong numbers on the frame a swiping viewer judges. Until nba/render.py changes the default
+(/IMPROVEMENTS.md PRIORITY 2), set `"count": false` on every row of scene 1 and on every value > 99, and check the 0.3 s frame (not only 0.8 s).
