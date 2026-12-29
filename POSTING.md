@@ -1,5 +1,19 @@
 # Posting times & titles (all channels) — Kutay delegated both to the daily runs
 
+## CURRENT RULE (2026-12-29, Kutay) — READ FIRST, overrides every Buffer rule below
+Shorts are now scheduled directly in YouTube Studio, 3 per channel per day (never more), from `studio/queue.json`
+(`done` = YouTube video ID; empty = still to upload). The calendar is already full:
+Packet Secrets 30 Dec -> 13 Jan, nba1o1 30 Dec -> 17 Jan, Just One Tiny Fix 30 Dec -> 13 Jan.
+- Do NOT create scheduled Buffer posts for Shorts: they would be a 4th post that day. Do not publish old Buffer drafts:
+  almost all of them are already scheduled in Studio (double upload).
+- A new Short: render, QA and commit it as usual, then list it under "New Shorts for Studio" below. The Studio session
+  uploads it after the current calendar ends.
+- Times (TR): packet 20:30, 23:00, 01:30 - jotf 16:00, 20:15, 01:15 - nba 13:00, 18:30, 22:30.
+- Before choosing a topic, check the titles in studio/queue.json as well: they are all used.
+
+### New Shorts for Studio
+(format: `- <channel> · <episode id> · <title> · <path to mp4 in repo>`)
+
 ## Posting windows (Europe/Belgrade time). Pick ONE random minute inside each window, different every day.
 Keep ≥ 3 h between a channel's posts; never reuse yesterday's exact minutes.
 
