@@ -1,0 +1,2 @@
+nc: connect to 192.168.1.20 port 22 (tcp) timed out: Operation now in progress
+nc: connect to 192.168.1.20 port 5432 (tcp) timed out: Operation now in progress

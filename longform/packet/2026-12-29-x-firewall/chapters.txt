@@ -1,0 +1,8 @@
+0:00 Intro
+0:23 The lab
+1:07 What is open?
+2:04 An allow list
+3:02 The classic mistake
+4:29 The stateful fix
+6:08 Drop or reject?
+6:38 The engineer's checklist

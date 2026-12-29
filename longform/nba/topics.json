@@ -42,14 +42,13 @@
    "id": "hedo",
    "date": "2026-12-28",
    "title": "Hidayet Türkoğlu: Türk Basketbolunun NBA Hikâyesi"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "jordan",
-   "title": "Michael Jordan: altı final, altı yüzük",
    "date": "2026-12-29",
-   "task": "extra night run"
+   "title": "Michael Jordan: Altı Final, Altı Yüzük",
+   "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

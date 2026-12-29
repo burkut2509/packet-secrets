@@ -1,0 +1,1281 @@
+{
+ "channel": "nba",
+ "title": "Michael Jordan: Altı Final, Altı Yüzük",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "thumb": {
+  "kicker": "EFSANELER",
+  "title": "MICHAEL<br>JORDAN",
+  "sub": "nba1o1",
+  "right": "6 FİNAL\n6 YÜZÜK\n6 FINALS MVP\n32.292 SAYI",
+  "rfont": "Anton",
+  "rsize": 78,
+  "size": 120
+ },
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/michael-jordan",
+  "https://sports.yahoo.com/60-michael-jordan-facts-basketball-061301248.html",
+  "https://www.wikiwand.com/en/articles/Career_achievements_of_Michael_Jordan",
+  "https://www.encyclopedia.com/people/sports-and-games/sports-biographies/michael-jeffrey-jordan",
+  "https://www.nba.com/news/history-finals-moments-jordan-flu-game-1997",
+  "https://www.thescore.com/news/778745",
+  "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998",
+  "https://www.espn.com/blog/chicago-bulls/post/_/id/14392/happy-anniversary-mjs-final-bulls-shot",
+  "https://www.wikiwand.com/en/articles/The_Last_Shot_(basketball)",
+  "https://www.si.com/nba/2015/05/07/michael-jordan-craig-ehlo-shot",
+  "https://www.wikiwand.com/en/The_Shot",
+  "https://thescore.com/nba/news/1022442",
+  "https://www.nba.com/history/season-recap/1990-91",
+  "https://www.chipublib.org/1991-chicago-bulls-won-nba-championship",
+  "https://www.si.com/nba/bulls/old-school/god-disguised-as-michael-jordan-was-the-only-explanation-for-a-historic-performance",
+  "https://andscape.com/features/the-day-larry-bird-said-its-just-god-disguised-as-michael-jordan/",
+  "https://pr.nba.com/nba-unveils-the-michael-jordan-trophy-to-be-awarded-to-the-kia-nba-most-valuable-player",
+  "https://www.washingtontimes.com/news/2022/dec/13/nba-rebrands-renames-its-mvp-award-after-michael-j/"
+ ],
+ "segments": [
+  {
+   "say": "Altı kez NBA finaline çıktı ve altısını da kazandı.",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "MICHAEL<br>JORDAN",
+    "sub": "Altı final, altı yüzük"
+   }
+  },
+  {
+   "say": "Üstelik altı finalin altısında da, finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "stats",
+    "head": "NBA FİNALLERİ",
+    "items": [
+     {
+      "v": "6",
+      "l": "final"
+     },
+     {
+      "v": "6",
+      "l": "şampiyonluk"
+     },
+     {
+      "v": "6",
+      "l": "Finals MVP"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu video, birçok kişiye göre gelmiş geçmiş en iyi basketbolcu olan Michael Jordan'ın hikâyesi.",
+   "card": {
+    "k": "player",
+    "head": "EFSANELER",
+    "name": "Michael Jordan",
+    "surname": "JORDAN",
+    "num": "23",
+    "team": "CHI",
+    "c1": "#CE1141",
+    "c2": "#FFFFFF",
+    "skin": "dark",
+    "sub": "1963, Brooklyn · Shooting guard"
+   }
+  },
+  {
+   "say": "Beş MVP ödülü, on sayı krallığı ve kariyeri boyunca maç başına 30,1 sayı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER",
+    "items": [
+     {
+      "v": "5",
+      "l": "MVP"
+     },
+     {
+      "v": "10",
+      "l": "sayı krallığı"
+     },
+     {
+      "v": "30,1",
+      "l": "sayı / maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama bu hikâye, bir lise takımına seçilmeyen bir çocukla başlıyor.",
+   "card": {
+    "k": "big",
+    "head": "BAŞLANGIÇ",
+    "big": "SEÇİLMEYEN ÇOCUK"
+   }
+  },
+  {
+   "say": "Peki kadroya bile alınmayan bir lise öğrencisi, nasıl basketbolun en büyük ismi oldu? Hikâyeye en baştan başlayalım.",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "NASIL?"
+   }
+  },
+  {
+   "say": "Birinci bölüm: Brooklyn'den North Carolina'ya.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "BROOKLYN'DEN<br>NORTH CAROLINA'YA"
+   }
+  },
+  {
+   "say": "Michael Jordan, 17 Şubat 1963'te New York'un Brooklyn semtinde doğdu.",
+   "card": {
+    "k": "big",
+    "head": "DOĞUM",
+    "big": "17 ŞUBAT 1963",
+    "sub": "Brooklyn, New York"
+   }
+  },
+  {
+   "say": "Birkaç yıl sonra ailesiyle birlikte Kuzey Karolina'daki Wilmington şehrine taşındı.",
+   "card": {
+    "k": "big",
+    "head": "ÇOCUKLUK",
+    "big": "WILMINGTON",
+    "sub": "Kuzey Karolina"
+   }
+  },
+  {
+   "say": "Burada Laney Lisesi'ne gitti ve bir yıl, okulun A takımına seçilmedi.",
+   "card": {
+    "k": "big",
+    "head": "LANEY LİSESİ",
+    "big": "A TAKIMINA<br>SEÇİLMEDİ"
+   }
+  },
+  {
+   "say": "Geleceğin en büyük yıldızı, o gün kadronun dışında kalmıştı.",
+   "card": {
+    "k": "big",
+    "head": "O GÜN",
+    "big": "KADRO DIŞI"
+   }
+  },
+  {
+   "say": "Ama pes etmedi, çalışmaya devam etti ve sonunda North Carolina Üniversitesi'ne gitti.",
+   "card": {
+    "k": "big",
+    "head": "ÜNİVERSİTE",
+    "big": "NORTH CAROLINA",
+    "sub": "Tar Heels"
+   }
+  },
+  {
+   "say": "Henüz birinci sınıftayken, bin dokuz yüz seksen iki finalinde Georgetown ile karşılaştılar.",
+   "card": {
+    "k": "big",
+    "head": "1982 NCAA FİNALİ",
+    "big": "NORTH CAROLINA<br>– GEORGETOWN"
+   }
+  },
+  {
+   "say": "Maçın bitmesine on sekiz saniye kala, şutu o attı.",
+   "card": {
+    "k": "stats",
+    "head": "SON SANİYELER",
+    "items": [
+     {
+      "v": "18",
+      "l": "saniye kala"
+     },
+     {
+      "v": "1",
+      "l": "şut"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Top filelere gitti ve North Carolina, maçı altmış üçe altmış iki kazanarak şampiyon oldu.",
+   "card": {
+    "k": "stats",
+    "head": "SONUÇ",
+    "items": [
+     {
+      "v": "63-62",
+      "l": "galibiyet"
+     },
+     {
+      "v": "1982",
+      "l": "NCAA şampiyonu"
+     }
+    ],
+    "count": false
+   },
+   "show": "Top filelere gitti ve North Carolina, maçı 63-62 kazanarak şampiyon oldu."
+  },
+  {
+   "say": "Jordan o sırada sadece on dokuz yaşındaydı.",
+   "card": {
+    "k": "big",
+    "head": "YAŞ",
+    "big": "19"
+   }
+  },
+  {
+   "say": "Kritik anda topu isteyen bir oyuncu, işte o gün doğmuştu.",
+   "card": {
+    "k": "big",
+    "head": "İLK İŞARET",
+    "big": "BÜYÜK MAÇ<br>OYUNCUSU"
+   }
+  },
+  {
+   "say": "İkinci bölüm: Chicago'ya gelen çaylak.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "CHICAGO'YA<br>GELEN ÇAYLAK"
+   }
+  },
+  {
+   "say": "Bin dokuz yüz seksen dört NBA draftında Chicago Bulls, Jordan'ı üçüncü sıradan seçti.",
+   "card": {
+    "k": "stats",
+    "head": "1984 NBA DRAFTI",
+    "items": [
+     {
+      "v": "1.",
+      "l": "tur"
+     },
+     {
+      "v": "3.",
+      "l": "sıra"
+     },
+     {
+      "v": "CHI",
+      "l": "Chicago Bulls"
+     }
+    ]
+   },
+   "show": "1984 NBA draftında Chicago Bulls, Jordan'ı 3. sıradan seçti."
+  },
+  {
+   "say": "Yani ondan önce iki oyuncu seçilmişti. Bu, sonradan en çok konuşulan draft kararlarından biri olacaktı.",
+   "card": {
+    "k": "big",
+    "head": "DRAFT",
+    "big": "3. SIRA"
+   }
+  },
+  {
+   "say": "Aynı yıl, henüz üniversite oyuncusuyken, Amerika ile olimpiyat altın madalyası kazandı.",
+   "card": {
+    "k": "big",
+    "head": "1984",
+    "big": "OLİMPİYAT ALTINI",
+    "sub": "üniversite oyuncusu olarak"
+   }
+  },
+  {
+   "say": "NBA'deki ilk sezonunda maç başına 28,2 sayı ve 6,5 ribauntla oynadı.",
+   "card": {
+    "k": "stats",
+    "head": "ÇAYLAK SEZONU · 1984-85",
+    "items": [
+     {
+      "v": "28,2",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "6,5",
+      "l": "ribaunt / maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sezon sonunda yılın çaylağı ödülünü kazandı.",
+   "card": {
+    "k": "big",
+    "head": "1984-85",
+    "big": "YILIN ÇAYLAĞI"
+   }
+  },
+  {
+   "say": "Havada asılı kalıyormuş gibi görünen smaçları, onu kısa sürede ligin en dikkat çeken oyuncularından biri yaptı.",
+   "card": {
+    "k": "big",
+    "head": "OYUN TARZI",
+    "big": "HAVADA ASILI"
+   }
+  },
+  {
+   "say": "Ama Bulls'un kadrosu, şampiyonluk için henüz çok uzaktı.",
+   "card": {
+    "k": "big",
+    "head": "BULLS",
+    "big": "HENÜZ HAZIR DEĞİL"
+   }
+  },
+  {
+   "say": "Jordan neredeyse her gece sayı atıyordu, ama tek bir oyuncunun yıldızlığı, pleyoflarda kazanmak için yetmiyordu.",
+   "card": {
+    "k": "big",
+    "head": "SORUN",
+    "big": "TEK BAŞINA<br>YETMİYOR"
+   }
+  },
+  {
+   "say": "20 Nisan 1986. Pleyofların ilk turu, rakip Larry Bird'lü Boston Celtics.",
+   "card": {
+    "k": "big",
+    "head": "20 NİSAN 1986",
+    "big": "BOSTON – CHICAGO",
+    "sub": "pleyof, ilk tur"
+   }
+  },
+  {
+   "say": "Jordan o maçta tek başına 63 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "TEK MAÇTA",
+    "items": [
+     {
+      "v": "63",
+      "l": "sayı"
+     },
+     {
+      "v": "2",
+      "l": "uzatma"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu, NBA pleyof tarihinin tek maçta en çok sayı rekoru olarak kayda geçti.",
+   "card": {
+    "k": "big",
+    "head": "REKOR",
+    "big": "PLEYOF REKORU",
+    "sub": "tek maçta 63 sayı"
+   }
+  },
+  {
+   "say": "Bulls maçı iki uzatmada kaybetti. Ama maçtan sonra Larry Bird'ün söylediği cümle hâlâ hatırlanıyor:",
+   "card": {
+    "k": "big",
+    "head": "LARRY BIRD",
+    "big": "MAÇTAN SONRA"
+   }
+  },
+  {
+   "say": "Bu, Michael Jordan kılığına girmiş Tanrı'ydı.",
+   "card": {
+    "k": "big",
+    "head": "LARRY BIRD",
+    "big": "\"MICHAEL JORDAN<br>KILIĞINDA TANRI\""
+   }
+  },
+  {
+   "say": "Jordan bin dokuz yüz seksen yedi seksen sekiz sezonunda ilk MVP ödülünü kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "1987-88",
+    "items": [
+     {
+      "v": "MVP",
+      "l": "normal sezon"
+     },
+     {
+      "v": "1.",
+      "l": "MVP ödülü"
+     }
+    ]
+   },
+   "show": "Jordan 1987-88 sezonunda ilk MVP ödülünü kazandı."
+  },
+  {
+   "say": "Aynı sezon yılın savunma oyuncusu da seçildi.",
+   "card": {
+    "k": "compare",
+    "head": "1987-88 · AYNI SEZON",
+    "a": {
+     "t": "HÜCUM",
+     "lines": [
+      "Ligin MVP'si",
+      "Sayı kralı"
+     ]
+    },
+    "b": {
+     "t": "SAVUNMA",
+     "lines": [
+      "Yılın savunma oyuncusu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yani ligin en iyi hücumcusu, aynı zamanda en iyi savunmacısı olarak da ödüllendirilmişti.",
+   "card": {
+    "k": "big",
+    "head": "İKİSİ BİRDEN",
+    "big": "HÜCUM + SAVUNMA"
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: O şut ve ilk üçleme.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "O ŞUT VE<br>İLK ÜÇLEME"
+   }
+  },
+  {
+   "say": "7 Mayıs 1989, Cleveland. Pleyofların ilk turunda seri, beşinci ve son maça kalmıştı.",
+   "card": {
+    "k": "big",
+    "head": "7 MAYIS 1989",
+    "big": "CLEVELAND – CHICAGO",
+    "sub": "ilk tur, 5. ve son maç"
+   }
+  },
+  {
+   "say": "Cleveland bir sayı öndeydi ve maçın bitmesine sadece üç saniye vardı.",
+   "card": {
+    "k": "stats",
+    "head": "SON SANİYELER",
+    "items": [
+     {
+      "v": "3",
+      "l": "saniye"
+     },
+     {
+      "v": "-1",
+      "l": "Bulls geride"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Jordan topu aldı, Craig Ehlo'nun önünde yükseldi ve son saniyede şutu soktu.",
+   "card": {
+    "k": "big",
+    "head": "SON SANİYE",
+    "big": "JORDAN – EHLO"
+   }
+  },
+  {
+   "say": "Bulls maçı yüz bire yüz kazandı. Jordan o gece 44 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "SONUÇ",
+    "items": [
+     {
+      "v": "101-100",
+      "l": "Bulls galibiyeti"
+     },
+     {
+      "v": "44",
+      "l": "Jordan'ın sayısı"
+     }
+    ]
+   },
+   "show": "Bulls maçı 101-100 kazandı. Jordan o gece 44 sayı attı."
+  },
+  {
+   "say": "Bu basket bugün sadece The Shot, yani O Şut diye anılıyor.",
+   "card": {
+    "k": "big",
+    "head": "TARİHE GEÇTİ",
+    "big": "\"THE SHOT\"",
+    "sub": "O Şut"
+   }
+  },
+  {
+   "say": "İki yıl sonra, bin dokuz yüz doksan birde, Bulls ilk kez NBA finaline çıktı.",
+   "card": {
+    "k": "big",
+    "head": "1991",
+    "big": "İLK FİNAL"
+   },
+   "show": "İki yıl sonra, 1991'de, Bulls ilk kez NBA finaline çıktı."
+  },
+  {
+   "say": "Rakip, Magic Johnson'lı Los Angeles Lakers'tı.",
+   "card": {
+    "k": "compare",
+    "head": "1991 NBA FİNALİ",
+    "a": {
+     "t": "BULLS",
+     "lines": [
+      "Michael Jordan",
+      "ilk finali"
+     ]
+    },
+    "b": {
+     "t": "LAKERS",
+     "lines": [
+      "Magic Johnson",
+      "tecrübeli şampiyon"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Bulls seriyi dörde bir kazandı ve Jordan, finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "stats",
+    "head": "1991 FİNALİ",
+    "items": [
+     {
+      "v": "4-1",
+      "l": "seri"
+     },
+     {
+      "v": "MVP",
+      "l": "Finals MVP: Jordan"
+     }
+    ]
+   },
+   "show": "Bulls seriyi 4-1 kazandı ve Jordan, finallerin en değerli oyuncusu seçildi."
+  },
+  {
+   "say": "O sezon normal sezonun MVP'si de oydu.",
+   "card": {
+    "k": "big",
+    "head": "1990-91",
+    "big": "ÇİFTE MVP",
+    "sub": "normal sezon + finaller"
+   }
+  },
+  {
+   "say": "Yıllarca bireysel başarılarıyla konuşulan Jordan, sonunda takımıyla birlikte zirveye çıkmıştı.",
+   "card": {
+    "k": "big",
+    "head": "1991",
+    "big": "ZİRVE"
+   }
+  },
+  {
+   "say": "Sonraki iki sezonda da şampiyonluk yine Chicago'ya gitti.",
+   "card": {
+    "k": "timeline",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991",
+      "t": "1. yüzük"
+     },
+     {
+      "y": "1992",
+      "t": "2. yüzük"
+     },
+     {
+      "y": "1993",
+      "t": "3. yüzük"
+     },
+     {
+      "y": "1996",
+      "t": "4. yüzük"
+     },
+     {
+      "y": "1997",
+      "t": "5. yüzük"
+     },
+     {
+      "y": "1998",
+      "t": "6. yüzük"
+     }
+    ],
+    "on": 3
+   },
+   "show": "Sonraki iki sezonda da (1992, 1993) şampiyonluk yine Chicago'ya gitti."
+  },
+  {
+   "say": "Böylece art arda üç şampiyonluk geldi ve her finalde en değerli oyuncu yine Jordan oldu.",
+   "card": {
+    "k": "stats",
+    "head": "İLK ÜÇLEME",
+    "items": [
+     {
+      "v": "3",
+      "l": "şampiyonluk"
+     },
+     {
+      "v": "3",
+      "l": "Finals MVP"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Chicago Bulls artık ligin en çok konuşulan takımıydı ve Jordan, kariyerinin tam ortasındaydı.",
+   "card": {
+    "k": "big",
+    "head": "1993",
+    "big": "LİGİN ZİRVESİ"
+   }
+  },
+  {
+   "say": "Bu arada doksan iki yazında, Barselona'da Rüya Takım'la ikinci olimpiyat altınını da kazandı.",
+   "card": {
+    "k": "big",
+    "head": "BARSELONA 1992",
+    "big": "RÜYA TAKIM",
+    "sub": "ikinci olimpiyat altını"
+   },
+   "show": "Bu arada 1992 yazında, Barselona'da Rüya Takım'la ikinci olimpiyat altınını da kazandı."
+  },
+  {
+   "say": "Ve doksan üçte, otuz yaşındayken, herkesi şaşırtan bir karar verdi: basketbolu bıraktı.",
+   "card": {
+    "k": "big",
+    "head": "1993",
+    "big": "VEDA",
+    "sub": "30 yaşında"
+   },
+   "show": "Ve 1993'te, 30 yaşındayken, herkesi şaşırtan bir karar verdi: basketbolu bıraktı."
+  },
+  {
+   "say": "Dördüncü bölüm: Beyzbol ve büyük dönüş.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "BEYZBOL VE<br>BÜYÜK DÖNÜŞ"
+   }
+  },
+  {
+   "say": "Doksan dörtte, dünyanın en iyi basketbolcusu bambaşka bir spora geçti: beyzbol.",
+   "card": {
+    "k": "big",
+    "head": "1994",
+    "big": "BEYZBOL"
+   },
+   "show": "1994'te, dünyanın en iyi basketbolcusu bambaşka bir spora geçti: beyzbol."
+  },
+  {
+   "say": "Chicago White Sox'un alt lig takımı Birmingham Barons'ta oynadı.",
+   "card": {
+    "k": "big",
+    "head": "ALT LİG",
+    "big": "BIRMINGHAM BARONS",
+    "sub": "Chicago White Sox'un alt lig takımı"
+   }
+  },
+  {
+   "say": "Basketbol dünyası, en büyük yıldızını bir beyzbol sahasında, sopayla görmeye alışmaya çalışıyordu.",
+   "card": {
+    "k": "big",
+    "head": "ŞAŞKINLIK",
+    "big": "SOPA ELİNDE"
+   }
+  },
+  {
+   "say": "Tek sezonunda vuruş ortalaması sıfır virgül iki yüz ikide kaldı.",
+   "card": {
+    "k": "stats",
+    "head": "BEYZBOL · 1994",
+    "items": [
+     {
+      "v": ".202",
+      "l": "vuruş ortalaması"
+     },
+     {
+      "v": "1",
+      "l": "sezon"
+     }
+    ]
+   },
+   "show": "Tek sezonunda vuruş ortalaması .202'de kaldı."
+  },
+  {
+   "say": "Yani beyzbolda bir yıldız olamadı. Ve Chicago, onu sahada çok özlüyordu.",
+   "card": {
+    "k": "big",
+    "head": "SONUÇ",
+    "big": "YILDIZ OLAMADI"
+   }
+  },
+  {
+   "say": "Doksan beş baharında, sezonun bitmesine on yedi maç kala, kısa bir açıklama geldi: Ben döndüm.",
+   "card": {
+    "k": "big",
+    "head": "1995",
+    "big": "\"I'M BACK\"",
+    "sub": "Ben döndüm"
+   },
+   "show": "1995 baharında, sezonun bitmesine 17 maç kala, kısa bir açıklama geldi: \"I'm back\", yani ben döndüm."
+  },
+  {
+   "say": "Jordan, Bulls'a geri dönmüştü. Ama o sezon şampiyonluk gelmedi.",
+   "card": {
+    "k": "big",
+    "head": "1994-95",
+    "big": "DÖNÜŞ",
+    "sub": "ama şampiyonluk yok"
+   }
+  },
+  {
+   "say": "Ama asıl büyük sezon, hemen ardından gelecekti.",
+   "card": {
+    "k": "big",
+    "head": "SIRADAKİ SEZON",
+    "big": "TARİH YAZILACAK"
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Yetmiş iki galibiyet ve ikinci üçleme.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "72 GALİBİYET VE<br>İKİNCİ ÜÇLEME"
+   }
+  },
+  {
+   "say": "Doksan beş doksan altı sezonunda Bulls, normal sezonu 72 galibiyet ve 10 yenilgiyle bitirdi.",
+   "card": {
+    "k": "stats",
+    "head": "1995-96 BULLS",
+    "items": [
+     {
+      "v": "72",
+      "l": "galibiyet"
+     },
+     {
+      "v": "10",
+      "l": "yenilgi"
+     }
+    ]
+   },
+   "show": "1995-96 sezonunda Bulls, normal sezonu 72 galibiyet ve 10 yenilgiyle bitirdi."
+  },
+  {
+   "say": "Bu, o güne kadar NBA tarihinin en iyi normal sezon derecesiydi.",
+   "card": {
+    "k": "big",
+    "head": "O GÜNE KADAR",
+    "big": "LİG REKORU",
+    "sub": "72-10"
+   }
+  },
+  {
+   "say": "Jordan o sezon normal sezonun MVP'si, All-Star maçının MVP'si ve finallerin MVP'si oldu.",
+   "card": {
+    "k": "bullets",
+    "head": "1995-96 · ÜÇ ÖDÜL",
+    "items": [
+     "Normal sezon MVP",
+     "All-Star MVP",
+     "Finals MVP"
+    ]
+   }
+  },
+  {
+   "say": "Yanında Scottie Pippen ve Dennis Rodman vardı. Takımın koçu ise Phil Jackson'dı.",
+   "card": {
+    "k": "bullets",
+    "head": "1995-96 BULLS",
+    "items": [
+     "Scottie Pippen",
+     "Dennis Rodman",
+     "Koç: Phil Jackson"
+    ]
+   }
+  },
+  {
+   "say": "Rodman ribauntları topluyor, Pippen savunmada rakibin en iyi oyuncusunu takip ediyor, Jordan ise skoru taşıyordu.",
+   "card": {
+    "k": "bullets",
+    "head": "ROL DAĞILIMI",
+    "items": [
+     "Rodman: ribaunt",
+     "Pippen: savunma",
+     "Jordan: skor"
+    ]
+   }
+  },
+  {
+   "say": "Böylece dördüncü şampiyonluk geldi.",
+   "card": {
+    "k": "timeline",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991",
+      "t": "1. yüzük"
+     },
+     {
+      "y": "1992",
+      "t": "2. yüzük"
+     },
+     {
+      "y": "1993",
+      "t": "3. yüzük"
+     },
+     {
+      "y": "1996",
+      "t": "4. yüzük"
+     },
+     {
+      "y": "1997",
+      "t": "5. yüzük"
+     },
+     {
+      "y": "1998",
+      "t": "6. yüzük"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Doksan yedi finalinde rakip, Karl Malone'lu Utah Jazz'dı.",
+   "card": {
+    "k": "big",
+    "head": "1997 NBA FİNALİ",
+    "big": "BULLS – JAZZ"
+   },
+   "show": "1997 finalinde rakip, Karl Malone'lu Utah Jazz'dı."
+  },
+  {
+   "say": "Seri iki iki eşitken oynanan beşinci maçtan önce Jordan hastaydı.",
+   "card": {
+    "k": "stats",
+    "head": "1997 FİNALİ",
+    "items": [
+     {
+      "v": "2-2",
+      "l": "seri"
+     },
+     {
+      "v": "5.",
+      "l": "maç"
+     }
+    ]
+   },
+   "show": "Seri 2-2 eşitken oynanan beşinci maçtan önce Jordan hastaydı."
+  },
+  {
+   "say": "Buna rağmen sahaya çıktı, 38 sayı attı ve Bulls maçı kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "5. MAÇ",
+    "items": [
+     {
+      "v": "38",
+      "l": "sayı"
+     },
+     {
+      "v": "1",
+      "l": "galibiyet"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu maç tarihe Flu Game, yani Grip Maçı olarak geçti.",
+   "card": {
+    "k": "big",
+    "head": "TARİHE GEÇTİ",
+    "big": "\"FLU GAME\"",
+    "sub": "Grip Maçı"
+   }
+  },
+  {
+   "say": "Bulls altıncı maçı da kazandı ve beşinci şampiyonluğunu aldı.",
+   "card": {
+    "k": "timeline",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991",
+      "t": "1. yüzük"
+     },
+     {
+      "y": "1992",
+      "t": "2. yüzük"
+     },
+     {
+      "y": "1993",
+      "t": "3. yüzük"
+     },
+     {
+      "y": "1996",
+      "t": "4. yüzük"
+     },
+     {
+      "y": "1997",
+      "t": "5. yüzük"
+     },
+     {
+      "y": "1998",
+      "t": "6. yüzük"
+     }
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Son şut.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "SON<br>ŞUT"
+   }
+  },
+  {
+   "say": "Doksan sekiz finali de yine Utah Jazz'a karşı oynandı.",
+   "card": {
+    "k": "big",
+    "head": "1998 NBA FİNALİ",
+    "big": "YİNE JAZZ"
+   },
+   "show": "1998 finali de yine Utah Jazz'a karşı oynandı."
+  },
+  {
+   "say": "Altıncı maç, on dört Haziran doksan sekiz. Utah, son saniyelere bir sayı önde girdi.",
+   "card": {
+    "k": "big",
+    "head": "14 HAZİRAN 1998",
+    "big": "6. MAÇ",
+    "sub": "Jazz bir sayı önde"
+   },
+   "show": "Altıncı maç, 14 Haziran 1998. Utah, son saniyelere bir sayı önde girdi."
+  },
+  {
+   "say": "Jordan önce savunmada Karl Malone'un elinden topu çaldı.",
+   "card": {
+    "k": "big",
+    "head": "SAVUNMA",
+    "big": "TOP ÇALMA",
+    "sub": "Karl Malone"
+   }
+  },
+  {
+   "say": "Sonra topu karşı tarafa taşıdı ve maçın bitmesine 5,2 saniye kala şutunu attı.",
+   "card": {
+    "k": "stats",
+    "head": "SON ŞUT",
+    "items": [
+     {
+      "v": "5,2",
+      "l": "saniye kala"
+     },
+     {
+      "v": "2",
+      "l": "sayı"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Skor seksen yediye seksen altı oldu. Bulls altıncı şampiyonluğunu kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "SONUÇ",
+    "items": [
+     {
+      "v": "87-86",
+      "l": "Bulls galibiyeti"
+     },
+     {
+      "v": "6.",
+      "l": "şampiyonluk"
+     }
+    ]
+   },
+   "show": "Skor 87-86 oldu. Bulls altıncı şampiyonluğunu kazandı."
+  },
+  {
+   "say": "Jordan o maçta 45 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "6. MAÇ",
+    "items": [
+     {
+      "v": "45",
+      "l": "sayı"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve yine finallerin en değerli oyuncusu seçildi. Altı finalde, altı ödül.",
+   "card": {
+    "k": "timeline",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991",
+      "t": "1. yüzük"
+     },
+     {
+      "y": "1992",
+      "t": "2. yüzük"
+     },
+     {
+      "y": "1993",
+      "t": "3. yüzük"
+     },
+     {
+      "y": "1996",
+      "t": "4. yüzük"
+     },
+     {
+      "y": "1997",
+      "t": "5. yüzük"
+     },
+     {
+      "y": "1998",
+      "t": "6. yüzük"
+     }
+    ],
+    "on": 6
+   }
+  },
+  {
+   "say": "Bulls, ikinci kez üç yıl üst üste şampiyon olmuştu. İkinci üçleme de tamamlanmıştı.",
+   "card": {
+    "k": "stats",
+    "head": "İKİNCİ ÜÇLEME",
+    "items": [
+     {
+      "v": "1996",
+      "l": "4. yüzük"
+     },
+     {
+      "v": "1997",
+      "l": "5. yüzük"
+     },
+     {
+      "v": "1998",
+      "l": "6. yüzük"
+     }
+    ],
+    "count": false
+   }
+  },
+  {
+   "say": "Bu şut, Jordan'ın Bulls formasıyla attığı son şut oldu.",
+   "card": {
+    "k": "big",
+    "head": "BULLS'TA",
+    "big": "SON ŞUT"
+   }
+  },
+  {
+   "say": "Ama hikâye orada bitmedi. İki bin birde, bu kez Washington Wizards formasıyla bir kez daha döndü.",
+   "card": {
+    "k": "big",
+    "head": "2001",
+    "big": "WASHINGTON WIZARDS"
+   },
+   "show": "Ama hikâye orada bitmedi. 2001'de, bu kez Washington Wizards formasıyla bir kez daha döndü."
+  },
+  {
+   "say": "İki sezon oynadı ve iki bin üçte, kırk yaşında, basketbolu son kez bıraktı.",
+   "card": {
+    "k": "stats",
+    "head": "WIZARDS",
+    "items": [
+     {
+      "v": "2",
+      "l": "sezon"
+     },
+     {
+      "v": "40",
+      "l": "yaşında veda"
+     }
+    ]
+   },
+   "show": "İki sezon oynadı ve 2003'te, 40 yaşında, basketbolu son kez bıraktı."
+  },
+  {
+   "say": "Yedinci bölüm: Miras.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "MİRAS"
+   }
+  },
+  {
+   "say": "Michael Jordan normal sezonda toplam 32.292 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER",
+    "items": [
+     {
+      "v": "32.292",
+      "l": "sayı"
+     },
+     {
+      "v": "30,1",
+      "l": "sayı / maç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu sayılar tek başına bile etkileyici. Ama asıl fark, bu sayıların en büyük maçlarda, en kritik anlarda gelmesiydi.",
+   "card": {
+    "k": "big",
+    "head": "ASIL FARK",
+    "big": "KRİTİK ANLAR"
+   }
+  },
+  {
+   "say": "Maç başına 30,1 sayı ortalaması, NBA tarihinin en yüksek kariyer sayı ortalaması.",
+   "card": {
+    "k": "big",
+    "head": "SAYI ORTALAMASI",
+    "big": "30,1",
+    "sub": "NBA tarihinin en yüksek kariyer ortalaması"
+   }
+  },
+  {
+   "say": "On sayı krallığının yedisini üst üste kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "SAYI KRALLIĞI",
+    "items": [
+     {
+      "v": "10",
+      "l": "toplam"
+     },
+     {
+      "v": "7",
+      "l": "üst üste"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Beş kez normal sezonun MVP'si seçildi.",
+   "card": {
+    "k": "timeline",
+    "head": "MVP SEZONLARI",
+    "items": [
+     {
+      "y": "1988",
+      "t": "MVP"
+     },
+     {
+      "y": "1991",
+      "t": "MVP"
+     },
+     {
+      "y": "1992",
+      "t": "MVP"
+     },
+     {
+      "y": "1996",
+      "t": "MVP"
+     },
+     {
+      "y": "1998",
+      "t": "MVP"
+     }
+    ]
+   }
+  },
+  {
+   "say": "On dört kez All-Star oldu, iki olimpiyat altını kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "DAHA FAZLASI",
+    "items": [
+     {
+      "v": "14",
+      "l": "All-Star"
+     },
+     {
+      "v": "2",
+      "l": "olimpiyat altını"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin dokuzda Basketbol Onur Listesi'ne, yani Hall of Fame'e girdi.",
+   "card": {
+    "k": "big",
+    "head": "2009",
+    "big": "HALL OF FAME",
+    "sub": "Basketbol Onur Listesi"
+   },
+   "show": "2009'da Basketbol Onur Listesi'ne, yani Hall of Fame'e girdi."
+  },
+  {
+   "say": "İki bin yirmi ikide ise NBA, normal sezon MVP kupasına onun adını verdi: Michael Jordan Kupası.",
+   "card": {
+    "k": "big",
+    "head": "2022",
+    "big": "MICHAEL JORDAN<br>KUPASI",
+    "sub": "normal sezon MVP ödülü"
+   },
+   "show": "2022'de ise NBA, normal sezon MVP kupasına onun adını verdi: Michael Jordan Kupası."
+  },
+  {
+   "say": "Yani bugün MVP seçilen her oyuncu, eline Jordan'ın adını taşıyan bir kupa alıyor.",
+   "card": {
+    "k": "big",
+    "head": "BUGÜN",
+    "big": "HER MVP",
+    "sub": "Jordan'ın adını taşıyan kupayı alıyor"
+   }
+  },
+  {
+   "say": "Ama belki de en büyük mirası sayılar değil.",
+   "card": {
+    "k": "big",
+    "head": "MİRAS",
+    "big": "SAYILARIN ÖTESİ"
+   }
+  },
+  {
+   "say": "Kritik anda topu isteyen, son şutu atmaktan korkmayan oyuncu fikri, onunla bir ölçüye dönüştü.",
+   "card": {
+    "k": "bullets",
+    "head": "JORDAN STANDARDI",
+    "items": [
+     "Kritik anda topu iste",
+     "Son şuttan korkma",
+     "Finalde kazan"
+    ]
+   }
+  },
+  {
+   "say": "Bugün bir yıldız büyük bir maçı tek başına çevirdiğinde, ilk karşılaştırılan isim hâlâ o.",
+   "card": {
+    "k": "big",
+    "head": "BUGÜN BİLE",
+    "big": "İLK KIYAS: JORDAN"
+   }
+  },
+  {
+   "say": "Sence Jordan'ın en büyük anı hangisi: Cleveland'daki o şut mu, Grip Maçı mı, yoksa Utah'a karşı son şut mu? Yorumlara yaz.",
+   "card": {
+    "k": "bullets",
+    "head": "SENCE HANGİSİ?",
+    "items": [
+     "1989: The Shot",
+     "1997: Grip Maçı",
+     "1998: Son şut"
+    ]
+   },
+   "show": "Sence Jordan'ın en büyük anı hangisi: Cleveland'daki o şut mu (1989), Grip Maçı mı (1997), yoksa Utah'a karşı son şut mu (1998)? Yorumlara yaz."
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol.",
+   "card": {
+    "k": "big",
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}

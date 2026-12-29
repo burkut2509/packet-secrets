@@ -1,0 +1,5 @@
+Chain INPUT (policy DROP 12 packets, 748 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     0    --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    8   432 ACCEPT     6    --  *      *       192.168.1.0/24       0.0.0.0/0            tcp dpt:80
+    3   164 ACCEPT     6    --  *      *       192.168.1.10         0.0.0.0/0            tcp dpt:22
