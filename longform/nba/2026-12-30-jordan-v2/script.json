@@ -1,0 +1,1838 @@
+{
+ "channel": "nba",
+ "title": "Michael Jordan: Altı Final, Altı Yüzük",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "thumb": {
+  "kicker": "EFSANELER",
+  "title": "MICHAEL<br>JORDAN",
+  "sub": "nba1o1",
+  "right": "6 FİNAL\n6 YÜZÜK\n6 FINALS MVP\n32.292 SAYI",
+  "rfont": "Anton",
+  "rsize": 78,
+  "size": 120
+ },
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/michael-jordan",
+  "https://sports.yahoo.com/60-michael-jordan-facts-basketball-061301248.html",
+  "https://www.wikiwand.com/en/articles/Career_achievements_of_Michael_Jordan",
+  "https://www.encyclopedia.com/people/sports-and-games/sports-biographies/michael-jeffrey-jordan",
+  "https://www.nba.com/news/history-finals-moments-jordan-flu-game-1997",
+  "https://www.thescore.com/news/778745",
+  "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998",
+  "https://www.espn.com/blog/chicago-bulls/post/_/id/14392/happy-anniversary-mjs-final-bulls-shot",
+  "https://www.wikiwand.com/en/articles/The_Last_Shot_(basketball)",
+  "https://www.si.com/nba/2015/05/07/michael-jordan-craig-ehlo-shot",
+  "https://www.wikiwand.com/en/The_Shot",
+  "https://thescore.com/nba/news/1022442",
+  "https://www.nba.com/history/season-recap/1990-91",
+  "https://www.chipublib.org/1991-chicago-bulls-won-nba-championship",
+  "https://www.si.com/nba/bulls/old-school/god-disguised-as-michael-jordan-was-the-only-explanation-for-a-historic-performance",
+  "https://andscape.com/features/the-day-larry-bird-said-its-just-god-disguised-as-michael-jordan/",
+  "https://pr.nba.com/nba-unveils-the-michael-jordan-trophy-to-be-awarded-to-the-kia-nba-most-valuable-player",
+  "https://www.washingtontimes.com/news/2022/dec/13/nba-rebrands-renames-its-mvp-award-after-michael-j/"
+ ],
+ "segments": [
+  {
+   "say": "Altı kez NBA finaline çıktı ve altısını da kazandı.",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "MICHAEL<br>JORDAN",
+    "sub": "Altı final, altı yüzük",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Üstelik altı finalin altısında da, finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "trophies",
+    "head": "6 FİNAL · 6 ŞAMPİYONLUK · 6 FINALS MVP",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu video, birçok kişiye göre gelmiş geçmiş en iyi basketbolcu olan Michael Jordan'ın hikâyesi.",
+   "card": {
+    "k": "player",
+    "head": "EFSANELER",
+    "name": "Michael Jordan",
+    "surname": "JORDAN",
+    "num": "23",
+    "team": "CHI",
+    "c1": "#CE1141",
+    "c2": "#FFFFFF",
+    "skin": "dark",
+    "sub": "1963, Brooklyn · Shooting guard"
+   }
+  },
+  {
+   "say": "Beş MVP ödülü, on sayı krallığı ve kariyeri boyunca maç başına 30,1 sayı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER",
+    "items": [
+     {
+      "v": "5",
+      "l": "MVP"
+     },
+     {
+      "v": "10",
+      "l": "sayı krallığı"
+     },
+     {
+      "v": "30,1",
+      "l": "sayı / maç"
+     }
+    ],
+    "art": "star"
+   }
+  },
+  {
+   "say": "Ama bu hikâye, bir lise takımına seçilmeyen bir çocukla başlıyor.",
+   "card": {
+    "k": "bench",
+    "bg": "street",
+    "head": "BAŞLANGIÇ",
+    "big": "SEÇİLMEYEN<br>ÇOCUK",
+    "player": {
+     "team": "GEN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Peki kadroya bile alınmayan bir lise öğrencisi, nasıl basketbolun en büyük ismi oldu? Hikâyeye en baştan başlayalım.",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "NASIL?",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Birinci bölüm: Brooklyn'den North Carolina'ya.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "BROOKLYN'DEN<br>NORTH CAROLINA'YA",
+    "player": {
+     "team": "UNC",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Michael Jordan, 17 Şubat 1963'te New York'un Brooklyn semtinde doğdu.",
+   "card": {
+    "k": "big",
+    "head": "DOĞUM",
+    "big": "BROOKLYN",
+    "sub": "New York",
+    "art": {
+     "k": "calendar",
+     "m": "ŞUBAT",
+     "d": "17",
+     "y": "1963"
+    }
+   }
+  },
+  {
+   "say": "Birkaç yıl sonra ailesiyle birlikte Kuzey Karolina'daki Wilmington şehrine taşındı.",
+   "card": {
+    "k": "route",
+    "head": "ÇOCUKLUK",
+    "stops": [
+     {
+      "x": 1380,
+      "y": 430,
+      "t": "BROOKLYN",
+      "s": "New York"
+     },
+     {
+      "x": 560,
+      "y": 630,
+      "t": "WILMINGTON",
+      "s": "Kuzey Karolina"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Burada Laney Lisesi'ne gitti ve bir yıl, okulun A takımına seçilmedi.",
+   "card": {
+    "k": "bench",
+    "bg": "street",
+    "head": "LANEY LİSESİ",
+    "big": "A TAKIMINA<br>SEÇİLMEDİ",
+    "player": {
+     "team": "GEN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Geleceğin en büyük yıldızı, o gün kadronun dışında kalmıştı.",
+   "card": {
+    "k": "walk",
+    "bg": "street",
+    "away": true,
+    "head": "O GÜN",
+    "big": "KADRO DIŞI",
+    "player": {
+     "team": "GEN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Ama pes etmedi, çalışmaya devam etti ve sonunda North Carolina Üniversitesi'ne gitti.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "UNC",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "head": "ÜNİVERSİTE",
+    "big": "NORTH<br>CAROLINA",
+    "sub": "Tar Heels"
+   }
+  },
+  {
+   "say": "Henüz birinci sınıftayken, bin dokuz yüz seksen iki finalinde Georgetown ile karşılaştılar.",
+   "card": {
+    "k": "duel",
+    "head": "1982 NCAA FİNALİ",
+    "big": "NORTH<br>CAROLINA –<br>GEORGETOWN",
+    "size": 88,
+    "a": {
+     "team": "UNC",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "GTN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Maçın bitmesine on sekiz saniye kala, şutu o attı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "UNC",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GTN",
+     "skin": "dark"
+    },
+    "head": "SON SANİYELER",
+    "big": "18 SANİYE<br>KALA"
+   }
+  },
+  {
+   "say": "Top filelere gitti ve North Carolina, maçı altmış üçe altmış iki kazanarak şampiyon oldu.",
+   "card": {
+    "k": "cheer",
+    "head": "1982 NCAA FİNALİ",
+    "big": "63-62",
+    "size": 170,
+    "sub": "Şampiyon: North Carolina",
+    "players": [
+     {
+      "team": "UNC",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark"
+     }
+    ]
+   },
+   "show": "Top filelere gitti ve North Carolina, maçı 63-62 kazanarak şampiyon oldu."
+  },
+  {
+   "say": "Jordan o sırada sadece on dokuz yaşındaydı.",
+   "card": {
+    "k": "big",
+    "head": "YAŞ",
+    "big": "19",
+    "art": {
+     "k": "jersey",
+     "team": "UNC",
+     "name": "JORDAN",
+     "num": "23"
+    }
+   }
+  },
+  {
+   "say": "Kritik anda topu isteyen bir oyuncu, işte o gün doğmuştu.",
+   "card": {
+    "k": "big",
+    "head": "İLK İŞARET",
+    "big": "BÜYÜK MAÇ<br>OYUNCUSU",
+    "art": "star"
+   }
+  },
+  {
+   "say": "İkinci bölüm: Chicago'ya gelen çaylak.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "CHICAGO'YA<br>GELEN ÇAYLAK",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "pose": "dribB"
+   }
+  },
+  {
+   "say": "Bin dokuz yüz seksen dört NBA draftında Chicago Bulls, Jordan'ı üçüncü sıradan seçti.",
+   "card": {
+    "k": "stats",
+    "head": "1984 NBA DRAFTI",
+    "items": [
+     {
+      "v": "1.",
+      "l": "tur"
+     },
+     {
+      "v": "3.",
+      "l": "sıra"
+     },
+     {
+      "v": "CHI",
+      "l": "Chicago Bulls"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "JORDAN",
+     "num": "23"
+    }
+   },
+   "show": "1984 NBA draftında Chicago Bulls, Jordan'ı 3. sıradan seçti."
+  },
+  {
+   "say": "Yani ondan önce iki oyuncu seçilmişti. Bu, sonradan en çok konuşulan draft kararlarından biri olacaktı.",
+   "card": {
+    "k": "roster",
+    "head": "1984 DRAFTI",
+    "items": [
+     {
+      "team": "GEN",
+      "num": "1",
+      "skin": "dark",
+      "name": "1."
+     },
+     {
+      "team": "GEN",
+      "num": "2",
+      "skin": "dark",
+      "name": "2."
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "name": "3.",
+      "role": "JORDAN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Aynı yıl, henüz üniversite oyuncusuyken, Amerika ile olimpiyat altın madalyası kazandı.",
+   "card": {
+    "k": "big",
+    "head": "1984",
+    "big": "OLİMPİYAT ALTINI",
+    "sub": "üniversite oyuncusu olarak",
+    "art": {
+     "k": "medal",
+     "t": "1",
+     "c": "#1B2A5B"
+    }
+   }
+  },
+  {
+   "say": "NBA'deki ilk sezonunda maç başına 28,2 sayı ve 6,5 ribauntla oynadı.",
+   "card": {
+    "k": "stats",
+    "head": "ÇAYLAK SEZONU · 1984-85",
+    "items": [
+     {
+      "v": "28,2",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "6,5",
+      "l": "ribaunt / maç"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Sezon sonunda yılın çaylağı ödülünü kazandı.",
+   "card": {
+    "k": "big",
+    "head": "1984-85",
+    "big": "YILIN ÇAYLAĞI",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Havada asılı kalıyormuş gibi görünen smaçları, onu kısa sürede ligin en dikkat çeken oyuncularından biri yaptı.",
+   "card": {
+    "k": "dunk",
+    "head": "OYUN TARZI",
+    "big": "HAVADA<br>ASILI",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Ama Bulls'un kadrosu, şampiyonluk için henüz çok uzaktı.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "BULLS",
+    "big": "HENÜZ<br>HAZIR DEĞİL",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Jordan neredeyse her gece sayı atıyordu, ama tek bir oyuncunun yıldızlığı, pleyoflarda kazanmak için yetmiyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "SORUN",
+    "big": "TEK BAŞINA<br>YETMİYOR"
+   }
+  },
+  {
+   "say": "20 Nisan 1986. Pleyofların ilk turu, rakip Larry Bird'lü Boston Celtics.",
+   "card": {
+    "k": "duel",
+    "head": "20 NİSAN 1986 · PLEYOF",
+    "big": "BOSTON –<br>CHICAGO",
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "BOS",
+     "num": "33",
+     "surname": "BIRD",
+     "skin": "light",
+     "hair": "#C9A35A"
+    }
+   }
+  },
+  {
+   "say": "Jordan o maçta tek başına 63 sayı attı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "BOS",
+     "skin": "light"
+    },
+    "head": "TEK MAÇTA",
+    "big": "63 SAYI",
+    "size": 150
+   }
+  },
+  {
+   "say": "Bu, NBA pleyof tarihinin tek maçta en çok sayı rekoru olarak kayda geçti.",
+   "card": {
+    "k": "big",
+    "head": "REKOR",
+    "big": "PLEYOF REKORU",
+    "sub": "tek maçta 63 sayı",
+    "art": {
+     "k": "medal",
+     "t": "63"
+    }
+   }
+  },
+  {
+   "say": "Bulls maçı iki uzatmada kaybetti. Ama maçtan sonra Larry Bird'ün söylediği cümle hâlâ hatırlanıyor:",
+   "card": {
+    "k": "big",
+    "head": "LARRY BIRD",
+    "big": "MAÇTAN SONRA",
+    "art": "mic"
+   }
+  },
+  {
+   "say": "Bu, Michael Jordan kılığına girmiş Tanrı'ydı.",
+   "card": {
+    "k": "big",
+    "head": "LARRY BIRD",
+    "big": "\"MICHAEL JORDAN<br>KILIĞINDA TANRI\"",
+    "art": "mic"
+   }
+  },
+  {
+   "say": "Jordan bin dokuz yüz seksen yedi seksen sekiz sezonunda ilk MVP ödülünü kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "1987-88",
+    "items": [
+     {
+      "v": "MVP",
+      "l": "normal sezon"
+     },
+     {
+      "v": "1.",
+      "l": "MVP ödülü"
+     }
+    ],
+    "art": "trophy"
+   },
+   "show": "Jordan 1987-88 sezonunda ilk MVP ödülünü kazandı."
+  },
+  {
+   "say": "Aynı sezon yılın savunma oyuncusu da seçildi.",
+   "card": {
+    "k": "compare",
+    "head": "1987-88 · AYNI SEZON",
+    "a": {
+     "t": "HÜCUM",
+     "lines": [
+      "Ligin MVP'si",
+      "Sayı kralı"
+     ]
+    },
+    "b": {
+     "t": "SAVUNMA",
+     "lines": [
+      "Yılın savunma oyuncusu"
+     ]
+    }
+   }
+  },
+  {
+   "say": "Yani ligin en iyi hücumcusu, aynı zamanda en iyi savunmacısı olarak da ödüllendirilmişti.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "medium"
+    },
+    "head": "İKİSİ BİRDEN",
+    "big": "HÜCUM +<br>SAVUNMA"
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: O şut ve ilk üçleme.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "O ŞUT VE<br>İLK ÜÇLEME",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "7 Mayıs 1989, Cleveland. Pleyofların ilk turunda seri, beşinci ve son maça kalmıştı.",
+   "card": {
+    "k": "duel",
+    "head": "7 MAYIS 1989 · 5. MAÇ",
+    "big": "CLEVELAND –<br>CHICAGO",
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "CLE",
+     "num": "3",
+     "skin": "light",
+     "surname": "EHLO"
+    }
+   }
+  },
+  {
+   "say": "Cleveland bir sayı öndeydi ve maçın bitmesine sadece üç saniye vardı.",
+   "card": {
+    "k": "clock",
+    "head": "SON SANİYELER",
+    "big": "1 SAYI<br>GERİDE",
+    "from": 3,
+    "to": 3,
+    "board": {
+     "a": "CHI",
+     "b": "CLE",
+     "sa": 99,
+     "sb": 100,
+     "per": "4. ÇEYREK",
+     "clock": "3"
+    }
+   }
+  },
+  {
+   "say": "Jordan topu aldı, Craig Ehlo'nun önünde yükseldi ve son saniyede şutu soktu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "CLE",
+     "num": "3",
+     "skin": "light"
+    },
+    "head": "SON SANİYE",
+    "big": "JORDAN –<br>EHLO",
+    "size": 92,
+    "board": {
+     "a": "CHI",
+     "b": "CLE",
+     "sa": [
+      99,
+      101
+     ],
+     "sb": 100,
+     "clock": [
+      3,
+      0
+     ],
+     "span": 2.8,
+     "at": 2.8,
+     "per": "4. ÇEYREK"
+    }
+   }
+  },
+  {
+   "say": "Bulls maçı yüz bire yüz kazandı. Jordan o gece 44 sayı attı.",
+   "card": {
+    "k": "cheer",
+    "head": "JORDAN: 44 SAYI",
+    "big": "101-100",
+    "size": 170,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   },
+   "show": "Bulls maçı 101-100 kazandı. Jordan o gece 44 sayı attı."
+  },
+  {
+   "say": "Bu basket bugün sadece The Shot, yani O Şut diye anılıyor.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "CLE",
+     "num": "3",
+     "skin": "light"
+    },
+    "head": "TARİHE GEÇTİ",
+    "big": "\"THE SHOT\"",
+    "sub": "O Şut"
+   }
+  },
+  {
+   "say": "İki yıl sonra, bin dokuz yüz doksan birde, Bulls ilk kez NBA finaline çıktı.",
+   "card": {
+    "k": "walk",
+    "head": "1991",
+    "big": "İLK FİNAL",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "İki yıl sonra, 1991'de, Bulls ilk kez NBA finaline çıktı."
+  },
+  {
+   "say": "Rakip, Magic Johnson'lı Los Angeles Lakers'tı.",
+   "card": {
+    "k": "duel",
+    "head": "1991 NBA FİNALİ",
+    "big": "BULLS –<br>LAKERS",
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "LAL",
+     "num": "32",
+     "surname": "JOHNSON",
+     "skin": "medium"
+    }
+   }
+  },
+  {
+   "say": "Bulls seriyi dörde bir kazandı ve Jordan, finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "1991 FİNALİ · FINALS MVP",
+    "big": "4-1",
+    "size": 190,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   },
+   "show": "Bulls seriyi 4-1 kazandı ve Jordan, finallerin en değerli oyuncusu seçildi."
+  },
+  {
+   "say": "O sezon normal sezonun MVP'si de oydu.",
+   "card": {
+    "k": "big",
+    "head": "1990-91",
+    "big": "ÇİFTE MVP",
+    "sub": "normal sezon + finaller",
+    "art": "trophy",
+    "size": 1
+   }
+  },
+  {
+   "say": "Yıllarca bireysel başarılarıyla konuşulan Jordan, sonunda takımıyla birlikte zirveye çıkmıştı.",
+   "card": {
+    "k": "cheer",
+    "head": "1991",
+    "big": "ZİRVE",
+    "size": 170,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sonraki iki sezonda da şampiyonluk yine Chicago'ya gitti.",
+   "card": {
+    "k": "trophies",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ],
+    "on": 3
+   },
+   "show": "Sonraki iki sezonda da (1992, 1993) şampiyonluk yine Chicago'ya gitti."
+  },
+  {
+   "say": "Böylece art arda üç şampiyonluk geldi ve her finalde en değerli oyuncu yine Jordan oldu.",
+   "card": {
+    "k": "stats",
+    "head": "İLK ÜÇLEME",
+    "items": [
+     {
+      "v": "3",
+      "l": "şampiyonluk"
+     },
+     {
+      "v": "3",
+      "l": "Finals MVP"
+     }
+    ],
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Chicago Bulls artık ligin en çok konuşulan takımıydı ve Jordan, kariyerinin tam ortasındaydı.",
+   "card": {
+    "k": "dunk",
+    "head": "1993",
+    "big": "LİGİN<br>ZİRVESİ",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Bu arada doksan iki yazında, Barselona'da Rüya Takım'la ikinci olimpiyat altınını da kazandı.",
+   "card": {
+    "k": "big",
+    "head": "BARSELONA 1992",
+    "big": "RÜYA TAKIM",
+    "sub": "ikinci olimpiyat altını",
+    "art": {
+     "k": "medal",
+     "t": "1",
+     "c": "#1B2A5B"
+    }
+   },
+   "show": "Bu arada 1992 yazında, Barselona'da Rüya Takım'la ikinci olimpiyat altınını da kazandı."
+  },
+  {
+   "say": "Ve doksan üçte, otuz yaşındayken, herkesi şaşırtan bir karar verdi: basketbolu bıraktı.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "1993 · 30 YAŞINDA",
+    "big": "VEDA",
+    "size": 170,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Ve 1993'te, 30 yaşındayken, herkesi şaşırtan bir karar verdi: basketbolu bıraktı."
+  },
+  {
+   "say": "Dördüncü bölüm: Beyzbol ve büyük dönüş.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "BEYZBOL VE<br>BÜYÜK DÖNÜŞ",
+    "player": {
+     "team": "BASE",
+     "skin": "dark",
+     "num": "45",
+     "surname": "JORDAN",
+     "bald": true
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "Doksan dörtte, dünyanın en iyi basketbolcusu bambaşka bir spora geçti: beyzbol.",
+   "card": {
+    "k": "bat",
+    "bg": "diamond",
+    "head": "1994",
+    "big": "BEYZBOL",
+    "player": {
+     "skin": "dark"
+    }
+   },
+   "show": "1994'te, dünyanın en iyi basketbolcusu bambaşka bir spora geçti: beyzbol."
+  },
+  {
+   "say": "Chicago White Sox'un alt lig takımı Birmingham Barons'ta oynadı.",
+   "card": {
+    "k": "walk",
+    "bg": "diamond",
+    "head": "ALT LİG",
+    "big": "BIRMINGHAM<br>BARONS",
+    "size": 104,
+    "sub": "Chicago White Sox'un alt lig takımı",
+    "player": {
+     "team": "BASE",
+     "num": "45",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Basketbol dünyası, en büyük yıldızını bir beyzbol sahasında, sopayla görmeye alışmaya çalışıyordu.",
+   "card": {
+    "k": "bat",
+    "bg": "diamond",
+    "miss": true,
+    "head": "ŞAŞKINLIK",
+    "big": "SOPA<br>ELİNDE",
+    "player": {
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Tek sezonunda vuruş ortalaması sıfır virgül iki yüz ikide kaldı.",
+   "card": {
+    "k": "bat",
+    "bg": "diamond",
+    "miss": true,
+    "head": "1994 · TEK SEZON",
+    "big": ".202",
+    "size": 170,
+    "sub": "vuruş ortalaması",
+    "player": {
+     "skin": "dark"
+    }
+   },
+   "show": "Tek sezonunda vuruş ortalaması .202'de kaldı."
+  },
+  {
+   "say": "Yani beyzbolda bir yıldız olamadı. Ve Chicago, onu sahada çok özlüyordu.",
+   "card": {
+    "k": "bench",
+    "bg": "diamond",
+    "head": "SONUÇ",
+    "big": "YILDIZ<br>OLAMADI",
+    "player": {
+     "team": "BASE",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Doksan beş baharında, sezonun bitmesine on yedi maç kala, kısa bir açıklama geldi: Ben döndüm.",
+   "card": {
+    "k": "big",
+    "head": "1995",
+    "big": "\"I'M BACK\"",
+    "sub": "Ben döndüm",
+    "art": "mic"
+   },
+   "show": "1995 baharında, sezonun bitmesine 17 maç kala, kısa bir açıklama geldi: \"I'm back\", yani ben döndüm."
+  },
+  {
+   "say": "Jordan, Bulls'a geri dönmüştü. Ama o sezon şampiyonluk gelmedi.",
+   "card": {
+    "k": "walk",
+    "head": "1994-95",
+    "big": "DÖNÜŞ",
+    "size": 160,
+    "sub": "ama şampiyonluk yok",
+    "player": {
+     "team": "CHI",
+     "num": "45",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Ama asıl büyük sezon, hemen ardından gelecekti.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "SIRADAKİ SEZON",
+    "big": "TARİH<br>YAZILACAK"
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Yetmiş iki galibiyet ve ikinci üçleme.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "72 GALİBİYET VE<br>İKİNCİ ÜÇLEME",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "cheer"
+   }
+  },
+  {
+   "say": "Doksan beş doksan altı sezonunda Bulls, normal sezonu 72 galibiyet ve 10 yenilgiyle bitirdi.",
+   "card": {
+    "k": "stats",
+    "head": "1995-96 BULLS",
+    "items": [
+     {
+      "v": "72",
+      "l": "galibiyet"
+     },
+     {
+      "v": "10",
+      "l": "yenilgi"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "BULLS",
+     "num": "72"
+    }
+   },
+   "show": "1995-96 sezonunda Bulls, normal sezonu 72 galibiyet ve 10 yenilgiyle bitirdi."
+  },
+  {
+   "say": "Bu, o güne kadar NBA tarihinin en iyi normal sezon derecesiydi.",
+   "card": {
+    "k": "cheer",
+    "head": "O GÜNE KADAR",
+    "big": "LİG<br>REKORU",
+    "players": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "medium",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Jordan o sezon normal sezonun MVP'si, All-Star maçının MVP'si ve finallerin MVP'si oldu.",
+   "card": {
+    "k": "bullets",
+    "head": "1995-96 · ÜÇ ÖDÜL",
+    "items": [
+     "Normal sezon MVP",
+     "All-Star MVP",
+     "Finals MVP"
+    ],
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Yanında Scottie Pippen ve Dennis Rodman vardı. Takımın koçu ise Phil Jackson'dı.",
+   "card": {
+    "k": "roster",
+    "head": "1995-96 BULLS · KOÇ: PHIL JACKSON",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true,
+      "name": "JORDAN"
+     },
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "medium",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Rodman ribauntları topluyor, Pippen savunmada rakibin en iyi oyuncusunu takip ediyor, Jordan ise skoru taşıyordu.",
+   "card": {
+    "k": "roster",
+    "head": "ROL DAĞILIMI",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "medium",
+      "hair": "#C6D531",
+      "name": "RODMAN",
+      "role": "ribaunt"
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN",
+      "role": "savunma"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true,
+      "name": "JORDAN",
+      "role": "skor"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Böylece dördüncü şampiyonluk geldi.",
+   "card": {
+    "k": "trophies",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Doksan yedi finalinde rakip, Karl Malone'lu Utah Jazz'dı.",
+   "card": {
+    "k": "duel",
+    "head": "1997 NBA FİNALİ",
+    "big": "BULLS –<br>JAZZ",
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "UTA",
+     "num": "32",
+     "surname": "MALONE",
+     "skin": "dark"
+    }
+   },
+   "show": "1997 finalinde rakip, Karl Malone'lu Utah Jazz'dı."
+  },
+  {
+   "say": "Seri iki iki eşitken oynanan beşinci maçtan önce Jordan hastaydı.",
+   "card": {
+    "k": "bench",
+    "head": "1997 FİNALİ · 5. MAÇ",
+    "big": "SERİ 2-2,<br>JORDAN<br>HASTA",
+    "size": 100,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Seri 2-2 eşitken oynanan beşinci maçtan önce Jordan hastaydı."
+  },
+  {
+   "say": "Buna rağmen sahaya çıktı, 38 sayı attı ve Bulls maçı kazandı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "UTA",
+     "num": "3",
+     "skin": "dark"
+    },
+    "head": "5. MAÇ",
+    "big": "38 SAYI",
+    "size": 150
+   }
+  },
+  {
+   "say": "Bu maç tarihe Flu Game, yani Grip Maçı olarak geçti.",
+   "card": {
+    "k": "walk",
+    "head": "TARİHE GEÇTİ",
+    "big": "\"FLU GAME\"",
+    "size": 120,
+    "sub": "Grip Maçı",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Bulls altıncı maçı da kazandı ve beşinci şampiyonluğunu aldı.",
+   "card": {
+    "k": "trophies",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Son şut.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "SON<br>ŞUT",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "follow"
+   }
+  },
+  {
+   "say": "Doksan sekiz finali de yine Utah Jazz'a karşı oynandı.",
+   "card": {
+    "k": "duel",
+    "head": "1998 NBA FİNALİ",
+    "big": "YİNE<br>JAZZ",
+    "size": 130,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "UTA",
+     "num": "32",
+     "surname": "MALONE",
+     "skin": "dark"
+    }
+   },
+   "show": "1998 finali de yine Utah Jazz'a karşı oynandı."
+  },
+  {
+   "say": "Altıncı maç, on dört Haziran doksan sekiz. Utah, son saniyelere bir sayı önde girdi.",
+   "card": {
+    "k": "big",
+    "head": "UTAH · JAZZ BİR SAYI ÖNDE",
+    "big": "6. MAÇ",
+    "art": {
+     "k": "calendar",
+     "m": "HAZİRAN",
+     "d": "14",
+     "y": "1998"
+    }
+   },
+   "show": "Altıncı maç, 14 Haziran 1998. Utah, son saniyelere bir sayı önde girdi."
+  },
+  {
+   "say": "Jordan önce savunmada Karl Malone'un elinden topu çaldı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "UTA",
+     "num": "32",
+     "surname": "MALONE",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true,
+     "flip": true
+    },
+    "head": "SAVUNMA",
+    "big": "TOP<br>ÇALMA",
+    "sub": "Karl Malone"
+   }
+  },
+  {
+   "say": "Sonra topu karşı tarafa taşıdı ve maçın bitmesine 5,2 saniye kala şutunu attı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "UTA",
+     "num": "3",
+     "skin": "dark"
+    },
+    "head": "SON ŞUT",
+    "big": "5,2 SANİYE<br>KALA",
+    "size": 100,
+    "board": {
+     "a": "CHI",
+     "b": "UTA",
+     "sa": [
+      85,
+      87
+     ],
+     "sb": 86,
+     "per": "4. ÇEYREK",
+     "at": 2.6
+    }
+   }
+  },
+  {
+   "say": "Skor seksen yediye seksen altı oldu. Bulls altıncı şampiyonluğunu kazandı.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "ALTINCI ŞAMPİYONLUK",
+    "big": "87-86",
+    "size": 170,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   },
+   "show": "Skor 87-86 oldu. Bulls altıncı şampiyonluğunu kazandı."
+  },
+  {
+   "say": "Jordan o maçta 45 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "6. MAÇ",
+    "items": [
+     {
+      "v": "45",
+      "l": "sayı"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Ve yine finallerin en değerli oyuncusu seçildi. Altı finalde, altı ödül.",
+   "card": {
+    "k": "trophies",
+    "ring": true,
+    "head": "6 FİNAL · 6 FINALS MVP",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ],
+    "on": 6
+   }
+  },
+  {
+   "say": "Bulls, ikinci kez üç yıl üst üste şampiyon olmuştu. İkinci üçleme de tamamlanmıştı.",
+   "card": {
+    "k": "cheer",
+    "head": "1996 · 1997 · 1998",
+    "big": "İKİNCİ<br>ÜÇLEME",
+    "players": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "medium",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu şut, Jordan'ın Bulls formasıyla attığı son şut oldu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "UTA",
+     "num": "3",
+     "skin": "dark"
+    },
+    "head": "BULLS'TA",
+    "big": "SON ŞUT",
+    "size": 140
+   }
+  },
+  {
+   "say": "Ama hikâye orada bitmedi. İki bin birde, bu kez Washington Wizards formasıyla bir kez daha döndü.",
+   "card": {
+    "k": "walk",
+    "head": "2001",
+    "big": "WASHINGTON<br>WIZARDS",
+    "size": 104,
+    "player": {
+     "team": "WAS",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Ama hikâye orada bitmedi. 2001'de, bu kez Washington Wizards formasıyla bir kez daha döndü."
+  },
+  {
+   "say": "İki sezon oynadı ve iki bin üçte, kırk yaşında, basketbolu son kez bıraktı.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "2003 · 40 YAŞINDA",
+    "big": "SON VEDA",
+    "size": 130,
+    "player": {
+     "team": "WAS",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "İki sezon oynadı ve 2003'te, 40 yaşında, basketbolu son kez bıraktı."
+  },
+  {
+   "say": "Yedinci bölüm: Miras.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "MİRAS",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "Michael Jordan normal sezonda toplam 32.292 sayı attı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER",
+    "items": [
+     {
+      "v": "32.292",
+      "l": "sayı"
+     },
+     {
+      "v": "30,1",
+      "l": "sayı / maç"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Bu sayılar tek başına bile etkileyici. Ama asıl fark, bu sayıların en büyük maçlarda, en kritik anlarda gelmesiydi.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "medium"
+    },
+    "head": "ASIL FARK",
+    "big": "KRİTİK<br>ANLAR"
+   }
+  },
+  {
+   "say": "Maç başına 30,1 sayı ortalaması, NBA tarihinin en yüksek kariyer sayı ortalaması.",
+   "card": {
+    "k": "big",
+    "head": "SAYI ORTALAMASI",
+    "big": "30,1",
+    "sub": "NBA tarihinin en yüksek kariyer ortalaması",
+    "art": "star"
+   }
+  },
+  {
+   "say": "On sayı krallığının yedisini üst üste kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "SAYI KRALLIĞI",
+    "items": [
+     {
+      "v": "10",
+      "l": "toplam"
+     },
+     {
+      "v": "7",
+      "l": "üst üste"
+     }
+    ],
+    "art": "star"
+   }
+  },
+  {
+   "say": "Beş kez normal sezonun MVP'si seçildi.",
+   "card": {
+    "k": "timeline",
+    "head": "MVP SEZONLARI",
+    "items": [
+     {
+      "y": "1988",
+      "t": "MVP"
+     },
+     {
+      "y": "1991",
+      "t": "MVP"
+     },
+     {
+      "y": "1992",
+      "t": "MVP"
+     },
+     {
+      "y": "1996",
+      "t": "MVP"
+     },
+     {
+      "y": "1998",
+      "t": "MVP"
+     }
+    ]
+   }
+  },
+  {
+   "say": "On dört kez All-Star oldu, iki olimpiyat altını kazandı.",
+   "card": {
+    "k": "stats",
+    "head": "DAHA FAZLASI",
+    "items": [
+     {
+      "v": "14",
+      "l": "All-Star"
+     },
+     {
+      "v": "2",
+      "l": "olimpiyat altını"
+     }
+    ],
+    "art": {
+     "k": "medal",
+     "t": "1",
+     "c": "#1B2A5B"
+    }
+   }
+  },
+  {
+   "say": "İki bin dokuzda Basketbol Onur Listesi'ne, yani Hall of Fame'e girdi.",
+   "card": {
+    "k": "big",
+    "head": "2009",
+    "big": "HALL OF FAME",
+    "sub": "Basketbol Onur Listesi",
+    "art": "star"
+   },
+   "show": "2009'da Basketbol Onur Listesi'ne, yani Hall of Fame'e girdi."
+  },
+  {
+   "say": "İki bin yirmi ikide ise NBA, normal sezon MVP kupasına onun adını verdi: Michael Jordan Kupası.",
+   "card": {
+    "k": "big",
+    "head": "2022",
+    "big": "MICHAEL JORDAN<br>KUPASI",
+    "sub": "normal sezon MVP ödülü",
+    "art": "trophy"
+   },
+   "show": "2022'de ise NBA, normal sezon MVP kupasına onun adını verdi: Michael Jordan Kupası."
+  },
+  {
+   "say": "Yani bugün MVP seçilen her oyuncu, eline Jordan'ın adını taşıyan bir kupa alıyor.",
+   "card": {
+    "k": "big",
+    "head": "BUGÜN",
+    "big": "HER MVP",
+    "sub": "Jordan'ın adını taşıyan kupayı alıyor",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Ama belki de en büyük mirası sayılar değil.",
+   "card": {
+    "k": "big",
+    "head": "MİRAS",
+    "big": "SAYILARIN ÖTESİ",
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Kritik anda topu isteyen, son şutu atmaktan korkmayan oyuncu fikri, onunla bir ölçüye dönüştü.",
+   "card": {
+    "k": "bullets",
+    "head": "JORDAN STANDARDI",
+    "items": [
+     "Kritik anda topu iste",
+     "Son şuttan korkma",
+     "Finalde kazan"
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Bugün bir yıldız büyük bir maçı tek başına çevirdiğinde, ilk karşılaştırılan isim hâlâ o.",
+   "card": {
+    "k": "walk",
+    "head": "BUGÜN BİLE",
+    "big": "İLK KIYAS:<br>JORDAN",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Sence Jordan'ın en büyük anı hangisi: Cleveland'daki o şut mu, Grip Maçı mı, yoksa Utah'a karşı son şut mu? Yorumlara yaz.",
+   "card": {
+    "k": "bullets",
+    "head": "SENCE HANGİSİ?",
+    "items": [
+     "1989: The Shot",
+     "1997: Grip Maçı",
+     "1998: Son şut"
+    ],
+    "art": "q"
+   },
+   "show": "Sence Jordan'ın en büyük anı hangisi: Cleveland'daki o şut mu (1989), Grip Maçı mı (1997), yoksa Utah'a karşı son şut mu (1998)? Yorumlara yaz."
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "size": 150,
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ],
+ "engine": 2,
+ "seed": 0
+}

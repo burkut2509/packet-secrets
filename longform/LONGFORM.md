@@ -2,7 +2,7 @@
 
 Schedule (Kutay, 2026-12-28): one long video per channel every 2 days, both channels on the same days:
 Mon 28 Dec, Wed 30, Fri 1 Jan, Sun 3, Tue 5, … (days since 2026-12-28 is even).
-Upload: NOT via Buffer. When both are finished, send Kutay the files (video, thumbnail, a text file with title,
+Upload: NOT via Buffer. When finished, send Kutay the files (video, thumbnail, a text file with title,
 description, chapters, tags) and a short note; he uploads them together with Claude in YouTube Studio.
 
 Extra night run (Kutay, 2026-12-29): every night at 05:17 Istanbul an extra episode per channel is made for the
@@ -13,7 +13,46 @@ immediately (pull --rebase and pick another topic if the push races). Never take
 Long jobs: a background process is killed a few minutes after the reply ends. Run tts/frames in the background
 but keep the turn alive (poll with sleep loops ≤ 9 min per call) until everything is finished and sent.
 
-## Engine (longform/engine)
+## ENGINE V2 — REQUIRED FOR EVERY NEW EPISODE (2026-12-30, Kutay: "highest quality")
+The first four episodes looked like slides: words on an empty background that froze after one second. That is over.
+Put `"engine": 2` in script.json and use the drawn, always-moving scenes. Reference episode: longform/nba/2026-12-30-jordan-v2
+(script.json + make_v2.py) — read it before writing cards.
+Steps: `tts` → `qa` (nba) → `prev <ids>` → `film` → `thumb`. **`film` replaces `frames` + `asm`** (also when your task text still
+says frames/asm): it renders 30 fps continuous motion (~25 min for 8 min of video on 2 CPUs, resumable: run it again), adds the
+music bed and sound effects from music.py (synthesised by us, no licence needed; never use downloaded music) and muxes.
+Keep the turn alive while it runs. If anything looks wrong, fix the scene in scenes.js, never go back to v1.
+
+### Scenes (all take head, big, sub, size; optional `bg`: arena | street | diamond | tech)
+player object = {team, num, surname, skin: light|medium|dark (match the real player), bald, hair (#hex)}; teams: abbreviations in
+`TM` in scenes.js, or [shirt, trim]. Shirt number must be the one worn for that team in that year (verify it). GEN = grey, unnamed.
+- nba: `shot` {player, def, board, miss, rel} · `dunk` {player} · `dribble` {player, def} · `duel` {a, b} · `cheer` {players, trophy} ·
+  `walk` {player, away} (arrival / farewell) · `bench` {player} · `roster` {items: [player + name, role]} · `trophies` {items:[{y,t}], on,
+  ring} · `bars` {items:[{v,l,hl}], dec} (season averages, comparisons) · `route` {stops:[{x,y,t,s}]} (cities; x 250-1650, y 380-680) ·
+  `clock` {from,to} · `bat`. board = {a,b,sa,sb,clock:[3,0],per,at}; a score that changes is [before, after].
+- packet: `term` + `where` {on, nodes:[{id,t,s}]} (which machine we are typing on; font grows by itself, ≥ 25 px or wrap) ·
+  `seq` {hosts:[{t,s}], msgs:[{f,t,l,hl,drop}], on} (packet ladder; use it whenever two machines talk) · `pkt` {fields:[{n,v,w}], hl}
+  (inside a packet) · `topo` with `pkts` [[from,to,label,"drop"?]] (they keep travelling).
+- any text card (big, stats, bullets) needs `art`: trophy ring ball medal{t} calendar{m,d,y} jersey{team,name,num} mic star q |
+  router shield{bad} lock{open} server laptop phone globe. chapter/title: `player` + `pose` (nba) or `art` (packet).
+- Need something else (a map, a cable, a coach's board)? Draw it: add a scene to SCN or ART in scenes.js, original drawing only.
+
+### Quality gates — do not send an episode that misses one
+1. `prev` prints VARIETY: pictures ≥ 75 %, no kind three times in a row, no two plain text cards in a row, no OVERFLOW.
+2. The picture shows what the sentence says (shot when he shoots, the ladder when the packet is dropped). No filler art twice in a row.
+3. First 15 s: the strongest moment or the real problem, a moving scene, and the question the video answers. No greeting.
+4. Every chapter ends with an open question or a turn; every 60–90 s something new (new scene kind, number, twist).
+5. nba: at least 2 big moments told as a scene (score, clock, who guards him) and one comparison with `bars`. Tell a story with cause
+   and effect, not a list of awards. packet: predict → run → explain; at least 3 `seq`/`topo` with moving packets, one real failure.
+6. Script read twice as a viewer: cut every sentence that adds nothing ("he was a big star"). Facts still need two sources.
+7. Watch the finished video: one frame every 10 s as contact sheets (not 12 frames), LOOK at all of them, transcribe 3 random minutes,
+   check that speech is clear over the music. Write what you fixed in review.md.
+8. One very good episode beats two average ones. If time is short, finish one channel and say so.
+
+### Hand-over so it can be uploaded without Kutay
+Besides SendUserFile, push video.mp4 (< 95 MB) + thumbnail.jpg to the separate branch `upload-tmp` as `<channel>-<slug>.mp4/.jpg`
+(never to main), and write that name in longform/RESERVE.md. The Studio session schedules it.
+
+## Engine basics (longform/engine)
 - `script.json` per episode → `python3 longform/engine/build.py <ep> tts|qa|prev|frames|asm|thumb`.
   Cards: title, chapter, big, stats, bullets, term, topo, compare, timeline, player (see page.html).
   `prev <ids>` writes p###.jpg stills and prints OVERFLOW — fix every overflow before frames.

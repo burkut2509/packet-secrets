@@ -2,7 +2,8 @@
 """Long-form (16:9, 8-12 min) video builder for Packet Secrets labs and nba1o1 "Efsaneler".
 
 Usage:  python3 longform/engine/build.py <episode_dir> <step> [ids...]
-Steps:  tts | qa | fix | prev | frames | asm | thumb | all
+Steps:  tts | qa | prev | film | thumb   (engine v2, script.json has "engine": 2; film = timing + render + music + mux)
+        v1 only: frames | asm | all
 Episode dir holds script.json:
   {"channel": "packet"|"nba", "title": "...", "thumb": {"kicker","title","sub"},
    "segments": [{"say": "spoken text", "show": "caption (optional)", "card": {"k": ...}}]}
@@ -108,13 +109,14 @@ def frames(ep, cards, ids=None):
                 g.evaluate("([c,t])=>draw(c,t)", [cards[i], t]); g.screenshot(path=str(d / f"{k:02d}.jpg"), type="jpeg", quality=92)
         b.close()
 
-def prev(ep, cards, ids):
+def prev(ep, cards, ids, v2=False):
     """Final-state stills + overflow check of every card."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b, g = page(p); over = []
         for i, c in enumerate(cards):
-            g.evaluate("([c])=>draw(c,9)", [c])
+            g.evaluate("([c])=>draw2(c,3.2,5)" if v2 else "([c])=>draw(c,9)", [c])
+            if v2 and c["card"]["k"] == "term" and g.evaluate("window.TFS") < 25: over.append((i, "term font < 25px: shorten or wrap lines"))
             o = g.evaluate("""()=>{const r=[];const m=document.querySelector('#mid');if(m){const M=m.getBoundingClientRect();
               for(const e of m.querySelectorAll('*')){const q=e.getBoundingClientRect();if(q.right>M.right+4||q.bottom>M.bottom+4){r.push(e.className||e.tagName);break}}
               const s=document.querySelector('#cap span').getBoundingClientRect();if(s.height>150)r.push('cap'+Math.round(s.height))}
@@ -124,7 +126,7 @@ def prev(ep, cards, ids):
         b.close(); print("OVERFLOW", over); return over
 
 # ------------------------------------------------------------------ assembly
-def asm(ep, S, segs, cards):
+def voice(ep, S, segs):
     import librosa
     SR = 24000; au = []; T = []; t = 0; lst = []
     (ep / "mp").mkdir(exist_ok=True)
@@ -155,6 +157,20 @@ def asm(ep, S, segs, cards):
         buf[p:p + len(a)] = a[:len(buf) - p]; au.append(buf); T.append(dict(i=i, t=t / FPS, f=f, k=k)); t += f
         lst.append(f"file 'mp/{i:03d}.mp4'")
     sf.write(ep / "voice.wav", np.concatenate(au), SR); (ep / "list.txt").write_text("\n".join(lst))
+    json.dump(T, open(ep / "time.json", "w")); return T, t
+
+def chapters(ep, S, segs, T, t):
+    ch = []
+    for x, s in zip(T, segs):
+        if s["card"]["k"] in ("chapter",) or x["i"] == 0:
+            ts = 0 if x["i"] == 0 else int(x["t"]); title = S["title"] if x["i"] == 0 else s["card"]["title"].replace("<br>", " ")
+            if x["i"] == 0: title = S.get("intro_chapter", "Intro")
+            ch.append(f"{ts//60}:{ts%60:02d} {title}")
+    (ep / "chapters.txt").write_text("\n".join(ch) + "\n"); json.dump(T, open(ep / "time.json", "w"))
+    print("DURATION", round(t / FPS / 60, 2), "min"); print("\n".join(ch))
+
+def asm(ep, S, segs, cards):
+    T, t = voice(ep, S, segs)
     for x in T:
         o = ep / "mp" / f"{x['i']:03d}.mp4"
         if o.exists():
@@ -169,14 +185,54 @@ def asm(ep, S, segs, cards):
                    f"-af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 192k -movflags +faststart video.tmp.mp4",
                    shell=True, check=True, cwd=ep)
     os.replace(ep / "video.tmp.mp4", ep / "video.mp4")
-    ch = []
-    for x, s in zip(T, segs):
-        if s["card"]["k"] in ("chapter",) or x["i"] == 0:
-            ts = 0 if x["i"] == 0 else int(x["t"]); title = S["title"] if x["i"] == 0 else s["card"]["title"].replace("<br>", " ")
-            if x["i"] == 0: title = S.get("intro_chapter", "Intro")
-            ch.append(f"{ts//60}:{ts%60:02d} {title}")
-    (ep / "chapters.txt").write_text("\n".join(ch) + "\n"); json.dump(T, open(ep / "time.json", "w"))
-    print("DURATION", round(t / FPS / 60, 2), "min"); print("\n".join(ch))
+    chapters(ep, S, segs, T, t)
+
+# ------------------------------------------------------------------ engine v2
+def film(ep, S, segs, cards, ids=None):
+    """Continuous 30 fps render straight into one mp4 per card (2 workers), then music, effects and mux. Resumable."""
+    import hashlib
+    T, t = voice(ep, S, segs); eng = (ENG / "scenes.js").read_bytes() + (ENG / "page.html").read_bytes()
+    json.dump([hashlib.md5(json.dumps([c, x["f"]], sort_keys=True).encode() + eng).hexdigest() for c, x in zip(cards, T)], open(ep / "hash.json", "w"))
+    P = [subprocess.Popen([sys.executable, str(ENG / "build.py"), str(ep), "_work", str(w), "2"]) for w in range(2)]
+    if any([p.wait() for p in P]): raise SystemExit("render worker failed")
+    (ep / "list.txt").write_text("\n".join(f"file 'mp/{x['i']:03d}.mp4'" for x in T))
+    from music import bed
+    mix(ep, S, cards, T, bed)
+    chapters(ep, S, segs, T, t)
+
+def work(ep, cards, w, n):
+    from playwright.sync_api import sync_playwright
+    T = json.load(open(ep / "time.json")); H = json.load(open(ep / "hash.json")); (ep / "mp").mkdir(exist_ok=True)
+    with sync_playwright() as p:
+        b, g = page(p)
+        for x in T:
+            i = x["i"]; o = ep / "mp" / f"{i:03d}.mp4"; m = ep / "mp" / f"{i:03d}.md5"
+            if i % n != w or (o.exists() and m.exists() and m.read_text() == H[i]): continue
+            tmp = ep / "mp" / f"tmp{w}.mp4"; D = x["f"] / FPS
+            q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", "30", "-i", "-", "-vf",
+                                  "scale=in_range=pc:out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-g", "60", str(tmp)], stdin=subprocess.PIPE)
+            for k in range(x["f"]):
+                g.evaluate("([c,s,D])=>draw2(c,s,D)", [cards[i], k / FPS, D]); q.stdin.write(g.screenshot(type="jpeg", quality=92))
+            q.stdin.close()
+            if q.wait(): raise SystemExit("ffmpeg failed")
+            os.replace(tmp, o); m.write_text(H[i]); print("card", i, flush=True)
+        b.close()
+
+def mix(ep, S, cards, T, bed):
+    v, sr = sf.read(ep / "voice.wav", dtype="float32")
+    m = bed(S["channel"], len(v), sr, [(x["t"], x["f"] / FPS, c["card"]) for x, c in zip(T, cards)], S.get("seed", 1)) if S.get("music", True) else 0
+    sf.write(ep / "mix.wav", v + m, sr)
+    subprocess.run("ffmpeg -v error -y -f concat -i list.txt -i mix.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=9 "
+                   "-ar 48000 -c:a aac -b:a 192k -movflags +faststart video.tmp.mp4", shell=True, check=True, cwd=ep)
+    os.replace(ep / "video.tmp.mp4", ep / "video.mp4")
+
+VISUAL = {"shot","dunk","dribble","cheer","walk","bench","duel","bat","trophies","bars","route","clock","roster","seq","pkt","topo","term","player","title"}
+def variety(cards):
+    """Fail loudly when an episode drifts back to a slideshow of words."""
+    k = [c["card"]["k"] for c in cards]; pic = [x in VISUAL or bool(c["card"].get("art") or c["card"].get("player")) for x, c in zip(k, cards)]
+    n = sum(pic) / len(k); bad = [i for i in range(len(k) - 2) if k[i] == k[i+1] == k[i+2] and k[i] not in ("bullets", "timeline", "term")]
+    plain = [i for i in range(len(k) - 1) if not pic[i] and not pic[i+1]]
+    print(f"VARIETY pictures {n:.0%} (need 75%+), same kind 3x in a row at {bad}, two plain text cards in a row at {plain}")
 
 def thumb(ep, S):
     from playwright.sync_api import sync_playwright
@@ -199,7 +255,10 @@ if __name__ == "__main__":
     S, segs = load(ep); cards = plan(S, segs)
     if step in ("tts", "all"): (tts_tr(ep, segs) if S["channel"] == "nba" else tts_en(ep, segs, S.get("speed", 1.0)))
     if step == "qa": qa(ep, segs, ids or None)
-    if step == "prev": prev(ep, cards, ids)
+    if step == "prev": prev(ep, cards, ids, S.get("engine") == 2); variety(cards) if S.get("engine") == 2 else None
+    if step == "film": film(ep, S, segs, cards)
+    if step == "_work": work(ep, cards, *ids)
+    if step == "mix": from_music = __import__("music"); mix(ep, S, cards, json.load(open(ep / "time.json")), from_music.bed)
     if step in ("frames", "all"): frames(ep, cards, ids or None)
     if step in ("asm", "all"): asm(ep, S, segs, cards)
     if step in ("thumb", "all"): thumb(ep, S)

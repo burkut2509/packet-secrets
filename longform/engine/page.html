@@ -11,7 +11,7 @@ body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(-
 #cap b{color:var(--acc);font-weight:800}
 #pg{position:absolute;left:0;right:0;bottom:0;height:12px;display:flex;gap:6px}#pg i{flex:1;background:var(--line)}#pg i.on{background:var(--acc)}#pg i.cur{background:var(--acc2)}
 .head{font-size:34px;font-weight:800;color:var(--acc);text-transform:uppercase;letter-spacing:.06em;margin-bottom:26px}
-.big{font-size:118px;line-height:1.08}.sub{font-size:46px;font-weight:600;color:var(--muted);margin-top:28px;line-height:1.3}
+.big{font-size:118px;line-height:1.16}.sub{font-size:46px;font-weight:600;color:var(--muted);margin-top:28px;line-height:1.3}
 .stats{display:flex;gap:70px;flex-wrap:wrap;align-items:flex-end}.st .v{font-size:150px;line-height:1.05;color:var(--acc)}.st .l{font-size:36px;font-weight:700;max-width:520px;line-height:1.25;margin-top:6px}
 .bl{display:flex;flex-direction:column;gap:26px}.bl div{font-size:52px;font-weight:700;display:flex;gap:28px;align-items:baseline;line-height:1.2}.bl div i{font-style:normal;color:var(--bg);background:var(--acc);font-size:34px;min-width:62px;height:62px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:none;position:relative;top:-6px}
 .bl div.off{opacity:.28}
@@ -75,4 +75,4 @@ function draw(d,t){const th=d.theme;for(const k in th.vars)document.body.style.s
  else{h=grid(th)+`<div id="hd"><div class="ch"><span class="tag">${esc(th.tag)}</span><span>${esc(d.chap||'')}</span></div><div>${esc(d.right||'')}</div></div><div id="mid">${body(c,t)}</div><div id="cap"><span>${d.cap||''}</span></div>`}
  if(d.nch)h+=`<div id="pg">${[...Array(d.nch)].map((_,k)=>`<i class="${k<d.ich?'on':k==d.ich?'cur':''}"></i>`).join('')}</div>`;
  document.getElementById('root').innerHTML=h}
-</script></body></html>
+</script><script src="scenes.js"></script></body></html>
