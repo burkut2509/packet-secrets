@@ -1,0 +1,129 @@
+{
+ "id": "2027-01-05-01",
+ "lang": "tr",
+ "format": "Oyuncu",
+ "youtube": {
+  "title": "Dražen Petrović: 112 Sayı Attı, NBA 60. Sıradan Aldı",
+  "categoryId": "17",
+  "description": "Yaşasaydı en çok neyi kazanırdı: şampiyonluk mu, MVP mi, sayı krallığı mı? Yorumlara yaz.\n\nDražen Petrović, 1985'te Cibona formasıyla Yugoslavya liginde bir maçta 112 sayı attı. NBA ise onu 1986 draftında 3. turda, 60. sıradan seçti (Portland). Portland'da ilk sezonunda 7,6 sayıda kaldı; Ocak 1991'de New Jersey Nets'e takas edildi. 1992-93'te 22,3 sayı ortalamasıyla All-NBA üçüncü takımına seçildi. 7 Haziran 1993'te, 28 yaşında, Almanya'da bir trafik kazasında hayatını kaybetti. Nets 3 numarasını emekliye ayırdı; 2002'de Şöhretler Müzesi'ne girdi.\n\n#nba #basketbol #shorts #drazenpetrovic #nets"
+ },
+ "highlight": [
+  "yüz",
+  "on",
+  "iki",
+  "altmışıncı",
+  "yirmi",
+  "sekiz"
+ ],
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/drazen-petrovic",
+  "https://en.wikipedia.org/wiki/Dra%C5%BEen_Petrovi%C4%87",
+  "https://www.telegraf.rs/sport/2389989-dan-kada-je-drazen-natrpao-protivnicima-112-poena-i-oborio-koracev-rekord",
+  "https://telex.hu/eszkombajn/2023/06/06/drazen-petrovic-kosarlabda-nba-jugoszlavia-horvatorszag-new-jersey-nets-halal-evfordulo",
+  "https://about.fiba.basketball/en/fiba-hall-of-fame/hall-of-famers/drazen-petrovic"
+ ],
+ "scenes": [
+  {
+   "type": "player",
+   "surname": "PETROVIĆ",
+   "number": 3,
+   "skin": "light",
+   "team": {
+    "abbr": "NJN",
+    "c1": [
+     0,
+     51,
+     160
+    ],
+    "c2": [
+     206,
+     17,
+     38
+    ]
+   },
+   "name": "BİR MAÇTA 112 SAYI",
+   "sub": "NBA onu 60. sıradan seçti",
+   "say": "Bir maçta yüz on iki sayı attı. En Bi Ey ise onu ancak altmışıncı sıradan seçti.",
+   "show": "Bir maçta 112 sayı attı. NBA ise onu ancak 60. sıradan seçti."
+  },
+  {
+   "type": "stat",
+   "chip": "DRAŽEN PETROVIĆ",
+   "name": "AVRUPA'DAN NBA'E",
+   "sub": "Cibona, Real Madrid, Portland, Nets",
+   "items": [
+    {
+     "value": "112",
+     "label": "sayı, tek maçta (Cibona, 1985)",
+     "color": "orange"
+    },
+    {
+     "value": "7,6",
+     "label": "sayı ortalaması, Portland'da ilk yıl",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "22,3",
+     "label": "sayı ortalaması, Nets'te (1992-93)",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "Drajen Petroviç, Portlınd'da az süre aldı, sekiz sayının altında kaldı. Nets'e geçince yirmi iki sayı ortalamasını aştı.",
+   "show": "Dražen Petrović, Portland'da az süre aldı, 8 sayının altında kaldı. Nets'e geçince 22 sayı ortalamasını aştı."
+  },
+  {
+   "type": "title",
+   "chip": "1992-93",
+   "big": "ALL-NBA",
+   "sub": "üçüncü takım",
+   "color": "orange",
+   "say": "Doksan üçte ligin en iyi on beş oyuncusu arasına girdi.",
+   "show": "1993'te ligin en iyi 15 oyuncusu arasına girdi."
+  },
+  {
+   "type": "list",
+   "chip": "7 HAZİRAN 1993",
+   "items": [
+    {
+     "text": "28 yaşında trafik kazası",
+     "color": "pink"
+    },
+    {
+     "text": "Nets 3 numarasını emekli etti",
+     "color": "white"
+    },
+    {
+     "text": "2002: Şöhretler Müzesi",
+     "color": "yellow"
+    }
+   ],
+   "delays": [
+    0,
+    0.45,
+    0.75
+   ],
+   "say": "Aynı yaz, yirmi sekiz yaşında bir trafik kazasında hayatını kaybetti. Nets üç numarasını emekli etti, Şöhretler Müzesi'ne girdi.",
+   "show": "Aynı yaz, 28 yaşında bir trafik kazasında hayatını kaybetti. Nets 3 numarasını emekli etti, Şöhretler Müzesi'ne girdi."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Yaşasaydı neyi kazanırdı?",
+   "options": [
+    "Şampiyonluk",
+    "MVP",
+    "Sayı krallığı"
+   ],
+   "say": "Yaşasaydı neyi kazanırdı? Şampiyonluk mu, Em Vi Pi mi, sayı krallığı mı?",
+   "show": "Yaşasaydı neyi kazanırdı? Şampiyonluk mu, MVP mi, sayı krallığı mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Her gün bir En Bi Ey hikâyesi için abone ol.",
+   "show": "Her gün bir NBA hikâyesi için abone ol."
+  }
+ ]
+}

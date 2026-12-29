@@ -1,0 +1,167 @@
+{
+ "id": "2027-01-05-03",
+ "lang": "tr",
+ "format": "Rekor",
+ "youtube": {
+  "title": "John Stockton: 15.806 Asist, Kimse Yaklaşamıyor",
+  "categoryId": "17",
+  "description": "Stockton'ın asist rekorunu kim kırar: Haliburton mu, Trae Young mı, yoksa hiç kimse mi? Yorumlara yaz.\n\nJohn Stockton 1984 draftında 16. sıradan Utah Jazz'a seçildi ve 19 sezonun hepsini Jazz'da oynadı. Kariyerinde 15.806 asist ve 3.265 top çalma yaptı: ikisi de NBA rekoru. Dokuz sezon üst üste asist lideri oldu ve 19 sezonun 17'sinde 82 maçın hepsine çıktı (toplam 1.504 maç). İkinci sıradaki Chris Paul bile üç binden fazla asist geride.\n\n#nba #basketbol #shorts #johnstockton #utahjazz"
+ },
+ "highlight": [
+  "on",
+  "beş",
+  "bin",
+  "sekiz",
+  "yüz",
+  "altı"
+ ],
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/john-stockton",
+  "https://en.wikipedia.org/wiki/John_Stockton",
+  "https://africa.espn.com/nba/story/_/id/42863653/chris-paul-passes-jason-kidd-second-nba-career-assists",
+  "https://bolavip.com/en/amp/nba/chris-paul-retires-with-12552-assists-in-his-nba-career-how-many-does-lebron-james-need-to-catch-him"
+ ],
+ "scenes": [
+  {
+   "type": "list",
+   "chip": "KIRILMAYAN REKORLAR",
+   "items": [
+    {
+     "text": "15.806 asist",
+     "color": "orange"
+    },
+    {
+     "text": "3.265 top çalma",
+     "color": "yellow"
+    },
+    {
+     "text": "9 sezon üst üste asist lideri",
+     "color": "white"
+    }
+   ],
+   "delays": [
+    0,
+    0.3,
+    0.6
+   ],
+   "say": "On beş bin sekiz yüz altı asist. Üç bin iki yüz altmış beş top çalma. Dokuz sezon üst üste asist liderliği.",
+   "show": "15.806 asist. 3.265 top çalma. 9 sezon üst üste asist liderliği."
+  },
+  {
+   "type": "court",
+   "chip": "UTAH JAZZ",
+   "label": "15.806 ASİST",
+   "labelColor": "orange",
+   "players": [
+    {
+     "x": 0.5,
+     "y": 0.78,
+     "team": "a",
+     "label": "12",
+     "ball": true
+    },
+    {
+     "x": 0.62,
+     "y": 0.3,
+     "team": "a",
+     "label": "32"
+    },
+    {
+     "x": 0.38,
+     "y": 0.5,
+     "team": "b",
+     "label": "D"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      0.5,
+      0.74
+     ],
+     "to": [
+      0.6,
+      0.34
+     ],
+     "at": 0.35,
+     "color": "orange"
+    }
+   ],
+   "say": "Con Stakton, bin dokuz yüz seksen dörtte on altıncı sıradan seçildi. Yuta Caz takımında on dokuz sezonun hepsini oynadı.",
+   "show": "John Stockton, 1984'te 16. sıradan seçildi. Utah Jazz takımında 19 sezonun hepsini oynadı."
+  },
+  {
+   "type": "player",
+   "surname": "STOCKTON",
+   "number": 12,
+   "skin": "light",
+   "team": {
+    "abbr": "UTA",
+    "c1": [
+     72,
+     38,
+     120
+    ],
+    "c2": [
+     0,
+     150,
+     160
+    ]
+   },
+   "name": "17 SEZON",
+   "sub": "82 maçın hepsine çıktı",
+   "say": "On dokuz sezonun on yedisinde seksen iki maçın hepsine çıktı. Asist ve top çalma rekorları hâlâ onda.",
+   "show": "19 sezonun 17'sinde 82 maçın hepsine çıktı. Asist ve top çalma rekorları hâlâ onda."
+  },
+  {
+   "type": "stat",
+   "chip": "ASİST SIRALAMASI",
+   "name": "FARK HÂLÂ DEV",
+   "sub": "NBA tarihi, kariyer asisti",
+   "items": [
+    {
+     "value": "15.806",
+     "label": "John Stockton",
+     "color": "orange",
+     "count": false
+    },
+    {
+     "value": "3.000+",
+     "label": "asist geride: ikinci Chris Paul",
+     "color": "blue",
+     "count": false
+    },
+    {
+     "value": "1.504",
+     "label": "maç, Stockton'ın kariyeri",
+     "color": "yellow",
+     "count": false
+    }
+   ],
+   "say": "İkinci sıradaki Kris Pol bile, üç binden fazla asist geride.",
+   "show": "İkinci sıradaki Chris Paul bile, 3.000'den fazla asist geride."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Bu rekoru kim kırar?",
+   "options": [
+    "Haliburton",
+    "Trae Young",
+    "Hiç kimse"
+   ],
+   "say": "Bu rekoru kim kırar? Haliburtın mu, Trey Yang mı, hiç kimse mi?",
+   "show": "Bu rekoru kim kırar? Haliburton mu, Trae Young mı, hiç kimse mi?"
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "15.806 asist: NBA rekoru",
+    "19 sezon, tek takım"
+   ],
+   "say": "Basketbolun kırılmayan rekorları için abone ol.",
+   "show": "Basketbolun kırılmayan rekorları için abone ol."
+  }
+ ]
+}

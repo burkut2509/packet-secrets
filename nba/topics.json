@@ -566,23 +566,45 @@
    "date": "2026-12-28",
    "title": "2 Dakika 43 Saniyede 6 Faul: Rodman Planı",
    "id": "2027-01-04-03"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Dražen Petrović: 1985'te tek maçta 112 sayı, 1986 draftında 60. sıra, Portland'da 7,6, Nets'te 22,3 ve All-NBA 3. takım (1992-93), 7 Haziran 1993'te 28 yaşında trafik kazası, 3 numara emekli, 2002 Hall of Fame",
+   "note": "added 2026-12-28; verify stats (1992-93 22,3 sayı?) with 2 sources; handle the death respectfully",
+   "date": "2026-12-29",
+   "id": "2027-01-05-01",
+   "title": "Dražen Petrović: 112 Sayı Attı, NBA 60. Sıradan Aldı"
+  },
+  {
+   "format": "Neden?",
+   "topic": "Rüya Takım neden 1992'de? FIBA 7 Nisan 1989 Münih 56-13 oyla profesyonellere açtı (ABD amatör federasyonu hayır), 1988 Seul bronz (SSCB 82-76), 1992 8-0, final 117-85 Hırvatistan",
+   "date": "2026-12-29",
+   "id": "2027-01-05-02",
+   "title": "Rüya Takım Neden 1992'de Kuruldu? ABD Hayır Demişti"
+  },
+  {
+   "format": "Rekor",
+   "topic": "John Stockton: 15.806 asist ve 3.265 top çalma (NBA rekorları), 9 sezon üst üste asist lideri, 1984 16. sıra, 19 sezon Jazz, 17 sezon 82 maç, 1.504 maç; ikinci Chris Paul 3.000+ geride",
+   "date": "2026-12-29",
+   "id": "2027-01-05-03",
+   "title": "John Stockton: 15.806 Asist, Kimse Yaklaşamıyor"
   }
  ],
  "backlog": [
   {
    "format": "Oyuncu",
    "topic": "Victor Wembanyama'nın boyu ve kanat açıklığı",
-   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again; 2026-12-23: skipped again (height); 2026-12-26: skipped (height); 2026-12-27: skipped (height); 2026-12-28: skipped (height)"
+   "note": "2026-12-13: postponed, listed height conflicts (7'4\" Spurs vs 7'5\" NBA bio); needs 2 sources for height + wingspan; 2026-12-14: still postponed; 2026-12-20: skipped again (height still conflicting); 2026-12-21: skipped again; 2026-12-23: skipped again (height); 2026-12-26: skipped (height); 2026-12-27: skipped (height); 2026-12-28: skipped (height); 2026-12-29: skipped (height)"
   },
   {
    "format": "Neden?",
    "topic": "Neden NBA'de 4 çeyrek 12 dakika, FIBA'da 10 dakika?",
-   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source); 2026-12-23: skipped again (no WHY source); 2026-12-26: skipped (no WHY source); 2026-12-27: skipped (no WHY source); 2026-12-28: skipped (no WHY source)"
+   "note": "2026-12-18: skipped, no reliable source for WHY 12-minute quarters; needs a historical source before use; 2026-12-19: skipped again (Wikipedia/BAA only says 'aspired to be a major league'); 2026-12-20: skipped again (no reliable WHY source); 2026-12-21: skipped again (no WHY source); 2026-12-23: skipped again (no WHY source); 2026-12-26: skipped (no WHY source); 2026-12-27: skipped (no WHY source); 2026-12-28: skipped (no WHY source); 2026-12-29: skipped (no WHY source)"
   },
   {
    "format": "Rekor",
    "topic": "Russell Westbrook: kariyerde en çok triple-double",
-   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one; 2026-12-23: skipped (needs same-day Jokić total); 2026-12-26: skipped (needs same-day Jokić total); 2026-12-27: skipped (needs same-day Jokić total; triple-double Short 12-31-02 within 7 days); 2026-12-28: skipped (needs same-day Jokić total)"
+   "note": "2026-12-16: Westbrook has retired and Jokić (200+) is closing in on the record; re-check both totals the same day; 2026-12-21: skipped (Jokić's current total changes nightly; needs 2 same-day sources). Draft 2026-12-22-02 teases this one; 2026-12-23: skipped (needs same-day Jokić total); 2026-12-26: skipped (needs same-day Jokić total); 2026-12-27: skipped (needs same-day Jokić total; triple-double Short 12-31-02 within 7 days); 2026-12-28: skipped (needs same-day Jokić total); 2026-12-29: skipped (needs same-day Jokić total)"
   },
   {
    "format": "Neden?",
@@ -607,7 +629,7 @@
   {
    "format": "Oyuncu",
    "topic": "Chauncey Billups: 5 takım gezdikten sonra 2004 Finaller MVP'si",
-   "note": "added 2026-12-25; not within 7 days of the Ben Wallace Short (same 2004 Pistons); 2026-12-26: skipped (Ben Wallace 12-30-03 same 2004 Pistons, 7 days); 2026-12-27: skipped (Ben Wallace 7-day spacing, OK from 12-31); 2026-12-28: skipped (Ben Wallace 7-day spacing, OK from 12-31)"
+   "note": "added 2026-12-25; not within 7 days of the Ben Wallace Short (same 2004 Pistons); 2026-12-26: skipped (Ben Wallace 12-30-03 same 2004 Pistons, 7 days); 2026-12-27: skipped (Ben Wallace 7-day spacing, OK from 12-31); 2026-12-28: skipped (Ben Wallace 7-day spacing, OK from 12-31); 2026-12-29: skipped (Ben Wallace 7-day spacing, target 12-30)"
   },
   {
    "format": "Neden?",
@@ -617,22 +639,17 @@
   {
    "format": "Oyuncu",
    "topic": "Tony Parker: 28. sıradan 2007 Finaller MVP'si olan ilk Avrupalı",
-   "note": "added 2026-12-26; not within 7 days of the Ginóbili Short (12-29-01, Spurs); verify 'first European Finals MVP'; 2026-12-27: skipped (Duncan Short 2027-01-02-02 is Spurs too; 7 days); 2026-12-28: skipped (Duncan/Spurs 7-day spacing)"
+   "note": "added 2026-12-26; not within 7 days of the Ginóbili Short (12-29-01, Spurs); verify 'first European Finals MVP'; 2026-12-27: skipped (Duncan Short 2027-01-02-02 is Spurs too; 7 days); 2026-12-28: skipped (Duncan/Spurs 7-day spacing); 2026-12-29: skipped (Duncan/Spurs 7-day spacing)"
   },
   {
    "format": "Rekor",
    "topic": "En çok ardışık serbest atış: Micheal Williams 97 (1993)",
-   "note": "added 2026-12-27; verify with 2 sources; not within 7 days of the free-throw Short 2027-01-02-03; 2026-12-28: skipped (free-throw Short posts 12-28; 7 days)"
+   "note": "added 2026-12-27; verify with 2 sources; not within 7 days of the free-throw Short 2027-01-02-03; 2026-12-28: skipped (free-throw Short posts 12-28; 7 days); 2026-12-29: skipped (free-throw Short 7-day spacing)"
   },
   {
    "format": "Oyuncu",
    "topic": "Kawhi Leonard: 2 takımla Finaller MVP'si (2014 Spurs, 2019 Raptors)",
-   "note": "added 2026-12-27; not within 7 days of Duncan (Spurs); 2026-12-28: skipped (Duncan/Spurs 7-day spacing)"
-  },
-  {
-   "format": "Oyuncu",
-   "topic": "Dražen Petrović: NBA'de yıldız olan ilk Avrupalı guard'lardan, 1993'te 28 yaşında öldü",
-   "note": "added 2026-12-28; verify stats (1992-93 22,3 sayı?) with 2 sources; handle the death respectfully"
+   "note": "added 2026-12-27; not within 7 days of Duncan (Spurs); 2026-12-28: skipped (Duncan/Spurs 7-day spacing); 2026-12-29: skipped (Duncan/Spurs 7-day spacing)"
   },
   {
    "format": "Neden?",
@@ -642,7 +659,17 @@
   {
    "format": "Rekor",
    "topic": "En uzun oyuncu: Gheorghe Mureșan ve Manute Bol (2,31 m)",
-   "note": "added 2026-12-28; heights conflict across sources (7'6\"/7'7\"): only use what 2 sources agree on; not within 7 days of the Bogues Short 2027-01-03-02 (height theme)"
+   "note": "added 2026-12-28; heights conflict across sources (7'6\"/7'7\"): only use what 2 sources agree on; not within 7 days of the Bogues Short 2027-01-03-02 (height theme); 2026-12-29: skipped (Bogues 7-day spacing)"
+  },
+  {
+   "format": "Kural",
+   "topic": "Çift dripling (double dribble): iki elle tutup tekrar sürmek",
+   "note": "added 2026-12-29; verify with the NBA rulebook (Rule 10); open on court"
+  },
+  {
+   "format": "Oyuncu",
+   "topic": "Karl Malone: 'Postacı', 36.928 sayı ile uzun süre 2. sırada, 2 MVP",
+   "note": "added 2026-12-29; not within 7 days of the Stockton Short (2027-01-05-03, Jazz); verify totals"
   }
  ]
 }

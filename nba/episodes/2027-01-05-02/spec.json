@@ -1,0 +1,67 @@
+{
+ "id": "2027-01-05-02",
+ "lang": "tr",
+ "format": "Neden?",
+ "youtube": {
+  "title": "Rüya Takım Neden 1992'de Kuruldu? ABD Hayır Demişti",
+  "categoryId": "17",
+  "description": "Bugün olimpiyatta ABD'yi en çok kim zorlar: Sırbistan mı, Fransa mı, Kanada mı? Yorumlara yaz.\n\n1992'ye kadar NBA oyuncuları olimpiyatta oynayamıyordu; ABD üniversiteli oyuncularla gidiyordu. 1988 Seul'de yarı finalde Sovyetler Birliği'ne 82-76 yenildi ve bronzla döndü. Başka liglerin profesyonelleri oynayabilirken yasak olan neredeyse sadece NBA oyuncularıydı; FIBA genel sekreteri Boris Stanković bunu değiştirmek istedi. 7 Nisan 1989'da Münih'te FIBA 56'ya 13 oyla profesyonellerin önünü açtı; hayır oylarından biri ABD'nin amatör basketbol federasyonundandı. 1992 Barselona'da Rüya Takım 8 maçın hepsini kazandı, finalde Hırvatistan'ı 117-85 yendi.\n\n#nba #basketbol #shorts #ruyatakim #olimpiyat"
+ },
+ "highlight": ["elli", "altı", "on", "üç", "hayır"],
+ "sources": [
+  "https://andscape.com/features/dream-team-1992-olympic-what-ifs-25-years-later/",
+  "https://sheridanhoops.com/?p=17197",
+  "https://thebasketballfans.com/history/1992-dream-team/",
+  "https://www.fiba.basketball/en/news/olympics-the-straw-that-broke-the-camel-s-back",
+  "https://www.nba.com/history/top-moments/1992-dream-team-usa-basketball"
+ ],
+ "scenes": [
+  {
+   "type": "stat",
+   "chip": "FIBA, NİSAN 1989",
+   "name": "NBA'CİLER OLİMPİYATA?",
+   "sub": "ABD'nin federasyonu hayır dedi",
+   "items": [
+    {"value": "56", "label": "evet oyu", "color": "green"},
+    {"value": "13", "label": "hayır oyu, biri ABD'den", "color": "pink"},
+    {"value": "1992", "label": "ilk NBA'li olimpiyat", "color": "orange", "count": false}
+   ],
+   "say": "En Bi Ey oyuncuları olimpiyata girsin mi? Bin dokuz yüz seksen dokuzda ABD'nin federasyonu buna hayır dedi.",
+   "show": "NBA oyuncuları olimpiyata girsin mi? 1989'da ABD'nin federasyonu buna hayır dedi."
+  },
+  {
+   "type": "title",
+   "chip": "1992'YE KADAR",
+   "big": "NBA'CİLER YASAK",
+   "sub": "ABD üniversitelilerle gidiyordu",
+   "color": "pink",
+   "say": "O güne kadar ABD olimpiyata üniversiteli oyuncularla gidiyordu. Başka liglerin profesyonelleri oynayabiliyordu, yasak olan En Bi Ey'cilerdi.",
+   "show": "O güne kadar ABD olimpiyata üniversiteli oyuncularla gidiyordu. Başka liglerin profesyonelleri oynayabiliyordu, yasak olan NBA'cilerdi."
+  },
+  {
+   "type": "compare",
+   "chip": "NE DEĞİŞTİ?",
+   "left": {"head": "SEUL 1988", "big": "BRONZ", "lines": ["Sovyetler'e 82-76 yenildi"], "color": "blue"},
+   "right": {"head": "BARSELONA 1992", "big": "ALTIN", "lines": ["8 maçta 8 galibiyet", "finalde 117-85"], "color": "orange"},
+   "vs": false,
+   "delays": [0, 0.5],
+   "say": "Seksen sekizde Sovyetler'e yenilip bronzla döndüler. Fiba, elli altıya on üç oyla kapıyı açtı ve Rüya Takım sekiz maçın hepsini kazandı.",
+   "show": "1988'de Sovyetler'e yenilip bronzla döndüler. FIBA 56'ya 13 oyla kapıyı açtı ve Rüya Takım 8 maçın hepsini kazandı."
+  },
+  {
+   "type": "question",
+   "chip": "SIRA SENDE",
+   "ask": "Bugün ABD'yi kim zorlar?",
+   "options": ["Sırbistan", "Fransa", "Kanada"],
+   "say": "Bugün ABD'yi en çok kim zorlar? Sırbistan mı, Fransa mı, Kanada mı?",
+   "show": "Bugün ABD'yi en çok kim zorlar? Sırbistan mı, Fransa mı, Kanada mı?"
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "Sırbistan mı, Fransa mı?",
+   "say": "Basketbolun arka planını öğrenmek için abone ol.",
+   "show": "Basketbolun arka planını öğrenmek için abone ol."
+  }
+ ]
+}
