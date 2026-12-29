@@ -1,0 +1,224 @@
+{
+ "id": "2027-01-02-01",
+ "youtube": {
+  "title": "Payday on a Holiday: Early Pay Came a Day Late",
+  "description": "Payday fell on a holiday, so HR promised early pay. Dev refreshed his bank app all night. Then he found out who runs payroll.\n\n#officehumor #payday #shorts",
+  "categoryId": "23"
+ },
+ "beats": [
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:00",
+   "dur": 1.0,
+   "lineStart": 0.0,
+   "sfx": [
+    "ding"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "PAYDAY =\nHOLIDAY",
+    "color": "blue"
+   },
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "PAYDAY",
+     "ON",
+     "A",
+     "HOLIDAY"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Payday is on a holiday!",
+     "speed": 1.15
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "09:01",
+   "lineStart": 0.1,
+   "laptop": {
+    "mode": "text",
+    "text": "PAID\nEARLY!",
+    "color": "green"
+   },
+   "cast": {
+    "dev": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "PAID",
+     "EARLY"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "So we get paid early!"
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day>night",
+   "clock": [
+    "09:05",
+    "23:50"
+   ],
+   "coffee": [
+    1,
+    5
+   ],
+   "mess": [
+    0,
+    0.7
+   ],
+   "sfx": [
+    "typing"
+   ],
+   "laptop": {
+    "mode": "text",
+    "text": "BALANCE:\n$3.12",
+    "color": "red"
+   },
+   "cast": {
+    "dev": {
+     "pose": "typing",
+     "expr": "tired"
+    }
+   },
+   "caption": {
+    "words": [
+     "BALANCE:",
+     "$3.12"
+    ],
+    "hl": 1
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Refresh. Refresh. Still three dollars and twelve cents."
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "cast": {
+    "dev": {
+     "pose": "point",
+     "expr": "angry"
+    },
+    "boss": {
+     "pose": "shrug",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "EARLY",
+     "FOR",
+     "NEXT",
+     "MONTH"
+    ],
+    "hl": 0
+   },
+   "lines": [
+    {
+     "who": "dev",
+     "text": "Where's the early pay?"
+    },
+    {
+     "who": "boss",
+     "text": "It's a day late. So it's early for next month."
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "sky": "day",
+   "clock": "10:15",
+   "coffee": 5,
+   "mess": 0.7,
+   "laptop": {
+    "mode": "code"
+   },
+   "cast": {
+    "dev": {
+     "pose": "facepalm",
+     "expr": "sad"
+    },
+    "coworker": {
+     "pose": "talk",
+     "expr": "happy"
+    }
+   },
+   "caption": {
+    "words": [
+     "HERS",
+     "CAME",
+     "TUESDAY"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "Weird. Mine came last Tuesday."
+    },
+    {
+     "who": "dev",
+     "text": "How?!"
+    }
+   ]
+  },
+  {
+   "set": "talk",
+   "sky": "day",
+   "plant": "alive",
+   "cast": {
+    "coworker": {
+     "pose": "shrug",
+     "expr": "happy"
+    },
+    "dev": {
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   },
+   "caption": {
+    "words": [
+     "SHE",
+     "RUNS",
+     "PAYROLL"
+    ],
+    "hl": 2
+   },
+   "lines": [
+    {
+     "who": "coworker",
+     "text": "I run payroll. I always test on myself first."
+    },
+    {
+     "who": "dev",
+     "text": "Subscribe. Rent is due."
+    }
+   ]
+  }
+ ]
+}

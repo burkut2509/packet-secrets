@@ -1,355 +1,371 @@
 {
- "done": [
-  {
-   "premise": "Just one tiny fix at 4:55 PM on Friday (deploy breaks production)",
-   "date": "2026-12-09",
-   "title": "Friday 4:55 PM Deploy: Just One Tiny Fix"
-  },
-  {
-   "premise": "Password expired: must not match the last 12 passwords",
-   "date": "2026-12-09",
-   "title": "Password Reset Revealed the Boss's Password"
-  },
-  {
-   "premise": "The Slack message 'Hey' with nothing else",
-   "date": "2026-12-09",
-   "title": "When Your Coworker Just Says \"Hey\""
-  },
-  {
-   "premise": "Pretending to type when the boss walks by",
-   "date": "2026-12-10",
-   "title": "Pretending to Type When the Boss Walks By"
-  },
-  {
-   "premise": "IT support: 'Have you tried turning it off and on again?' and it works",
-   "date": "2026-12-10",
-   "title": "Have You Tried Turning It Off and On Again?"
-  },
-  {
-   "premise": "Talking for 2 minutes while on mute",
-   "date": "2026-12-10",
-   "title": "On Mute During My Best Idea Ever"
-  },
-  {
-   "premise": "Accidentally hitting Reply All",
-   "date": "2026-12-11",
-   "title": "Reply All to 4,000 People by Accident"
-  },
-  {
-   "premise": "Code works on my machine",
-   "date": "2026-12-11",
-   "title": "It Works on My Machine (So We Shipped It)"
-  },
-  {
-   "premise": "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
-   "date": "2026-12-11",
-   "title": "The Quick 15-Minute Meeting That Took 3 Hours"
-  },
-  {
-   "premise": "'Can you see my screen?' (sharing the wrong window)",
-   "date": "2026-12-12",
-   "title": "Can You See My Screen? (Wrong Window)"
-  },
-  {
-   "premise": "Air conditioning war: freezing vs. boiling",
-   "date": "2026-12-12",
-   "title": "The Office Thermostat Is a Placebo"
-  },
-  {
-   "premise": "The laptop update that starts right before the big presentation",
-   "date": "2026-12-12",
-   "title": "Laptop Update Right Before the Big Demo"
-  },
-  {
-   "premise": "The printer that only breaks when you're in a hurry",
-   "date": "2026-12-13",
-   "title": "The Printer Knows When You're in a Hurry"
-  },
-  {
-   "premise": "Sending the file without the attachment",
-   "date": "2026-12-13",
-   "title": "Forgot the Attachment... Then Sent My Selfie"
-  },
-  {
-   "premise": "Being 'volunteered' for a new project",
-   "date": "2026-12-13",
-   "title": "Fell Asleep in a Meeting and Got a Project"
-  },
-  {
-   "premise": "Performance review: 'meets expectations'",
-   "date": "2026-12-14",
-   "title": "Performance Review: Meets Expectations"
-  },
-  {
-   "premise": "'Per my last email'",
-   "date": "2026-12-14",
-   "title": "Per My Last Email: The Sign-Off War"
-  },
-  {
-   "premise": "Office birthday cake politics",
-   "date": "2026-12-14",
-   "title": "Signed My Own Birthday Card at Work"
-  },
-  {
-   "premise": "Out-of-office message vs. getting pinged anyway",
-   "date": "2026-12-15",
-   "title": "Out of Office... and Nobody Is Covering"
-  },
-  {
-   "premise": "Last day before vacation: everything catches fire",
-   "date": "2026-12-15",
-   "title": "Out of Office... and Nobody Is Covering"
-  },
-  {
-   "premise": "Asking for a day off: 'we're a family here'",
-   "date": "2026-12-15",
-   "title": "\"We're a Family Here\" Backfired on My Boss"
-  },
-  {
-   "premise": "Coffee machine broken: office productivity graph",
-   "date": "2026-12-15",
-   "title": "Coffee Machine Fixed, Productivity Got Worse"
-  },
-  {
-   "premise": "Calendar invite: 7:30 AM, no agenda",
-   "date": "2026-12-16",
-   "title": "7:30 AM Meeting Invite, No Agenda (We Panicked)"
-  },
-  {
-   "premise": "When the Wi-Fi drops during your one important call",
-   "date": "2026-12-16",
-   "title": "Wi-Fi Dropped Right When My Boss Said \"Raise\""
-  },
-  {
-   "premise": "The shared fridge label war ('DO NOT EAT' notes escalate)",
-   "date": "2026-12-16",
-   "title": "Who Keeps Eating My Lunch? (Office Fridge Cam)"
-  },
-  {
-   "premise": "The office plant nobody waters (until the boss notices)",
-   "date": "2026-12-18",
-   "title": "The Office Plant Everyone Secretly Replaced"
-  },
-  {
-   "premise": "Two people reply 'on it' to the same ticket",
-   "date": "2026-12-18",
-   "title": "We Both Said \"On It\" (Nobody Was on It)"
-  },
-  {
-   "premise": "Printer-free 'paperless office' launch that prints the announcement",
-   "date": "2026-12-18",
-   "title": "Paperless Office Memo... Printed 400 Times"
-  },
-  {
-   "premise": "The security training email that looks exactly like phishing",
-   "date": "2026-12-19",
-   "title": "The Phishing Training Email Looked Like Phishing"
-  },
-  {
-   "premise": "Someone is typing... for ten minutes, then sends a thumbs up",
-   "date": "2026-12-19",
-   "title": "Boss Is Typing... (40 Minutes Later)"
-  },
-  {
-   "premise": "The estimate: 'two days' becomes two sprints because of one text color",
-   "date": "2026-12-19",
-   "title": "A 5-Minute Change That Took 6 Weeks"
-  },
-  {
-   "premise": "Badge doesn't open the door on your first day back",
-   "date": "2026-12-20",
-   "title": "Badge Denied: I'm a Visitor at My Own Job"
-  },
-  {
-   "premise": "Keyboard shortcut that closes 40 tabs",
-   "date": "2026-12-20",
-   "title": "I Closed 40 Tabs by Accident and Felt Free"
-  },
-  {
-   "premise": "'Let's circle back' (nobody ever circles back)",
-   "date": "2026-12-20",
-   "title": "\"Let's Circle Back\" (So We Actually Did)"
-  },
-  {
-   "premise": "Dev's 'temporary' workaround turns five years old and gets a birthday party",
-   "date": "2026-12-21",
-   "title": "My Temporary Fix Just Turned 5 Years Old"
-  },
-  {
-   "premise": "The AI meeting notes that record what everyone muttered",
-   "date": "2026-12-21",
-   "title": "AI Meeting Notes Wrote Down What We Muttered"
-  },
-  {
-   "premise": "The 'small favor' that becomes your whole week",
-   "date": "2026-12-21",
-   "title": "One Quick Favor Took My Whole Week"
-  },
-  {
-   "premise": "The emergency meeting about having too many meetings",
-   "date": "2026-12-22",
-   "title": "Emergency Meeting About Too Many Meetings"
-  },
-  {
-   "premise": "The calendar shows Dev free, so he gets booked for lunch with himself",
-   "date": "2026-12-22",
-   "title": "My Calendar Booked Me a Lunch With Myself"
-  },
-  {
-   "premise": "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
-   "date": "2026-12-22",
-   "title": "Reply-All Storm? I Ended It in 6 Words"
-  },
-  {
-   "premise": "Company 'pizza party' instead of a raise",
-   "date": "2026-12-23",
-   "title": "Pizza Party Instead of a Raise? I Countered"
-  },
-  {
-   "premise": "The password written on a sticky note on the monitor of the security team",
-   "date": "2026-12-23",
-   "title": "Password on a Sticky Note? It Was a Trap"
-  },
-  {
-   "premise": "Dev's code review comment 'nit:' that becomes a 300-comment thread",
-   "date": "2026-12-23",
-   "title": "Code Review Nitpick: 1 Comment, 312 Replies"
-  },
-  {
-   "premise": "The 'mandatory optional' holiday party RSVP that HR keeps chasing",
-   "date": "2026-12-24",
-   "title": "Holiday Party Is Optional? Saying Yes Was Worse"
-  },
-  {
-   "premise": "Monday 9 AM vs Friday 5 PM energy",
-   "date": "2026-12-24",
-   "title": "Monday 9 AM vs Friday 4:58 PM Energy"
-  },
-  {
-   "premise": "'There are no bad ideas' brainstorm: every wild idea approved, fixing the real bug rejected",
-   "date": "2026-12-24",
-   "title": "No Bad Ideas in Brainstorms? Except Mine"
-  },
-  {
-   "premise": "Secret Santa: Dev draws the boss",
-   "date": "2026-12-25",
-   "title": "Secret Santa: I Drew My Boss (Got Him a Duck)"
-  },
-  {
-   "premise": "The new ticketing system needs a ticket to get access to it",
-   "date": "2026-12-25",
-   "title": "New Ticket System: File a Ticket to Log In"
-  },
-  {
-   "premise": "Year-end 'use it or lose it' vacation days nobody is allowed to use",
-   "date": "2026-12-25",
-   "title": "Use It or Lose It Vacation Days (I Lost It)"
-  },
-  {
-   "premise": "The out-of-office auto-reply that replies to itself all weekend",
-   "date": "2026-12-26",
-   "title": "Out-of-Office Loop: 4,812 Emails by Monday"
-  },
-  {
-   "premise": "The team-wide 'quick survey' that turns out to be 87 questions",
-   "date": "2026-12-26",
-   "title": "Quick Survey: 2 Minutes, 87 Questions"
-  },
-  {
-   "premise": "Dev labels his stapler; it still disappears every week",
-   "date": "2026-12-26",
-   "title": "My Stapler Keeps Disappearing (Found the Thief)"
-  },
-  {
-   "premise": "Dev's 'small' commit message: 'minor fix' for 4,000 changed lines",
-   "date": "2026-12-27",
-   "title": "Commit Said Minor Fix. 4,000 Files Changed"
-  },
-  {
-   "premise": "A misheard 'I quit (sugar)' at stand-up turns into a farewell party",
-   "date": "2026-12-27",
-   "title": "Said I Quit Sugar at Stand-Up. HR Heard I Quit"
-  },
-  {
-   "premise": "the 'urgent' sticker that makes every ticket urgent",
-   "date": "2026-12-27",
-   "title": "Every Ticket Urgent? I Marked Mine Not Urgent"
-  },
-  {
-   "premise": "Dev's dark-mode IDE vs the boss who thinks the screen is off",
-   "date": "2026-12-29",
-   "title": "Dark Mode: Boss Thought My Screen Was Off"
-  },
-  {
-   "premise": "The 'reply by EOD' email sent at 11:58 PM",
-   "date": "2026-12-29",
-   "title": "Reply by EOD... Sent at 11:58 PM"
-  },
-  {
-   "premise": "Dev's laptop fan sounds like a jet engine every time he shares his screen",
-   "date": "2026-12-29",
-   "title": "My Laptop Fan Sounds Like a Jet Engine"
-  },
-  {
-   "premise": "Password expired again: the new password rules get more absurd until it's accepted",
-   "date": "2026-12-30",
-   "title": "Password Expired: The New Rules Got Ridiculous"
-  },
-  {
-   "premise": "The coworker who microwaves fish",
-   "date": "2026-12-30",
-   "title": "Coworker Microwaves Fish Every Day. I Fought Back"
-  },
-  {
-   "premise": "The ergonomic chair that needs a 40-page manual and a certification",
-   "date": "2026-12-30",
-   "title": "New Office Chair Needs a 40-Page Certification"
-  },
-  {
-   "premise": "Use-it-or-lose-it PTO: 14 vacation days expire on Dec 31",
-   "date": "2026-12-31",
-   "title": "Use It or Lose It PTO: 14 Days Left on Dec 31"
-  },
-  {
-   "premise": "The office kettle with a passive-aggressive sign-up sheet",
-   "date": "2026-12-31",
-   "title": "Office Kettle Sign-Up Sheet: Next Slot Is June"
-  },
-  {
-   "premise": "The office's 'quiet zone' where the boss takes speakerphone calls",
-   "date": "2026-12-31",
-   "title": "Boss on Speakerphone in the Quiet Zone"
-  },
-  {
-   "premise": "The boss's New Year's resolution is more one-on-ones",
-   "date": "2027-01-01",
-   "title": "New Year's Resolution: Daily One-on-Ones"
-  },
-  {
-   "premise": "Dev's second monitor request approved: it's 6 inches wide",
-   "date": "2027-01-01",
-   "title": "Second Monitor Approved... It's 6 Inches Wide"
-  },
-  {
-   "premise": "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
-   "date": "2027-01-01",
-   "title": "Hot Desking: Someone Always Beats Me to My Desk"
-  }
- ],
- "backlog": [
-  "Daily stand-up that is actually a sit-down for an hour",
-  "The new hire who is better at the job on day one",
-  "Mandatory fun: the team-building escape room",
-  "The standing desk stuck at the highest setting during an all-day call",
-  "The 'camera on' all-hands where Dev's cat attends instead",
-  "Dev's 'two-minute' standup update becomes a TED talk by the boss",
-  "The farewell card for a coworker who isn't actually leaving",
-  "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
-  "Auto-correct changes 'Best regards' to something worse in the client email",
-  "'Unlimited PTO' policy: nobody has taken a single day off",
-  "The boss replies-all 'please stop replying all'... and becomes the problem",
-  "Payday falls on a holiday: the 'early pay' arrives a day late",
-  "The office fridge clean-out Friday: Dev's lunch gets labeled 'evidence'",
-  "Mandatory 'wellness' step challenge: the boss walks his phone on a ceiling fan"
- ]
+  "done": [
+    {
+      "premise": "Just one tiny fix at 4:55 PM on Friday (deploy breaks production)",
+      "date": "2026-12-09",
+      "title": "Friday 4:55 PM Deploy: Just One Tiny Fix"
+    },
+    {
+      "premise": "Password expired: must not match the last 12 passwords",
+      "date": "2026-12-09",
+      "title": "Password Reset Revealed the Boss's Password"
+    },
+    {
+      "premise": "The Slack message 'Hey' with nothing else",
+      "date": "2026-12-09",
+      "title": "When Your Coworker Just Says \"Hey\""
+    },
+    {
+      "premise": "Pretending to type when the boss walks by",
+      "date": "2026-12-10",
+      "title": "Pretending to Type When the Boss Walks By"
+    },
+    {
+      "premise": "IT support: 'Have you tried turning it off and on again?' and it works",
+      "date": "2026-12-10",
+      "title": "Have You Tried Turning It Off and On Again?"
+    },
+    {
+      "premise": "Talking for 2 minutes while on mute",
+      "date": "2026-12-10",
+      "title": "On Mute During My Best Idea Ever"
+    },
+    {
+      "premise": "Accidentally hitting Reply All",
+      "date": "2026-12-11",
+      "title": "Reply All to 4,000 People by Accident"
+    },
+    {
+      "premise": "Code works on my machine",
+      "date": "2026-12-11",
+      "title": "It Works on My Machine (So We Shipped It)"
+    },
+    {
+      "premise": "The quick 15-minute sync that lasts 3 hours and ends with a follow-up meeting",
+      "date": "2026-12-11",
+      "title": "The Quick 15-Minute Meeting That Took 3 Hours"
+    },
+    {
+      "premise": "'Can you see my screen?' (sharing the wrong window)",
+      "date": "2026-12-12",
+      "title": "Can You See My Screen? (Wrong Window)"
+    },
+    {
+      "premise": "Air conditioning war: freezing vs. boiling",
+      "date": "2026-12-12",
+      "title": "The Office Thermostat Is a Placebo"
+    },
+    {
+      "premise": "The laptop update that starts right before the big presentation",
+      "date": "2026-12-12",
+      "title": "Laptop Update Right Before the Big Demo"
+    },
+    {
+      "premise": "The printer that only breaks when you're in a hurry",
+      "date": "2026-12-13",
+      "title": "The Printer Knows When You're in a Hurry"
+    },
+    {
+      "premise": "Sending the file without the attachment",
+      "date": "2026-12-13",
+      "title": "Forgot the Attachment... Then Sent My Selfie"
+    },
+    {
+      "premise": "Being 'volunteered' for a new project",
+      "date": "2026-12-13",
+      "title": "Fell Asleep in a Meeting and Got a Project"
+    },
+    {
+      "premise": "Performance review: 'meets expectations'",
+      "date": "2026-12-14",
+      "title": "Performance Review: Meets Expectations"
+    },
+    {
+      "premise": "'Per my last email'",
+      "date": "2026-12-14",
+      "title": "Per My Last Email: The Sign-Off War"
+    },
+    {
+      "premise": "Office birthday cake politics",
+      "date": "2026-12-14",
+      "title": "Signed My Own Birthday Card at Work"
+    },
+    {
+      "premise": "Out-of-office message vs. getting pinged anyway",
+      "date": "2026-12-15",
+      "title": "Out of Office... and Nobody Is Covering"
+    },
+    {
+      "premise": "Last day before vacation: everything catches fire",
+      "date": "2026-12-15",
+      "title": "Out of Office... and Nobody Is Covering"
+    },
+    {
+      "premise": "Asking for a day off: 'we're a family here'",
+      "date": "2026-12-15",
+      "title": "\"We're a Family Here\" Backfired on My Boss"
+    },
+    {
+      "premise": "Coffee machine broken: office productivity graph",
+      "date": "2026-12-15",
+      "title": "Coffee Machine Fixed, Productivity Got Worse"
+    },
+    {
+      "premise": "Calendar invite: 7:30 AM, no agenda",
+      "date": "2026-12-16",
+      "title": "7:30 AM Meeting Invite, No Agenda (We Panicked)"
+    },
+    {
+      "premise": "When the Wi-Fi drops during your one important call",
+      "date": "2026-12-16",
+      "title": "Wi-Fi Dropped Right When My Boss Said \"Raise\""
+    },
+    {
+      "premise": "The shared fridge label war ('DO NOT EAT' notes escalate)",
+      "date": "2026-12-16",
+      "title": "Who Keeps Eating My Lunch? (Office Fridge Cam)"
+    },
+    {
+      "premise": "The office plant nobody waters (until the boss notices)",
+      "date": "2026-12-18",
+      "title": "The Office Plant Everyone Secretly Replaced"
+    },
+    {
+      "premise": "Two people reply 'on it' to the same ticket",
+      "date": "2026-12-18",
+      "title": "We Both Said \"On It\" (Nobody Was on It)"
+    },
+    {
+      "premise": "Printer-free 'paperless office' launch that prints the announcement",
+      "date": "2026-12-18",
+      "title": "Paperless Office Memo... Printed 400 Times"
+    },
+    {
+      "premise": "The security training email that looks exactly like phishing",
+      "date": "2026-12-19",
+      "title": "The Phishing Training Email Looked Like Phishing"
+    },
+    {
+      "premise": "Someone is typing... for ten minutes, then sends a thumbs up",
+      "date": "2026-12-19",
+      "title": "Boss Is Typing... (40 Minutes Later)"
+    },
+    {
+      "premise": "The estimate: 'two days' becomes two sprints because of one text color",
+      "date": "2026-12-19",
+      "title": "A 5-Minute Change That Took 6 Weeks"
+    },
+    {
+      "premise": "Badge doesn't open the door on your first day back",
+      "date": "2026-12-20",
+      "title": "Badge Denied: I'm a Visitor at My Own Job"
+    },
+    {
+      "premise": "Keyboard shortcut that closes 40 tabs",
+      "date": "2026-12-20",
+      "title": "I Closed 40 Tabs by Accident and Felt Free"
+    },
+    {
+      "premise": "'Let's circle back' (nobody ever circles back)",
+      "date": "2026-12-20",
+      "title": "\"Let's Circle Back\" (So We Actually Did)"
+    },
+    {
+      "premise": "Dev's 'temporary' workaround turns five years old and gets a birthday party",
+      "date": "2026-12-21",
+      "title": "My Temporary Fix Just Turned 5 Years Old"
+    },
+    {
+      "premise": "The AI meeting notes that record what everyone muttered",
+      "date": "2026-12-21",
+      "title": "AI Meeting Notes Wrote Down What We Muttered"
+    },
+    {
+      "premise": "The 'small favor' that becomes your whole week",
+      "date": "2026-12-21",
+      "title": "One Quick Favor Took My Whole Week"
+    },
+    {
+      "premise": "The emergency meeting about having too many meetings",
+      "date": "2026-12-22",
+      "title": "Emergency Meeting About Too Many Meetings"
+    },
+    {
+      "premise": "The calendar shows Dev free, so he gets booked for lunch with himself",
+      "date": "2026-12-22",
+      "title": "My Calendar Booked Me a Lunch With Myself"
+    },
+    {
+      "premise": "Reply-all 'please remove me' storm, and Dev is the one who finally stops it",
+      "date": "2026-12-22",
+      "title": "Reply-All Storm? I Ended It in 6 Words"
+    },
+    {
+      "premise": "Company 'pizza party' instead of a raise",
+      "date": "2026-12-23",
+      "title": "Pizza Party Instead of a Raise? I Countered"
+    },
+    {
+      "premise": "The password written on a sticky note on the monitor of the security team",
+      "date": "2026-12-23",
+      "title": "Password on a Sticky Note? It Was a Trap"
+    },
+    {
+      "premise": "Dev's code review comment 'nit:' that becomes a 300-comment thread",
+      "date": "2026-12-23",
+      "title": "Code Review Nitpick: 1 Comment, 312 Replies"
+    },
+    {
+      "premise": "The 'mandatory optional' holiday party RSVP that HR keeps chasing",
+      "date": "2026-12-24",
+      "title": "Holiday Party Is Optional? Saying Yes Was Worse"
+    },
+    {
+      "premise": "Monday 9 AM vs Friday 5 PM energy",
+      "date": "2026-12-24",
+      "title": "Monday 9 AM vs Friday 4:58 PM Energy"
+    },
+    {
+      "premise": "'There are no bad ideas' brainstorm: every wild idea approved, fixing the real bug rejected",
+      "date": "2026-12-24",
+      "title": "No Bad Ideas in Brainstorms? Except Mine"
+    },
+    {
+      "premise": "Secret Santa: Dev draws the boss",
+      "date": "2026-12-25",
+      "title": "Secret Santa: I Drew My Boss (Got Him a Duck)"
+    },
+    {
+      "premise": "The new ticketing system needs a ticket to get access to it",
+      "date": "2026-12-25",
+      "title": "New Ticket System: File a Ticket to Log In"
+    },
+    {
+      "premise": "Year-end 'use it or lose it' vacation days nobody is allowed to use",
+      "date": "2026-12-25",
+      "title": "Use It or Lose It Vacation Days (I Lost It)"
+    },
+    {
+      "premise": "The out-of-office auto-reply that replies to itself all weekend",
+      "date": "2026-12-26",
+      "title": "Out-of-Office Loop: 4,812 Emails by Monday"
+    },
+    {
+      "premise": "The team-wide 'quick survey' that turns out to be 87 questions",
+      "date": "2026-12-26",
+      "title": "Quick Survey: 2 Minutes, 87 Questions"
+    },
+    {
+      "premise": "Dev labels his stapler; it still disappears every week",
+      "date": "2026-12-26",
+      "title": "My Stapler Keeps Disappearing (Found the Thief)"
+    },
+    {
+      "premise": "Dev's 'small' commit message: 'minor fix' for 4,000 changed lines",
+      "date": "2026-12-27",
+      "title": "Commit Said Minor Fix. 4,000 Files Changed"
+    },
+    {
+      "premise": "A misheard 'I quit (sugar)' at stand-up turns into a farewell party",
+      "date": "2026-12-27",
+      "title": "Said I Quit Sugar at Stand-Up. HR Heard I Quit"
+    },
+    {
+      "premise": "the 'urgent' sticker that makes every ticket urgent",
+      "date": "2026-12-27",
+      "title": "Every Ticket Urgent? I Marked Mine Not Urgent"
+    },
+    {
+      "premise": "Dev's dark-mode IDE vs the boss who thinks the screen is off",
+      "date": "2026-12-29",
+      "title": "Dark Mode: Boss Thought My Screen Was Off"
+    },
+    {
+      "premise": "The 'reply by EOD' email sent at 11:58 PM",
+      "date": "2026-12-29",
+      "title": "Reply by EOD... Sent at 11:58 PM"
+    },
+    {
+      "premise": "Dev's laptop fan sounds like a jet engine every time he shares his screen",
+      "date": "2026-12-29",
+      "title": "My Laptop Fan Sounds Like a Jet Engine"
+    },
+    {
+      "premise": "Password expired again: the new password rules get more absurd until it's accepted",
+      "date": "2026-12-30",
+      "title": "Password Expired: The New Rules Got Ridiculous"
+    },
+    {
+      "premise": "The coworker who microwaves fish",
+      "date": "2026-12-30",
+      "title": "Coworker Microwaves Fish Every Day. I Fought Back"
+    },
+    {
+      "premise": "The ergonomic chair that needs a 40-page manual and a certification",
+      "date": "2026-12-30",
+      "title": "New Office Chair Needs a 40-Page Certification"
+    },
+    {
+      "premise": "Use-it-or-lose-it PTO: 14 vacation days expire on Dec 31",
+      "date": "2026-12-31",
+      "title": "Use It or Lose It PTO: 14 Days Left on Dec 31"
+    },
+    {
+      "premise": "The office kettle with a passive-aggressive sign-up sheet",
+      "date": "2026-12-31",
+      "title": "Office Kettle Sign-Up Sheet: Next Slot Is June"
+    },
+    {
+      "premise": "The office's 'quiet zone' where the boss takes speakerphone calls",
+      "date": "2026-12-31",
+      "title": "Boss on Speakerphone in the Quiet Zone"
+    },
+    {
+      "premise": "The boss's New Year's resolution is more one-on-ones",
+      "date": "2027-01-01",
+      "title": "New Year's Resolution: Daily One-on-Ones"
+    },
+    {
+      "premise": "Dev's second monitor request approved: it's 6 inches wide",
+      "date": "2027-01-01",
+      "title": "Second Monitor Approved... It's 6 Inches Wide"
+    },
+    {
+      "premise": "The new 'hot desk' policy: someone has been sitting at Dev's desk for a week",
+      "date": "2027-01-01",
+      "title": "Hot Desking: Someone Always Beats Me to My Desk"
+    },
+    {
+      "premise": "Payday falls on a holiday: the 'early pay' arrives a day late",
+      "date": "2027-01-02",
+      "title": "Payday on a Holiday: Early Pay Came a Day Late"
+    },
+    {
+      "premise": "Mandatory 'wellness' step challenge: the boss walks his phone on a ceiling fan",
+      "date": "2027-01-02",
+      "title": "Office Step Challenge: I Won. Big Mistake"
+    },
+    {
+      "premise": "The office fridge clean-out Friday: Dev's lunch gets labeled 'evidence'",
+      "date": "2027-01-02",
+      "title": "Office Fridge Clean-Out: No Label, It Goes"
+    }
+  ],
+  "backlog": [
+    "Daily stand-up that is actually a sit-down for an hour",
+    "The new hire who is better at the job on day one",
+    "Mandatory fun: the team-building escape room",
+    "The standing desk stuck at the highest setting during an all-day call",
+    "The 'camera on' all-hands where Dev's cat attends instead",
+    "Dev's 'two-minute' standup update becomes a TED talk by the boss",
+    "The farewell card for a coworker who isn't actually leaving",
+    "The shared calendar where Dev's 'focus time' block gets booked over by a meeting about focus",
+    "Auto-correct changes 'Best regards' to something worse in the client email",
+    "'Unlimited PTO' policy: nobody has taken a single day off",
+    "The boss replies-all 'please stop replying all'... and becomes the problem",
+    "The office thermostat war: Dev and the boss secretly fight over two degrees",
+    "Expense report rejected: the receipt for the coffee costs more to process than the coffee",
+    "The parking spot 'reserved for employee of the month' nobody has ever won",
+    "Casual Friday: the boss shows up in a full tracksuit and a tie"
+  ]
 }
