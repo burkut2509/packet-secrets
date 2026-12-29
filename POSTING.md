@@ -510,6 +510,19 @@ When planning, count the 24 h margin from the LATEST post scheduled the day befo
 - vidIQ: the one call (keyword_research "wifi signal strength dbm") was refused (0 credits; claiming the daily credits would have been a 2nd call).
 - Org: 8/10 scheduled after this run. Cap rule and Shorts per day NOT changed.
 
+### Update 2026-12-29 (Packet daily run, Tue 12-29 01:13): BUFFER NOW REFUSES ALL NEW YOUTUBE SCHEDULING ("max ... in a day (0)")
+- The 12-29 00:57 post (12-28-01 "Hotspot Slow on Your Laptop? Here's Why") FAILED at send time: "This post would go over this channel's daily posting limit",
+  although it was 24 h 15 min after the 12-28 00:42 post (the same gap worked on 12-26/12-27/12-28). So 12-29 has NO Packet post (first gap day).
+  It was not retried here: any 12-29 slot is inside 24 h of the scheduled 12-30 01:11 post. Kutay's call (move 12-30 01:11 into 12-30 W2 and re-use the hotspot video, or accept the gap).
+- Target day 2027-01-01 (12-30 01:11 and 12-31 18:41 scheduled; no 12-29 slot meets the 24 h 10 min rule). Planned slot 01-01 19:23 (W2; 24 h 42 min after 12-31 18:41,
+  wider margin than 24 h 10 min because 24 h 15 min just failed). create_post was REFUSED: "You have already scheduled the maximum number of posts YouTube allows in a day (0)".
+  The limit dropped from 2 (12-13 message) to 0. So all three are Buffer DRAFTS: 01 "Wi-Fi Extender Slow? Why It Can Halve Your Speed" (draft 6b32fe89, carries dueAt 01-01 19:23),
+  02 "Smart Connect on Your Router: What It Really Does" (draft 6b32fe7f13) and 03 "Bluetooth Earbuds Cutting Out? Check Your Pocket" (draft 6b32fe7f5a) = reserve.
+  The 12-30 01:11 and 12-31 18:41 posts may fail the same way at send time: watch them. Needs Kutay: check the Buffer plan / YouTube connection.
+- Topics: extender, Smart Connect, Bluetooth (all practical; no threat topic). Skipped "Limit IP Address Tracking": Apple does not document what trackers see instead, so it could not be told exactly.
+  5 new practical topics added. New renderer icons `earbuds`, `person`. Lab: iproute2/iperf3 via apt; tc has no matchall/prio/tbf here, use clsact + u32 + htb (+ ifb works).
+- vidIQ: not called. Not Monday: no weekly window review. Windows, the cap rule and Shorts per day NOT changed.
+
 ### Update 2026-12-23 (Just One Tiny Fix daily run, Wed 12-23 02:24)
 - Target day 2026-12-26 (W3 slots of 12-23, 12-24 and 12-25 already scheduled: 12-24 00:23, 12-25 00:39, 12-26 00:58). The 24 h 15 min limit from
   12-26 00:58 is 12-27 01:13, past W3's end (00:40), so per the cap rule the slot is limit + 4 min:
