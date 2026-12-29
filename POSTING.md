@@ -8,6 +8,9 @@ Packet Secrets 30 Dec -> 13 Jan, nba1o1 30 Dec -> 17 Jan, Just One Tiny Fix 30 D
   almost all of them are already scheduled in Studio (double upload).
 - A new Short: render, QA and commit it as usual, then list it under "New Shorts for Studio" below. The Studio session
   uploads it after the current calendar ends.
+- Daily runs: Buffer now looks empty, so do NOT take the target day from Buffer. Target date = the first date after the
+  channel's newest existing episode folder. NEVER overwrite an existing episode folder: many are still waiting for upload.
+- Studio session: fetch video files from commit 75949b3bfb90d579c9cb56f834530fa43e53d351 (pinned), only queue.json from the newest commit.
 - Times (TR): packet 20:30, 23:00, 01:30 - jotf 16:00, 20:15, 01:15 - nba 13:00, 18:30, 22:30.
 - Before choosing a topic, check the titles in studio/queue.json as well: they are all used.
 
