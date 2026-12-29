@@ -1,12 +1,55 @@
-{"next":[
- {"id":"jordan","title":"Michael Jordan: altı final, altı yüzük"},
- {"id":"kobe","title":"Kobe Bryant: 81 sayı ve Mamba zihniyeti"},
- {"id":"96-bulls","title":"1995-96 Chicago Bulls: 72 galibiyetlik takım"},
- {"id":"jokic","title":"Nikola Jokić: 41. sıradan üç MVP'ye"},
- {"id":"curry","title":"Stephen Curry: basketbolu değiştiren şutör"},
- {"id":"duncan","title":"Tim Duncan: sessiz efsane, beş yüzük"},
- {"id":"mehmet-okur","title":"Mehmet Okur: NBA şampiyonu ilk Türk"},
- {"id":"magic-bird","title":"Magic ve Bird: ligi kurtaran rekabet"},
- {"id":"shaq","title":"Shaquille O'Neal: durdurulamayan pivot"},
- {"id":"wemby","title":"Victor Wembanyama: geleceğin yüzü"}],
- "done":[{"id":"hedo","date":"2026-12-28","title":"Hidayet Türkoğlu: Türk Basketbolunun NBA Hikâyesi"}]}
+{
+ "next": [
+  {
+   "id": "kobe",
+   "title": "Kobe Bryant: 81 sayı ve Mamba zihniyeti"
+  },
+  {
+   "id": "96-bulls",
+   "title": "1995-96 Chicago Bulls: 72 galibiyetlik takım"
+  },
+  {
+   "id": "jokic",
+   "title": "Nikola Jokić: 41. sıradan üç MVP'ye"
+  },
+  {
+   "id": "curry",
+   "title": "Stephen Curry: basketbolu değiştiren şutör"
+  },
+  {
+   "id": "duncan",
+   "title": "Tim Duncan: sessiz efsane, beş yüzük"
+  },
+  {
+   "id": "mehmet-okur",
+   "title": "Mehmet Okur: NBA şampiyonu ilk Türk"
+  },
+  {
+   "id": "magic-bird",
+   "title": "Magic ve Bird: ligi kurtaran rekabet"
+  },
+  {
+   "id": "shaq",
+   "title": "Shaquille O'Neal: durdurulamayan pivot"
+  },
+  {
+   "id": "wemby",
+   "title": "Victor Wembanyama: geleceğin yüzü"
+  }
+ ],
+ "done": [
+  {
+   "id": "hedo",
+   "date": "2026-12-28",
+   "title": "Hidayet Türkoğlu: Türk Basketbolunun NBA Hikâyesi"
+  }
+ ],
+ "claimed": [
+  {
+   "id": "jordan",
+   "title": "Michael Jordan: altı final, altı yüzük",
+   "date": "2026-12-29",
+   "task": "extra night run"
+  }
+ ]
+}
