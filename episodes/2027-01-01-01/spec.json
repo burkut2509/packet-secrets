@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-01-01",
+ "youtube": {
+  "title": "Wi-Fi Extender Slow? Why It Can Halve Your Speed",
+  "description": "Added a Wi-Fi extender and your speed dropped by half? A single-band extender has one radio on one channel: it hears each packet from your router, then sends it again to you on the same channel, and one radio can't do both at once, so every packet uses the air twice. In my lab, one shared 200 Mbit/s radio gave 189 Mbit/s over one hop and 94.8 Mbit/s through the extender. The fix: an extender or mesh with its own link back to the router (a separate band, or an Ethernet cable), placed halfway, where it still gets about -67 dBm or better from the router.\n\n#wifi #wifiextender #mesh #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "half",
+  "twice",
+  "same channel",
+  "Ethernet",
+  "-67"
+ ],
+ "scenes": [
+  {
+   "type": "terminal",
+   "chip": "SAME AIR, HALF THE SPEED",
+   "title": "packet-secrets lab · iperf3",
+   "lines": [
+    "$ iperf3 -c extender",
+    "189 Mbits/sec",
+    "$ iperf3 -c laptop",
+    "94.8 Mbits/sec"
+   ],
+   "highlightLines": [
+    "189 Mbits/sec",
+    "94.8 Mbits/sec"
+   ],
+   "typeUntil": 0,
+   "size": 72,
+   "caption": "real output · my lab",
+   "say": "Same Wi-Fi, one extender, and half the speed. Why?"
+  },
+  {
+   "type": "journey",
+   "chip": "EVERY PACKET, TWICE",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Your router",
+     "note": "sends once",
+     "color": "green"
+    },
+    {
+     "icon": "ap",
+     "label": "Extender",
+     "note": "hears + repeats",
+     "color": "orange"
+    },
+    {
+     "icon": "laptop",
+     "label": "Your laptop",
+     "note": "2nd trip, same air",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "video",
+    "from": 0,
+    "to": 2,
+    "color": "orange"
+   },
+   "reveal": true,
+   "say": "A single-band extender hears each packet from your router, then sends it again to you, on the same channel. One radio can't do both at once, so every packet uses the air twice."
+  },
+  {
+   "type": "compare",
+   "chip": "THE FIX",
+   "delays": [
+    0,
+    0.42
+   ],
+   "left": {
+    "head": "One radio",
+    "color": "pink",
+    "icon": "ap",
+    "lines": [
+     "Hears + repeats",
+     "Speed ÷ 2"
+    ]
+   },
+   "right": {
+    "head": "Own link back",
+    "color": "green",
+    "icon": "router",
+    "lines": [
+     "2nd band or cable",
+     "Near full speed"
+    ]
+   },
+   "say": "The fix: an extender or mesh with its own link back to the router. A separate band, or better, an Ethernet cable."
+  },
+  {
+   "type": "chain",
+   "chip": "WHERE I PUT IT",
+   "nodes": [
+    {
+     "icon": "router",
+     "label": "Router",
+     "color": "green"
+    },
+    {
+     "icon": "ap",
+     "label": "Extender",
+     "note": "halfway · -67 dBm or better",
+     "color": "yellow"
+    },
+    {
+     "icon": "phone",
+     "label": "Your room",
+     "note": "weak spot",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "signal",
+    "from": 0.15,
+    "to": 0.8,
+    "color": "yellow"
+   },
+   "say": "And I put it halfway, where it still hears the router at minus sixty-seven or better. Too far, and it just repeats a weak signal.",
+   "show": "And I put it halfway, where it still hears the router at -67 dBm or better. Too far, and it just repeats a weak signal."
+  },
+  {
+   "type": "cta",
+   "layout": "classic",
+   "say": "Subscribe for more Wi-Fi fixes that really work."
+  }
+ ]
+}

@@ -411,6 +411,24 @@
    "id": "2026-12-31-03",
    "title": "Airplane Mode: What It Really Turns Off",
    "topic": "What Airplane mode actually turns off (and why Wi-Fi and Bluetooth can stay on)"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-03",
+   "title": "Bluetooth Earbuds Cutting Out? Check Your Pocket",
+   "topic": "Why Bluetooth earbuds stutter when your phone is in your back pocket (2.4 GHz and your body)"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-02",
+   "title": "Smart Connect on Your Router: What It Really Does",
+   "topic": "What 'Smart Connect' / band steering on your router does (one Wi-Fi name for 2.4 and 5 GHz)"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-01",
+   "title": "Wi-Fi Extender Slow? Why It Can Halve Your Speed",
+   "topic": "Why a Wi-Fi extender can halve your speed (one radio, two hops)"
   }
  ],
  "backlog": [
@@ -447,20 +465,28 @@
    "keyword": "no internet secured windows"
   },
   {
-   "topic": "Why Bluetooth earbuds stutter when your phone is in your back pocket (2.4 GHz and your body)",
-   "keyword": "bluetooth headphones cutting out"
-  },
-  {
-   "topic": "What 'Smart Connect' / band steering on your router does (one Wi-Fi name for 2.4 and 5 GHz)",
-   "keyword": "smart connect router"
-  },
-  {
    "topic": "What 'Limit IP Address Tracking' on iPhone Wi-Fi actually hides",
    "keyword": "limit ip address tracking"
   },
   {
-   "topic": "Why a Wi-Fi extender can halve your speed (one radio, two hops)",
-   "keyword": "wifi extender slow"
+   "topic": "Why your Wi-Fi speed drops when the microwave is on (2.4 GHz, same band)",
+   "keyword": "microwave wifi interference"
+  },
+  {
+   "topic": "What 'Low Data Mode' on your iPhone actually stops",
+   "keyword": "low data mode iphone"
+  },
+  {
+   "topic": "Why your phone shows full Wi-Fi bars but the internet is slow (signal vs throughput)",
+   "keyword": "full bars slow internet"
+  },
+  {
+   "topic": "What the 'E' or 'LTE+' next to your signal bars means",
+   "keyword": "lte plus meaning"
+  },
+  {
+   "topic": "Why your Ethernet port says 100 Mbps instead of 1 Gbps (one bad wire pair)",
+   "keyword": "ethernet 100mbps instead of 1gbps"
   }
  ]
 }

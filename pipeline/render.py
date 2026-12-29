@@ -111,6 +111,15 @@ def icon(d, kind, cx, cy, c, s=1.0):
     elif k == "cable":  # undersea cable cross-section
         for r, cc in ((110, c), (80, DIM), (50, COLORS["orange"]), (20, WHITE)):
             d.ellipse((cx - r*s, cy - r*s, cx + r*s, cy + r*s), outline=cc, width=10)
+    elif k == "earbuds":  # two true-wireless earbuds (round bud + stem)
+        for dx in (-62, 62):
+            x = cx + dx*s
+            d.ellipse((x - 46*s, cy - 100*s, x + 46*s, cy - 8*s), fill=(16, 26, 52), outline=c, width=6)
+            d.ellipse((x - 16*s, cy - 70*s, x + 16*s, cy - 38*s), fill=c)
+            rr(d, (x - 16*s, cy - 20*s, x + 16*s, cy + 80*s), int(14*s), fill=(16, 26, 52), outline=c, width=6)
+    elif k == "person":  # head + shoulders (a body in the radio path)
+        d.ellipse((cx - 50*s, cy - 120*s, cx + 50*s, cy - 20*s), fill=(16, 26, 52), outline=c, width=6)
+        d.pieslice((cx - 120*s, cy - 10*s, cx + 120*s, cy + 170*s), 180, 360, fill=(16, 26, 52), outline=c, width=6)
     else:
         rr(d, (cx - 100*s, cy - 80*s, cx + 100*s, cy + 80*s), int(20*s), fill=(16, 26, 52), outline=c, width=6)
 

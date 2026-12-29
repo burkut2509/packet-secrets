@@ -32,7 +32,7 @@ Scene types (timing values `at`, `lockAt`, `from`, `to` are fractions 0-1 of the
 | `cta` | end card with the mascot + signature chime; say a "subscribe" line, e.g. "Subscribe for one network secret every day." (vary the wording; always "subscribe", never "follow"). `layout`: `classic` (mascot + button), `side` (button on top, big pointing mascot; optional `bubble`: one short line), `teaser` (`next`: topic of an upcoming Short, required), `recap` (`recap`: 1-3 short lines that the Short really taught, required). **The 3 Shorts of a day use 3 different layouts**, and never the one of the previous Short (the renderer warns: change it) |
 
 Node: `{"icon": "...", "label": "...", "color": "..."}`. Icons: laptop, phone, server, router, ap (Wi-Fi), cloud,
-hacker, lock, switch, cable, camera. Colors: cyan, orange, green, pink, yellow, white, dim.
+hacker, lock, switch, cable, camera, earbuds, person. Colors: cyan, orange, green, pink, yellow, white, dim.
 
 Rules of thumb: 25-45 s total, 5-8 scenes, the first scene is a hook that names the payoff, the last scene is `cta`.
 Keep each `say` to 1-2 short sentences. Facts must be technically correct.

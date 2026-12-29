@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-01-02",
+ "youtube": {
+  "title": "Smart Connect on Your Router: What It Really Does",
+  "description": "Smart Connect (band steering) puts your router's 2.4 GHz and 5 GHz networks under one Wi-Fi name and nudges each device toward the band it thinks is best: it can hold back its 2.4 GHz replies to a dual-band phone so the phone joins 5 GHz, or ask a connected device to move. Your device still makes the final choice. 2.4 GHz reaches further but is slower; 5 GHz is faster with a shorter range. To see which band you're on, look at the channel number: 1 to 13 is 2.4 GHz, 36 and up is 5 GHz (real output from my lab). When a 2.4 GHz-only smart plug won't set up, I turn Smart Connect off for a minute and give the bands separate names.\n\n#wifi #router #smartconnect #bandsteering #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "two networks",
+  "2.4",
+  "5 GHz",
+  "final call",
+  "channel"
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "chip": "ONE NAME, TWO NETWORKS",
+   "icon": "ap",
+   "big": "1 Wi-Fi name",
+   "sub": "= 2 networks on your router",
+   "color": "cyan",
+   "subColor": "yellow",
+   "say": "Your router shows one Wi-Fi name. It's really two networks."
+  },
+  {
+   "type": "flow",
+   "chip": "SMART CONNECT STEERS YOU",
+   "left": {
+    "icon": "phone",
+    "label": "Your phone",
+    "color": "cyan"
+   },
+   "right": {
+    "icon": "router",
+    "label": "Your router",
+    "color": "white"
+   },
+   "wire": "dashed",
+   "packets": [
+    {
+     "label": "join 2.4?",
+     "dir": "right",
+     "at": 0.05,
+     "color": "pink",
+     "travel": 1.0
+    },
+    {
+     "label": "join 5?",
+     "dir": "right",
+     "at": 0.45,
+     "color": "green",
+     "travel": 1.0
+    }
+   ],
+   "result": {
+    "text": "ON 5 GHz",
+    "at": 0.8,
+    "color": "green"
+   },
+   "say": "Smart Connect steers you: it can ignore your phone on 2.4, so it joins 5.",
+   "show": "Smart Connect steers you: it can ignore your phone on 2.4 GHz, so it joins 5 GHz."
+  },
+  {
+   "type": "list",
+   "chip": "WHAT REALLY HAPPENS",
+   "delays": [
+    0.02,
+    0.22,
+    0.45,
+    0.7
+   ],
+   "items": [
+    {
+     "text": "2.4 GHz: reaches further, slower",
+     "color": "yellow"
+    },
+    {
+     "text": "5 GHz: faster, shorter range",
+     "color": "cyan"
+    },
+    {
+     "text": "Router only nudges or asks",
+     "color": "white"
+    },
+    {
+     "text": "Your phone makes the final call",
+     "color": "green"
+    }
+   ],
+   "say": "2.4 reaches further, but it's slower. 5 is faster, with a shorter range. The router only nudges, or asks your phone to move. Your phone makes the final call.",
+   "show": "2.4 GHz reaches further, but it's slower. 5 GHz is faster, with a shorter range. The router only nudges, or asks your phone to move. Your phone makes the final call."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHICH BAND AM I ON?",
+   "title": "packet-secrets lab · python3",
+   "lines": [
+    "$ python3 band.py 6 36 149",
+    "channel 6   = 2437 MHz  2.4 GHz",
+    "channel 36  = 5180 MHz  5 GHz",
+    "channel 149 = 5745 MHz  5 GHz"
+   ],
+   "highlightLines": [
+    "2.4 GHz",
+    "5 GHz"
+   ],
+   "typeUntil": 0.55,
+   "caption": "real output · my lab",
+   "say": "Your router app shows a channel number. Six is 2.4. Thirty-six and up is 5. When a smart plug won't set up, I turn Smart Connect off for a minute.",
+   "show": "Your router app shows a channel number. 6 is 2.4 GHz. 36 and up is 5 GHz. When a smart plug won't set up, I turn Smart Connect off for a minute."
+  },
+  {
+   "type": "cta",
+   "layout": "side",
+   "bubble": "One name, two bands.",
+   "say": "Subscribe for more router settings, explained."
+  }
+ ]
+}

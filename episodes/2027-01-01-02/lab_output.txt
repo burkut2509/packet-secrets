@@ -1,0 +1,4 @@
+$ python3 band.py 6 36 149
+channel 6   = 2437 MHz  2.4 GHz
+channel 36  = 5180 MHz  5 GHz
+channel 149 = 5745 MHz  5 GHz

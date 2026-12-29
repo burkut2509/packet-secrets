@@ -1,0 +1,4 @@
+$ python3 hop.py
+79 channels, 2402-2480 MHz
+up to 1600 hops/s, 1 per 625 us
+in Wi-Fi ch 6: 21 of 79

@@ -1,0 +1,119 @@
+{
+ "id": "2027-01-01-03",
+ "youtube": {
+  "title": "Bluetooth Earbuds Cutting Out? Check Your Pocket",
+  "description": "Earbuds cut out when your phone is in your back pocket? Bluetooth uses 2.4 GHz radio waves, water absorbs them, and your body is mostly water, so a phone behind you has to send through you. Classic Bluetooth hops across 79 channels of 1 MHz (2402-2480 MHz) up to 1600 times a second, and 21 of them sit inside Wi-Fi channel 6 (real output from my lab), so a busy 2.4 GHz Wi-Fi leaves fewer clean channels. My fix: phone in a front pocket, and move your own devices' Wi-Fi to 5 GHz.\n\n#bluetooth #earbuds #wifi #networking #shorts",
+  "categoryId": "28"
+ },
+ "voice": "packet",
+ "speed": 1.08,
+ "highlight": [
+  "back pocket",
+  "water",
+  "2.4",
+  "1600",
+  "front pocket"
+ ],
+ "scenes": [
+  {
+   "type": "chain",
+   "chip": "BACK POCKET",
+   "nodes": [
+    {
+     "icon": "phone",
+     "label": "Your phone",
+     "note": "in your back pocket",
+     "color": "pink"
+    },
+    {
+     "icon": "person",
+     "label": "You",
+     "note": "in the way",
+     "color": "white"
+    },
+    {
+     "icon": "earbuds",
+     "label": "Your earbuds",
+     "note": "audio drops",
+     "color": "cyan"
+    }
+   ],
+   "packet": {
+    "label": "audio",
+    "from": 0.15,
+    "to": 0.85,
+    "color": "orange"
+   },
+   "say": "Earbuds cut out when your phone is in your back pocket? It's you."
+  },
+  {
+   "type": "compare",
+   "chip": "MYTH VS FACT",
+   "delays": [
+    0,
+    0.3
+   ],
+   "left": {
+    "head": "Myth",
+    "color": "pink",
+    "icon": "earbuds",
+    "lines": [
+     "Cheap earbuds",
+     "Weak Bluetooth"
+    ]
+   },
+   "right": {
+    "head": "Fact",
+    "color": "green",
+    "icon": "person",
+    "lines": [
+     "2.4 GHz radio",
+     "Water soaks it up",
+     "Your body: mostly water"
+    ]
+   },
+   "say": "Myth: cheap earbuds. Fact: Bluetooth uses 2.4 gigahertz radio waves. Water soaks them up, and your body is mostly water.",
+   "show": "Myth: cheap earbuds. Fact: Bluetooth uses 2.4 GHz radio waves. Water soaks them up, and your body is mostly water."
+  },
+  {
+   "type": "terminal",
+   "chip": "WHAT I MEASURED",
+   "title": "packet-secrets lab · python3",
+   "lines": [
+    "$ python3 hop.py",
+    "79 channels, 2402-2480 MHz",
+    "up to 1600 hops/s, 1 per 625 us",
+    "in Wi-Fi ch 6: 21 of 79"
+   ],
+   "highlightLines": [
+    "1600 hops/s",
+    "21 of 79"
+   ],
+   "typeUntil": 0.7,
+   "caption": "real output · my lab",
+   "say": "Classic Bluetooth hops across seventy-nine channels, up to sixteen hundred times a second. Twenty-one of them sit inside Wi-Fi channel six, so busy 2.4 gigahertz Wi-Fi leaves fewer clean ones.",
+   "show": "Classic Bluetooth hops across 79 channels, up to 1600 times a second. 21 of them sit inside Wi-Fi channel 6, so busy 2.4 GHz Wi-Fi leaves fewer clean ones."
+  },
+  {
+   "type": "title",
+   "chip": "MY FIX",
+   "icon": "phone",
+   "big": "Front pocket",
+   "sub": "+ your Wi-Fi on 5 GHz",
+   "color": "green",
+   "subColor": "yellow",
+   "say": "My fix: front pocket. And your Wi-Fi on 5 gigahertz.",
+   "show": "My fix: front pocket. And your Wi-Fi on 5 GHz."
+  },
+  {
+   "type": "cta",
+   "layout": "recap",
+   "recap": [
+    "Your body blocks 2.4 GHz",
+    "Front pocket beats back",
+    "Busy 2.4 GHz Wi-Fi = dropouts"
+   ],
+   "say": "Subscribe for more signal secrets."
+  }
+ ]
+}
