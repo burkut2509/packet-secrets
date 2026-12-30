@@ -6,10 +6,6 @@
    "note": "cloud kernel has no CONFIG_VLAN_8021Q (no vlan devices, no bridge vlan_filtering) — needs a machine with 802.1Q; skipped 2026-12-29"
   },
   {
-   "id": "port-forwarding",
-   "title": "Port forwarding: how to reach a server inside your home (and the risks)"
-  },
-  {
    "id": "ospf",
    "title": "How routers find paths: OSPF in a real 3-router lab (FRRouting)"
   },
@@ -44,5 +40,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "port-forwarding",
+   "title": "Port forwarding: how to reach a server inside your home (and the risks)",
+   "date": "2026-12-30",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }

@@ -1,10 +1,6 @@
 {
  "next": [
   {
-   "id": "kobe",
-   "title": "Kobe Bryant: 81 sayı ve Mamba zihniyeti"
-  },
-  {
    "id": "96-bulls",
    "title": "1995-96 Chicago Bulls: 72 galibiyetlik takım"
   },
@@ -50,5 +46,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "kobe",
+   "title": "Kobe Bryant: 81 sayı ve Mamba zihniyeti",
+   "date": "2026-12-30",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }
