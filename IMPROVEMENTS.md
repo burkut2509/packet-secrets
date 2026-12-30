@@ -69,6 +69,11 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-30 (night studio, longform engine per POSTING CURRENT RULE) v2 `term` was a frozen frame: the command appeared in ~0.2 s, all
+  output in ~0.6 s, then nothing moved for the rest of the beat. New term2() in longform/engine/scenes.js (v2 only, page.html/v1 untouched):
+  command typed with a blinking cursor (0.4-1.0 s), output lines fade in one by one (all visible by ~2.6 s), `hl` words glow softly once
+  everything is shown, and the box pushes in 3 % over the beat. Tested: `prev` firewall-v2 (67 cards) + jordan-v2: OVERFLOW [], final stills
+  unchanged; motion frames of cards 11 and 31 at 0.15-9.5 s looked at. Re-running `film` re-renders term cards (hash includes scenes.js).
 - [x] 2026-12-30 (night studio) PRIORITY 1 studio queue: 3 finished Shorts are in NO queue. Their Buffer posts failed (limit) and studio/plan.py dropped them
   (its inventory must have counted the failed post as posted): packet 2026-12-28-01 "hotspot" (Buffer 6b2f0934, error 12-28 23:57),
   office 2026-12-29-01 "reply by EOD" (Buffer 6b2dc7a4, error 12-29 12:41 UTC), nba 2027-01-02-03 "serbest atış" (Buffer 6b307fb7,
