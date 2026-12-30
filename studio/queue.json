@@ -1601,32 +1601,35 @@
   "id": "2026-12-28-01",
   "date": "2027-01-14",
   "time": "01:30",
-  "done": "",
+  "done": "ALREADY-ON-YOUTUBE",
   "title": "Hotspot Slow on Your Laptop? Here's Why",
   "desc": "Your phone's hotspot feels slower on your laptop because the laptop's traffic goes over Wi-Fi to the phone first, then shares the phone's one mobile link, and many plans cap hotspot speed. In my lab the laptop's replies arrive with TTL 63 instead of the phone's 64: one hop more, which is one way carriers can spot hotspot traffic. Fixes: a USB cable, Maximize Compatibility off on iPhone for 5 GHz, pause updates and cloud sync, and check your plan's hotspot allowance.\n\n#hotspot #iphone #wifi #networking #shorts",
   "src": "spec",
-  "file": "episodes/2026-12-28-01/video.mp4"
+  "file": "episodes/2026-12-28-01/video.mp4",
+  "note": "Already published on YouTube 2026-12-29 22:00 UTC (Buffer lists it as a network post with this exact description). Do NOT upload again. (daily review 2026-12-30)"
  },
  {
   "ch": "jotf",
   "id": "2026-12-29-01",
   "date": "2027-01-13",
   "time": "20:15",
-  "done": "",
+  "done": "ALREADY-ON-YOUTUBE",
   "title": "Reply by EOD... Sent at 11:58 PM",
   "desc": "The boss sent \"reply by EOD\" at 11:58 PM. Dev made it. Then the boss changed time zones. So did Dev.\n\n#officehumor #corporatelife #shorts",
   "src": "spec",
-  "file": "office/episodes/2026-12-29-01/video.mp4"
+  "file": "office/episodes/2026-12-29-01/video.mp4",
+  "note": "Already published on YouTube 2026-12-30 13:00 UTC (Buffer lists it as a network post with this exact description). Do NOT upload again. (daily review 2026-12-30)"
  },
  {
   "ch": "nba",
   "id": "2027-01-02-03",
   "date": "2027-01-18",
   "time": "13:00",
-  "done": "",
+  "done": "ALREADY-ON-YOUTUBE",
   "title": "Serbest Atışı Neden Faul Yiyen Oyuncu Atar?",
   "desc": "Tek bir atıcı seçecek olsan kim: Curry mi, Durant mı, Dirk mi? Yorumlara yaz.\n\nBasketbolun ilk yıllarında serbest atışları takımın seçtiği tek bir oyuncu kullanırdı. Naismith'e göre bu atıcılar o kadar iyileşti ki faul neredeyse sayı kadar değerli oldu. 1924'ten beri faulü yiyen oyuncu atışlarını kendisi kullanıyor. Bugün NBA'de faulü yiyen oyuncu sakatlanırsa, yerine atış kullanacak oyuncuyu rakip koç yedek kulübesinden seçer (NBA Kural 9).\n\n#nba #basketbol #shorts #serbestatış #kural",
   "src": "spec",
-  "file": "nba/episodes/2027-01-02-03/video.mp4"
+  "file": "nba/episodes/2027-01-02-03/video.mp4",
+  "note": "Already published on YouTube 2026-12-29 20:00 UTC (Buffer lists it as a network post with this exact description). Do NOT upload again. (daily review 2026-12-30)"
  }
 ]

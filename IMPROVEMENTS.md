@@ -10,6 +10,14 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
+- [ ] PRIORITY 1 studio queue: never re-add a Short that is already on YouTube. Last night's PRIORITY 1 fix appended packet
+  2026-12-28-01 (hotspot), jotf 2026-12-29-01 (reply by EOD) and nba 2027-01-02-03 (serbest atış) to the end of the queue, but all
+  three were ALREADY PUBLISHED on YouTube: Buffer lists them as `sent` posts with via `network` (= uploaded in Studio, not by Buffer)
+  on 12-29 22:00 UTC, 12-30 13:00 UTC and 12-29 20:00 UTC, with exactly the queue descriptions (the jotf one is plan.py's TAKEN
+  12-30 16:00 slot). The daily review 2026-12-30 set their `done` to "ALREADY-ON-YOUTUBE" (+ `note`) so studio/auto.js skips them.
+  Fix in studio/plan.py: before queuing, also read Buffer `sent` posts with via `network` for each channel and treat an episode as
+  posted when its description's first ~60 characters match; never clear a non-empty `done`. Re-run plan.py in dry mode and check
+  that no queued entry matches a network post.
 - [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
@@ -62,6 +70,12 @@ long-term investments that are specific to it.
   12-30-02 (All-Star 2024 / 2025 / 2026 formats).
 - [ ] nba: period-correct court. Add a `court` option to hide the three-point line (added 1979-80) and a `timer` style "5:00" for
   game/overtime time. 12-17-03 (1951 game) is only a Buffer draft: re-render it before it is used.
+- [ ] jotf queue, before the Studio session uploads the rest (33 jotf Shorts in studio/queue.json have no `done` yet, from 2027-01-02,
+  10 of them rendered 12-11..12-18, before the moving-hook / desk-opening / same-arc rules of office/RUNBOOK.md): reorder only the
+  not-yet-uploaded jotf entries (dates/times stay on the same slots, never touch an entry with `done`) so that no day has two Shorts
+  opening on the same picture (e.g. boss + Dev standing on the blue `talk` set) or ending on the same picture. Seen in the uploaded
+  part: 2026-12-31 16:00 (PTO, 12-31-01) and 20:15 (6-week change, 12-19-03) both open on boss left + Dev right on `talk`, and
+  12-19-03 holds that one frame ~5 s (0.3-4.1 s), the static hook the 12-19 rule forbids. Packet and nba are fully uploaded.
 - [ ] office: 2 new sets (kitchen with fridge/coffee machine, elevator) + poses (running, celebrating, hiding under desk), small and
   reusable only, and a `badge` text option per character (12-20-01 visitor badge still says DEV). Low priority while JOTF may be
   replaced (Kutay, 12-09).
@@ -69,6 +83,17 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-30 (daily review) no new Shorts were rendered today (Short production paused until 01-08), so it watched what YouTube
+  Studio publishes today and tomorrow (10 frames each, 15 Shorts): packet 12-29-01, 12-31-01, 12-19-02, 12-19-03, 12-20-02; jotf
+  12-30-01, 12-31-01, 12-19-02, 12-19-03; nba 2027-01-03-01, 12-19-02, 12-19-03, 12-20-01, 12-20-02, 12-20-03. Facts re-checked for
+  the old ones: 3 seconds defense since 2001-02 with zone allowed, ABA 3-point line 1967 / NBA 1979-80, Chris Ford first NBA three
+  12 Oct 1979; Giannis 15th pick 2013 at 18, MVP 2019 + 2020 and DPOY 2020, G6 20 Jul 2021 Bucks 105-98 Suns, 50/14/5 blk, first
+  Bucks title since 1971; NCAA dunk ban 1967-1976 (~1,500 injuries cited, NCAA News + Mental Floss); clear path = 2 FT + ball: nothing
+  wrong. The old 12-19/12-20 renders (made before the 12-18 dim-outline, 12-23 question-card and 12-19 moving-hook fixes) show the
+  defects those fixes removed: nba empty "SIRA SENDE" text frames ("HANGİ PİVOT?", "EN İYİ SMAÇÇI?" ~4 s), packet lists/compares
+  revealed one row/card at a time, jotf 12-19-03 static ~5 s opening. They are already uploaded, so nothing to do except the jotf
+  queue item. Broken: the 3 Shorts re-queued last night are already on YouTube (new PRIORITY 1; `done` set to ALREADY-ON-YOUTUBE
+  so they are not uploaded twice). No new failed Buffer post (the 3 `error` posts are the old 12-28/12-29 daily-limit ones).
 - [x] 2026-12-30 (night studio, longform engine per POSTING CURRENT RULE) v2 `term` was a frozen frame: the command appeared in ~0.2 s, all
   output in ~0.6 s, then nothing moved for the rest of the beat. New term2() in longform/engine/scenes.js (v2 only, page.html/v1 untouched):
   command typed with a blinking cursor (0.4-1.0 s), output lines fade in one by one (all visible by ~2.6 s), `hl` words glow softly once

@@ -118,3 +118,8 @@ but the lab is network namespaces with one 200 Mbit/s htb standing in for a Wi-F
 The output is real, the extender is not. When a lab models radio or hardware with netns/tc/a script, the terminal caption says what it is
 ("simulated in my lab", "my lab model", "calculated") and the voice/description must not imply a real device was measured. Keep
 "real output · my lab" for real tools on real interfaces (dig, curl, iperf3 over a real link, ip, tcpdump).
+**Views, week to 12-30 (daily review 2026-12-30, Buffer refreshed 12-29 15:11):** speed test Mbps vs MB/s 317 (1 comment) and IP conflict
+130 lead again; SOS 89, smart plug 49, plane Wi-Fi 11 after 3 days (the weakest Packet post so far: a travel situation most viewers are not
+in right now). Keep the "number on your screen looks wrong" family and the viewer's own home/phone; avoid travel-only situations. Natural
+test: since 12-30 Studio posts Packet at 20:30 / 23:00 / 01:30 TR (18:30 / 21:00 / 23:30 Belgrade), so the first slot is back in the old
+~18:40 window that did 217-233 views. Compare the 20:30 posts with the 01:30 ones after ~3 days before changing any topic rule.
