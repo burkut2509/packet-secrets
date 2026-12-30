@@ -40,14 +40,13 @@
    "date": "2026-12-30",
    "title": "Port Forwarding Explained: Reach Your Home Server (Real Linux Lab)",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "ospf",
-   "title": "How routers find paths: OSPF in a real 3-router lab (FRRouting)",
    "date": "2026-12-30",
+   "title": "How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)",
    "task": "every-2-days long-form run"
   }
- ]
+ ],
+ "claimed": []
 }

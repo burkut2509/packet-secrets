@@ -1,0 +1,11 @@
+       OSPF Router with ID (1.1.1.1)
+                Router Link States (Area 0.0.0.0)
+Link ID         ADV Router      Age  Seq#       CkSum  Link count
+1.1.1.1        1.1.1.1            8 0x8000000a 0xa09e 3
+2.2.2.2        2.2.2.2            9 0x80000009 0x5dc3 3
+3.3.3.3        3.3.3.3            4 0x80000006 0x6c76 2
+                Net Link States (Area 0.0.0.0)
+Link ID         ADV Router      Age  Seq#       CkSum
+10.0.12.2      2.2.2.2           10 0x80000001 0xb07d
+10.0.13.3      3.3.3.3            9 0x80000001 0xaf74
+10.0.23.3      3.3.3.3            4 0x80000001 0x63b2

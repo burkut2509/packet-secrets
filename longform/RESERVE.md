@@ -9,3 +9,5 @@ When Kutay uploads one, mark it `uploaded: <date>`.
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-firewall-v2 · Firewall, engine v2 (same) · 8:14 · uploaded: pending (upload-tmp: packet-firewall-v2) — not counted in the reserve
 - 2026-12-30 · nba1o1 · longform/nba/2026-12-30-x-kobe · Kobe Bryant: 81 Sayı ve Mamba Zihniyeti | Efsaneler · 7:05 · uploaded: no (upload-tmp: nba-kobe)
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-x-port-forwarding · Port Forwarding Explained: Reach Your Home Server (Real Linux Lab) · 8:00 · uploaded: no (upload-tmp: packet-port-forwarding)
+- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-duncan · Tim Duncan: Sessiz Efsane, Beş Yüzük | Efsaneler · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (upload-tmp: nba-duncan)
+- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-ospf · How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting) · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (upload-tmp: packet-ospf)

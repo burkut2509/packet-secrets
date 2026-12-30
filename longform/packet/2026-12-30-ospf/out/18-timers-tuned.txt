@@ -1,0 +1,3 @@
+to2 is up
+  Router ID 1.1.1.1, Network Type BROADCAST, Cost: 10
+  Timer intervals configured, Hello 1s, Dead 3s, Wait 3s, Retransmit 5

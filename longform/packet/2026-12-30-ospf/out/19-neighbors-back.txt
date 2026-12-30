@@ -1,0 +1,5 @@
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Int
+2.2.2.2           1 Full/DR         47.139s            2.860s 10.0.12.2       to2
+3.3.3.3           1 Full/DR         2m00s             39.917s 10.0.13.3       to3
+

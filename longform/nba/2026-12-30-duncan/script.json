@@ -1,0 +1,1645 @@
+{
+ "channel": "nba",
+ "title": "Tim Duncan: Sessiz Efsane, Beş Yüzük",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "engine": 2,
+ "seed": 3,
+ "thumb": {
+  "kicker": "TIM DUNCAN",
+  "title": "14 YAŞINA<br>KADAR<br>YÜZÜCÜ",
+  "size": 170,
+  "sub": "SONRA 5 YÜZÜK",
+  "player": {
+   "team": "SAS",
+   "num": "21",
+   "surname": "DUNCAN",
+   "skin": "dark"
+  },
+  "pose": "shoot",
+  "y": 760,
+  "s": 1.95
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tim_Duncan",
+  "https://www.nba.com/spurs/tim-duncan-elected-naismith-memorial-basketball-hall-fame",
+  "https://thescore.com/nba/news/1056337",
+  "https://www.foxsports.com/stories/nba/how-a-hurricane-helped-get-tim-duncan-to-wake-forest-and-into-basketball-history",
+  "https://www.nba.com/news/legendary-moments-history-tim-duncan-rookie-year",
+  "https://www.cbsnews.com/news/duncan-named-nbas-best-rookie/",
+  "https://airalamo.com/2017/07/25/san-antonio-spurs-season-review-1996-97",
+  "https://www.nba.com/news/archive-75-david-robinson",
+  "https://www.cbsnews.com/news/spurs-win-first-nba-title",
+  "https://en.wikipedia.org/wiki/1999_NBA_Finals",
+  "https://www.upi.com/Sports_News/2003/06/16/Duncan-carries-Spurs-to-second-NBA-title/93781055756325/",
+  "https://www.cbsnews.com/news/admiral-rides-out-on-spurs-win",
+  "https://airalamo.com/2020/03/14/san-antonio-spurs-tim-duncans-quadruple-double",
+  "https://www.cbsnews.com/news/duncan-spurs-san-antonio-to-title",
+  "https://en.wikipedia.org/wiki/2007_NBA_Finals",
+  "https://www.deseret.com/2007/6/15/20024739/4-gone-conclusion-spurs-win-third-title-in-five-years",
+  "https://www.si.com/nba/2013/06/21/tim-duncan-san-antonio-spurs-miami-heat-2013-nba-finals",
+  "https://www.nbcsports.com/nba/news/heat-beat-spurs-in-epic-game-7-to-win-2013-nba-title",
+  "https://www.npr.org/sections/thetwo-way/2014/06/15/322397579/spurs-beat-the-heat-to-take-home-nba-title",
+  "https://www.si.com/nba/2015/11/02/san-antonio-spurs-duncan-parker-ginobili-winningest-trio",
+  "https://www.nba.com/spurs/tim-duncan-announces-retirement",
+  "https://www.nba.com/news/san-antonio-spurs-retire-tim-duncan-no-21-december"
+ ],
+ "segments": [
+  {
+   "say": "İki bin üç NBA finali, altıncı maç. Son çeyrekte Spurs beş dakika içinde üst üste 19 sayı atıyor ve New Jersey'yi 88-77 yeniyor.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "NJN",
+     "num": "6",
+     "surname": "MARTIN",
+     "skin": "dark"
+    },
+    "head": "15 HAZİRAN 2003 · FİNAL 6. MAÇ",
+    "big": "19-0<br>SERİ",
+    "size": 150,
+    "board": {
+     "a": "SAS",
+     "b": [
+      "#002A60",
+      "#CD1041"
+     ],
+     "an": "SAS",
+     "bn": "NJN",
+     "sa": 88,
+     "sb": 77,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "O gece Tim Duncan'ın satırı şöyle: 21 sayı, 20 ribaunt, 10 asist ve 8 blok. Bu galibiyet, şampiyonluğu getiriyor.",
+   "card": {
+    "k": "bars",
+    "head": "TIM DUNCAN · 15 HAZİRAN 2003",
+    "items": [
+     {
+      "v": 21,
+      "l": "sayı"
+     },
+     {
+      "v": 20,
+      "l": "ribaunt"
+     },
+     {
+      "v": 10,
+      "l": "asist"
+     },
+     {
+      "v": 8,
+      "l": "blok",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama bu adam, on dört yaşına kadar basketbol oynamamıştı bile. Çocukken tek bir hayali vardı: olimpiyatlarda yüzmek.",
+   "card": {
+    "k": "big",
+    "head": "14 YAŞINA KADAR",
+    "big": "BİR YÜZÜCÜ",
+    "art": "pool"
+   }
+  },
+  {
+   "say": "Bir kasırga, bir havuz ve bir kura çekimi. Peki yüzücü olmak isteyen bu çocuk, nasıl oldu da NBA'in en çok kazanan oyuncularından biri oldu?",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "TIM<br>DUNCAN",
+    "sub": "Sessiz efsane, beş yüzük",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "Birinci bölüm: Havuzdan potaya.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "HAVUZDAN<br>POTAYA",
+    "art": "pool"
+   }
+  },
+  {
+   "say": "Duncan, yirmi beş Nisan bin dokuz yüz yetmiş altıda, ABD Virjin Adaları'nda, St. Croix'da doğdu.",
+   "card": {
+    "k": "big",
+    "head": "DOĞUM",
+    "big": "ST. CROIX",
+    "sub": "ABD Virjin Adaları",
+    "art": {
+     "k": "calendar",
+     "m": "NİSAN",
+     "d": "25",
+     "y": "1976"
+    }
+   },
+   "show": "Duncan, 25 Nisan 1976'da ABD Virjin Adaları'nda, St. Croix'da doğdu."
+  },
+  {
+   "say": "Çocukken yüzücüydü ve iyi bir yüzücüydü. Hedefi olimpiyatlardı.",
+   "card": {
+    "k": "walk",
+    "bg": "street",
+    "head": "İLK HAYAL",
+    "big": "OLİMPİYAT",
+    "sub": "yüzme",
+    "player": {
+     "team": "GEN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Ama bin dokuz yüz seksen dokuzda Hugo Kasırgası adayı vurdu ve adadaki tek olimpik havuzu yıktı.",
+   "card": {
+    "k": "big",
+    "head": "1989",
+    "big": "HUGO<br>KASIRGASI",
+    "sub": "adanın tek olimpik havuzu yıkıldı",
+    "art": "storm"
+   },
+   "show": "Ama 1989'da Hugo Kasırgası adayı vurdu ve adadaki tek olimpik havuzu yıktı."
+  },
+  {
+   "say": "Denizde antrenman yapmayı denedi, ama olmadı. Ve yüzmeyi bıraktı.",
+   "card": {
+    "k": "walk",
+    "bg": "street",
+    "away": true,
+    "head": "HAVUZ YOK",
+    "big": "YÜZME BİTTİ",
+    "player": {
+     "team": "GEN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "On dört yaşında, eniştesinin yardımıyla basketbola başladı.",
+   "card": {
+    "k": "dribble",
+    "bg": "street",
+    "player": {
+     "team": "GEN",
+     "skin": "dark",
+     "num": "21"
+    },
+    "head": "14 YAŞINDA",
+    "big": "İLK TOP"
+   }
+  },
+  {
+   "say": "Birkaç yıl sonra adaya gelen bir karma takımda Wake Forest'lı oyuncu Chris King vardı. Adadaki bu uzun genç, King'in dikkatini çekti.",
+   "card": {
+    "k": "duel",
+    "bg": "street",
+    "head": "ADADA BİR MAÇ",
+    "big": "CHRIS KING<br>VE DUNCAN",
+    "size": 96,
+    "a": {
+     "team": "WF",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "GEN",
+     "skin": "dark",
+     "num": "21"
+    }
+   }
+  },
+  {
+   "say": "King bunu koçuna anlattı. Koç Dave Odom da adaya uçtu ve Duncan'ı Wake Forest'a aldı.",
+   "card": {
+    "k": "route",
+    "head": "ST. CROIX → WAKE FOREST",
+    "stops": [
+     {
+      "x": 1450,
+      "y": 640,
+      "t": "ST. CROIX",
+      "s": "Virjin Adaları"
+     },
+     {
+      "x": 520,
+      "y": 430,
+      "t": "WAKE FOREST",
+      "s": "Kuzey Karolina"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Duncan üniversitede dört yıl kaldı. Erken NBA'e geçmedi, bin dokuz yüz doksan yedide okulunu bitirip mezun oldu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "WF",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "head": "WAKE FOREST · 1993-97",
+    "big": "DÖRT YIL<br>+ DİPLOMA"
+   },
+   "show": "Duncan üniversitede dört yıl kaldı. Erken NBA'e geçmedi, 1997'de okulunu bitirip mezun oldu."
+  },
+  {
+   "say": "Orada da 21 numarayı giydi. Bu numarayı, ona basketbolu öğreten eniştesi için seçmişti.",
+   "card": {
+    "k": "big",
+    "head": "NEDEN 21?",
+    "big": "ENİŞTESİ<br>İÇİN",
+    "art": {
+     "k": "jersey",
+     "team": "WF",
+     "name": "DUNCAN",
+     "num": "21"
+    }
+   }
+  },
+  {
+   "say": "Ve o yaz, bütün NBA onun hangi takıma gideceğini bekliyordu.",
+   "card": {
+    "k": "walk",
+    "head": "1997 YAZI",
+    "big": "SIRADA NBA",
+    "player": {
+     "team": "WF",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "İkinci bölüm: Bir sakatlık ve bir kura.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "BİR SAKATLIK,<br>BİR KURA",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Doksan altı doksan yedi sezonunda San Antonio'nun yıldızı David Robinson, sakatlıklar yüzünden sadece altı maç oynayabildi.",
+   "card": {
+    "k": "bench",
+    "head": "1996-97 · DAVID ROBINSON",
+    "big": "SADECE<br>6 MAÇ",
+    "size": 120,
+    "player": {
+     "team": "SAS",
+     "num": "50",
+     "surname": "ROBINSON",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "1996-97 sezonunda San Antonio'nun yıldızı David Robinson, sakatlıklar yüzünden sadece 6 maç oynayabildi."
+  },
+  {
+   "say": "Spurs o sezonu 20 galibiyet ve 62 yenilgiyle bitirdi.",
+   "card": {
+    "k": "stats",
+    "head": "1996-97 SPURS",
+    "items": [
+     {
+      "v": "20",
+      "l": "galibiyet"
+     },
+     {
+      "v": "62",
+      "l": "yenilgi"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "SAS",
+     "name": "SPURS",
+     "num": "20"
+    }
+   }
+  },
+  {
+   "say": "Kötü sezon onları kuraya soktu. Ve kura, onlara bir numaralı seçim hakkını verdi.",
+   "card": {
+    "k": "big",
+    "head": "1997 DRAFT KURASI",
+    "big": "1 NUMARA",
+    "size": 150,
+    "art": {
+     "k": "medal",
+     "t": "1",
+     "c": "#22252A"
+    }
+   }
+  },
+  {
+   "say": "Spurs, bin dokuz yüz doksan yedi draftında ilk sırada Tim Duncan'ı seçti.",
+   "card": {
+    "k": "roster",
+    "head": "1997 DRAFTI · 1. SIRA",
+    "items": [
+     {
+      "team": "SAS",
+      "num": "50",
+      "surname": "ROBINSON",
+      "skin": "dark",
+      "bald": true,
+      "name": "ROBINSON",
+      "role": "pivot"
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark",
+      "name": "DUNCAN",
+      "role": "yeni"
+     }
+    ]
+   },
+   "show": "Spurs, 1997 draftında ilk sırada Tim Duncan'ı seçti."
+  },
+  {
+   "say": "Artık sahada iki uzun vardı: Robinson ve Duncan. Onlara İkiz Kuleler dendi.",
+   "card": {
+    "k": "cheer",
+    "head": "TWIN TOWERS",
+    "big": "İKİZ<br>KULELER",
+    "players": [
+     {
+      "team": "SAS",
+      "num": "50",
+      "surname": "ROBINSON",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     }
+    ],
+    "confetti": false
+   }
+  },
+  {
+   "say": "Robinson pivotta kaldı, Duncan yanında güçlü forvet oynadı. İki uzun birlikte, rakiplerin pota altını kapattı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "YENİ DÜZEN",
+    "big": "İKİ UZUN<br>BİR POTA"
+   }
+  },
+  {
+   "say": "Çaylak Duncan maç başına 21,1 sayı, 11,9 ribaunt ve 2,5 blokla oynadı.",
+   "card": {
+    "k": "stats",
+    "head": "1997-98 · ÇAYLAK SEZON",
+    "items": [
+     {
+      "v": "21,1",
+      "l": "sayı / maç"
+     },
+     {
+      "v": "11,9",
+      "l": "ribaunt / maç"
+     },
+     {
+      "v": "2,5",
+      "l": "blok / maç"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "SAS",
+     "name": "DUNCAN",
+     "num": "21"
+    }
+   }
+  },
+  {
+   "say": "Sonuç: 20 galibiyetlik takım, bir yılda 56 galibiyete çıktı. Tam 36 galibiyet fark. Bir çaylak ve sağlığına kavuşan Robinson, takımı bir yılda ligin üst sıralarına taşıdı.",
+   "card": {
+    "k": "bars",
+    "head": "SPURS · GALİBİYET",
+    "items": [
+     {
+      "v": 20,
+      "l": "1996-97"
+     },
+     {
+      "v": 56,
+      "l": "1997-98 · Duncan",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve sezon sonunda yılın çaylağı seçildi.",
+   "card": {
+    "k": "big",
+    "head": "YILIN ÇAYLAĞI · 1998",
+    "big": "TIM DUNCAN",
+    "size": 130,
+    "art": "star"
+   }
+  },
+  {
+   "say": "Yine de sorulan soru aynıydı: Bu sessiz çocuk, bir şampiyonluk takımının lideri olabilir miydi?",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "LİDER Mİ?",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: Kısa sezon, ilk yüzük.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "KISA SEZON,<br>İLK YÜZÜK",
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Doksan dokuz sezonu lokavt yüzünden 82 maç yerine 50 maç oynandı.",
+   "card": {
+    "k": "big",
+    "head": "1998-99 · LOKAVT",
+    "big": "82 → 50",
+    "size": 160,
+    "sub": "maç",
+    "art": {
+     "k": "calendar",
+     "m": "OCAK",
+     "d": "20",
+     "y": "1999"
+    }
+   },
+   "show": "1999 sezonu lokavt yüzünden 82 maç yerine 50 maç oynandı."
+  },
+  {
+   "say": "Spurs 37 galibiyet, 13 yenilgiyle ligin en iyi derecesini paylaştı.",
+   "card": {
+    "k": "stats",
+    "head": "1998-99 SPURS",
+    "items": [
+     {
+      "v": "37",
+      "l": "galibiyet"
+     },
+     {
+      "v": "13",
+      "l": "yenilgi"
+     }
+    ],
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Finalde karşılarında New York Knicks vardı.",
+   "card": {
+    "k": "duel",
+    "head": "1999 NBA FİNALİ",
+    "big": "SPURS –<br>KNICKS",
+    "a": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "NYK",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Beşinci maç, Madison Square Garden. Spurs seride 3-1 önde, ama skor çok yakın.",
+   "card": {
+    "k": "clock",
+    "head": "5. MAÇ · NEW YORK",
+    "big": "SON<br>DAKİKA",
+    "from": 60,
+    "to": 47,
+    "board": {
+     "a": "SAS",
+     "b": "NYK",
+     "sa": 76,
+     "sb": 77,
+     "per": "4. ÇEYREK",
+     "clock": "0:47"
+    }
+   },
+   "show": "Beşinci maç, Madison Square Garden. Spurs seride 3-1 önde, ama skor çok yakın."
+  },
+  {
+   "say": "Bitime 47 saniye kala Avery Johnson dip çizgiden şutu atıyor: 78-77.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "6",
+     "surname": "JOHNSON",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "NYK",
+     "skin": "dark"
+    },
+    "head": "47 SANİYE KALA",
+    "big": "AVERY<br>JOHNSON",
+    "size": 110,
+    "board": {
+     "a": "SAS",
+     "b": "NYK",
+     "sa": [
+      76,
+      78
+     ],
+     "sb": 77,
+     "per": "4. ÇEYREK",
+     "clock": "0:47",
+     "at": 2.6
+    }
+   }
+  },
+  {
+   "say": "Duncan o gece 31 sayı attı. Spurs ilk şampiyonluğunu kazandı ve Duncan finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "1999 · FINALS MVP",
+    "big": "31 SAYI",
+    "size": 150,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "50",
+      "surname": "ROBINSON",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Spurs o pleyofta sadece iki maç kaybetti: 15 galibiyet, 2 yenilgi.",
+   "card": {
+    "k": "stats",
+    "head": "1999 PLEYOFLARI",
+    "items": [
+     {
+      "v": "15",
+      "l": "galibiyet"
+     },
+     {
+      "v": "2",
+      "l": "yenilgi"
+     }
+    ],
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Bu, eski bir ABA takımının kazandığı ilk NBA şampiyonluğuydu. Ama kimse bunun sadece bir başlangıç olduğunu bilmiyordu.",
+   "card": {
+    "k": "trophies",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1999"
+     },
+     {
+      "y": "2003"
+     },
+     {
+      "y": "2005"
+     },
+     {
+      "y": "2007"
+     },
+     {
+      "y": "2014"
+     }
+    ],
+    "on": 1
+   }
+  },
+  {
+   "say": "Dördüncü bölüm: Zirve ve bir veda.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "ZİRVE VE<br>BİR VEDA",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Duncan iki bin iki ve iki bin üçte, üst üste iki kez normal sezonun MVP'si seçildi.",
+   "card": {
+    "k": "timeline",
+    "head": "MVP SEZONLARI",
+    "items": [
+     {
+      "y": "2002",
+      "t": "MVP"
+     },
+     {
+      "y": "2003",
+      "t": "MVP"
+     }
+    ]
+   },
+   "show": "Duncan 2002 ve 2003'te, üst üste iki kez normal sezonun MVP'si seçildi."
+  },
+  {
+   "say": "Oyunu gösterişli değildi. Panyaya vurduğu şut, sağlam pivot ayağı, doğru pas.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "OYUN TARZI",
+    "big": "TAHTADAN<br>ŞUT"
+   }
+  },
+  {
+   "say": "Bu yüzden ona The Big Fundamental dendi. Yani temel hareketlerin ustası.",
+   "card": {
+    "k": "big",
+    "head": "LAKABI",
+    "big": "\"THE BIG<br>FUNDAMENTAL\"",
+    "size": 100,
+    "sub": "temel hareketlerin ustası",
+    "art": {
+     "k": "jersey",
+     "team": "SAS",
+     "name": "DUNCAN",
+     "num": "21"
+    }
+   }
+  },
+  {
+   "say": "İki bin üç finalinde rakip New Jersey Nets'ti. Ve bu final, David Robinson'ın son serisiydi.",
+   "card": {
+    "k": "duel",
+    "head": "2003 NBA FİNALİ",
+    "big": "SPURS –<br>NETS",
+    "a": {
+     "team": "SAS",
+     "num": "50",
+     "surname": "ROBINSON",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "NJN",
+     "num": "6",
+     "surname": "MARTIN",
+     "skin": "dark"
+    }
+   },
+   "show": "2003 finalinde rakip New Jersey Nets'ti. Ve bu final, David Robinson'ın son serisiydi."
+  },
+  {
+   "say": "Spurs seride 3-2 öndeydi. Bir galibiyet daha, şampiyonluk demekti.",
+   "card": {
+    "k": "big",
+    "head": "2003 FİNALİ · 6. MAÇ",
+    "big": "SERİ 3-2",
+    "size": 150,
+    "sub": "bir galibiyet kaldı",
+    "art": {
+     "k": "calendar",
+     "m": "HAZİRAN",
+     "d": "15",
+     "y": "2003"
+    }
+   }
+  },
+  {
+   "say": "Altıncı maçın son çeyreğinde Spurs beş dakikada üst üste 19 sayı attı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "NJN",
+     "num": "6",
+     "surname": "MARTIN",
+     "skin": "dark"
+    },
+    "head": "5 DAKİKA",
+    "big": "19-0",
+    "size": 170,
+    "board": {
+     "a": "SAS",
+     "b": [
+      "#002A60",
+      "#CD1041"
+     ],
+     "an": "SAS",
+     "bn": "NJN",
+     "sa": 88,
+     "sb": 77,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Savunmada ise Duncan sekiz blok yaptı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "NJN",
+     "num": "6",
+     "surname": "MARTIN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "miss": true,
+    "head": "SAVUNMA",
+    "big": "8 BLOK",
+    "size": 150
+   }
+  },
+  {
+   "say": "Robinson kariyerinin son maçını bir şampiyonlukla bitirdi.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "DAVID ROBINSON · SON MAÇ",
+    "big": "ŞAMPİYON<br>VEDA",
+    "size": 130,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "50",
+      "surname": "ROBINSON",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Duncan ikinci kez finallerin en değerli oyuncusu oldu. Ama artık yanında yeni bir kadro vardı.",
+   "card": {
+    "k": "trophies",
+    "head": "ŞAMPİYONLUKLAR",
+    "items": [
+     {
+      "y": "1999"
+     },
+     {
+      "y": "2003"
+     },
+     {
+      "y": "2005"
+     },
+     {
+      "y": "2007"
+     },
+     {
+      "y": "2014"
+     }
+    ],
+    "on": 2
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Üçlü ve hanedan.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "ÜÇLÜ VE<br>HANEDAN",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "cheer"
+   }
+  },
+  {
+   "say": "Fransız oyun kurucu Tony Parker ve Arjantinli Manu Ginobili. Koç ise Gregg Popovich. Parker hızıyla savunmayı açıyor, Ginobili beklenmedik paslarla oyunu değiştiriyor, Duncan ise pota altını tutuyordu.",
+   "card": {
+    "k": "roster",
+    "head": "SPURS · KOÇ: GREGG POPOVICH",
+    "items": [
+     {
+      "team": "SAS",
+      "num": "9",
+      "surname": "PARKER",
+      "skin": "medium",
+      "name": "PARKER",
+      "role": "hız"
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark",
+      "name": "DUNCAN",
+      "role": "pota altı"
+     },
+     {
+      "team": "SAS",
+      "num": "20",
+      "surname": "GINOBILI",
+      "skin": "light",
+      "hair": "#3B2A1E",
+      "name": "GINOBILI",
+      "role": "yaratıcılık"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin beş finalinde rakip, bir önceki yılın şampiyonu Detroit Pistons'tı.",
+   "card": {
+    "k": "duel",
+    "head": "2005 NBA FİNALİ",
+    "big": "SPURS –<br>PISTONS",
+    "a": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "DET",
+     "num": "3",
+     "surname": "WALLACE",
+     "skin": "dark"
+    }
+   },
+   "show": "2005 finalinde rakip, bir önceki yılın şampiyonu Detroit Pistons'tı."
+  },
+  {
+   "say": "Seri yedinci maça gitti. Ve Duncan o maçta üst üste sekiz şutu kaçırdı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "DET",
+     "num": "3",
+     "surname": "WALLACE",
+     "skin": "dark"
+    },
+    "miss": true,
+    "head": "7. MAÇ",
+    "big": "8 ŞUT<br>ÜST ÜSTE<br>KAÇTI",
+    "size": 100
+   }
+  },
+  {
+   "say": "Ama son çeyrekte oyunu ele aldı. 25 sayı, 11 ribaunt ve 81-74'lük galibiyet.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "DET",
+     "num": "3",
+     "surname": "WALLACE",
+     "skin": "dark"
+    },
+    "head": "SON ÇEYREK",
+    "big": "25 SAYI<br>11 RİBAUNT",
+    "size": 110,
+    "board": {
+     "a": "SAS",
+     "b": "DET",
+     "sa": 81,
+     "sb": 74,
+     "per": "MAÇ SONU"
+    }
+   },
+   "show": "Ama son çeyrekte oyunu ele aldı: 25 sayı, 11 ribaunt ve 81-74 galibiyet."
+  },
+  {
+   "say": "Duncan üçüncü kez finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2005 · 3. FINALS MVP",
+    "big": "81-74",
+    "size": 170,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "9",
+      "surname": "PARKER",
+      "skin": "medium"
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     },
+     {
+      "team": "SAS",
+      "num": "20",
+      "surname": "GINOBILI",
+      "skin": "light",
+      "hair": "#3B2A1E"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İki bin yedide ise genç LeBron James'li Cleveland karşılarındaydı. LeBron ilk kez finalde oynuyordu.",
+   "card": {
+    "k": "duel",
+    "head": "2007 NBA FİNALİ",
+    "big": "SPURS –<br>CAVALIERS",
+    "size": 100,
+    "a": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "CLE",
+     "num": "23",
+     "surname": "JAMES",
+     "skin": "dark"
+    }
+   },
+   "show": "2007'de ise genç LeBron James'li Cleveland karşılarındaydı. LeBron ilk kez finalde oynuyordu."
+  },
+  {
+   "say": "Spurs seriyi 4-0 kazandı. Finallerin en değerli oyuncusu bu kez Tony Parker oldu.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2007 · 4-0",
+    "big": "TONY PARKER<br>FINALS MVP",
+    "size": 100,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "9",
+      "surname": "PARKER",
+      "skin": "medium"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dokuz yılda dört şampiyonluk. Ve sonra, uzun bir sessizlik.",
+   "card": {
+    "k": "trophies",
+    "head": "9 YILDA 4 ŞAMPİYONLUK",
+    "items": [
+     {
+      "y": "1999"
+     },
+     {
+      "y": "2003"
+     },
+     {
+      "y": "2005"
+     },
+     {
+      "y": "2007"
+     },
+     {
+      "y": "2014"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Spurs birkaç sezon finale çıkamadı. Duncan otuzlu yaşlarının ortasındaydı. Herkes, bu çağın bittiğini düşünüyordu.",
+   "card": {
+    "k": "bench",
+    "head": "2008-2012",
+    "big": "BİTTİ Mİ?",
+    "size": 150,
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Bir kaçan şut ve rövanş.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "KAÇAN ŞUT<br>VE RÖVANŞ",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "follow"
+   }
+  },
+  {
+   "say": "İki bin on üç finalinde Spurs, Miami Heat'e karşı şampiyonluğa çok yaklaştı, ama seri yedinci maça gitti.",
+   "card": {
+    "k": "duel",
+    "head": "2013 NBA FİNALİ",
+    "big": "SPURS –<br>HEAT",
+    "a": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "MIA",
+     "num": "6",
+     "surname": "JAMES",
+     "skin": "dark"
+    }
+   },
+   "show": "2013 finalinde Spurs, Miami Heat'e karşı şampiyonluğa çok yaklaştı, ama seri yedinci maça gitti."
+  },
+  {
+   "say": "Altıncı maçta Spurs seride 3-2 öndeydi. Bitime 28 saniye kala da skorda beş sayı öndeydi.",
+   "card": {
+    "k": "clock",
+    "head": "2013 FİNALİ · 6. MAÇ",
+    "big": "5 SAYI<br>ÖNDE",
+    "from": 28,
+    "to": 6,
+    "board": {
+     "a": "SAS",
+     "b": "MIA",
+     "sa": 94,
+     "sb": 89,
+     "per": "4. ÇEYREK",
+     "clock": "0:28"
+    }
+   }
+  },
+  {
+   "say": "Ama 5,2 saniye kala Ray Allen üçlüğü attı. Maç uzadı ve Miami kazandı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "MIA",
+     "num": "34",
+     "surname": "ALLEN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "head": "5,2 SANİYE KALA",
+    "big": "RAY ALLEN",
+    "size": 130
+   }
+  },
+  {
+   "say": "Yedinci maçın sonlarında Miami iki sayı önde. Duncan, Shane Battier'nin önünde potaya yakın bir şut atıyor.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "MIA",
+     "num": "31",
+     "surname": "BATTIER",
+     "skin": "light",
+     "bald": true
+    },
+    "head": "7. MAÇ · SON DAKİKALAR",
+    "big": "İKİ SAYI<br>GERİDE",
+    "size": 110,
+    "board": {
+     "a": "SAS",
+     "b": "MIA",
+     "sa": 88,
+     "sb": 90,
+     "per": "4. ÇEYREK"
+    }
+   }
+  },
+  {
+   "say": "Top dışarı çıkıyor. Ardından gelen dokunuş da girmiyor. Miami 95-88 kazanıyor.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "MIA",
+     "num": "31",
+     "surname": "BATTIER",
+     "skin": "light",
+     "bald": true
+    },
+    "miss": true,
+    "head": "KAÇTI",
+    "big": "95-88",
+    "size": 170,
+    "board": {
+     "a": "SAS",
+     "b": "MIA",
+     "sa": 88,
+     "sb": [
+      90,
+      95
+     ],
+     "per": "MAÇ SONU",
+     "at": 2.6
+    }
+   }
+  },
+  {
+   "say": "Duncan sonra en çok bu anı unutamadığını söyledi: eşitliği getirecek basit bir şutu kaçırmak.",
+   "card": {
+    "k": "bench",
+    "head": "MAÇTAN SONRA",
+    "big": "\"KAÇAN<br>BASİT ŞUT\"",
+    "size": 110,
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Bir yıl sonra, iki bin on dörtte, final yine aynı rakiple oynandı.",
+   "card": {
+    "k": "duel",
+    "head": "2014 NBA FİNALİ",
+    "big": "YİNE<br>HEAT",
+    "size": 140,
+    "a": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "b": {
+     "team": "MIA",
+     "num": "6",
+     "surname": "JAMES",
+     "skin": "dark"
+    }
+   },
+   "show": "Bir yıl sonra, 2014'te, final yine aynı rakiple oynandı."
+  },
+  {
+   "say": "Bu kez Spurs seriyi 4-1 kazandı ve beşinci maçı 104-87 bitirdi.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "9",
+     "surname": "PARKER",
+     "skin": "medium"
+    },
+    "def": {
+     "team": "MIA",
+     "num": "6",
+     "surname": "JAMES",
+     "skin": "dark"
+    },
+    "head": "2014 · 5. MAÇ",
+    "big": "104-87",
+    "size": 170,
+    "board": {
+     "a": "SAS",
+     "b": "MIA",
+     "sa": 104,
+     "sb": 87,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Finallerin en değerli oyuncusu genç Kawhi Leonard'dı. Bir yıl önce elinden kaçan kupa, bu kez aynı rakibe karşı geldi ve Duncan beşinci yüzüğünü taktı.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2014 · FINALS MVP: KAWHI LEONARD",
+    "big": "5. YÜZÜK",
+    "size": 150,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "2",
+      "surname": "LEONARD",
+      "skin": "dark"
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     },
+     {
+      "team": "SAS",
+      "num": "9",
+      "surname": "PARKER",
+      "skin": "medium"
+     },
+     {
+      "team": "SAS",
+      "num": "20",
+      "surname": "GINOBILI",
+      "skin": "light",
+      "hair": "#3B2A1E"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İlk ve son şampiyonluğu arasında on beş yıl vardı.",
+   "card": {
+    "k": "trophies",
+    "head": "1999 → 2014 · 15 YIL",
+    "items": [
+     {
+      "y": "1999"
+     },
+     {
+      "y": "2003"
+     },
+     {
+      "y": "2005"
+     },
+     {
+      "y": "2007"
+     },
+     {
+      "y": "2014"
+     }
+    ],
+    "on": 5,
+    "ring": true
+   }
+  },
+  {
+   "say": "Bu kadar uzun bir aralıkla kazanmak, kolay bir iş değildi. Peki tek bir formayla nereye kadar gidilebilirdi?",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "TEK FORMA",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Miras.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "MİRAS",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "Duncan on bir Temmuz iki bin on altıda emekli olduğunu açıkladı. On dokuz sezonun hepsini Spurs'te geçirmişti.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "11 TEMMUZ 2016",
+    "big": "19 SEZON<br>TEK TAKIM",
+    "size": 120,
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    }
+   },
+   "show": "Duncan 11 Temmuz 2016'da emekli olduğunu açıkladı. 19 sezonun hepsini Spurs'te geçirmişti."
+  },
+  {
+   "say": "Kırk yaşındaydı. Koçu Gregg Popovich ile on dokuz sezonun hepsinde birlikte çalışmıştı.",
+   "card": {
+    "k": "big",
+    "head": "19 SEZON · AYNI KOÇ",
+    "big": "GREGG<br>POPOVICH",
+    "size": 120,
+    "sub": "40 yaşında veda",
+    "art": "ring"
+   }
+  },
+  {
+   "say": "26.496 sayı, 15.091 ribaunt ve 3.020 blok. Hepsi tek bir formayla.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER · TEK FORMA",
+    "items": [
+     {
+      "v": "26.496",
+      "l": "sayı"
+     },
+     {
+      "v": "15.091",
+      "l": "ribaunt"
+     },
+     {
+      "v": "3.020",
+      "l": "blok"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "1.392 normal sezon maçında ortalaması 19 sayı ve neredeyse 11 ribaunttu.",
+   "card": {
+    "k": "bars",
+    "head": "KARİYER ORTALAMASI · 1.392 MAÇ",
+    "dec": 1,
+    "items": [
+     {
+      "v": 19.0,
+      "l": "sayı"
+     },
+     {
+      "v": 10.8,
+      "l": "ribaunt",
+      "hl": true
+     },
+     {
+      "v": 2.2,
+      "l": "blok"
+     }
+    ]
+   }
+  },
+  {
+   "say": "15 kez All-Star, 15 kez All-NBA ve 15 kez yılın savunma takımlarına seçildi.",
+   "card": {
+    "k": "bars",
+    "head": "HER BİRİ 15 KEZ",
+    "items": [
+     {
+      "v": 15,
+      "l": "All-Star"
+     },
+     {
+      "v": 15,
+      "l": "All-NBA"
+     },
+     {
+      "v": 15,
+      "l": "Savunma takımı",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tek bir takımla bin normal sezon galibiyetine ulaşan ilk oyuncu oldu.",
+   "card": {
+    "k": "big",
+    "head": "TEK TAKIMLA",
+    "big": "1.000+<br>GALİBİYET",
+    "size": 130,
+    "sub": "bunu yapan ilk oyuncu",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Parker ve Ginobili ile birlikte, NBA tarihinin en çok kazanan üçlüsü oldular.",
+   "card": {
+    "k": "cheer",
+    "head": "EN ÇOK KAZANAN ÜÇLÜ",
+    "big": "PARKER<br>DUNCAN<br>GINOBILI",
+    "size": 90,
+    "players": [
+     {
+      "team": "SAS",
+      "num": "9",
+      "surname": "PARKER",
+      "skin": "medium"
+     },
+     {
+      "team": "SAS",
+      "num": "21",
+      "surname": "DUNCAN",
+      "skin": "dark"
+     },
+     {
+      "team": "SAS",
+      "num": "20",
+      "surname": "GINOBILI",
+      "skin": "light",
+      "hair": "#3B2A1E"
+     }
+    ],
+    "confetti": false
+   }
+  },
+  {
+   "say": "Spurs, on sekiz Aralık iki bin on altıda 21 numaralı formasını emekliye ayırdı.",
+   "card": {
+    "k": "big",
+    "head": "18 ARALIK 2016",
+    "big": "21",
+    "size": 220,
+    "sub": "forma emekliye ayrıldı",
+    "art": {
+     "k": "jersey",
+     "team": "SAS",
+     "name": "DUNCAN",
+     "num": "21"
+    }
+   },
+   "show": "Spurs, 18 Aralık 2016'da 21 numaralı formasını emekliye ayırdı."
+  },
+  {
+   "say": "İki bin yirmi sınıfıyla da Basketbol Onur Listesi'ne, yani Hall of Fame'e seçildi.",
+   "card": {
+    "k": "big",
+    "head": "2020 SINIFI",
+    "big": "HALL OF FAME",
+    "sub": "Basketbol Onur Listesi",
+    "art": "star"
+   },
+   "show": "2020 sınıfıyla da Basketbol Onur Listesi'ne, yani Hall of Fame'e seçildi."
+  },
+  {
+   "say": "Ama belki en büyük mirası şu: Bağırmadan, gösteriş yapmadan, her gece aynı temel hareketlerle kazanmak. Maçtan sonra az konuşan, ama sahada hep orada olan bir lider.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "MİRAS",
+    "big": "SESSİZ<br>EFSANE",
+    "size": 130
+   }
+  },
+  {
+   "say": "Bir kasırga onu havuzdan çıkardı. Basketbol ise onu on dokuz yıl boyunca bırakmadı.",
+   "card": {
+    "k": "walk",
+    "head": "HAVUZDAN POTAYA",
+    "big": "19 YIL",
+    "size": 170,
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Sence Duncan'ın en büyük anı hangisi: doksan dokuzdaki ilk yüzük mü, iki bin üçteki altıncı maç mı, yoksa iki bin on dördün rövanşı mı? Yorumlara yaz.",
+   "card": {
+    "k": "bullets",
+    "head": "SENCE HANGİSİ?",
+    "items": [
+     "1999: İlk yüzük",
+     "2003: 6. maç",
+     "2014: Rövanş"
+    ],
+    "art": "q"
+   },
+   "show": "Sence Duncan'ın en büyük anı hangisi: 1999'daki ilk yüzük mü, 2003'teki altıncı maç mı, yoksa 2014'ün rövanşı mı? Yorumlara yaz."
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "21",
+     "surname": "DUNCAN",
+     "skin": "dark"
+    },
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "size": 150,
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}

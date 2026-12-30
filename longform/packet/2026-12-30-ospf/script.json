@@ -1,0 +1,1364 @@
+{
+ "channel": "packet",
+ "title": "How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "engine": 2,
+ "seed": 5,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "33 SECONDS<br>OF NOTHING",
+  "size": 140,
+  "sub": "OSPF FAILOVER",
+  "art": "router"
+ },
+ "segments": [
+  {
+   "say": "Two offices, two links. The main link dies, but every cable still looks fine. How long until your traffic finds the other way? In this lab, thirty-three seconds.",
+   "card": {
+    "k": "title",
+    "kicker": "PACKET SECRETS · LAB",
+    "title": "How Routers<br>Find Paths",
+    "sub": "OSPF in a real three-router lab",
+    "art": "router"
+   }
+  },
+  {
+   "say": "That's thirty-three seconds of frozen video calls and failed payments.",
+   "card": {
+    "k": "big",
+    "head": "MEASURED IN THIS LAB",
+    "big": "33 SECONDS",
+    "size": 1,
+    "sub": "main link dead, backup not yet used",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Today we build the network, let OSPF find the paths by itself, break it in the sneakiest way, and cut that outage to under four seconds.",
+   "card": {
+    "k": "bullets",
+    "head": "TODAY",
+    "items": [
+     "Three routers, no routing yet",
+     "Turn on OSPF, read what it learned",
+     "Break the main link (quietly)",
+     "From 33 seconds to under 4"
+    ],
+    "art": "server"
+   }
+  },
+  {
+   "say": "Everything on screen comes from a real Linux lab: network namespaces, and FRRouting, the open source routing software used in real network gear.",
+   "card": {
+    "k": "big",
+    "head": "RULE",
+    "big": "REAL OUTPUT<br>ONLY",
+    "size": 1,
+    "sub": "Linux network namespaces · FRRouting 8.4 (zebra + ospfd)",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Part one: two offices.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "Two offices",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Office A has a computer, pcA, behind router r1. Office B has pcB behind router r2. The main link between them runs through a switch. There is also a backup path through a third site, r3.",
+   "card": {
+    "k": "topo",
+    "head": "THE NETWORK",
+    "nodes": [
+     {
+      "id": "pcA",
+      "x": 140,
+      "y": 340,
+      "label": "pcA",
+      "sub": "10.1.0.10",
+      "w": 220
+     },
+     {
+      "id": "r1",
+      "x": 500,
+      "y": 340,
+      "label": "r1",
+      "sub": "office A",
+      "w": 200
+     },
+     {
+      "id": "sw",
+      "x": 850,
+      "y": 120,
+      "label": "switch",
+      "sub": "main link",
+      "w": 230
+     },
+     {
+      "id": "r3",
+      "x": 850,
+      "y": 575,
+      "label": "r3",
+      "sub": "backup site",
+      "w": 230
+     },
+     {
+      "id": "r2",
+      "x": 1200,
+      "y": 340,
+      "label": "r2",
+      "sub": "office B",
+      "w": 200
+     },
+     {
+      "id": "pcB",
+      "x": 1560,
+      "y": 340,
+      "label": "pcB",
+      "sub": "10.2.0.10",
+      "w": 220
+     }
+    ],
+    "links": [
+     [
+      "pcA",
+      "r1"
+     ],
+     [
+      "r1",
+      "sw",
+      "cost 10"
+     ],
+     [
+      "sw",
+      "r2"
+     ],
+     [
+      "r1",
+      "r3",
+      "cost 100"
+     ],
+     [
+      "r3",
+      "r2",
+      "cost 100"
+     ],
+     [
+      "r2",
+      "pcB"
+     ]
+    ],
+    "pkts": [
+     [
+      "pcA",
+      "r1",
+      "PING"
+     ],
+     [
+      "r1",
+      "sw",
+      "PING"
+     ],
+     [
+      "sw",
+      "r2",
+      "PING"
+     ],
+     [
+      "r2",
+      "pcB",
+      "PING"
+     ]
+    ],
+    "hl": [
+     "sw"
+    ]
+   }
+  },
+  {
+   "say": "OSPF scores every link with a cost, and lower is better. The main link costs ten. Each backup hop costs a hundred, like a slow backup line. So the backup is only for emergencies.",
+   "card": {
+    "k": "bars",
+    "head": "OSPF COST PER LINK (LOWER WINS)",
+    "items": [
+     {
+      "v": 10,
+      "l": "r1 → r2 main",
+      "hl": true
+     },
+     {
+      "v": 100,
+      "l": "r1 → r3"
+     },
+     {
+      "v": 100,
+      "l": "r3 → r2"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cables are plugged in and every interface has an address. Guess first: can pcA reach pcB?",
+   "card": {
+    "k": "big",
+    "head": "GUESS FIRST",
+    "big": "CAN pcA<br>REACH pcB?",
+    "size": 1,
+    "sub": "addresses set · no routing configured",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "No. And look at who answers: ten dot one dot zero dot one. That's r1, saying destination net unreachable.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 3 -W 1 10.2.0.10",
+    "out": [
+     "PING 10.2.0.10 (10.2.0.10) 56(84) bytes of data.",
+     "From 10.1.0.1 icmp_seq=1 Destination Net Unreachable",
+     "From 10.1.0.1 icmp_seq=2 Destination Net Unreachable",
+     "From 10.1.0.1 icmp_seq=3 Destination Net Unreachable",
+     "",
+     "--- 10.2.0.10 ping statistics ---",
+     "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2039ms"
+    ],
+    "prompt": "pcA$",
+    "head": "THE PROBLEM",
+    "hl": [
+     "Destination Net Unreachable",
+     "100% packet loss"
+    ]
+   },
+   "hold": 0.8,
+   "show": "No. And look at who answers: 10.1.0.1. That's r1, saying Destination Net Unreachable."
+  },
+  {
+   "say": "r1's routing table explains why. It only knows the three networks plugged straight into it. Office B, ten dot two, is simply not there.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route",
+    "out": [
+     "10.0.12.0/24 dev to2 proto kernel scope link src 10.0.12.1",
+     "10.0.13.0/24 dev to3 proto kernel scope link src 10.0.13.1",
+     "10.1.0.0/24 dev lan proto kernel scope link src 10.1.0.1"
+    ],
+    "prompt": "r1$",
+    "head": "R1 KNOWS ONLY ITS OWN CABLES",
+    "hl": [
+     "dev to2",
+     "dev to3",
+     "dev lan"
+    ],
+    "where": {
+     "on": "r1",
+     "nodes": [
+      {
+       "id": "pcA",
+       "t": "pcA · office A",
+       "s": "10.1.0.10"
+      },
+      {
+       "id": "r1",
+       "t": "r1",
+       "s": "office A router"
+      },
+      {
+       "id": "sw",
+       "t": "switch",
+       "s": "main link"
+      },
+      {
+       "id": "r3",
+       "t": "r3",
+       "s": "backup site"
+      },
+      {
+       "id": "r2",
+       "t": "r2",
+       "s": "office B router"
+      }
+     ]
+    }
+   },
+   "hold": 0.8,
+   "show": "r1's routing table explains why. It only knows the three networks plugged straight into it. Office B, 10.2.0.0/24, is simply not there."
+  },
+  {
+   "say": "So the packet dies at the first router. r1 has no idea where office B is, and tells pcA so.",
+   "card": {
+    "k": "seq",
+    "head": "NO ROUTE, NO DELIVERY",
+    "hosts": [
+     {
+      "t": "pcA",
+      "s": "10.1.0.10"
+     },
+     {
+      "t": "r1",
+      "s": "office A"
+     },
+     {
+      "t": "r2",
+      "s": "office B"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "to 10.2.0.10"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "no route",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "net unreachable",
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "You could type static routes on every router. With three routers, fine. With thirty, and links that fail, nobody keeps up. That's the job of a routing protocol.",
+   "card": {
+    "k": "compare",
+    "head": "WHO TELLS R1 ABOUT OFFICE B?",
+    "a": {
+     "t": "STATIC ROUTES",
+     "lines": [
+      "Typed by hand",
+      "Never react to failures"
+     ]
+    },
+    "b": {
+     "t": "OSPF",
+     "lines": [
+      "Routers tell each other",
+      "Recalculate on failure"
+     ]
+    },
+    "art": "router"
+   }
+  },
+  {
+   "say": "Part two: turn on OSPF.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "Turn on OSPF",
+    "art": "router"
+   }
+  },
+  {
+   "say": "This is r1's whole OSPF config. A router ID, every ten dot network in area zero, no OSPF on the office LAN port, and cost one hundred on the backup link.",
+   "card": {
+    "k": "term",
+    "cmd": "cat /etc/frr/r1/ospfd.conf",
+    "out": [
+     "hostname r1",
+     "router ospf",
+     " ospf router-id 1.1.1.1",
+     " network 10.0.0.0/8 area 0",
+     " passive-interface lan",
+     "interface to3",
+     " ip ospf cost 100"
+    ],
+    "prompt": "r1$",
+    "head": "R1'S ENTIRE OSPF CONFIG",
+    "hl": [
+     "network 10.0.0.0/8 area 0",
+     "ip ospf cost 100"
+    ],
+    "where": {
+     "on": "r1",
+     "nodes": [
+      {
+       "id": "pcA",
+       "t": "pcA · office A",
+       "s": "10.1.0.10"
+      },
+      {
+       "id": "r1",
+       "t": "r1",
+       "s": "office A router"
+      },
+      {
+       "id": "sw",
+       "t": "switch",
+       "s": "main link"
+      },
+      {
+       "id": "r3",
+       "t": "r3",
+       "s": "backup site"
+      },
+      {
+       "id": "r2",
+       "t": "r2",
+       "s": "office B router"
+      }
+     ]
+    }
+   },
+   "hold": 0.8,
+   "show": "This is r1's whole OSPF config: a router ID, every 10.x network in area 0, no OSPF packets on the office LAN port, and cost 100 on the backup link."
+  },
+  {
+   "say": "Each router now sends a hello every ten seconds on its links. When two routers hear each other, they swap everything they know about their links.",
+   "card": {
+    "k": "seq",
+    "head": "HELLO, THEN SHARE THE MAP",
+    "hosts": [
+     {
+      "t": "r1",
+      "s": "1.1.1.1"
+     },
+     {
+      "t": "r2",
+      "s": "2.2.2.2"
+     },
+     {
+      "t": "r3",
+      "s": "3.3.3.3"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "hello"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "hello"
+     },
+     {
+      "f": 0,
+      "t": 2,
+      "l": "hello"
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "hello"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "my links (LSA)",
+      "hl": 1
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "my links (LSA)",
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Less than a minute later, r1 has two neighbors: router two point two point two point two over the switch, and router three point three point three point three on the backup link. State: Full.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf neighbor\" | cut -c1-81",
+    "out": [
+     "Neighbor ID     Pri State           Up Time         Dead Time Address         Int",
+     "2.2.2.2           1 Full/DR         9.168s            30.831s 10.0.12.2       to2",
+     "3.3.3.3           1 Full/DR         8.072s            31.927s 10.0.13.3       to3"
+    ],
+    "prompt": "r1$",
+    "head": "NEIGHBORS",
+    "hl": [
+     "Full/DR",
+     "2.2.2.2",
+     "3.3.3.3"
+    ]
+   },
+   "hold": 0.8,
+   "show": "Less than a minute later, r1 has two neighbors: 2.2.2.2 over the switch, and 3.3.3.3 on the backup link. State: Full."
+  },
+  {
+   "say": "Full means their maps are identical. Here is that map, the link state database. One router entry from each of the three routers, and one network entry for each shared link.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf database\" | grep -v '^ *$'",
+    "out": [
+     "       OSPF Router with ID (1.1.1.1)",
+     "                Router Link States (Area 0.0.0.0)",
+     "Link ID         ADV Router      Age  Seq#       CkSum  Link count",
+     "1.1.1.1        1.1.1.1            8 0x8000000a 0xa09e 3",
+     "2.2.2.2        2.2.2.2            9 0x80000009 0x5dc3 3",
+     "3.3.3.3        3.3.3.3            4 0x80000006 0x6c76 2",
+     "                Net Link States (Area 0.0.0.0)",
+     "Link ID         ADV Router      Age  Seq#       CkSum",
+     "10.0.12.2      2.2.2.2           10 0x80000001 0xb07d",
+     "10.0.13.3      3.3.3.3            9 0x80000001 0xaf74",
+     "10.0.23.3      3.3.3.3            4 0x80000001 0x63b2"
+    ],
+    "prompt": "r1$",
+    "hl": [
+     "1.1.1.1        1.1.1.1",
+     "2.2.2.2        2.2.2.2",
+     "3.3.3.3        3.3.3.3"
+    ]
+   },
+   "hold": 0.8,
+   "show": "Full means their maps are identical. Here is that map, the link state database: one router entry from each of the three routers, and one network entry for each shared link."
+  },
+  {
+   "say": "Every router runs the same shortest-path calculation on that same map. So they all agree on the best path, without anyone telling them.",
+   "card": {
+    "k": "bullets",
+    "head": "LINK STATE IN ONE LINE",
+    "items": [
+     "Everyone shares their links",
+     "Everyone holds the same map",
+     "Everyone computes the shortest path"
+    ],
+    "art": "globe"
+   }
+  },
+  {
+   "say": "And here is the result. r1 learned office B, ten dot two, via ten dot zero dot twelve dot two: r2, across the main link.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip route ospf\" | grep '^O'",
+    "out": [
+     "O   10.0.12.0/24 [110/10] is directly connected, to2, weight 1, 00:00:51",
+     "O   10.0.13.0/24 [110/100] is directly connected, to3, weight 1, 00:00:51",
+     "O>* 10.0.23.0/24 [110/110] via 10.0.12.2, to2, weight 1, 00:00:04",
+     "O   10.1.0.0/24 [110/10] is directly connected, lan, weight 1, 00:00:51",
+     "O>* 10.2.0.0/24 [110/20] via 10.0.12.2, to2, weight 1, 00:00:08"
+    ],
+    "prompt": "r1$",
+    "head": "ROUTES LEARNED BY OSPF",
+    "hl": [
+     "O>* 10.2.0.0/24 [110/20] via 10.0.12.2"
+    ]
+   },
+   "hold": 0.8,
+   "show": "And here is the result. r1 learned office B, 10.2.0.0/24, via 10.0.12.2: r2, across the main link."
+  },
+  {
+   "say": "Read the numbers in brackets. One hundred ten is how much the router trusts OSPF. Twenty is the path cost: ten for the main link, plus ten for office B's network.",
+   "card": {
+    "k": "pkt",
+    "head": "[110/20]",
+    "hl": [
+     1
+    ],
+    "fields": [
+     {
+      "n": "110",
+      "v": [
+       "admin distance",
+       "trust in OSPF"
+      ],
+      "w": 1.2
+     },
+     {
+      "n": "20",
+      "v": [
+       "path cost",
+       "10 + 10"
+      ],
+      "w": 1.2
+     },
+     {
+      "n": "VIA",
+      "v": [
+       "10.0.12.2",
+       "r2, main link"
+      ],
+      "w": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "The kernel installed it too, marked proto ospf. That's the table that actually forwards packets.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route",
+    "out": [
+     "10.0.12.0/24 dev to2 proto kernel scope link src 10.0.12.1",
+     "10.0.13.0/24 dev to3 proto kernel scope link src 10.0.13.1",
+     "10.0.23.0/24 nhid 14 via 10.0.12.2 dev to2 proto ospf metric 20",
+     "10.1.0.0/24 dev lan proto kernel scope link src 10.1.0.1",
+     "10.2.0.0/24 nhid 14 via 10.0.12.2 dev to2 proto ospf metric 20"
+    ],
+    "prompt": "r1$",
+    "head": "IN THE KERNEL",
+    "hl": [
+     "10.2.0.0/24 nhid 14 via 10.0.12.2 dev to2 proto ospf"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "Same ping as before. Now it works.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 3 -W 1 10.2.0.10",
+    "out": [
+     "PING 10.2.0.10 (10.2.0.10) 56(84) bytes of data.",
+     "64 bytes from 10.2.0.10: icmp_seq=1 ttl=62 time=0.054 ms",
+     "64 bytes from 10.2.0.10: icmp_seq=2 ttl=62 time=0.064 ms",
+     "64 bytes from 10.2.0.10: icmp_seq=3 ttl=62 time=0.063 ms",
+     "",
+     "--- 10.2.0.10 ping statistics ---",
+     "3 packets transmitted, 3 received, 0% packet loss, time 2031ms",
+     "rtt min/avg/max/mdev = 0.054/0.060/0.064/0.004 ms"
+    ],
+    "prompt": "pcA$",
+    "head": "IT WORKS",
+    "hl": [
+     "0% packet loss"
+    ],
+    "where": {
+     "on": "pcA",
+     "nodes": [
+      {
+       "id": "pcA",
+       "t": "pcA · office A",
+       "s": "10.1.0.10"
+      },
+      {
+       "id": "r1",
+       "t": "r1",
+       "s": "office A router"
+      },
+      {
+       "id": "sw",
+       "t": "switch",
+       "s": "main link"
+      },
+      {
+       "id": "r3",
+       "t": "r3",
+       "s": "backup site"
+      },
+      {
+       "id": "r2",
+       "t": "r2",
+       "s": "office B router"
+      }
+     ]
+    }
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "And traceroute shows the path: r1, then r2 over the main link, then pcB. Three hops.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 10.2.0.10",
+    "out": [
+     "traceroute to 10.2.0.10 (10.2.0.10), 30 hops max, 60 byte packets",
+     " 1  10.1.0.1  0.029 ms",
+     " 2  10.0.12.2  0.037 ms",
+     " 3  10.2.0.10  0.017 ms"
+    ],
+    "prompt": "pcA$",
+    "head": "THE MAIN PATH",
+    "hl": [
+     "10.0.12.2"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "Part three: the quiet failure.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "The quiet failure",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Now the realistic failure. Not a cable pulled out of r1. The switch in the middle stops forwarding. Both routers still see their own port up.",
+   "card": {
+    "k": "topo",
+    "head": "THE SWITCH STOPS FORWARDING",
+    "nodes": [
+     {
+      "id": "pcA",
+      "x": 140,
+      "y": 340,
+      "label": "pcA",
+      "sub": "10.1.0.10",
+      "w": 220
+     },
+     {
+      "id": "r1",
+      "x": 500,
+      "y": 340,
+      "label": "r1",
+      "sub": "office A",
+      "w": 200
+     },
+     {
+      "id": "sw",
+      "x": 850,
+      "y": 120,
+      "label": "switch",
+      "sub": "NOT FORWARDING",
+      "w": 230
+     },
+     {
+      "id": "r3",
+      "x": 850,
+      "y": 575,
+      "label": "r3",
+      "sub": "backup site",
+      "w": 230
+     },
+     {
+      "id": "r2",
+      "x": 1200,
+      "y": 340,
+      "label": "r2",
+      "sub": "office B",
+      "w": 200
+     },
+     {
+      "id": "pcB",
+      "x": 1560,
+      "y": 340,
+      "label": "pcB",
+      "sub": "10.2.0.10",
+      "w": 220
+     }
+    ],
+    "links": [
+     [
+      "pcA",
+      "r1"
+     ],
+     [
+      "r1",
+      "sw",
+      "cost 10"
+     ],
+     [
+      "sw",
+      "r2"
+     ],
+     [
+      "r1",
+      "r3",
+      "cost 100"
+     ],
+     [
+      "r3",
+      "r2",
+      "cost 100"
+     ],
+     [
+      "r2",
+      "pcB"
+     ]
+    ],
+    "pkts": [
+     [
+      "r1",
+      "sw",
+      "PING",
+      "drop"
+     ],
+     [
+      "pcA",
+      "r1",
+      "PING"
+     ]
+    ],
+    "hl": [
+     "sw"
+    ]
+   }
+  },
+  {
+   "say": "Guess first: how long until traffic moves to the backup?",
+   "card": {
+    "k": "big",
+    "head": "GUESS FIRST",
+    "big": "HOW MANY<br>SECONDS?",
+    "size": 1,
+    "sub": "both router ports stay UP",
+    "art": "router"
+   }
+  },
+  {
+   "say": "pcA pings every half second while we switch the bridge off. A hundred and twenty pings. Fifty-six answers. Sixty-four lost, half a second apart: about thirty-two seconds of nothing.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -i 0.5 -c 120 10.2.0.10 | tail -2",
+    "out": [
+     "120 packets transmitted, 56 received, 53.3333% packet loss, time 60935ms",
+     "rtt min/avg/max/mdev = 0.046/0.061/0.105/0.015 ms"
+    ],
+    "prompt": "pcA$",
+    "head": "TWO PINGS A SECOND FOR A MINUTE",
+    "hl": [
+     "56 received",
+     "53.3333% packet loss"
+    ]
+   },
+   "hold": 0.8,
+   "show": "pcA pings every half second while we switch the bridge off. 120 pings, 56 answers. 64 lost, half a second apart: about 32 seconds of nothing."
+  },
+  {
+   "say": "Why so long? Fifteen seconds after the failure, r1's port is still up.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -br link show to2",
+    "out": [
+     "to2@if2          UP             fa:d2:3e:72:93:9d <BROADCAST,MULTICAST,UP,LOWER_UP>"
+    ],
+    "prompt": "r1$",
+    "head": "R1'S PORT: STILL UP",
+    "hl": [
+     "UP"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "And r2 is still a Full neighbor. Look at the dead time: eighteen seconds left. r1 only gives up when that counter hits zero.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf neighbor\" | cut -c1-81",
+    "out": [
+     "Neighbor ID     Pri State           Up Time         Dead Time Address         Int",
+     "2.2.2.2           1 Full/DR         31.469s           18.530s 10.0.12.2       to2",
+     "3.3.3.3           1 Full/DR         30.374s           39.626s 10.0.13.3       to3"
+    ],
+    "prompt": "r1$",
+    "head": "15 SECONDS AFTER THE FAILURE",
+    "hl": [
+     "18.530s",
+     "Full/DR"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "The reason is in the timers: hello every ten seconds, dead after forty. With no lost light on the cable, silence is the only clue, and OSPF waits forty seconds of silence.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf interface to2\" | grep -E 'is up|Cost|Timer'",
+    "out": [
+     "to2 is up",
+     "  Router ID 1.1.1.1, Network Type BROADCAST, Cost: 10",
+     "  Timer intervals configured, Hello 10s, Dead 40s, Wait 40s, Retransmit 5"
+    ],
+    "prompt": "r1$",
+    "head": "THE DEFAULT TIMERS",
+    "hl": [
+     "Hello 10s, Dead 40s"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "The last hello had arrived a few seconds before the cut, so the forty seconds ran out about thirty-three seconds later. Until then, r1 kept sending into the dead switch.",
+   "card": {
+    "k": "seq",
+    "head": "SENDING INTO A DEAD LINK",
+    "hosts": [
+     {
+      "t": "pcA",
+      "s": "10.1.0.10"
+     },
+     {
+      "t": "r1",
+      "s": "office A"
+     },
+     {
+      "t": "r2",
+      "s": "office B"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "ping"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "via switch",
+      "drop": 1
+     },
+     {
+      "f": 0,
+      "t": 1,
+      "l": "ping"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "via switch",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "When the timer expires, r2 disappears from the neighbor list.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf neighbor\" | cut -c1-81",
+    "out": [
+     "Neighbor ID     Pri State           Up Time         Dead Time Address         Int",
+     "3.3.3.3           1 Full/DR         1m11s             38.237s 10.0.13.3       to3"
+    ],
+    "prompt": "r1$",
+    "head": "NEIGHBOR GONE",
+    "hl": [
+     "3.3.3.3"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "r1 recalculates on its map, and office B now goes via ten dot zero dot thirteen dot three, the backup site. Cost two hundred ten: a hundred, plus a hundred, plus ten.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip route ospf\" | grep '^O'",
+    "out": [
+     "O   10.0.12.0/24 [110/10] is directly connected, to2, weight 1, 00:00:23",
+     "O   10.0.13.0/24 [110/100] is directly connected, to3, weight 1, 00:01:54",
+     "O>* 10.0.23.0/24 [110/200] via 10.0.13.3, to3, weight 1, 00:00:24",
+     "O   10.1.0.0/24 [110/10] is directly connected, lan, weight 1, 00:01:54",
+     "O>* 10.2.0.0/24 [110/210] via 10.0.13.3, to3, weight 1, 00:00:24"
+    ],
+    "prompt": "r1$",
+    "head": "THE BACKUP PATH",
+    "hl": [
+     "O>* 10.2.0.0/24 [110/210] via 10.0.13.3"
+    ]
+   },
+   "hold": 0.8,
+   "show": "r1 recalculates on its map, and office B now goes via 10.0.13.3, the backup site. Cost 210: 100 + 100 + 10."
+  },
+  {
+   "say": "Traceroute agrees. Four hops now, through r3.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 10.2.0.10",
+    "out": [
+     "traceroute to 10.2.0.10 (10.2.0.10), 30 hops max, 60 byte packets",
+     " 1  10.1.0.1  0.025 ms",
+     " 2  10.0.13.3  0.009 ms",
+     " 3  10.0.23.2  0.007 ms",
+     " 4  10.2.0.10  0.008 ms"
+    ],
+    "prompt": "pcA$",
+    "head": "TRAFFIC REROUTED",
+    "hl": [
+     "10.0.13.3",
+     "10.0.23.2"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "So the backup worked. It was just slow, because nothing told r1 the link had died.",
+   "card": {
+    "k": "topo",
+    "head": "BACKUP PATH IN USE",
+    "nodes": [
+     {
+      "id": "pcA",
+      "x": 140,
+      "y": 340,
+      "label": "pcA",
+      "sub": "10.1.0.10",
+      "w": 220
+     },
+     {
+      "id": "r1",
+      "x": 500,
+      "y": 340,
+      "label": "r1",
+      "sub": "office A",
+      "w": 200
+     },
+     {
+      "id": "sw",
+      "x": 850,
+      "y": 120,
+      "label": "switch",
+      "sub": "NOT FORWARDING",
+      "w": 230
+     },
+     {
+      "id": "r3",
+      "x": 850,
+      "y": 575,
+      "label": "r3",
+      "sub": "backup site",
+      "w": 230
+     },
+     {
+      "id": "r2",
+      "x": 1200,
+      "y": 340,
+      "label": "r2",
+      "sub": "office B",
+      "w": 200
+     },
+     {
+      "id": "pcB",
+      "x": 1560,
+      "y": 340,
+      "label": "pcB",
+      "sub": "10.2.0.10",
+      "w": 220
+     }
+    ],
+    "links": [
+     [
+      "pcA",
+      "r1"
+     ],
+     [
+      "r1",
+      "sw",
+      "cost 10"
+     ],
+     [
+      "sw",
+      "r2"
+     ],
+     [
+      "r1",
+      "r3",
+      "cost 100"
+     ],
+     [
+      "r3",
+      "r2",
+      "cost 100"
+     ],
+     [
+      "r2",
+      "pcB"
+     ]
+    ],
+    "pkts": [
+     [
+      "pcA",
+      "r1",
+      "PING"
+     ],
+     [
+      "r1",
+      "r3",
+      "PING"
+     ],
+     [
+      "r3",
+      "r2",
+      "PING"
+     ],
+     [
+      "r2",
+      "pcB",
+      "PING"
+     ]
+    ],
+    "hl": [
+     "r3"
+    ]
+   }
+  },
+  {
+   "say": "Part four: the fix.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "The fix",
+    "art": "shield"
+   }
+  },
+  {
+   "say": "We tell both routers on the main link to say hello every second, and to give up after three seconds of silence. This is r1. The same on r2, because both ends must match.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"conf t\" -c \"interface to2\" -c \"ip ospf hello-interval 1\" -c \"ip ospf dead-interval 3\"",
+    "out": [],
+    "prompt": "r1$",
+    "head": "FASTER HELLOS ON THE MAIN LINK"
+   },
+   "hold": 1.2
+  },
+  {
+   "say": "The interface now shows hello one second, dead three seconds.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf interface to2\" | grep -E 'is up|Cost|Timer'",
+    "out": [
+     "to2 is up",
+     "  Router ID 1.1.1.1, Network Type BROADCAST, Cost: 10",
+     "  Timer intervals configured, Hello 1s, Dead 3s, Wait 3s, Retransmit 5"
+    ],
+    "prompt": "r1$",
+    "head": "NEW TIMERS",
+    "hl": [
+     "Hello 1s, Dead 3s"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "Switch back on, adjacency back up, and the dead time now counts down from three.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip ospf neighbor\" | cut -c1-81",
+    "out": [
+     "Neighbor ID     Pri State           Up Time         Dead Time Address         Int",
+     "2.2.2.2           1 Full/DR         47.139s            2.860s 10.0.12.2       to2",
+     "3.3.3.3           1 Full/DR         2m00s             39.917s 10.0.13.3       to3"
+    ],
+    "prompt": "r1$",
+    "head": "BACK TO FULL",
+    "hl": [
+     "2.860s"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "Same failure again. Sixty pings, six lost. About three seconds instead of thirty-two.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -i 0.5 -c 60 10.2.0.10 | tail -2",
+    "out": [
+     "60 packets transmitted, 54 received, 10% packet loss, time 30217ms",
+     "rtt min/avg/max/mdev = 0.037/0.053/0.098/0.011 ms"
+    ],
+    "prompt": "pcA$",
+    "head": "SAME FAILURE, NEW TIMERS",
+    "hl": [
+     "54 received",
+     "10% packet loss"
+    ]
+   },
+   "hold": 0.8
+  },
+  {
+   "say": "Same switch, same failure, same backup path. Only the timers changed.",
+   "card": {
+    "k": "bars",
+    "head": "OUTAGE IN THIS LAB (LONGEST GAP BETWEEN REPLIES)",
+    "dec": 1,
+    "sep": ".",
+    "items": [
+     {
+      "v": 33.3,
+      "l": "hello 10 / dead 40"
+     },
+     {
+      "v": 3.6,
+      "l": "hello 1 / dead 3",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "But hellos every second cost something on a network with hundreds of links, and three seconds is still long for voice.",
+   "card": {
+    "k": "big",
+    "head": "GOOD ENOUGH?",
+    "big": "STILL<br>3 SECONDS",
+    "size": 1,
+    "sub": "a long time for a voice call",
+    "art": "phone"
+   }
+  },
+  {
+   "say": "Real networks often add BFD, a tiny protocol built only to detect a dead path in well under a second, and hand that news to OSPF.",
+   "card": {
+    "k": "compare",
+    "head": "HOW FAST CAN YOU NOTICE?",
+    "a": {
+     "t": "FAST HELLOS",
+     "lines": [
+      "Seconds",
+      "Easy to turn on"
+     ]
+    },
+    "b": {
+     "t": "BFD + OSPF",
+     "lines": [
+      "Under a second",
+      "Common in real networks"
+     ]
+    },
+    "art": "shield"
+   }
+  },
+  {
+   "say": "What a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "What an engineer checks",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "When a path looks wrong, check in this order. Neighbors: is every expected neighbor Full? Routes: does the route say O, and point where you expect?",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "show ip ospf neighbor → all Full?",
+     "show ip route ospf → right next hop?"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Path: does traceroute agree? And timers: do both ends of each link match?",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "show ip ospf neighbor → all Full?",
+     "show ip route ospf → right next hop?",
+     "traceroute → same path?",
+     "hello / dead → same on both ends?"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Mismatched hello or dead timers are a classic reason two routers never become neighbors at all. So when you change them, change both ends, like we did.",
+   "card": {
+    "k": "seq",
+    "head": "MISMATCHED TIMERS",
+    "hosts": [
+     {
+      "t": "r1",
+      "s": "hello 1 / dead 3"
+     },
+     {
+      "t": "r2",
+      "s": "hello 10 / dead 40"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "hello 1/3 → ignored",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "hello 10/40 → ignored",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Recap. Without a routing protocol, a router only knows its own cables.",
+   "card": {
+    "k": "seq",
+    "head": "RECAP: NO ROUTING",
+    "hosts": [
+     {
+      "t": "pcA",
+      "s": "10.1.0.10"
+     },
+     {
+      "t": "r1",
+      "s": "office A"
+     },
+     {
+      "t": "r2",
+      "s": "office B"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "to 10.2.0.10"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "no route",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "OSPF routers share their links, build the same map, and compute the shortest path. When a link dies quietly, the dead timer decides how long you wait.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "No routing: only directly connected networks",
+     "OSPF: same map, shortest path, automatic backup",
+     "Quiet failure: the dead timer sets the outage",
+     "Faster hellos or BFD shrink it"
+    ],
+    "art": "router"
+   }
+  },
+  {
+   "say": "Question for the comments: in your network, home or office, what would you rather have, a backup path that kicks in after thirty seconds, or none at all?",
+   "card": {
+    "k": "big",
+    "head": "YOUR TURN",
+    "big": "30 SECONDS<br>OR NOTHING?",
+    "size": 1,
+    "sub": "tell me in the comments",
+    "art": "q"
+   }
+  },
+  {
+   "say": "If this lab helped, subscribe. Every episode is a real network you can rebuild yourself.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "size": 1,
+    "sub": "real Linux labs, real output",
+    "art": "globe"
+   }
+  }
+ ]
+}

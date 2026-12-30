@@ -1,0 +1,26 @@
+TITLE
+How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)
+
+DESCRIPTION
+The main link between two offices dies, but every cable still looks fine. How long until traffic finds the backup path? In a real Linux lab with three FRRouting routers we start with no routing at all (Destination Net Unreachable), turn on OSPF and read what it learns — neighbors, the link state database, the [110/20] route — then break the main link the quiet way: the switch stops forwarding while both router ports stay up. Result: 33 seconds of lost pings, because OSPF waits for the 40-second dead timer. With hello 1 s / dead 3 s the same failure costs about 3.6 seconds. Plus BFD, and the checklist a network engineer runs when a path looks wrong.
+
+All terminal output is from a real lab (Linux network namespaces, FRRouting 8.4 zebra + ospfd, ping, traceroute). The lab script is longform/packet/labs/ospf.sh.
+
+Chapters
+0:00 Intro
+0:34 Two offices
+1:47 Turn on OSPF
+3:25 The quiet failure
+5:00 The fix
+5:56 What an engineer checks
+
+#networking #ospf #routing #frrouting #linux #homelab #ccna
+
+Narration is AI-generated (synthetic voice); script, lab and editing by Packet Secrets.
+
+TAGS
+ospf, ospf explained, how routers find paths, ospf lab, frrouting, ospf dead interval, ospf hello timer, routing protocol, network failover, link state routing, ccna, linux networking lab
+
+SETTINGS
+Category: Science & Technology (28) · Language: English · Not made for kids
+Altered or synthetic content: YES (AI voice) · Thumbnail: thumbnail.jpg

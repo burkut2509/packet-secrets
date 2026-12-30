@@ -19,7 +19,7 @@ const POSE={
  sit:{h:[14,-184],n:[6,-140],p:[0,28],ea:[34,-70],ha:[74,-22],eb:[30,-66],hb:[82,-14],ka:[96,38],fa:[92,150],kb:[84,42],fb:[72,152]}};
 const mix=(a,b,t)=>{const o={};for(const k in a)o[k]=[L(a[k][0],b[k][0],t),L(a[k][1],b[k][1],t)];return o};
 const TM={}; // team colours: name -> [shirt, trim]
-Object.assign(TM,{CHI:['#CE1141','#FFFFFF'],LAL:['#552583','#FDB927'],BOS:['#007A33','#FFFFFF'],UTA:['#3B2A7A','#F9A01B'],CLE:['#D9622B','#1D3F75'],WAS:['#1D4C92','#D8B25A'],UNC:['#7BAFD4','#FFFFFF'],GTN:['#5C6670','#0C2340'],
+Object.assign(TM,{CHI:['#CE1141','#FFFFFF'],LAL:['#552583','#FDB927'],BOS:['#007A33','#FFFFFF'],UTA:['#3B2A7A','#F9A01B'],CLE:['#D9622B','#1D3F75'],WAS:['#1D4C92','#D8B25A'],UNC:['#7BAFD4','#FFFFFF'],WF:['#1b1b1b','#C8A55A'],NJN:['#002A60','#CD1041'],GTN:['#5C6670','#0C2340'],
  ORL:['#0B63B5','#FFFFFF'],SAC:['#5A2D81','#C9CED2'],SAS:['#22252A','#C4CED4'],TOR:['#B4132F','#FFFFFF'],PHX:['#1D1160','#E56020'],DET:['#1D42BA','#FFFFFF'],PHI:['#006BB6','#FFFFFF'],MIA:['#98002E','#F9A01B'],GSW:['#1D428A','#FFC72C'],DEN:['#0E2240','#FEC524'],
  DAL:['#00538C','#B8C4CA'],HOU:['#CE1141','#C4CED4'],NYK:['#006BB6','#F58426'],BKN:['#1b1b1b','#FFFFFF'],MIL:['#00471B','#EEE1C6'],MIN:['#0C2340','#78BE20'],OKC:['#007AC1','#EF3B24'],SEA:['#00653A','#FFC200'],IND:['#002D62','#FDBB30'],ATL:['#C8102E','#FDB927'],POR:['#1b1b1b','#E03A3E'],MEM:['#5D76A9','#12173F'],NOP:['#0C2340','#C8102E'],CHA:['#1D8CAB','#1D1160'],LAC:['#C8102E','#1D428A'],TUR:['#E30A17','#FFFFFF'],USA:['#1B2A5B','#FFFFFF'],BASE:['#ECECEC','#20242B'],GEN:['#4B5563','#D1D5DB']});
 const tc=t=>Array.isArray(t)?t:(TM[t]||TM.GEN);
@@ -115,6 +115,8 @@ function trophyS(){return `<path d="M-62 -92H62Q58 6 14 22V52H-14V22Q-58 6 -62 -
 function ringS(){return `<circle cy="24" r="62" fill="none" stroke="#F2B84B" stroke-width="22"/><path d="M-46 -52L0 -108L46 -52L0 -8Z" fill="#DFF3FF" stroke="#D9982F" stroke-width="7"/><path d="M-46 -52H46M0 -108L-16 -52L0 -8L16 -52Z" fill="none" stroke="#8CC4E6" stroke-width="4"/>`}
 // ---- right-side art for text cards: art:"trophy" | {k:"jersey",...}
 const ART={
+ pool:(a,s)=>`<rect x="-330" y="-230" width="660" height="460" rx="26" fill="#0E5A86" stroke="#CFE8F5" stroke-width="12"/>`+[0,1,2,3].map(i=>`<path d="M-310 ${-150+i*100}`+[...Array(13)].map((_,j)=>` l25 ${(j%2?1:-1)*8*Math.sin(s*3+i)} l25 0`).join('')+`" fill="none" stroke="${i%2?'#F0641E':'#FFFFFF'}" stroke-width="8" stroke-dasharray="18 10"/>`).join('')+`<g transform="translate(${-240+((s*120)%480)} -100)"><circle r="22" fill="#F2C9A0"/><path d="M-70 10Q-20 -20 30 10" stroke="#F2C9A0" stroke-width="16" fill="none" stroke-linecap="round"/></g>`,
+ storm:(a,s)=>`<g transform="rotate(${-s*90})">`+[0,1,2].map(i=>`<path d="M0 0 Q${120} ${-60-40*i} ${230-30*i} ${40*i} " transform="rotate(${i*120})" fill="none" stroke="#C9D7EA" stroke-width="${34-8*i}" stroke-linecap="round" opacity="${.9-.2*i}"/>`).join('')+`<circle r="44" fill="#0B1424" stroke="#C9D7EA" stroke-width="10"/></g>`+[0,1,2,3,4,5].map(i=>`<path d="M${-260+i*100} ${180+((s*300+i*70)%120)} l-18 50" stroke="#7FB3E6" stroke-width="9" stroke-linecap="round"/>`).join(''),
  trophy:(a,s)=>`<g transform="translate(0 ${Math.sin(s*2)*10}) scale(${2.6*(1+.01*Math.sin(s*3))})">${trophyS()}</g>`,
  ring:(a,s)=>`<g transform="translate(0 ${Math.sin(s*2)*10}) scale(2.5)">${ringS()}</g>`,
  ball:(a,s)=>{const q=Math.abs(Math.sin(s*2.6));return shadow(0,250,110*(1.1-q*.4))+ballS(0,L(130,-150,q),115,s*70)},

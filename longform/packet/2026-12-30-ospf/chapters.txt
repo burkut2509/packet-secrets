@@ -1,0 +1,6 @@
+0:00 Intro
+0:34 Two offices
+1:47 Turn on OSPF
+3:25 The quiet failure
+5:00 The fix
+5:56 What an engineer checks

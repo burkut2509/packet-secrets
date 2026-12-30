@@ -1,0 +1,7 @@
+hostname r1
+router ospf
+ ospf router-id 1.1.1.1
+ network 10.0.0.0/8 area 0
+ passive-interface lan
+interface to3
+ ip ospf cost 100

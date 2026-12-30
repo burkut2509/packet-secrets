@@ -1,0 +1,1 @@
+to2@if2          UP             fa:d2:3e:72:93:9d <BROADCAST,MULTICAST,UP,LOWER_UP> 
