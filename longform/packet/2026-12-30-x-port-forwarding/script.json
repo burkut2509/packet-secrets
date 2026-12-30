@@ -1,0 +1,1831 @@
+{
+ "channel": "packet",
+ "title": "Port Forwarding Explained: Reach Your Home Server (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "engine": 2,
+ "seed": 3,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "WHO ELSE<br>GOT IN?",
+  "size": 190,
+  "sub": "PORT FORWARDING",
+  "art": {
+   "k": "lock",
+   "open": true
+  }
+ },
+ "segments": [
+  {
+   "say": "Your photo server works perfectly at home. Your friend types your address on her phone, and gets nothing. Why?",
+   "card": {
+    "k": "title",
+    "kicker": "PACKET SECRETS · LAB",
+    "title": "Port<br>Forwarding",
+    "sub": "reach a server inside your home, and what it exposes",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Today we open a door from the internet into a home network, watch it fail twice, fix it, and then see who else walks through it.",
+   "card": {
+    "k": "bullets",
+    "head": "TODAY",
+    "items": [
+     "Why the internet can't see inside",
+     "Forward a port (and break it)",
+     "Watch the address get rewritten",
+     "Who else can now reach you"
+    ],
+    "art": "router"
+   }
+  },
+  {
+   "say": "Everything on screen comes from a real Linux lab. No simulator, and no output typed by hand.",
+   "card": {
+    "k": "big",
+    "head": "RULE",
+    "big": "REAL OUTPUT<br>ONLY",
+    "size": 1,
+    "sub": "Linux network namespaces · iptables · conntrack · tcpdump",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Part one: the house.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "The house",
+    "art": "router"
+   }
+  },
+  {
+   "say": "A laptop and a small home server, think Raspberry Pi with a photo gallery, sit behind a normal home router.",
+   "card": {
+    "k": "topo",
+    "head": "THE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 230,
+      "y": 170,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 290
+     },
+     {
+      "id": "pi",
+      "x": 230,
+      "y": 520,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 340
+     },
+     {
+      "id": "router",
+      "x": 820,
+      "y": 340,
+      "label": "home router",
+      "sub": "203.0.113.2",
+      "w": 340
+     },
+     {
+      "id": "phone",
+      "x": 1460,
+      "y": 170,
+      "label": "friend's phone",
+      "sub": "198.51.100.25",
+      "w": 320
+     },
+     {
+      "id": "scan",
+      "x": 1460,
+      "y": 520,
+      "label": "a scanner",
+      "sub": "192.0.2.66",
+      "w": 300
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "pi",
+      "router"
+     ],
+     [
+      "router",
+      "phone",
+      "internet"
+     ],
+     [
+      "router",
+      "scan",
+      "internet"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "router",
+      "GET"
+     ],
+     [
+      "router",
+      "pi",
+      "GET"
+     ]
+    ],
+    "hl": [
+     "pi"
+    ]
+   }
+  },
+  {
+   "say": "Out on the internet: your friend's phone, and a stranger running a scanner.",
+   "card": {
+    "k": "topo",
+    "head": "THE HOUSE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 230,
+      "y": 170,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 290
+     },
+     {
+      "id": "pi",
+      "x": 230,
+      "y": 520,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 340
+     },
+     {
+      "id": "router",
+      "x": 820,
+      "y": 340,
+      "label": "home router",
+      "sub": "203.0.113.2",
+      "w": 340
+     },
+     {
+      "id": "phone",
+      "x": 1460,
+      "y": 170,
+      "label": "friend's phone",
+      "sub": "198.51.100.25",
+      "w": 320
+     },
+     {
+      "id": "scan",
+      "x": 1460,
+      "y": 520,
+      "label": "a scanner",
+      "sub": "192.0.2.66",
+      "w": 300
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "pi",
+      "router"
+     ],
+     [
+      "router",
+      "phone",
+      "internet"
+     ],
+     [
+      "router",
+      "scan",
+      "internet"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "router",
+      "GET"
+     ],
+     [
+      "router",
+      "pi",
+      "GET"
+     ]
+    ],
+    "hl": [
+     "pi"
+    ]
+   }
+  },
+  {
+   "say": "The router does what every home router does: NAT for the whole house, and a firewall that drops anything coming in that nobody inside asked for.",
+   "card": {
+    "k": "compare",
+    "head": "A NORMAL HOME ROUTER",
+    "a": {
+     "t": "ALLOWED",
+     "lines": [
+      "House → internet (NAT)",
+      "Replies to those requests"
+     ]
+    },
+    "b": {
+     "t": "DROPPED",
+     "lines": [
+      "New connections from outside"
+     ]
+    },
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Inside the house everything works. The laptop asks for pi dot home, and the gallery answers.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 3 http://pi.home/",
+    "out": [
+     "pi photo gallery"
+    ],
+    "prompt": "laptop$",
+    "head": "INSIDE: IT WORKS",
+    "hl": [
+     "pi photo gallery"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "Inside the house everything works. The laptop asks for pi.home, and the gallery answers."
+  },
+  {
+   "say": "On the internet side, the router has exactly one public address: two oh three, dot zero, dot one thirteen, dot two.",
+   "card": {
+    "k": "term",
+    "cmd": "ip -4 addr show wan0",
+    "out": [
+     "5: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP g",
+     "roup default qlen 1000 link-netns internet",
+     "    inet 203.0.113.2/24 scope global wan0",
+     "       valid_lft forever preferred_lft forever"
+    ],
+    "prompt": "router$",
+    "head": "ONE PUBLIC ADDRESS",
+    "hl": [
+     "inet 203.0.113.2/24"
+    ]
+   },
+   "hold": 1.0,
+   "show": "On the internet side, the router has exactly one public address: 203.0.113.2."
+  },
+  {
+   "say": "Part two: why the outside can't get in.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "Why the outside<br>can't get in",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Your friend first tries the Pi's own address, one nine two dot one six eight dot one dot twenty. Guess before we run it: slow timeout, or instant failure?",
+   "card": {
+    "k": "big",
+    "head": "GUESS FIRST",
+    "big": "TIMEOUT OR<br>INSTANT FAIL?",
+    "size": 1,
+    "sub": "phone → 192.168.1.20",
+    "art": "phone"
+   },
+   "show": "Your friend first tries the Pi's own address, 192.168.1.20. Guess before we run it: slow timeout, or instant failure?"
+  },
+  {
+   "say": "Instant. Zero milliseconds. Couldn't connect.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 3 http://192.168.1.20/",
+    "out": [
+     "curl: (7) Failed to connect to 192.168.1.20 port 80 after 0 ms: Couldn't connect",
+     " to server"
+    ],
+    "prompt": "phone$",
+    "head": "THE PI'S OWN ADDRESS",
+    "hl": [
+     "after 0 ms"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Ask the internet router where it would send that packet, and it says: network is unreachable. It has no route to one nine two one six eight anything.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route get 192.168.1.20",
+    "out": [
+     "RTNETLINK answers: Network is unreachable"
+    ],
+    "prompt": "internet$",
+    "head": "THE INTERNET HAS NO ROUTE",
+    "hl": [
+     "Network is unreachable"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Ask the internet router where it would send that packet, and it says: network is unreachable. It has no route to 192.168.x.x at all."
+  },
+  {
+   "say": "That's by design. Private addresses are used inside millions of homes at the same time, so the internet never routes them. The packet dies at the first router.",
+   "card": {
+    "k": "seq",
+    "head": "Private addresses stay private",
+    "hosts": [
+     {
+      "t": "Friend's phone",
+      "s": "198.51.100.25"
+     },
+     {
+      "t": "Internet router",
+      "s": "198.51.100.1"
+     },
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "to 192.168.1.20"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "no route",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "unreachable",
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "So she uses the public address instead. Also instant. Also couldn't connect.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 3 http://203.0.113.2/",
+    "out": [
+     "curl: (7) Failed to connect to 203.0.113.2 port 80 after 0 ms: Couldn't connect ",
+     "to server"
+    ],
+    "prompt": "phone$",
+    "head": "THE PUBLIC ADDRESS",
+    "hl": [
+     "Couldn't connect to server"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "A capture on the router's internet side shows why. The SYN from her phone arrives.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i wan0 -c 2 'tcp port 80'",
+    "out": [
+     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 36796169",
+     "80, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], l",
+     "ength 0",
+     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack ",
+     "3679616981, win 0, length 0"
+    ],
+    "prompt": "router$",
+    "head": "CAPTURE ON THE ROUTER",
+    "hl": [
+     "Flags [S]",
+     "Flags [R.]"
+    ]
+   }
+  },
+  {
+   "say": "The router answers with a reset, flags R: nothing on the router itself is listening on port eighty.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i wan0 -c 2 'tcp port 80'",
+    "out": [
+     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 36796169",
+     "80, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], l",
+     "ength 0",
+     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack ",
+     "3679616981, win 0, length 0"
+    ],
+    "prompt": "router$",
+    "head": "CAPTURE ON THE ROUTER",
+    "hl": [
+     "Flags [S]",
+     "Flags [R.]"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The router has no idea this knock was meant for the Pi. Nothing in the packet mentions the Pi. It's addressed to the router, so the router answers for itself.",
+   "card": {
+    "k": "pkt",
+    "head": "What the router receives",
+    "hl": [
+     1,
+     2
+    ],
+    "fields": [
+     {
+      "n": "IP SOURCE",
+      "v": [
+       "198.51.100.25"
+      ],
+      "w": 1.3
+     },
+     {
+      "n": "IP DESTINATION",
+      "v": [
+       "203.0.113.2",
+       "(the router)"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "TCP PORT",
+      "v": [
+       "80"
+      ],
+      "w": 1
+     },
+     {
+      "n": "FLAGS",
+      "v": [
+       "SYN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Part three: the forward rule.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "The forward rule",
+    "art": "router"
+   }
+  },
+  {
+   "say": "Port forwarding is a rewrite. Packets that arrive on one public port get a new destination: an inside address, and maybe another port.",
+   "card": {
+    "k": "pkt",
+    "head": "Destination NAT (DNAT)",
+    "hl": [
+     1,
+     2
+    ],
+    "fields": [
+     {
+      "n": "ARRIVES FOR",
+      "v": [
+       "203.0.113.2",
+       "port 8080"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "REWRITTEN TO",
+      "v": [
+       "192.168.1.20",
+       "port 80"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "SOURCE",
+      "v": [
+       "unchanged",
+       "198.51.100.25"
+      ],
+      "w": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the rule on the router. Anything arriving on the internet interface for TCP port eighty eighty goes to the Pi, port eighty.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -t nat -S PREROUTING",
+    "out": [
+     "-P PREROUTING ACCEPT",
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -j DNAT --to-destination 192.16",
+     "8.1.20:80"
+    ],
+    "prompt": "router$",
+    "head": "THE FORWARD RULE",
+    "hl": [
+     "--dport 8080",
+     "--to-destination 192.168.1.20:80"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Here's the rule on the router. Anything arriving on the internet interface for TCP port 8080 goes to the Pi, port 80."
+  },
+  {
+   "say": "This is what the port forwarding page in your router's settings creates. External port eighty eighty, internal address, internal port eighty. Will it work now?",
+   "card": {
+    "k": "big",
+    "head": "PREDICT",
+    "big": "DOES IT<br>WORK NOW?",
+    "size": 1,
+    "sub": "public :8080 → 192.168.1.20:80",
+    "art": "q"
+   },
+   "show": "This is what the port forwarding page in your router's settings creates. External port 8080, internal address, internal port 80. Will it work now?"
+  },
+  {
+   "say": "No. And this time it's not refused. It hangs for the full four seconds and times out. Something is silently eating the packets.",
+   "card": {
+    "k": "term",
+    "cmd": "time curl -sS -m 4 http://203.0.113.2:8080/",
+    "out": [
+     "curl: (28) Connection timed out after 4002 milliseconds",
+     "",
+     "real\t0m4.011s",
+     "user\t0m0.007s",
+     "sys\t0m0.000s"
+    ],
+    "prompt": "phone$",
+    "head": "STILL NOTHING",
+    "hl": [
+     "timed out",
+     "real"
+    ],
+    "where": {
+     "on": "phone",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The router's forward counters explain it. The policy is drop, and the policy line has counted four packets: her SYN and its retries.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L FORWARD -v -n",
+    "out": [
+     "Chain FORWARD (policy DROP 4 packets, 240 bytes)",
+     " pkts bytes target     prot opt in     out     source               destination",
+     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0   ",
+     "         ctstate RELATED,ESTABLISHED",
+     "    0     0 ACCEPT     0    --  br0    wan0    0.0.0.0/0            0.0.0.0/0",
+     "    1    60 ACCEPT     0    --  br0    br0     0.0.0.0/0            0.0.0.0/0"
+    ],
+    "prompt": "router$",
+    "head": "THE FORWARD CHAIN",
+    "hl": [
+     "policy DROP 4 packets"
+    ]
+   }
+  },
+  {
+   "say": "None of our rules let traffic from the internet into the house.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L FORWARD -v -n",
+    "out": [
+     "Chain FORWARD (policy DROP 4 packets, 240 bytes)",
+     " pkts bytes target     prot opt in     out     source               destination",
+     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0   ",
+     "         ctstate RELATED,ESTABLISHED",
+     "    0     0 ACCEPT     0    --  br0    wan0    0.0.0.0/0            0.0.0.0/0",
+     "    1    60 ACCEPT     0    --  br0    br0     0.0.0.0/0            0.0.0.0/0"
+    ],
+    "prompt": "router$",
+    "head": "THE FORWARD CHAIN",
+    "hl": [
+     "policy DROP 4 packets"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "So the rewrite worked, but the rewritten packet now has to be forwarded from the internet side to the home side, and the firewall drops it.",
+   "card": {
+    "k": "seq",
+    "head": "Rewritten, then dropped",
+    "hosts": [
+     {
+      "t": "Friend's phone",
+      "s": "198.51.100.25"
+     },
+     {
+      "t": "Home router",
+      "s": "203.0.113.2"
+     },
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "SYN → 203.0.113.2:8080"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "to 192.168.1.20:80",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two separate jobs: rewrite, and allow.",
+   "card": {
+    "k": "seq",
+    "head": "Rewritten, then dropped",
+    "hosts": [
+     {
+      "t": "Friend's phone",
+      "s": "198.51.100.25"
+     },
+     {
+      "t": "Home router",
+      "s": "203.0.113.2"
+     },
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "SYN → 203.0.113.2:8080"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "to 192.168.1.20:80",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "So we add one allow rule. Accept TCP to the Pi on port eighty, but only when the connection state is DNAT: packets that our forward rule rewrote.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -S FORWARD",
+    "out": [
+     "-P FORWARD DROP",
+     "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT",
+     "-A FORWARD -i br0 -o wan0 -j ACCEPT",
+     "-A FORWARD -i br0 -o br0 -j ACCEPT",
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
+     "ck --ctstate DNAT -j ACCEPT"
+    ],
+    "prompt": "router$",
+    "head": "THE ALLOW RULE",
+    "hl": [
+     "--ctstate DNAT -j ACCEPT"
+    ]
+   }
+  },
+  {
+   "say": "Nothing else from the internet gets in.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -S FORWARD",
+    "out": [
+     "-P FORWARD DROP",
+     "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT",
+     "-A FORWARD -i br0 -o wan0 -j ACCEPT",
+     "-A FORWARD -i br0 -o br0 -j ACCEPT",
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
+     "ck --ctstate DNAT -j ACCEPT"
+    ],
+    "prompt": "router$",
+    "head": "THE ALLOW RULE",
+    "hl": [
+     "--ctstate DNAT -j ACCEPT"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "And now her phone gets the gallery.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 4 http://203.0.113.2:8080/",
+    "out": [
+     "pi photo gallery"
+    ],
+    "prompt": "phone$",
+    "head": "IT WORKS",
+    "hl": [
+     "pi photo gallery"
+    ],
+    "where": {
+     "on": "phone",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "From the outside it looks like the router itself serves the page. Inside, every packet is passed to the Pi and back.",
+   "card": {
+    "k": "topo",
+    "head": "THE PATH NOW",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 230,
+      "y": 170,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 290
+     },
+     {
+      "id": "pi",
+      "x": 230,
+      "y": 520,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 340
+     },
+     {
+      "id": "router",
+      "x": 820,
+      "y": 340,
+      "label": "home router",
+      "sub": "203.0.113.2",
+      "w": 340
+     },
+     {
+      "id": "phone",
+      "x": 1460,
+      "y": 170,
+      "label": "friend's phone",
+      "sub": "198.51.100.25",
+      "w": 320
+     },
+     {
+      "id": "scan",
+      "x": 1460,
+      "y": 520,
+      "label": "a scanner",
+      "sub": "192.0.2.66",
+      "w": 300
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "pi",
+      "router"
+     ],
+     [
+      "router",
+      "phone",
+      "internet"
+     ],
+     [
+      "router",
+      "scan",
+      "internet"
+     ]
+    ],
+    "pkts": [
+     [
+      "phone",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN"
+     ],
+     [
+      "pi",
+      "router",
+      "DATA"
+     ],
+     [
+      "router",
+      "phone",
+      "DATA"
+     ]
+    ],
+    "hl": [
+     "router"
+    ]
+   }
+  },
+  {
+   "say": "Part four: watch the rewrite.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "Watch the rewrite",
+    "art": "server"
+   }
+  },
+  {
+   "say": "The router's connection table, while her connection is open.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp --dport 8080",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=808",
+     "0 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dpor",
+     "t=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 ",
+     "use=1"
+    ],
+    "prompt": "router$",
+    "head": "THE CONNECTION TABLE"
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Read one entry in two halves. The original direction: from her phone to two oh three dot zero dot one thirteen dot two, port eighty eighty. The reply direction: from one nine two one six eight one twenty, port eighty.",
+   "card": {
+    "k": "term",
+    "cmd": "conntrack -L -p tcp --dport 8080",
+    "out": [
+     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=808",
+     "0 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dpor",
+     "t=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 ",
+     "use=1"
+    ],
+    "prompt": "router$",
+    "head": "TWO DIRECTIONS",
+    "hl": [
+     "dst=203.0.113.2",
+     "dport=8080",
+     "src=192.168.1.20",
+     "sport=80"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Read one entry in two halves. Original direction: phone → 203.0.113.2, port 8080. Reply direction: from 192.168.1.20, port 80."
+  },
+  {
+   "say": "That's how replies find their way home. The Pi answers from port eighty, and the router rewrites the source back to its public address and port eighty eighty before it leaves.",
+   "card": {
+    "k": "seq",
+    "head": "Both directions are rewritten",
+    "hosts": [
+     {
+      "t": "Friend's phone",
+      "s": "198.51.100.25"
+     },
+     {
+      "t": "Home router",
+      "s": "203.0.113.2"
+     },
+     {
+      "t": "Pi",
+      "s": "192.168.1.20"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "SYN  dst 203.0.113.2:8080"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "SYN  dst 192.168.1.20:80"
+     },
+     {
+      "f": 2,
+      "t": 1,
+      "l": "SYN-ACK  src 192.168.1.20:80"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "SYN-ACK  src 203.0.113.2:8080",
+      "hl": 1
+     }
+    ]
+   },
+   "show": "That's how replies find their way home. The Pi answers from port 80, and the router rewrites the source back to its public address and port 8080 before it leaves."
+  },
+  {
+   "say": "On the Pi, a capture shows the SYN arriving for its own address, port eighty, and coming from her phone's real address.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 2 'tcp port 80 and tcp[tcpflags] & tcp-syn != 0'",
+    "out": [
+     "05:59:00.586505 IP 198.51.100.25.58720 > 192.168.1.20.80: Flags [S], seq 2074973",
+     "297, win 64240, options [mss 1460,sackOK,TS val 959678725 ecr 0,nop,wscale 10], ",
+     "length 0",
+     "05:59:00.586516 IP 192.168.1.20.80 > 198.51.100.25.58720: Flags [S.], seq 319967",
+     "3472, ack 2074973298, win 65160, options [mss 1460,sackOK,TS val 2443750151 ecr ",
+     "959678725,nop,wscale 10], length 0"
+    ],
+    "prompt": "pi$",
+    "head": "CAPTURE ON THE PI",
+    "hl": [
+     "198.51.100.25",
+     "192.168.1.20.80"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "The web server's log agrees. Two visitors: the laptop from inside, and one nine eight dot fifty one dot one hundred dot twenty five from the internet.",
+   "card": {
+    "k": "term",
+    "cmd": "grep GET /tmp/pflab-web.log",
+    "out": [
+     "192.168.1.10 - - [30/Dec/2026 05:58:50] \"GET / HTTP/1.1\" 200 -",
+     "198.51.100.25 - - [30/Dec/2026 05:58:57] \"GET / HTTP/1.1\" 200 -"
+    ],
+    "prompt": "pi$",
+    "head": "THE PI'S LOG",
+    "hl": [
+     "192.168.1.10",
+     "198.51.100.25"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "show": "The web server's log agrees. Two visitors: the laptop from inside, and 198.51.100.25 from the internet."
+  },
+  {
+   "say": "Only the destination was rewritten, so the Pi knows exactly who is knocking.",
+   "card": {
+    "k": "term",
+    "cmd": "grep GET /tmp/pflab-web.log",
+    "out": [
+     "192.168.1.10 - - [30/Dec/2026 05:58:50] \"GET / HTTP/1.1\" 200 -",
+     "198.51.100.25 - - [30/Dec/2026 05:58:57] \"GET / HTTP/1.1\" 200 -"
+    ],
+    "prompt": "pi$",
+    "head": "THE PI'S LOG",
+    "hl": [
+     "192.168.1.10",
+     "198.51.100.25"
+    ],
+    "where": {
+     "on": "pi",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "Only the destination was rewritten, so the Pi knows exactly who is knocking."
+  },
+  {
+   "say": "One surprise. From inside the house, the public address fails. Connection refused.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 3 http://203.0.113.2:8080/",
+    "out": [
+     "curl: (7) Failed to connect to 203.0.113.2 port 8080 after 0 ms: Couldn't connec",
+     "t to server"
+    ],
+    "prompt": "laptop$",
+    "head": "FROM INSIDE?",
+    "hl": [
+     "Couldn't connect to server"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Our rule only matches packets arriving on the internet interface. The laptop's packet comes in from the house side, so the router answers for itself.",
+   "card": {
+    "k": "compare",
+    "head": "NO HAIRPIN NAT",
+    "a": {
+     "t": "FROM OUTSIDE",
+     "lines": [
+      "203.0.113.2:8080",
+      "matches -i wan0 → Pi"
+     ]
+    },
+    "b": {
+     "t": "FROM INSIDE",
+     "lines": [
+      "arrives on br0",
+      "no match → refused",
+      "use pi.home"
+     ]
+    },
+    "art": "router"
+   }
+  },
+  {
+   "say": "Some routers add a hairpin or NAT loopback rule for this. Inside, just use the inside name.",
+   "card": {
+    "k": "compare",
+    "head": "NO HAIRPIN NAT",
+    "a": {
+     "t": "FROM OUTSIDE",
+     "lines": [
+      "203.0.113.2:8080",
+      "matches -i wan0 → Pi"
+     ]
+    },
+    "b": {
+     "t": "FROM INSIDE",
+     "lines": [
+      "arrives on br0",
+      "no match → refused",
+      "use pi.home"
+     ]
+    },
+    "art": "router"
+   }
+  },
+  {
+   "say": "Part five: who else can now reach you.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "Who else<br>can reach you?",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Your friend also wants to log in to the Pi. So we forward a second port, twenty two twenty two, to SSH on port twenty two. A different number. Surely nobody will find that?",
+   "card": {
+    "k": "big",
+    "head": "SECOND FORWARD",
+    "big": ":2222 → PI:22",
+    "size": 1,
+    "sub": "SSH on an unusual port",
+    "art": {
+     "k": "lock",
+     "open": true
+    }
+   },
+   "show": "Your friend also wants to log in to the Pi. So we forward a second port, 2222, to SSH on port 22. A different number. Surely nobody will find that?"
+  },
+  {
+   "say": "Meet the scanner, a random machine on the internet. It tries four ports. Twenty two and eighty are refused by the router.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 2222 8080; do nc -zv -w 2 203.0.113.2 $p; done",
+    "out": [
+     "nc: connect to 203.0.113.2 port 22 (tcp) failed: Connection refused",
+     "nc: connect to 203.0.113.2 port 80 (tcp) failed: Connection refused",
+     "Connection to 203.0.113.2 2222 port [tcp/*] succeeded!",
+     "Connection to 203.0.113.2 8080 port [tcp/http-alt] succeeded!"
+    ],
+    "prompt": "scanner$",
+    "head": "A STRANGER SCANS YOU",
+    "hl": [
+     "2222 port [tcp/*] succeeded!",
+     "8080 port [tcp/http-alt] succeeded!"
+    ]
+   }
+  },
+  {
+   "say": "Twenty two twenty two and eighty eighty: succeeded. Both doors found in about a second.",
+   "card": {
+    "k": "term",
+    "cmd": "for p in 22 80 2222 8080; do nc -zv -w 2 203.0.113.2 $p; done",
+    "out": [
+     "nc: connect to 203.0.113.2 port 22 (tcp) failed: Connection refused",
+     "nc: connect to 203.0.113.2 port 80 (tcp) failed: Connection refused",
+     "Connection to 203.0.113.2 2222 port [tcp/*] succeeded!",
+     "Connection to 203.0.113.2 8080 port [tcp/http-alt] succeeded!"
+    ],
+    "prompt": "scanner$",
+    "head": "A STRANGER SCANS YOU",
+    "hl": [
+     "2222 port [tcp/*] succeeded!",
+     "8080 port [tcp/http-alt] succeeded!"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "And it doesn't even have to guess what's behind the door. The service introduces itself: SSH, and the software version.",
+   "card": {
+    "k": "term",
+    "cmd": "nc -w 2 203.0.113.2 2222 < /dev/null",
+    "out": [
+     "SSH-2.0-OpenSSH_9.6"
+    ],
+    "prompt": "scanner$",
+    "head": "THE BANNER",
+    "hl": [
+     "SSH-2.0-OpenSSH_9.6"
+    ],
+    "where": {
+     "on": "scanner",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "That's the rule to remember. A forwarded port is open to the whole internet, not just to your friend.",
+   "card": {
+    "k": "topo",
+    "head": "OPEN TO EVERYONE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 230,
+      "y": 170,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 290
+     },
+     {
+      "id": "pi",
+      "x": 230,
+      "y": 520,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 340
+     },
+     {
+      "id": "router",
+      "x": 820,
+      "y": 340,
+      "label": "home router",
+      "sub": "203.0.113.2",
+      "w": 340
+     },
+     {
+      "id": "phone",
+      "x": 1460,
+      "y": 170,
+      "label": "friend's phone",
+      "sub": "198.51.100.25",
+      "w": 320
+     },
+     {
+      "id": "scan",
+      "x": 1460,
+      "y": 520,
+      "label": "a scanner",
+      "sub": "192.0.2.66",
+      "w": 300
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "pi",
+      "router"
+     ],
+     [
+      "router",
+      "phone",
+      "internet"
+     ],
+     [
+      "router",
+      "scan",
+      "internet"
+     ]
+    ],
+    "pkts": [
+     [
+      "scan",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN"
+     ],
+     [
+      "phone",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN"
+     ]
+    ],
+    "hl": [
+     "pi"
+    ]
+   }
+  },
+  {
+   "say": "Real scanners sweep every public address, all day long. A different port number hides nothing.",
+   "card": {
+    "k": "topo",
+    "head": "OPEN TO EVERYONE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 230,
+      "y": 170,
+      "label": "your laptop",
+      "sub": "192.168.1.10",
+      "w": 290
+     },
+     {
+      "id": "pi",
+      "x": 230,
+      "y": 520,
+      "label": "home server (pi)",
+      "sub": "192.168.1.20",
+      "w": 340
+     },
+     {
+      "id": "router",
+      "x": 820,
+      "y": 340,
+      "label": "home router",
+      "sub": "203.0.113.2",
+      "w": 340
+     },
+     {
+      "id": "phone",
+      "x": 1460,
+      "y": 170,
+      "label": "friend's phone",
+      "sub": "198.51.100.25",
+      "w": 320
+     },
+     {
+      "id": "scan",
+      "x": 1460,
+      "y": 520,
+      "label": "a scanner",
+      "sub": "192.0.2.66",
+      "w": 300
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "router"
+     ],
+     [
+      "pi",
+      "router"
+     ],
+     [
+      "router",
+      "phone",
+      "internet"
+     ],
+     [
+      "router",
+      "scan",
+      "internet"
+     ]
+    ],
+    "pkts": [
+     [
+      "scan",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN"
+     ],
+     [
+      "phone",
+      "router",
+      "SYN"
+     ],
+     [
+      "router",
+      "pi",
+      "SYN"
+     ]
+    ],
+    "hl": [
+     "pi"
+    ]
+   }
+  },
+  {
+   "say": "If you know where your friend connects from, say so in the rule. We replace the SSH allow rule with one that only accepts her address, one nine eight dot fifty one dot one hundred dot twenty five.",
+   "card": {
+    "k": "pkt",
+    "head": "Allow only one source",
+    "hl": [
+     0
+    ],
+    "fields": [
+     {
+      "n": "SOURCE",
+      "v": [
+       "198.51.100.25",
+       "only"
+      ],
+      "w": 1.5
+     },
+     {
+      "n": "DESTINATION",
+      "v": [
+       "192.168.1.20"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "PORT",
+      "v": [
+       "22"
+      ],
+      "w": 0.9
+     },
+     {
+      "n": "STATE",
+      "v": [
+       "DNAT"
+      ],
+      "w": 1
+     }
+    ]
+   },
+   "show": "If you know where your friend connects from, say so in the rule. We replace the SSH allow rule with one that only accepts her address, 198.51.100.25."
+  },
+  {
+   "say": "The scanner now times out: dropped, silently.",
+   "card": {
+    "k": "term",
+    "cmd": "nc -zv -w 2 203.0.113.2 2222",
+    "out": [
+     "nc: connect to 203.0.113.2 port 2222 (tcp) timed out: Operation now in progress"
+    ],
+    "prompt": "scanner$",
+    "head": "THE SCANNER, AFTER",
+    "hl": [
+     "timed out"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Your friend still gets in.",
+   "card": {
+    "k": "term",
+    "cmd": "nc -zv -w 2 203.0.113.2 2222",
+    "out": [
+     "Connection to 203.0.113.2 2222 port [tcp/*] succeeded!"
+    ],
+    "prompt": "phone$",
+    "head": "YOUR FRIEND, AFTER",
+    "hl": [
+     "succeeded!"
+    ],
+    "where": {
+     "on": "phone",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "pi",
+       "t": "home server (pi)",
+       "s": "192.168.1.20"
+      },
+      {
+       "id": "router",
+       "t": "home router",
+       "s": "203.0.113.2"
+      },
+      {
+       "id": "phone",
+       "t": "friend's phone",
+       "s": "198.51.100.25"
+      },
+      {
+       "id": "scanner",
+       "t": "internet scanner",
+       "s": "192.0.2.66"
+      }
+     ]
+    }
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Most people don't have a fixed address, though.",
+   "card": {
+    "k": "compare",
+    "head": "FOR REMOTE LOGIN",
+    "a": {
+     "t": "PORT FORWARD",
+     "lines": [
+      "Visible to every scanner",
+      "Service exposed directly"
+     ]
+    },
+    "b": {
+     "t": "VPN (WIREGUARD)",
+     "lines": [
+      "Silent without the key",
+      "Login stays inside"
+     ]
+    },
+    "art": "lock"
+   }
+  },
+  {
+   "say": "For logins, the better answer is usually a VPN like WireGuard: one encrypted port, and nothing answers anyone without the right key. That's a future lab.",
+   "card": {
+    "k": "compare",
+    "head": "FOR REMOTE LOGIN",
+    "a": {
+     "t": "PORT FORWARD",
+     "lines": [
+      "Visible to every scanner",
+      "Service exposed directly"
+     ]
+    },
+    "b": {
+     "t": "VPN (WIREGUARD)",
+     "lines": [
+      "Silent without the key",
+      "Login stays inside"
+     ]
+    },
+    "art": "lock"
+   }
+  },
+  {
+   "say": "Part six: what a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "What an engineer<br>checks",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "First: is the forward rule even being hit? The counters on each DNAT rule tell you. Packets arrived for eighty eighty and twenty two twenty two.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -t nat -v -S PREROUTING",
+    "out": [
+     "-P PREROUTING ACCEPT -c 3 180",
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -c 8 480 -j DNAT --to-destinati",
+     "on 192.168.1.20:80",
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 2222 -c 5 300 -j DNAT --to-destinati",
+     "on 192.168.1.20:22"
+    ],
+    "prompt": "router$",
+    "head": "IS THE RULE HIT?",
+    "hl": [
+     "--dport 8080 -c 8",
+     "--dport 2222 -c 5"
+    ]
+   },
+   "hold": 1.0,
+   "show": "First: is the forward rule even being hit? The counters on each DNAT rule tell you. Packets arrived for 8080 and 2222."
+  },
+  {
+   "say": "Second: does the firewall let it through? The number pairs after dash c are packets and bytes.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -v -S FORWARD",
+    "out": [
+     "-P FORWARD DROP -c 6 360",
+     "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -c 63 4228 -j ACCEPT",
+     "-A FORWARD -i br0 -o wan0 -c 0 0 -j ACCEPT",
+     "-A FORWARD -i br0 -o br0 -c 1 60 -j ACCEPT",
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
+     "ck --ctstate DNAT -c 4 240 -j ACCEPT",
+     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp -",
+     "-dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
+    ],
+    "prompt": "router$",
+    "head": "IS IT ALLOWED?",
+    "hl": [
+     "-P FORWARD DROP",
+     "--ctstate DNAT",
+     "198.51.100.25/32"
+    ]
+   },
+   "show": "Second: does the firewall let it through? The number pairs after -c are packets and bytes."
+  },
+  {
+   "say": "The web forward and the SSH forward, locked to one source, both count traffic. And the policy line counts what was dropped, including the scanner.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -v -S FORWARD",
+    "out": [
+     "-P FORWARD DROP -c 6 360",
+     "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -c 63 4228 -j ACCEPT",
+     "-A FORWARD -i br0 -o wan0 -c 0 0 -j ACCEPT",
+     "-A FORWARD -i br0 -o br0 -c 1 60 -j ACCEPT",
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
+     "ck --ctstate DNAT -c 4 240 -j ACCEPT",
+     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp -",
+     "-dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
+    ],
+    "prompt": "router$",
+    "head": "IS IT ALLOWED?",
+    "hl": [
+     "-P FORWARD DROP",
+     "--ctstate DNAT",
+     "198.51.100.25/32"
+    ]
+   },
+   "hold": 1.0,
+   "show": "The web forward and the SSH forward, locked to one source, both count traffic. And the policy line counts what was dropped, including the scanner."
+  },
+  {
+   "say": "Third, before any of this: is your router's internet address really public?",
+   "card": {
+    "k": "big",
+    "head": "CHECK THE WAN ADDRESS",
+    "big": "CARRIER-GRADE<br>NAT?",
+    "size": 1,
+    "sub": "100.64.0.0/10, 10.x or 192.168.x on the WAN = no forwarding",
+    "art": "globe"
+   },
+   "show": "Third, before any of this: is your router's internet address really public?"
+  },
+  {
+   "say": "If it starts with one hundred dot sixty four up to one hundred dot one twenty seven, or with ten, or one nine two one six eight, your provider uses carrier grade NAT. Then no forward on your router can work, and you need a VPN or a relay.",
+   "card": {
+    "k": "big",
+    "head": "CHECK THE WAN ADDRESS",
+    "big": "CARRIER-GRADE<br>NAT?",
+    "size": 1,
+    "sub": "100.64.0.0/10, 10.x or 192.168.x on the WAN = no forwarding",
+    "art": "globe"
+   },
+   "show": "If it is in 100.64.0.0/10, 10.x or 192.168.x, your provider uses carrier-grade NAT. Then no forward on your router can work, and you need a VPN or a relay."
+  },
+  {
+   "say": "And always test from outside. A phone on mobile data is perfect. A test from inside the house can fail even when the forward is fine, as we just saw.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "Is the WAN address public? (CGNAT)",
+     "Does the DNAT counter go up?",
+     "Does FORWARD allow it?",
+     "Is the server listening?",
+     "Test from outside, not from home"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "So, the recap. The internet can't route to private addresses.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Private addresses are not routed",
+     "DNAT: rewrite the destination",
+     "FORWARD: allow the rewritten traffic",
+     "Open to all: limit or use a VPN"
+    ],
+    "art": "shield"
+   }
+  },
+  {
+   "say": "A forward rewrites the destination, a firewall rule must allow it, and the door is open to everyone unless you limit it.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Private addresses are not routed",
+     "DNAT: rewrite the destination",
+     "FORWARD: allow the rewritten traffic",
+     "Open to all: limit or use a VPN"
+    ],
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Which service at home would you actually open to the internet, and would you use a port forward or a VPN? Tell me in the comments.",
+   "card": {
+    "k": "big",
+    "head": "YOUR CALL",
+    "big": "FORWARD<br>OR VPN?",
+    "size": 1,
+    "sub": "tell me in the comments",
+    "art": "router"
+   }
+  },
+  {
+   "say": "And subscribe to Packet Secrets for a new lab every couple of days.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "sub": "a new lab every couple of days",
+    "art": "globe"
+   }
+  }
+ ]
+}

@@ -44,14 +44,13 @@
    "date": "2026-12-29",
    "title": "Michael Jordan: Altı Final, Altı Yüzük",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "kobe",
-   "title": "Kobe Bryant: 81 sayı ve Mamba zihniyeti",
    "date": "2026-12-30",
+   "title": "Kobe Bryant: 81 Sayı ve Mamba Zihniyeti",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

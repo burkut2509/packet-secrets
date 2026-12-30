@@ -7,3 +7,5 @@ When Kutay uploads one, mark it `uploaded: <date>`.
 - 2026-12-29 · Packet Secrets · longform/packet/2026-12-29-x-firewall · Home Firewall From Scratch: Why Replies Get In (Real Linux Lab) · 8:14 · uploaded: 2026-12-29 (Studio, scheduled 30 Dec)
 - 2026-12-30 · nba1o1 · longform/nba/2026-12-30-jordan-v2 · Jordan, engine v2 (replaces the scheduled one if Kutay agrees) · 7:18 · uploaded: pending (upload-tmp: nba-jordan-v2) — not counted in the reserve
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-firewall-v2 · Firewall, engine v2 (same) · 8:14 · uploaded: pending (upload-tmp: packet-firewall-v2) — not counted in the reserve
+- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-x-kobe · Kobe Bryant: 81 Sayı ve Mamba Zihniyeti | Efsaneler · 7:05 · uploaded: no (upload-tmp: nba-kobe)
+- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-x-port-forwarding · Port Forwarding Explained: Reach Your Home Server (Real Linux Lab) · 8:00 · uploaded: no (upload-tmp: packet-port-forwarding)

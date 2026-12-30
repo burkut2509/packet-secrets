@@ -1,0 +1,2 @@
+tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1
+tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 use=1

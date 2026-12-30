@@ -1,0 +1,6 @@
+-P FORWARD DROP -c 6 360
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -c 63 4228 -j ACCEPT
+-A FORWARD -i br0 -o wan0 -c 0 0 -j ACCEPT
+-A FORWARD -i br0 -o br0 -c 1 60 -j ACCEPT
+-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -c 4 240 -j ACCEPT
+-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT

@@ -38,14 +38,13 @@
    "date": "2026-12-29",
    "title": "Home Firewall From Scratch: Why Replies Get In (Real Linux Lab)",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "port-forwarding",
-   "title": "Port forwarding: how to reach a server inside your home (and the risks)",
    "date": "2026-12-30",
+   "title": "Port Forwarding Explained: Reach Your Home Server (Real Linux Lab)",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

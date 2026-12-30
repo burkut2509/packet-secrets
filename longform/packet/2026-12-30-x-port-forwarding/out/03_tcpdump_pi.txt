@@ -1,0 +1,2 @@
+05:59:00.586505 IP 198.51.100.25.58720 > 192.168.1.20.80: Flags [S], seq 2074973297, win 64240, options [mss 1460,sackOK,TS val 959678725 ecr 0,nop,wscale 10], length 0
+05:59:00.586516 IP 192.168.1.20.80 > 198.51.100.25.58720: Flags [S.], seq 3199673472, ack 2074973298, win 65160, options [mss 1460,sackOK,TS val 2443750151 ecr 959678725,nop,wscale 10], length 0

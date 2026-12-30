@@ -1,0 +1,1930 @@
+{
+ "channel": "nba",
+ "title": "Kobe Bryant: 81 Sayı ve Mamba Zihniyeti",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "engine": 2,
+ "seed": 2,
+ "thumb": {
+  "kicker": "KOBE BRYANT",
+  "title": "18 GERİDE<br>81 SAYI",
+  "sub": "TEK GECEDE",
+  "player": {
+   "team": "LAL",
+   "num": "8",
+   "surname": "BRYANT",
+   "skin": "dark",
+   "bald": true
+  },
+  "pose": "shoot",
+  "y": 760,
+  "s": 1.95
+ },
+ "sources": [
+  "https://www.nba.com/news/kobe-bryant-81-point-game-20th-anniversary",
+  "https://www.wral.com/kobe-bryant-fast-facts/16855938/",
+  "https://www.foxsports.com/articles/nba/ap-was-there-kobe-bryant-scores-81-points",
+  "https://global.espn.com/nba/story/_/id/15202045/kobe-bryant-final-game-flurry-jump-shots-glory",
+  "https://www.nba.com/lakers/tdikh/1220",
+  "https://news.yahoo.com/date-lakers-trade-pau-gasol-042814851.html",
+  "https://www.espn.com/blog/statsinfo/post/_/id/113928/by-the-numbers-10-year-anniversary-of-kobe-bryants-81-point-game",
+  "https://www.nba.com/news/kobe-bryant-10-things-to-know",
+  "https://www.fox5ny.com/news/timeline-a-look-at-the-legendary-career-of-kobe-bryant",
+  "https://www.npr.org/sections/thetwo-way/2016/04/13/474107238/kobe-bryants-life-and-career-by-the-numbers",
+  "https://www.cbssports.com/nba/news/lakers-kobe-bryant-scores-60-points-makes-nba-history-in-final-game",
+  "https://www.cbsnews.com/news/lakers-beat-celtics-for-championship-83-79/",
+  "https://www.nbcnewyork.com/news/lakers-storm-back-from-13-down-to-win-nba-ttitle/1890455/",
+  "https://www.si.com/nba/lakers/news/lakers-how-four-air-balls-helped-make-kobe-bryant-a-playoff-legend-ee21",
+  "https://www.nbclosangeles.com/news/sports/Kobe-Bryant-reflects-on-air-balls-against-Utah-Jazz-365539921.html",
+  "https://www.nba.com/lakers/tdikh/0412",
+  "https://www.espn.com/blog/los-angeles/lakers/post/_/id/36428/dont-forget-bryants-free-throws",
+  "https://www.nba.com/news/legendary-moments-shaquille-oneal-trade-lakers-heat",
+  "https://www.nba.com/news/history-top-moments-lakers-complete-5th-three-peat-in-nba-history",
+  "https://wtop.com/washington-wizards/2026/03/most-points-game/",
+  "https://www.npr.org/2026/03/11/g-s1-113255/bam-heats-adebayo-scores-83-points-2nd-only-to-wilt-chamberlain-in-nba-history",
+  "https://www.nbcnews.com/news/sports/kobe-bryant-posthumously-elected-basketball-hall-fame-n1176761",
+  "https://www.cbsnews.com/amp/news/naismith-memorial-basketball-hall-of-fame-kobe-bryant-tim-duncan-kevin-garnett-today-2020-04-04"
+ ],
+ "segments": [
+  {
+   "say": "Yirmi iki Ocak iki bin altı. Lakers, Toronto karşısında on sekiz sayı geride.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "TOR",
+     "skin": "medium"
+    },
+    "head": "22 OCAK 2006 · 3. ÇEYREK",
+    "big": "18 SAYI<br>GERİDE",
+    "size": 130
+   },
+   "show": "22 Ocak 2006. Lakers, Toronto karşısında 18 sayı geride."
+  },
+  {
+   "say": "Gecenin sonunda tek bir oyuncu, tek başına 81 sayı atmıştı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "TOR",
+     "skin": "medium"
+    },
+    "head": "GECENİN SONU",
+    "big": "81 SAYI",
+    "size": 170
+   }
+  },
+  {
+   "say": "Bu, NBA tarihinin ikinci en yüksek skoruydu ve tam yirmi yıl boyunca öyle kaldı.",
+   "card": {
+    "k": "bars",
+    "head": "TEK MAÇTA EN ÇOK SAYI · 2006-2026",
+    "items": [
+     {
+      "v": 100,
+      "l": "CHAMBERLAIN 1962"
+     },
+     {
+      "v": 81,
+      "l": "BRYANT 2006",
+      "hl": 1
+     },
+     {
+      "v": 78,
+      "l": "CHAMBERLAIN 1961"
+     },
+     {
+      "v": 73,
+      "l": "THOMPSON 1978"
+     }
+    ]
+   },
+   "show": "Bu, NBA tarihinin ikinci en yüksek skoruydu ve tam 20 yıl boyunca öyle kaldı."
+  },
+  {
+   "say": "Bu video, Kobe Bryant'ın hikâyesi.",
+   "card": {
+    "k": "player",
+    "head": "EFSANELER",
+    "name": "Kobe Bryant",
+    "surname": "BRYANT",
+    "num": "24",
+    "team": "LAL",
+    "c1": "#552583",
+    "c2": "#FDB927",
+    "skin": "dark",
+    "sub": "1978, Philadelphia · Shooting guard"
+   }
+  },
+  {
+   "say": "Liseden doğrudan NBA'e gelen on yedi yaşındaki bir çocuk, nasıl beş şampiyonluk ve bu geceye ulaştı?",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "17 YAŞINDAN<br>5 YÜZÜĞE",
+    "size": 120,
+    "art": "q"
+   },
+   "show": "Liseden doğrudan NBA'e gelen 17 yaşındaki bir çocuk, nasıl beş şampiyonluk ve bu geceye ulaştı?"
+  },
+  {
+   "say": "Cevap, bir çaylağın dört kötü şutuyla başlıyor.",
+   "card": {
+    "k": "trophies",
+    "head": "5 ŞAMPİYONLUK · AMA ÖNCE…",
+    "items": [
+     {
+      "y": "2000"
+     },
+     {
+      "y": "2001"
+     },
+     {
+      "y": "2002"
+     },
+     {
+      "y": "2009"
+     },
+     {
+      "y": "2010"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Birinci bölüm: İtalya'dan Philadelphia'ya.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "İTALYA'DAN<br>PHILADELPHIA'YA",
+    "player": {
+     "team": "GEN",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Kobe Bryant, bin dokuz yüz yetmiş sekizde Philadelphia'da doğdu.",
+   "card": {
+    "k": "big",
+    "head": "DOĞUM",
+    "big": "PHILADELPHIA",
+    "size": 130,
+    "sub": "Pennsylvania",
+    "art": {
+     "k": "calendar",
+     "m": "AĞUSTOS",
+     "d": "23",
+     "y": "1978"
+    }
+   },
+   "show": "Kobe Bryant, 1978'de Philadelphia'da doğdu."
+  },
+  {
+   "say": "Babası da bir basketbolcuydu ve NBA'de oynamıştı.",
+   "card": {
+    "k": "dribble",
+    "head": "BABA",
+    "big": "JOE<br>BRYANT",
+    "player": {
+     "team": "GEN",
+     "skin": "dark",
+     "num": "",
+     "hair": "#1b1209"
+    }
+   }
+  },
+  {
+   "say": "Kobe altı yaşındayken babası kariyerine İtalya'da devam etti ve aile oraya taşındı.",
+   "card": {
+    "k": "route",
+    "head": "ÇOCUKLUK",
+    "stops": [
+     {
+      "x": 380,
+      "y": 470,
+      "t": "PHILADELPHIA",
+      "s": "ABD"
+     },
+     {
+      "x": 1460,
+      "y": 560,
+      "t": "İTALYA",
+      "s": "6 yaşında"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kobe çocukluğunu İtalyan salonlarında, babasının maçlarını izleyerek geçirdi.",
+   "card": {
+    "k": "bench",
+    "bg": "street",
+    "head": "İTALYA",
+    "big": "SALONDA<br>BÜYÜDÜ",
+    "player": {
+     "team": "GEN",
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   }
+  },
+  {
+   "say": "Yıllar sonra aile Philadelphia'ya geri döndü. Kobe artık İtalyanca da konuşuyordu.",
+   "card": {
+    "k": "route",
+    "head": "1991 · DÖNÜŞ",
+    "stops": [
+     {
+      "x": 1460,
+      "y": 560,
+      "t": "İTALYA",
+      "s": ""
+     },
+     {
+      "x": 380,
+      "y": 470,
+      "t": "PHILADELPHIA",
+      "s": "Lower Merion"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lower Merion Lisesi'nde Kobe, güneydoğu Pennsylvania tarihinin en çok sayı atan lise oyuncusu oldu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": [
+      "#7A1F2B",
+      "#FFFFFF"
+     ],
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "def": {
+     "team": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "skin": "light"
+    },
+    "head": "LOWER MERION LİSESİ",
+    "big": "BÖLGE<br>REKORU",
+    "size": 130,
+    "sub": "güneydoğu Pennsylvania · en çok sayı"
+   }
+  },
+  {
+   "say": "Son yılında takımı 31 galibiyet, 3 yenilgiyle oynadı ve eyalet şampiyonluğunu kazandı.",
+   "card": {
+    "k": "cheer",
+    "head": "1996 · EYALET ŞAMPİYONU",
+    "big": "LİSE<br>ŞAMPİYONU",
+    "players": [
+     {
+      "team": [
+       "#7A1F2B",
+       "#FFFFFF"
+      ],
+      "skin": "dark",
+      "hair": "#1b1209"
+     }
+    ],
+    "trophy": 1
+   },
+   "show": "Son yılında (1996) takımı 31 galibiyet, 3 yenilgiyle oynadı ve eyalet şampiyonluğunu kazandı."
+  },
+  {
+   "say": "Sonra herkesi şaşırtan kararı verdi: üniversiteye gitmeyecek, doğrudan NBA draftına girecekti.",
+   "card": {
+    "k": "walk",
+    "head": "1996 · KARAR",
+    "big": "ÜNİVERSİTE<br>YOK",
+    "player": {
+     "team": [
+      "#7A1F2B",
+      "#FFFFFF"
+     ],
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   }
+  },
+  {
+   "say": "Peki on yedi yaşındaki bu çocuğu kim seçecekti?",
+   "card": {
+    "k": "big",
+    "head": "1996 NBA DRAFTI",
+    "big": "KİM<br>SEÇECEK?",
+    "art": "q"
+   },
+   "show": "Peki 17 yaşındaki bu çocuğu kim seçecekti?"
+  },
+  {
+   "say": "İkinci bölüm: On üçüncü sıra ve dört kötü şut.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "13. SIRA VE<br>DÖRT KÖTÜ ŞUT",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "pose": "dribB"
+   }
+  },
+  {
+   "say": "Bin dokuz yüz doksan altı draftında on iki takım onu geçti.",
+   "card": {
+    "k": "roster",
+    "head": "1996 DRAFTI",
+    "items": [
+     {
+      "team": "GEN",
+      "skin": "medium",
+      "num": "1",
+      "name": "1."
+     },
+     {
+      "team": "GEN",
+      "skin": "dark",
+      "num": "2",
+      "name": "2."
+     },
+     {
+      "team": "GEN",
+      "skin": "light",
+      "num": "12",
+      "name": "12."
+     },
+     {
+      "team": "CHA",
+      "skin": "dark",
+      "num": "13",
+      "name": "13.",
+      "role": "BRYANT"
+     }
+    ]
+   },
+   "show": "1996 draftında 12 takım onu geçti."
+  },
+  {
+   "say": "Charlotte Hornets onu on üçüncü sıradan seçti ve hemen Lakers'a takas etti.",
+   "card": {
+    "k": "route",
+    "head": "DRAFT GECESİ TAKAS",
+    "stops": [
+     {
+      "x": 1450,
+      "y": 520,
+      "t": "CHARLOTTE",
+      "s": "13. sıra"
+     },
+     {
+      "x": 420,
+      "y": 600,
+      "t": "LOS ANGELES",
+      "s": "Lakers"
+     }
+    ]
+   },
+   "show": "Charlotte Hornets onu 13. sıradan seçti ve hemen Lakers'a takas etti."
+  },
+  {
+   "say": "Karşılığında Charlotte'a pivot Vlade Divac gitti.",
+   "card": {
+    "k": "big",
+    "head": "TAKAS",
+    "big": "BRYANT ↔<br>DIVAC",
+    "size": 130,
+    "art": {
+     "k": "jersey",
+     "team": "LAL",
+     "name": "BRYANT",
+     "num": "8"
+    }
+   }
+  },
+  {
+   "say": "Kasım bin dokuz yüz doksan altıda sahaya çıktığında on sekiz yaşında ve yetmiş iki günlüktü.",
+   "card": {
+    "k": "walk",
+    "head": "3 KASIM 1996 · İLK MAÇ",
+    "big": "18 YAŞ<br>72 GÜN",
+    "size": 130,
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   },
+   "show": "3 Kasım 1996'da sahaya çıktığında 18 yaşında ve 72 günlüktü."
+  },
+  {
+   "say": "O gün NBA maçına çıkan en genç oyuncu oldu.",
+   "card": {
+    "k": "big",
+    "head": "O GÜN İÇİN",
+    "big": "EN GENÇ",
+    "size": 170,
+    "sub": "NBA maçına çıkan en genç oyuncu",
+    "art": {
+     "k": "medal",
+     "t": "18",
+     "c": "#552583"
+    }
+   }
+  },
+  {
+   "say": "İlk sezonunda All-Star hafta sonundaki smaç yarışmasını kazandı. Ama takımda çoğunlukla yedek kulübesindeydi.",
+   "card": {
+    "k": "dunk",
+    "head": "1997 · SMAÇ YARIŞMASI",
+    "big": "ŞAMPİYON",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   }
+  },
+  {
+   "say": "Sonra bin dokuz yüz doksan yedi pleyofunda, Utah Jazz'a karşı eleme maçı geldi.",
+   "card": {
+    "k": "duel",
+    "head": "1997 PLEYOFU · 5. MAÇ",
+    "big": "LAKERS –<br>JAZZ",
+    "a": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "b": {
+     "team": "UTA",
+     "skin": "dark",
+     "num": "12"
+    }
+   },
+   "show": "Sonra 1997 pleyofunda, Utah Jazz'a karşı eleme maçı geldi."
+  },
+  {
+   "say": "Kobe kritik dakikalarda dört şut denedi. Dördü de çembere bile değmedi.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "def": {
+     "team": "UTA",
+     "skin": "light"
+    },
+    "miss": true,
+    "head": "KRİTİK ANLAR",
+    "big": "4 AIRBALL",
+    "size": 150
+   }
+  },
+  {
+   "say": "Lakers elendi. Çaylak Kobe, herkesin önünde başarısız olmuştu.",
+   "card": {
+    "k": "bench",
+    "head": "SONUÇ",
+    "big": "LAKERS<br>ELENDİ",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   }
+  },
+  {
+   "say": "Yıllar sonra Kobe, bu gecenin onu şekillendirdiğini anlattı.",
+   "card": {
+    "k": "big",
+    "head": "KOBE SONRADAN",
+    "big": "\"BENİ<br>ŞEKİLLENDİRDİ\"",
+    "size": 110,
+    "art": "mic"
+   }
+  },
+  {
+   "say": "Hata yapmaktan korkmuyordu. Sadece bir dahaki şutu daha iyi atmak istiyordu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "head": "ZİHNİYET",
+    "big": "BİR SONRAKİ<br>ŞUT"
+   }
+  },
+  {
+   "say": "Ama tek başına yetmiyordu. Ona bir ortak lazımdı ve o ortak zaten takımdaydı.",
+   "card": {
+    "k": "duel",
+    "head": "TAKIM ARKADAŞI",
+    "big": "BRYANT +<br>?",
+    "a": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "b": {
+     "team": "LAL",
+     "num": "34",
+     "surname": "O'NEAL",
+     "skin": "dark",
+     "bald": true,
+     "wide": 62
+    }
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: Shaq ile üç yüzük.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "SHAQ İLE<br>ÜÇ YÜZÜK",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Lakers'ın pivotu Shaquille O'Neal'dı. Kenarda ise koç Phil Jackson vardı.",
+   "card": {
+    "k": "roster",
+    "head": "LAKERS · KOÇ: PHIL JACKSON",
+    "items": [
+     {
+      "team": "LAL",
+      "num": "34",
+      "surname": "O'NEAL",
+      "skin": "dark",
+      "bald": true,
+      "wide": 62,
+      "name": "O'NEAL",
+      "role": "pivot"
+     },
+     {
+      "team": "LAL",
+      "num": "8",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "hair": "#1b1209",
+      "name": "BRYANT",
+      "role": "guard"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Shaq potanın altında durdurulamıyordu. Kobe ise dışarıdan maçı bitiren oyuncuya dönüşüyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "medium"
+    },
+    "head": "İKİLİ",
+    "big": "İÇERİDE SHAQ,<br>DIŞARIDA KOBE",
+    "size": 96
+   }
+  },
+  {
+   "say": "İki bin yılında Indiana Pacers'ı yenerek şampiyon oldular.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2000 NBA FİNALİ",
+    "big": "PACERS",
+    "sub": "Şampiyon: Lakers",
+    "players": [
+     {
+      "team": "LAL",
+      "num": "34",
+      "surname": "O'NEAL",
+      "skin": "dark",
+      "bald": true,
+      "wide": 62
+     },
+     {
+      "team": "LAL",
+      "num": "8",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "hair": "#1b1209"
+     }
+    ]
+   },
+   "show": "2000 yılında Indiana Pacers'ı yenerek şampiyon oldular."
+  },
+  {
+   "say": "İki bin birde Philadelphia 76ers, iki bin ikide New Jersey Nets geldi.",
+   "card": {
+    "k": "trophies",
+    "head": "2000 · 2001 · 2002",
+    "items": [
+     {
+      "y": "2000"
+     },
+     {
+      "y": "2001"
+     },
+     {
+      "y": "2002"
+     },
+     {
+      "y": "2009"
+     },
+     {
+      "y": "2010"
+     }
+    ],
+    "on": 3
+   },
+   "show": "2001'de Philadelphia 76ers, 2002'de New Jersey Nets geldi."
+  },
+  {
+   "say": "Üç finalin üçünde de finallerin en değerli oyuncusu Shaq seçildi. Kobe takımın ikinci yıldızıydı.",
+   "card": {
+    "k": "roster",
+    "head": "2000-2002 · FINALS MVP",
+    "items": [
+     {
+      "team": "LAL",
+      "num": "34",
+      "surname": "O'NEAL",
+      "skin": "dark",
+      "bald": true,
+      "wide": 62,
+      "name": "O'NEAL",
+      "role": "3 × Finals MVP"
+     },
+     {
+      "team": "LAL",
+      "num": "8",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "hair": "#1b1209",
+      "name": "BRYANT",
+      "role": "2. yıldız"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kobe yirmi üç yaşında üç şampiyonluk yüzüğüne sahipti.",
+   "card": {
+    "k": "big",
+    "head": "23 YAŞINDA",
+    "big": "3 YÜZÜK",
+    "size": 170,
+    "art": "ring"
+   },
+   "show": "Kobe 23 yaşında üç şampiyonluk yüzüğüne sahipti."
+  },
+  {
+   "say": "Ama iki yıldız arasındaki gerilim her yıl büyüdü.",
+   "card": {
+    "k": "duel",
+    "head": "GERİLİM",
+    "big": "KİMİN<br>TAKIMI?",
+    "a": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    },
+    "b": {
+     "team": "LAL",
+     "num": "34",
+     "surname": "O'NEAL",
+     "skin": "dark",
+     "bald": true,
+     "wide": 62
+    }
+   }
+  },
+  {
+   "say": "Lakers, iki bin dört finalini Detroit Pistons'a kaybetti.",
+   "card": {
+    "k": "bench",
+    "head": "2004 NBA FİNALİ",
+    "big": "PISTONS<br>KAZANDI",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "hair": "#1b1209"
+    }
+   },
+   "show": "Lakers, 2004 finalini Detroit Pistons'a kaybetti."
+  },
+  {
+   "say": "O yaz Shaq, Miami Heat'e takas edildi. Takım artık tamamen Kobe'nindi.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "2004 YAZI",
+    "big": "SHAQ<br>MIAMI'DE",
+    "player": {
+     "team": "LAL",
+     "num": "34",
+     "surname": "O'NEAL",
+     "skin": "dark",
+     "bald": true,
+     "wide": 62
+    }
+   },
+   "show": "O yaz Shaq, Miami Heat'e takas edildi. Takım artık tamamen Kobe'nindi."
+  },
+  {
+   "say": "Peki Kobe, tek başına bir takımı taşıyabilir miydi?",
+   "card": {
+    "k": "walk",
+    "head": "TEK BAŞINA",
+    "big": "YETER Mİ?",
+    "size": 150,
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Dördüncü bölüm: Seksen bir sayılık gece.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "81 SAYILIK<br>GECE",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "follow"
+   }
+  },
+  {
+   "say": "İlk cevap kötüydü. Shaq olmadan geçen ilk sezonda Lakers pleyofa bile kalamadı.",
+   "card": {
+    "k": "bench",
+    "head": "2004-05 LAKERS",
+    "big": "PLEYOF<br>YOK",
+    "size": 150,
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Ertesi sezon Phil Jackson geri döndü ve Kobe saldırıya geçti.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light"
+    },
+    "head": "2005-06",
+    "big": "SALDIRI",
+    "size": 160
+   }
+  },
+  {
+   "say": "Aralık ayında Dallas'a karşı ilk üç çeyrekte 62 sayı attı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "DAL",
+     "skin": "light"
+    },
+    "head": "ARALIK 2005 · DALLAS",
+    "big": "3 ÇEYREKTE<br>62 SAYI",
+    "size": 110
+   }
+  },
+  {
+   "say": "Üç çeyrek bittiğinde Dallas'ın bütün takımı 61 sayıdaydı. Yani Kobe tek başına rakip takımdan fazla atmıştı ve dördüncü çeyrekte hiç oynamadı.",
+   "card": {
+    "k": "bars",
+    "head": "DALLAS · İLK 3 ÇEYREK",
+    "items": [
+     {
+      "v": 62,
+      "l": "KOBE BRYANT",
+      "hl": 1
+     },
+     {
+      "v": 61,
+      "l": "TÜM MAVERICKS"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve sonra Toronto maçı geldi. Devre arasında Raptors 63-49 öndeydi.",
+   "card": {
+    "k": "duel",
+    "head": "22 OCAK 2006 · DEVRE ARASI",
+    "big": "RAPTORS<br>63-49",
+    "size": 120,
+    "a": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "TOR",
+     "skin": "medium",
+     "num": "15"
+    }
+   },
+   "show": "Ve sonra Toronto maçı geldi. Devre arasında Raptors 63-49 öndeydi."
+  },
+  {
+   "say": "Kobe'nin ilk yarıda 26 sayısı vardı. Üçüncü çeyrekte fark on sekize çıktı.",
+   "card": {
+    "k": "stats",
+    "head": "İLK YARI",
+    "items": [
+     {
+      "v": "26",
+      "l": "Kobe sayı"
+     },
+     {
+      "v": "-18",
+      "l": "en büyük fark"
+     }
+    ],
+    "art": "ball"
+   },
+   "show": "Kobe'nin ilk yarıda 26 sayısı vardı. Üçüncü çeyrekte fark 18'e çıktı."
+  },
+  {
+   "say": "Sonra her hücum aynı şekilde bitti: top Kobe'de, şut Kobe'den.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "TOR",
+     "skin": "dark"
+    },
+    "head": "3. ÇEYREK",
+    "big": "HER HÜCUM<br>KOBE",
+    "size": 110
+   }
+  },
+  {
+   "say": "Üçüncü çeyrekte 27, dördüncü çeyrekte 28 sayı attı. İkinci yarıda tek başına 55 sayı.",
+   "card": {
+    "k": "bars",
+    "head": "İKİNCİ YARI",
+    "items": [
+     {
+      "v": 55,
+      "l": "KOBE BRYANT",
+      "hl": 1
+     },
+     {
+      "v": 41,
+      "l": "TÜM RAPTORS"
+     }
+    ]
+   },
+   "show": "Üçüncü çeyrekte 27, dördüncü çeyrekte 28 sayı attı. İkinci yarıda tek başına 55 sayı."
+  },
+  {
+   "say": "Aynı yarıda bütün Raptors takımı 41 sayıda kaldı.",
+   "card": {
+    "k": "duel",
+    "head": "İKİNCİ YARI",
+    "big": "55 – 41",
+    "size": 150,
+    "a": {
+     "team": "LAL",
+     "num": "8",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "TOR",
+     "skin": "medium"
+    }
+   }
+  },
+  {
+   "say": "Maç 122-104 bitti. Kobe 46 şut denedi ve 28'ini soktu. Serbest atışta 20'de 18 yaptı.",
+   "card": {
+    "k": "stats",
+    "head": "22 OCAK 2006 · 122-104",
+    "items": [
+     {
+      "v": "81",
+      "l": "sayı"
+     },
+     {
+      "v": "28/46",
+      "l": "saha içi"
+     },
+     {
+      "v": "18/20",
+      "l": "serbest atış"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Bu, Wilt Chamberlain'in 100 sayısından sonra tarihin en yüksek skoruydu.",
+   "card": {
+    "k": "bars",
+    "head": "O GÜN · TEK MAÇTA EN ÇOK SAYI",
+    "items": [
+     {
+      "v": 100,
+      "l": "CHAMBERLAIN"
+     },
+     {
+      "v": 81,
+      "l": "BRYANT",
+      "hl": 1
+     },
+     {
+      "v": 78,
+      "l": "CHAMBERLAIN"
+     },
+     {
+      "v": 73,
+      "l": "THOMPSON"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kobe o sezonu maç başına 35,4 sayıyla sayı kralı olarak bitirdi. Bir sonraki sezon 31,4 ile yine zirvedeydi.",
+   "card": {
+    "k": "bars",
+    "head": "SAYI KRALLIĞI · SAYI / MAÇ",
+    "dec": 1,
+    "items": [
+     {
+      "v": 35.4,
+      "l": "2005-06",
+      "hl": 1
+     },
+     {
+      "v": 31.4,
+      "l": "2006-07",
+      "hl": 1
+     },
+     {
+      "v": 25.0,
+      "l": "KARİYER ORT."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sonraki sezon formasını değiştirdi. Sekiz numara gitti, yirmi dört geldi.",
+   "card": {
+    "k": "walk",
+    "head": "2006 · YENİ NUMARA",
+    "big": "8 → 24",
+    "size": 170,
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Sonraki sezon formasını değiştirdi. 8 numara gitti, 24 geldi."
+  },
+  {
+   "say": "Ama sayılar yetmiyordu. Kobe'nin aklında hâlâ tek bir şey vardı: yüzük.",
+   "card": {
+    "k": "trophies",
+    "head": "HEDEF",
+    "items": [
+     {
+      "y": "2000"
+     },
+     {
+      "y": "2001"
+     },
+     {
+      "y": "2002"
+     },
+     {
+      "y": "2009"
+     },
+     {
+      "y": "2010"
+     }
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Beşinci bölüm: MVP, yenilgi ve rövanş.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "MVP, YENİLGİ<br>VE RÖVANŞ",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Şubat iki bin sekizde Lakers, Pau Gasol'u takımına kattı.",
+   "card": {
+    "k": "roster",
+    "head": "ŞUBAT 2008",
+    "items": [
+     {
+      "team": "LAL",
+      "num": "16",
+      "surname": "GASOL",
+      "skin": "light",
+      "hair": "#2a2018",
+      "name": "GASOL",
+      "role": "yeni"
+     },
+     {
+      "team": "LAL",
+      "num": "24",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true,
+      "name": "BRYANT"
+     }
+    ]
+   },
+   "show": "Şubat 2008'de Lakers, Pau Gasol'u takımına kattı."
+  },
+  {
+   "say": "Aynı sezon Kobe, kariyerinin tek normal sezon MVP ödülünü kazandı.",
+   "card": {
+    "k": "big",
+    "head": "2007-08",
+    "big": "MVP",
+    "size": 200,
+    "sub": "kariyerinin tek normal sezon MVP ödülü",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Ama finalde rakip Boston Celtics'ti ve şampiyonluğu Boston kazandı.",
+   "card": {
+    "k": "bench",
+    "head": "2008 NBA FİNALİ",
+    "big": "BOSTON<br>KAZANDI",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Kobe bir yıl sonra yine finaldeydi. Bu kez rakip Orlando Magic oldu.",
+   "card": {
+    "k": "duel",
+    "head": "2009 NBA FİNALİ",
+    "big": "LAKERS –<br>MAGIC",
+    "a": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "ORL",
+     "skin": "dark",
+     "num": "12",
+     "surname": "HOWARD"
+    }
+   }
+  },
+  {
+   "say": "Lakers kazandı ve Kobe ilk kez finallerin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2009 · FINALS MVP",
+    "big": "4. YÜZÜK",
+    "size": 170,
+    "players": [
+     {
+      "team": "LAL",
+      "num": "24",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama Shaq olmadan kazandığı bu ilk yüzük bile Boston'ı unutturmadı.",
+   "card": {
+    "k": "duel",
+    "head": "2010",
+    "big": "YİNE<br>BOSTON",
+    "size": 150,
+    "a": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "BOS",
+     "skin": "medium",
+     "num": "34"
+    }
+   }
+  },
+  {
+   "say": "İki bin on finalinde iki takım yine karşılaştı ve seri yedinci maça gitti.",
+   "card": {
+    "k": "big",
+    "head": "2010 NBA FİNALİ",
+    "big": "7. MAÇ",
+    "size": 200,
+    "art": {
+     "k": "calendar",
+     "m": "HAZİRAN",
+     "d": "17",
+     "y": "2010"
+    }
+   },
+   "show": "2010 finalinde iki takım yine karşılaştı ve seri yedinci maça gitti."
+  },
+  {
+   "say": "Kobe o gece kötü şut atıyordu. 24 şutun sadece 6'sı girdi.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "BOS",
+     "skin": "light"
+    },
+    "miss": true,
+    "head": "7. MAÇ",
+    "big": "6/24",
+    "size": 170
+   }
+  },
+  {
+   "say": "Lakers bir ara 13 sayı gerideydi. Ama Kobe ribaunt aldı, savunma yaptı, serbest atışları soktu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "BOS",
+     "skin": "medium"
+    },
+    "head": "13 SAYI GERİDEN",
+    "big": "VAZGEÇMEDİ",
+    "size": 130
+   }
+  },
+  {
+   "say": "Lakers maçı 83-79 kazandı. Kobe 23 sayıyla oynadı ve yine finallerin MVP'si oldu.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2010 · FINALS MVP",
+    "big": "83-79",
+    "size": 190,
+    "players": [
+     {
+      "team": "LAL",
+      "num": "16",
+      "surname": "GASOL",
+      "skin": "light",
+      "hair": "#2a2018"
+     },
+     {
+      "team": "LAL",
+      "num": "24",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu yıllarda ABD milli takımıyla da iki olimpiyat altını kazandı: iki bin sekizde Pekin'de, iki bin on ikide Londra'da.",
+   "card": {
+    "k": "cheer",
+    "head": "2008 PEKİN · 2012 LONDRA",
+    "big": "2 ALTIN",
+    "size": 170,
+    "players": [
+     {
+      "team": [
+       "#0A3161",
+       "#FFFFFF"
+      ],
+      "num": "10",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   },
+   "show": "Bu yıllarda ABD milli takımıyla da iki olimpiyat altını kazandı: 2008'de Pekin'de, 2012'de Londra'da."
+  },
+  {
+   "say": "Bu, beşinci ve son şampiyonluğuydu.",
+   "card": {
+    "k": "trophies",
+    "ring": true,
+    "head": "5 ŞAMPİYONLUK",
+    "items": [
+     {
+      "y": "2000"
+     },
+     {
+      "y": "2001"
+     },
+     {
+      "y": "2002"
+     },
+     {
+      "y": "2009"
+     },
+     {
+      "y": "2010"
+     }
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "Ama kariyerin en zor anı henüz gelmemişti.",
+   "card": {
+    "k": "walk",
+    "head": "SIRADAKİ",
+    "big": "EN ZOR AN",
+    "size": 150,
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Aşil ve veda.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "AŞİL<br>VE VEDA",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "On iki Nisan iki bin on üç. Golden State Warriors maçında Kobe yere düştü.",
+   "card": {
+    "k": "bench",
+    "head": "12 NİSAN 2013",
+    "big": "YERDE",
+    "size": 170,
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "12 Nisan 2013. Golden State Warriors maçında Kobe yere düştü."
+  },
+  {
+   "say": "O sırada otuz dört yaşındaydı ve Lakers'ı pleyofa taşımak için sezonun son haftalarında neredeyse hiç dinlenmeden oynuyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GSW",
+     "skin": "medium"
+    },
+    "head": "NİSAN 2013 · 34 YAŞINDA",
+    "big": "DİNLENMEK<br>YOK",
+    "size": 120
+   },
+   "show": "O sırada 34 yaşındaydı ve Lakers'ı pleyofa taşımak için sezonun son haftalarında neredeyse hiç dinlenmeden oynuyordu."
+  },
+  {
+   "say": "Aşil tendonu kopmuştu. Yine de kalktı ve iki serbest atışı da soktu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "AŞİL TENDONU KOPUK",
+    "big": "2/2",
+    "size": 190,
+    "sub": "serbest atış"
+   }
+  },
+  {
+   "say": "Sonra soyunma odasına kendi ayağıyla yürüyerek gitti.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "O AN",
+    "big": "KENDİ<br>AYAĞIYLA",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Geri döndü, ama vücudu artık eskisi gibi değildi.",
+   "card": {
+    "k": "bench",
+    "head": "2013-2015",
+    "big": "SAKATLIKLAR",
+    "size": 150,
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Kasım iki bin on beşte, Dear Basketball adlı bir şiirle emekliliğini açıkladı.",
+   "card": {
+    "k": "big",
+    "head": "29 KASIM 2015",
+    "big": "\"DEAR<br>BASKETBALL\"",
+    "size": 120,
+    "sub": "Sevgili Basketbol",
+    "art": "mic"
+   },
+   "show": "29 Kasım 2015'te, \"Dear Basketball\" adlı bir şiirle emekliliğini açıkladı."
+  },
+  {
+   "say": "Son maçı on üç Nisan iki bin on altıda, yine Utah Jazz'a karşıydı.",
+   "card": {
+    "k": "duel",
+    "head": "13 NİSAN 2016 · SON MAÇ",
+    "big": "LAKERS –<br>JAZZ",
+    "a": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "UTA",
+     "skin": "light"
+    }
+   },
+   "show": "Son maçı 13 Nisan 2016'da, yine Utah Jazz'a karşıydı."
+  },
+  {
+   "say": "On dokuz yıl önce dört kötü şut attığı takıma karşı, 50 şut denedi.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "UTA",
+     "skin": "dark"
+    },
+    "head": "50 ŞUT",
+    "big": "SON KEZ",
+    "size": 150
+   },
+   "show": "19 yıl önce dört kötü şut attığı takıma karşı, 50 şut denedi."
+  },
+  {
+   "say": "Dördüncü çeyrekte tek başına 23 sayı attı. Son dakikadaki şutuyla Lakers 97-96 öne geçti.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "UTA",
+     "skin": "light"
+    },
+    "head": "SON DAKİKA",
+    "big": "ÖNE GEÇTİ",
+    "size": 140,
+    "board": {
+     "a": "LAL",
+     "b": "UTA",
+     "sa": [
+      95,
+      97
+     ],
+     "sb": 96,
+     "per": "4. ÇEYREK",
+     "at": 2.6
+    }
+   }
+  },
+  {
+   "say": "Maç 101-96 bitti. Kobe, otuz yedi yaşında son maçında 60 sayı attı.",
+   "card": {
+    "k": "cheer",
+    "head": "101-96 · VEDA",
+    "big": "60 SAYI",
+    "size": 180,
+    "players": [
+     {
+      "team": "LAL",
+      "num": "24",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   },
+   "show": "Maç 101-96 bitti. Kobe, 37 yaşında son maçında 60 sayı attı."
+  },
+  {
+   "say": "Yirmi sezon, tek takım. Bütün kariyeri Lakers'ta geçti.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER",
+    "items": [
+     {
+      "v": "20",
+      "l": "sezon"
+     },
+     {
+      "v": "1",
+      "l": "takım"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "LAL",
+     "name": "BRYANT",
+     "num": "24"
+    }
+   },
+   "show": "20 sezon, tek takım. Bütün kariyeri Lakers'ta geçti."
+  },
+  {
+   "say": "Yedinci bölüm: Miras.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "MİRAS",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "cheer"
+   }
+  },
+  {
+   "say": "Kobe kariyerini 33.643 sayıyla bitirdi. Emekli olduğunda bu, tarihin üçüncü en yüksek toplamıydı.",
+   "card": {
+    "k": "stats",
+    "head": "KARİYER · 1996-2016",
+    "items": [
+     {
+      "v": "33.643",
+      "l": "sayı"
+     },
+     {
+      "v": "3.",
+      "l": "o gün tüm zamanlar"
+     }
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Lakers tarihinin en çok sayı atan oyuncusu da hâlâ o.",
+   "card": {
+    "k": "big",
+    "head": "LAKERS TARİHİ",
+    "big": "1 NUMARA",
+    "size": 170,
+    "sub": "kulübün en çok sayı atan oyuncusu",
+    "art": {
+     "k": "jersey",
+     "team": "LAL",
+     "name": "BRYANT",
+     "num": "24"
+    }
+   }
+  },
+  {
+   "say": "Beş şampiyonluk, iki Finals MVP, bir normal sezon MVP ödülü ve 18 All-Star seçimi.",
+   "card": {
+    "k": "trophies",
+    "ring": true,
+    "head": "5 YÜZÜK · 2 FINALS MVP · 1 MVP · 18 ALL-STAR",
+    "items": [
+     {
+      "y": "2000"
+     },
+     {
+      "y": "2001"
+     },
+     {
+      "y": "2002"
+     },
+     {
+      "y": "2009"
+     },
+     {
+      "y": "2010"
+     }
+    ],
+    "on": 5
+   }
+  },
+  {
+   "say": "All-Star maçında da tam dört kez en değerli oyuncu seçildi.",
+   "card": {
+    "k": "timeline",
+    "head": "ALL-STAR MVP",
+    "items": [
+     {
+      "y": "2002",
+      "t": "MVP"
+     },
+     {
+      "y": "2007",
+      "t": "MVP"
+     },
+     {
+      "y": "2009",
+      "t": "MVP"
+     },
+     {
+      "y": "2011",
+      "t": "MVP"
+     }
+    ]
+   },
+   "show": "All-Star maçında da tam dört kez en değerli oyuncu seçildi (2002, 2007, 2009, 2011)."
+  },
+  {
+   "say": "Lakers, iki bin on yedide hem sekiz hem yirmi dört numaralı formasını emekli etti.",
+   "card": {
+    "k": "roster",
+    "head": "18 ARALIK 2017",
+    "items": [
+     {
+      "team": "LAL",
+      "num": "8",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "hair": "#1b1209",
+      "name": "8",
+      "role": "1996-2006"
+     },
+     {
+      "team": "LAL",
+      "num": "24",
+      "surname": "BRYANT",
+      "skin": "dark",
+      "bald": true,
+      "name": "24",
+      "role": "2006-2016"
+     }
+    ]
+   },
+   "show": "Lakers, 18 Aralık 2017'de hem 8 hem 24 numaralı formasını emekli etti."
+  },
+  {
+   "say": "Aynı takımda iki forma numarası emekli edilen tek oyuncu o.",
+   "card": {
+    "k": "big",
+    "head": "TEK OYUNCU",
+    "big": "8 + 24",
+    "size": 200,
+    "sub": "aynı takımda iki numara emekli",
+    "art": {
+     "k": "jersey",
+     "team": "LAL",
+     "name": "BRYANT",
+     "num": "24"
+    }
+   }
+  },
+  {
+   "say": "Dear Basketball şiirinden yapılan kısa film, iki bin on sekizde Oscar kazandı.",
+   "card": {
+    "k": "big",
+    "head": "2018",
+    "big": "OSCAR",
+    "size": 200,
+    "sub": "en iyi animasyon kısa film",
+    "art": "star"
+   },
+   "show": "\"Dear Basketball\" şiirinden yapılan kısa film, 2018'de Oscar kazandı."
+  },
+  {
+   "say": "Kobe Bryant, Ocak iki bin yirmide bir helikopter kazasında hayatını kaybetti.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "OCAK 2020",
+    "big": "VEDA",
+    "size": 170,
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Kobe Bryant, Ocak 2020'de bir helikopter kazasında hayatını kaybetti."
+  },
+  {
+   "say": "Aynı yıl Basketbol Onur Listesi'ne, yani Hall of Fame'e seçildi.",
+   "card": {
+    "k": "big",
+    "head": "2020",
+    "big": "HALL OF FAME",
+    "size": 130,
+    "sub": "Basketbol Onur Listesi",
+    "art": "star"
+   }
+  },
+  {
+   "say": "Seksen bir sayılık rekoru ise yirmi yıl ikinci sırada kaldı.",
+   "card": {
+    "k": "bars",
+    "head": "TEK MAÇTA EN ÇOK SAYI · 2026",
+    "items": [
+     {
+      "v": 100,
+      "l": "CHAMBERLAIN"
+     },
+     {
+      "v": 83,
+      "l": "ADEBAYO"
+     },
+     {
+      "v": 81,
+      "l": "BRYANT",
+      "hl": 1
+     },
+     {
+      "v": 78,
+      "l": "CHAMBERLAIN"
+     }
+    ]
+   },
+   "show": "81 sayılık skoru ise 20 yıl ikinci sırada kaldı."
+  },
+  {
+   "say": "Ancak Mart iki bin yirmi altıda Bam Adebayo 83 sayı atarak onu geçebildi.",
+   "card": {
+    "k": "big",
+    "head": "10 MART 2026",
+    "big": "83",
+    "size": 220,
+    "sub": "Bam Adebayo · Miami Heat",
+    "art": {
+     "k": "medal",
+     "t": "83",
+     "c": "#98002E"
+    }
+   },
+   "show": "Ancak 10 Mart 2026'da Bam Adebayo 83 sayı atarak onu geçebildi."
+  },
+  {
+   "say": "Ama Kobe'den kalan asıl şey bir sayı değil, bir çalışma şekli.",
+   "card": {
+    "k": "big",
+    "head": "ASIL MİRAS",
+    "big": "ZİHNİYET",
+    "size": 170,
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Dört kötü şuttan sonra saklanmamak. Bir dahaki şutu istemek.",
+   "card": {
+    "k": "bullets",
+    "head": "MAMBA ZİHNİYETİ",
+    "items": [
+     "Hatadan saklanma",
+     "Bir sonraki şutu iste",
+     "Her gün çalış"
+    ],
+    "art": "ball"
+   }
+  },
+  {
+   "say": "Bugün bir genç oyuncu kritik anda topu istediğinde, birçok kişi hâlâ onun adını anıyor.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "medium"
+    },
+    "head": "BUGÜN BİLE",
+    "big": "KOBE<br>ANI"
+   }
+  },
+  {
+   "say": "Sence Kobe'nin en büyük anı hangisi: 81 sayılık gece mi, iki bin on finalinin yedinci maçı mı, yoksa 60 sayılık veda mı? Yorumlara yaz.",
+   "card": {
+    "k": "bullets",
+    "head": "SENCE HANGİSİ?",
+    "items": [
+     "2006: 81 sayı",
+     "2010: 7. maç",
+     "2016: 60 sayılık veda"
+    ],
+    "art": "q"
+   },
+   "show": "Sence Kobe'nin en büyük anı hangisi: 81 sayılık gece mi, 2010 finalinin yedinci maçı mı, yoksa 60 sayılık veda mı? Yorumlara yaz."
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "LAL",
+     "num": "24",
+     "surname": "BRYANT",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "size": 150,
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+5: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000 link-netns internet
+    inet 203.0.113.2/24 scope global wan0
+       valid_lft forever preferred_lft forever

@@ -1,0 +1,27 @@
+TITLE
+Port Forwarding Explained: Reach Your Home Server (Real Linux Lab)
+
+DESCRIPTION
+Your home server works on Wi-Fi, but your friend gets nothing from outside — why? In a real Linux lab we show why the internet can't reach private addresses, add a port forward (DNAT) and watch it fail again because the router's firewall drops it, fix it, and follow the address rewrite in conntrack, tcpdump and the server log. Then a stranger's scanner finds both forwarded ports in a second — and we lock SSH to one source address. Plus hairpin NAT, carrier-grade NAT and the checklist a network engineer runs when "port forwarding doesn't work".
+
+All terminal output is from a real lab (Linux network namespaces, iptables, conntrack, tcpdump, nc, curl). Internet addresses use documentation ranges (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24); port 22 is a stand-in listener for SSH.
+
+Chapters
+0:00 Intro
+0:22 The house
+1:03 Why the outside can't get in
+2:12 The forward rule
+3:44 Watch the rewrite
+5:07 Who else can reach you?
+6:31 What an engineer checks
+
+#networking #portforwarding #nat #iptables #linux #homelab #ccna
+
+Narration is AI-generated (synthetic voice); script, lab and editing by Packet Secrets.
+
+TAGS
+port forwarding, port forwarding explained, dnat, nat explained, iptables port forward, home server remote access, hairpin nat, cgnat, carrier grade nat, homelab, ccna, linux networking lab
+
+SETTINGS
+Category: Science & Technology (28) · Language: English · Not made for kids
+Altered or synthetic content: YES (AI voice) · Thumbnail: thumbnail.jpg

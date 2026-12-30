@@ -1,0 +1,5 @@
+-P FORWARD DROP
+-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A FORWARD -i br0 -o wan0 -j ACCEPT
+-A FORWARD -i br0 -o br0 -j ACCEPT
+-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -j ACCEPT
