@@ -13,10 +13,6 @@
    "title": "Stephen Curry: basketbolu değiştiren şutör"
   },
   {
-   "id": "duncan",
-   "title": "Tim Duncan: sessiz efsane, beş yüzük"
-  },
-  {
    "id": "mehmet-okur",
    "title": "Mehmet Okur: NBA şampiyonu ilk Türk"
   },
@@ -52,5 +48,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "duncan",
+   "title": "Tim Duncan: sessiz efsane, beş yüzük",
+   "date": "2026-12-30",
+   "task": "every-2-days long-form run"
+  }
+ ]
 }

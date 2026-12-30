@@ -6,10 +6,6 @@
    "note": "cloud kernel has no CONFIG_VLAN_8021Q (no vlan devices, no bridge vlan_filtering) — needs a machine with 802.1Q; skipped 2026-12-29"
   },
   {
-   "id": "ospf",
-   "title": "How routers find paths: OSPF in a real 3-router lab (FRRouting)"
-  },
-  {
    "id": "dns-deep",
    "title": "What really happens in a DNS lookup: recursive resolver, root, TLD, authoritative"
   },
@@ -46,5 +42,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "ospf",
+   "title": "How routers find paths: OSPF in a real 3-router lab (FRRouting)",
+   "date": "2026-12-30",
+   "task": "every-2-days long-form run"
+  }
+ ]
 }
