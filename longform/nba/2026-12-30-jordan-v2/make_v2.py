@@ -87,5 +87,6 @@ G[43]['card']['size']=1
 G[28]['card']['art']=dict(k='medal',t='63')
 for i,g in enumerate(G):
     if g['card'].get('art')=='medal': g['card']['art']=med('1')
+S['thumb']=dict(kicker='MICHAEL JORDAN',title='6 FİNAL<br>6 YÜZÜK',sub='NASIL?',player=J,pose='shoot',y=760,s=1.95)
 S['engine']=2;S['seed']=0
 json.dump(S,open('/tmp/jv2/script.json','w'),ensure_ascii=False,indent=1)

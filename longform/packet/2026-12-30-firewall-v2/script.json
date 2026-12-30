@@ -6,11 +6,10 @@
  "speed": 0.93,
  "thumb": {
   "kicker": "REAL LINUX LAB",
-  "title": "FIREWALL:<br>WHY<br>REPLIES<br>GET IN",
-  "sub": "Packet Secrets",
-  "right": "NEW         DROP\nESTABLISHED ACCEPT",
-  "rsize": 44,
-  "size": 104
+  "title": "WHY DO<br>REPLIES<br>GET IN?",
+  "size": 170,
+  "sub": "HOME FIREWALL",
+  "art": "shield"
  },
  "segments": [
   {

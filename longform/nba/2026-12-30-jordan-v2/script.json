@@ -10,13 +10,19 @@
   0.12
  ],
  "thumb": {
-  "kicker": "EFSANELER",
-  "title": "MICHAEL<br>JORDAN",
-  "sub": "nba1o1",
-  "right": "6 FİNAL\n6 YÜZÜK\n6 FINALS MVP\n32.292 SAYI",
-  "rfont": "Anton",
-  "rsize": 78,
-  "size": 120
+  "kicker": "MICHAEL JORDAN",
+  "title": "6 FİNAL<br>6 YÜZÜK",
+  "sub": "NASIL?",
+  "player": {
+   "team": "CHI",
+   "num": "23",
+   "surname": "JORDAN",
+   "skin": "dark",
+   "bald": true
+  },
+  "pose": "shoot",
+  "y": 760,
+  "s": 1.95
  },
  "sources": [
   "https://www.nba.com/history/legends/profiles/michael-jordan",

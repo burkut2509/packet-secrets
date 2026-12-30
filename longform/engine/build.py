@@ -210,7 +210,7 @@ def work(ep, cards, w, n):
             if i % n != w or (o.exists() and m.exists() and m.read_text() == H[i]): continue
             tmp = ep / "mp" / f"tmp{w}.mp4"; D = x["f"] / FPS
             q = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", "30", "-i", "-", "-vf",
-                                  "scale=in_range=pc:out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-g", "60", str(tmp)], stdin=subprocess.PIPE)
+                                  "scale=in_range=pc:out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "21", "-preset", "faster", "-g", "60", str(tmp)], stdin=subprocess.PIPE)
             for k in range(x["f"]):
                 g.evaluate("([c,s,D])=>draw2(c,s,D)", [cards[i], k / FPS, D]); q.stdin.write(g.screenshot(type="jpeg", quality=92))
             q.stdin.close()
@@ -250,6 +250,17 @@ def thumb(ep, S):
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"]); g = b.new_page(viewport=dict(width=1280, height=720))
         g.goto("file://" + str(ep / "thumb.html")); g.evaluate("document.fonts.ready"); g.screenshot(path=str(ep / "thumbnail.jpg"), type="jpeg", quality=92); b.close()
 
+def thumb2(ep, S):
+    """v2 thumbnail: huge short text (<= 4 words) + one drawn figure or art. thumb = {kicker, title, sub, size, player, pose, art, bg}"""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b, g = page(p); T = S["thumb"]
+        g.evaluate("""([th,T])=>{for(const k in th.vars)document.body.style.setProperty('--'+k,th.vars[k]);const nba=th.grid=='court';setBg(T.bg||(nba?'arena':'tech'),0,5,th);
+          const f=T.player?svgW(`<circle cx="1440" cy="560" r="470" fill="var(--acc)"/>`+fig(POSE[T.pose||'stand'],{x:1440,y:T.y||650,s:T.s||2.05,back:['stand','cheer'].includes(T.pose||'stand'),...T.player})):T.art?`<svg viewBox="0 0 1920 1080" style="position:absolute;inset:0"><circle cx="1440" cy="540" r="440" fill="var(--acc)" opacity=".16"/></svg>`+artS({...(typeof T.art=='string'?{k:T.art}:T.art),X:1440,Y:540,s:1.75},3):'';
+          document.getElementById('root').innerHTML=f+`<div style="position:absolute;left:80px;top:0;bottom:0;width:1050px;display:flex;flex-direction:column;justify-content:center;text-shadow:0 8px 30px #000"><div style="font-size:64px;font-weight:900;color:var(--acc);letter-spacing:.04em;margin-bottom:34px">${T.kicker||''}</div><div class="H" style="font-size:${T.size||230}px;line-height:1.12">${T.title}</div>${T.sub?`<div style="align-self:flex-start;margin-top:26px;padding:12px 30px;border-radius:16px;background:var(--acc);color:var(--bg);font-size:66px;font-weight:900;text-shadow:none">${T.sub}</div>`:''}</div>`}""", [THEMES[S["channel"]], T])
+        g.screenshot(path=str(ep / "t.png")); b.close()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ep / "t.png"), "-vf", "scale=1280:720:flags=lanczos", "-q:v", "2", str(ep / "thumbnail.jpg")], check=True); (ep / "t.png").unlink()
+
 if __name__ == "__main__":
     ep = Path(sys.argv[1]).resolve(); step = sys.argv[2]; ids = list(map(int, sys.argv[3:]))
     S, segs = load(ep); cards = plan(S, segs)
@@ -261,4 +272,4 @@ if __name__ == "__main__":
     if step == "mix": from_music = __import__("music"); mix(ep, S, cards, json.load(open(ep / "time.json")), from_music.bed)
     if step in ("frames", "all"): frames(ep, cards, ids or None)
     if step in ("asm", "all"): asm(ep, S, segs, cards)
-    if step in ("thumb", "all"): thumb(ep, S)
+    if step in ("thumb", "all"): (thumb2 if S.get("engine") == 2 else thumb)(ep, S)

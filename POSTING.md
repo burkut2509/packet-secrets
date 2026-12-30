@@ -6,6 +6,8 @@ Shorts are now scheduled directly in YouTube Studio, 3 per channel per day (neve
 Packet Secrets 30 Dec -> 13 Jan, nba1o1 30 Dec -> 17 Jan, Just One Tiny Fix 30 Dec -> 13 Jan.
 - Do NOT create scheduled Buffer posts for Shorts: they would be a 4th post that day. Do not publish old Buffer drafts:
   almost all of them are already scheduled in Studio (double upload).
+- Until 2027-01-08 Short production is paused (Kutay: usage goes to long videos). Night studio: skip the ahead-buffer step (no new
+  Shorts); spend the run on improving longform/engine scenes (scenes.js, music.py), tested on a finished v2 episode with `prev`.
 - A new Short: render, QA and commit it as usual, then list it under "New Shorts for Studio" below. The Studio session
   uploads it after the current calendar ends.
 - Daily runs: Buffer now looks empty, so do NOT take the target day from Buffer. Target date = the first date after the

@@ -25,5 +25,6 @@ G[44]['card']=dict(k='seq',head='The reply matches the table',hosts=H,msgs=[dict
 G[14]['card'],G[15]['card']=G[14]['card'],G[15]['card']
 G[50]['card'].update(art=None);G[7]['card']['head']='THE PARTS'
 for i in (54,55,56,57,59): A(i,'laptop' if i!=59 else 'shield')
+S['thumb']=dict(kicker='REAL LINUX LAB',title='WHY DO<br>REPLIES<br>GET IN?',size=170,sub='HOME FIREWALL',art='shield')
 S['engine']=2;S['seed']=1
 json.dump(S,open('/tmp/fv2/script.json','w'),ensure_ascii=False,indent=1)

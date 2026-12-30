@@ -36,6 +36,9 @@ player object = {team, num, surname, skin: light|medium|dark (match the real pla
   router shield{bad} lock{open} server laptop phone globe. chapter/title: `player` + `pose` (nba) or `art` (packet).
 - Need something else (a map, a cable, a coach's board)? Draw it: add a scene to SCN or ART in scenes.js, original drawing only.
 
+- thumbnail: `thumb` = {kicker, title (≤ 4 words), sub, size, player + pose + s + y | art}. The words must make one curious, not repeat
+  the video title, and be true.
+
 ### Quality gates — do not send an episode that misses one
 1. `prev` prints VARIETY: pictures ≥ 75 %, no kind three times in a row, no two plain text cards in a row, no OVERFLOW.
 2. The picture shows what the sentence says (shot when he shoots, the ladder when the packet is dropped). No filler art twice in a row.
@@ -49,6 +52,8 @@ player object = {team, num, surname, skin: light|medium|dark (match the real pla
 8. One very good episode beats two average ones. If time is short, finish one channel and say so.
 
 ### Hand-over so it can be uploaded without Kutay
+If video.mp4 is over 95 MB make a copy: `ffmpeg -i video.mp4 -c:v libx264 -crf 21 -preset fast -maxrate 1350k -bufsize 5M -c:a copy
+-movflags +faststart small.mp4` (lower maxrate for videos over 8.5 min) and use that copy.
 Besides SendUserFile, push video.mp4 (< 95 MB) + thumbnail.jpg to the separate branch `upload-tmp` as `<channel>-<slug>.mp4/.jpg`
 (never to main), and write that name in longform/RESERVE.md. The Studio session schedules it.
 
