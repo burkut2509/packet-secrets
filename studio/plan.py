@@ -6,9 +6,13 @@ FIRST={'packet':['2026-12-29-01','2026-12-31-01'],'jotf':['2026-12-30-01'],'nba'
 PIN={('jotf','2026-12-31-01'):('2026-12-31','16:00'),('jotf','2027-01-01-01'):('2027-01-01','16:00'),('jotf','2027-01-02-01'):('2027-01-01','20:15')}
 LAST={('jotf','2026-12-25-03')}
 TAKEN={('jotf','2026-12-30','16:00')}
+# A post counts as posted only if it was sent or uploaded in Studio. Buffer posts with status error/draft/failed
+# (e.g. refused by the daily limit) do NOT count: the Short is still unpublished (fix 2026-12-30, night studio).
+POSTED={'sent','studio'}; NOT_POSTED={'error','failed','draft'}
+def posted(e): return any(p[0] in POSTED and p[0] not in NOT_POSTED for p in e['posts'])
 out=[]
 for c,sl in SLOTS.items():
-    L=[e['id'] for e in I if e['ch']==c and (c,e['id']) not in SKIP and not any(p[0] in('sent','studio') for p in e['posts'])]
+    L=[e['id'] for e in I if e['ch']==c and (c,e['id']) not in SKIP and not posted(e)]
     new=[i for i in L if i>='2026-12-19']; old=[i for i in L if i<'2026-12-19']
     order=[i for i in FIRST[c] if i in L]+[i for i in new+old if i not in FIRST[c] and (c,i) not in PIN and (c,i) not in LAST]+[i for (k,i) in LAST if k==c]
     pins={v:k[1] for k,v in PIN.items() if k[0]==c}

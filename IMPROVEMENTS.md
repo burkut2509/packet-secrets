@@ -10,12 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 studio queue: 3 finished Shorts are in NO queue. Their Buffer posts failed (limit) and studio/plan.py dropped them
-  (its inventory must have counted the failed post as posted): packet 2026-12-28-01 "hotspot" (Buffer 6b2f0934, error 12-28 23:57),
-  office 2026-12-29-01 "reply by EOD" (Buffer 6b2dc7a4, error 12-29 12:41 UTC), nba 2027-01-02-03 "serbest atış" (Buffer 6b307fb7,
-  error 12-28 22:14 UTC). Append them to studio/queue.json at the END of each channel's queue (next free slot of that channel's
-  SLOTS after its last entry; never move an entry that is already `done`), and make plan.py treat a post with status `error` as
-  not posted. Do not touch the Buffer posts. (daily review 2026-12-29)
 - [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
@@ -75,6 +69,16 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-30 (night studio) PRIORITY 1 studio queue: 3 finished Shorts are in NO queue. Their Buffer posts failed (limit) and studio/plan.py dropped them
+  (its inventory must have counted the failed post as posted): packet 2026-12-28-01 "hotspot" (Buffer 6b2f0934, error 12-28 23:57),
+  office 2026-12-29-01 "reply by EOD" (Buffer 6b2dc7a4, error 12-29 12:41 UTC), nba 2027-01-02-03 "serbest atış" (Buffer 6b307fb7,
+  error 12-28 22:14 UTC). Append them to studio/queue.json at the END of each channel's queue (next free slot of that channel's
+  SLOTS after its last entry; never move an entry that is already `done`), and make plan.py treat a post with status `error` as
+  not posted. Do not touch the Buffer posts. (daily review 2026-12-29)
+  DONE: appended to the END of each channel's queue in studio/queue.json (no `done` entry moved): packet 2026-12-28-01 -> 2027-01-14 01:30,
+  jotf 2026-12-29-01 -> 2027-01-13 20:15, nba 2027-01-02-03 -> 2027-01-18 13:00 (title/desc from each spec.json, src "spec"; files exist in pinned
+  commit 75949b3). Buffer confirms all three posts have status `error` (untouched). studio/plan.py now counts only sent/studio posts and
+  ignores error/failed/draft explicitly (posted()). The other Buffer error posts (packet 12-16-01, 12-17-02, nba 12-16-01) were already queued.
 - [x] 2026-12-29 (daily review) watched the new renders packet 2027-01-01, office 2027-01-02, nba 2027-01-05 (11 frames each) and
   fact-checked them: packet 01-01 (single-radio repeater halves throughput; ch 6 = 2437 MHz, 36 = 5180, 149 = 5745; classic Bluetooth
   79 x 1 MHz 2402-2480 MHz, 1600 hops/s, Wi-Fi ch 6 covers 21 of them), nba 01-05 (Petrović 112 pts for Cibona 1985, 60th pick 1986,
