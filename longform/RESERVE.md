@@ -5,11 +5,11 @@ When Kutay uploads one, mark it `uploaded: <date>`.
 
 - 2026-12-29 · nba1o1 · longform/nba/2026-12-29-x-jordan · Michael Jordan: Altı Final, Altı Yüzük | Efsaneler · 7:14 · uploaded: 2026-12-29 (Studio, scheduled 30 Dec)
 - 2026-12-29 · Packet Secrets · longform/packet/2026-12-29-x-firewall · Home Firewall From Scratch: Why Replies Get In (Real Linux Lab) · 8:14 · uploaded: 2026-12-29 (Studio, scheduled 30 Dec)
-- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-jordan-v2 · Jordan, engine v2 (replaces the scheduled one if Kutay agrees) · 7:18 · uploaded: pending (upload-tmp: nba-jordan-v2) — not counted in the reserve
-- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-firewall-v2 · Firewall, engine v2 (same) · 8:14 · uploaded: pending (upload-tmp: packet-firewall-v2) — not counted in the reserve
-- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-x-kobe · Kobe Bryant: 81 Sayı ve Mamba Zihniyeti | Efsaneler · 7:05 · uploaded: no (upload-tmp: nba-kobe)
-- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-x-port-forwarding · Port Forwarding Explained: Reach Your Home Server (Real Linux Lab) · 8:00 · uploaded: no (upload-tmp: packet-port-forwarding)
+- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-jordan-v2 · Jordan, engine v2 (replaces the scheduled one if Kutay agrees) · 7:18 · uploaded: not used (v1 went public 30 Dec) (upload-tmp: nba-jordan-v2) — not counted in the reserve
+- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-firewall-v2 · Firewall, engine v2 (same) · 8:14 · uploaded: not used (v1 went public 30 Dec) (upload-tmp: packet-firewall-v2) — not counted in the reserve
+- 2026-12-30 · nba1o1 · longform/nba/2026-12-30-x-kobe · Kobe Bryant: 81 Sayı ve Mamba Zihniyeti | Efsaneler · 7:05 · uploaded: 2026-12-31 (Studio, 31 Dec 21:00) (upload-tmp: nba-kobe)
+- 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-x-port-forwarding · Port Forwarding Explained: Reach Your Home Server (Real Linux Lab) · 8:00 · uploaded: 2026-12-31 (Studio, 31 Dec 22:00) (upload-tmp: packet-port-forwarding)
 - 2026-12-30 · nba1o1 · longform/nba/2026-12-30-duncan · Tim Duncan: Sessiz Efsane, Beş Yüzük | Efsaneler · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (files sent to Kutay directly; not on upload-tmp)
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-ospf · How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting) · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (files sent to Kutay directly; not on upload-tmp)
-- 2026-12-31 · nba1o1 · longform/nba/2026-12-31-x-96-bulls · 1995-96 Chicago Bulls: 72 Galibiyetlik Takım | Efsaneler · 6:53 · uploaded: no (upload-tmp: nba-96-bulls)
-- 2026-12-31 · Packet Secrets · longform/packet/2026-12-31-x-dns-deep · What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab) · 7:44 · uploaded: no (upload-tmp: packet-dns-deep, small.mp4 85 MB)
+- 2026-12-31 · nba1o1 · longform/nba/2026-12-31-x-96-bulls · 1995-96 Chicago Bulls: 72 Galibiyetlik Takım | Efsaneler · 6:53 · uploaded: 2026-12-31 (Studio, 1 Jan 21:00) (upload-tmp: nba-96-bulls)
+- 2026-12-31 · Packet Secrets · longform/packet/2026-12-31-x-dns-deep · What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab) · 7:44 · uploaded: 2026-12-31 (Studio, 1 Jan 22:00) (upload-tmp: packet-dns-deep, small.mp4 85 MB)
