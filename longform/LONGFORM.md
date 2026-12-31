@@ -53,7 +53,7 @@ player object = {team, num, surname, skin: light|medium|dark (match the real pla
 
 ### Hand-over so it can be uploaded without Kutay
 **EVERY run (the every-2-days one too) MUST push the files to `upload-tmp`; files only sent in a chat cannot be scheduled.**
-**RESCUE FIRST:** while RESERVE.md has a line "files sent to Kutay directly; not on upload-tmp" (30 Dec: duncan, ospf), the next run
+**RESCUE FIRST:** while RESERVE.md has a line "files sent to Kutay directly; not on upload-tmp", the next run
 re-renders those from their script.json (tts → qa → film → thumb, no rewriting), pushes them to upload-tmp and fixes the line. Only
 then make new episodes, if time is left.
 If video.mp4 is over 95 MB make a copy: `ffmpeg -i video.mp4 -c:v libx264 -crf 21 -preset fast -maxrate 1350k -bufsize 5M -c:a copy
