@@ -39,6 +39,9 @@ Before scheduling, compare the 3 new Shorts with the channel's last 9 and change
 - Substance: every Short must teach or deliver something specific (a real fact, a real command output, a real rule
   with an example). No filler, no shock/outrage bait, no fake urgency.
 - Packet Secrets: add a practical "network engineer" angle in every Short (what you'd actually check/do on the job).
+- Long videos and Shorts (daily review 2026-12-31): a channel's long video and its Shorts never share a topic or a closing question within
+  +-1 day (check studio/queue.json): 12-31 had a port-forwarding Short at 20:30 and the port-forwarding long video at 22:00 TR, and
+  01-01 has the "Bulls mu, Warriors mı?" question in both a Short and the Bulls long video.
 - Never give health, finance or legal advice.
 - Call to action: these are YouTube channels — always "subscribe" / "abone ol" (screen and voice), never "follow" /
   "takip et". Office sketches may end with a short spoken or on-screen "subscribe" line after the punchline.

@@ -10,11 +10,17 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
+- [ ] PRIORITY 1 longform engine v2 (night studio works on longform until 01-08, POSTING CURRENT RULE): `term` wraps long lines in the
+  middle of a token, so numbers and words are cut across rows. packet-port-forwarding (on YouTube 12-31 22:00 TR) at ~240 s, conntrack:
+  "dport=808" / "0 src=192.168.1.20", "sport=58706 dpor" / "t=8080"; at ~288 s curl: "Couldn't connec" / "t to server". In term2() in
+  longform/engine/scenes.js: break only at spaces (then at = , / : as a fallback), indent continuation rows, and when a line still does not
+  fit at >= 25 px, use the existing `focus`-style trim ("…" + readable tail) instead of a mid-word break. Test with `prev` on the
+  port-forwarding cards (conntrack, curl) and dns-deep; check that no row starts or ends inside a number.
 - [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
   `count: false` the default (final value at once + a short pulse), keep count-up only with an explicit `count: true` and <= 0.5 s,
-  never in scene 1. Rule added to nba/RUNBOOK.md meanwhile.
+  never in scene 1. Rule added to nba/RUNBOOK.md meanwhile. Must be done before Short production restarts on 2027-01-08.
 - [ ] PRIORITY 3 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
   12-26 and 12-29 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px
   ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
@@ -27,6 +33,11 @@ long-term investments that are specific to it.
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
   Again in all three 2027-01-02 renders (floor ~30-35%; laptop "PAYDAY = HOLIDAY", "BALANCE: $3.12", "PHONE ON CEILING FAN", "LABEL:
   BUILDING" ~40 px - the last two are punchlines). Smallest useful fix still (a) + (b).
+- [ ] studio/plan.py `--check`: flag a long video and a Short of the same channel within +-1 day whose titles share 2+ key words or whose
+  closing questions name the same options. Seen: packet Short "Port Forwarding: Who Can Reach Your Camera?" 12-31 20:30 TR and the long
+  "Port Forwarding Explained" 12-31 22:00 TR (same day, same topic); nba Short "Warriors 73-9" (question "Warriors mı, Bulls mu?")
+  01-01 22:30 TR and the long "1995-96 Chicago Bulls" 01-01 21:00 TR (same question). Report only; never move a `done` entry. Rule added
+  to QUALITY.md meanwhile.
 - [ ] packet + nba long static beats (next after the 3 PRIORITY items) on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
@@ -62,19 +73,25 @@ long-term investments that are specific to it.
   12-30-02 (All-Star 2024 / 2025 / 2026 formats).
 - [ ] nba: period-correct court. Add a `court` option to hide the three-point line (added 1979-80) and a `timer` style "5:00" for
   game/overtime time. 12-17-03 (1951 game) is only a Buffer draft: re-render it before it is used.
-- [ ] jotf queue, before the Studio session uploads the rest (33 jotf Shorts in studio/queue.json have no `done` yet, from 2027-01-02,
+- [ ] jotf queue, before the Studio session uploads the rest (23 jotf Shorts in studio/queue.json still have no `done` (12-31 count), from 2027-01-06,
   10 of them rendered 12-11..12-18, before the moving-hook / desk-opening / same-arc rules of office/RUNBOOK.md): reorder only the
   not-yet-uploaded jotf entries (dates/times stay on the same slots, never touch an entry with `done`) so that no day has two Shorts
   opening on the same picture (e.g. boss + Dev standing on the blue `talk` set) or ending on the same picture. Seen in the uploaded
   part: 2026-12-31 16:00 (PTO, 12-31-01) and 20:15 (6-week change, 12-19-03) both open on boss left + Dev right on `talk`, and
   12-19-03 holds that one frame ~5 s (0.3-4.1 s), the static hook the 12-19 rule forbids. Packet and nba are fully uploaded.
-- [ ] office: 2 new sets (kitchen with fridge/coffee machine, elevator) + poses (running, celebrating, hiding under desk), small and
-  reusable only, and a `badge` text option per character (12-20-01 visitor badge still says DEV). Low priority while JOTF may be
-  replaced (Kutay, 12-09).
-
-Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
+Parked (lower value now): office: 2 new sets (kitchen, elevator), new poses and a per-character `badge` text (12-20-01 visitor badge still says DEV; parked while JOTF may be replaced); all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-31 (daily review) Short production is paused, so it watched what YouTube publishes today/tomorrow and had not been reviewed yet
+  (10 frames each): packet 12-20-03 (ARP), 12-21-02 (Ethernet vs Wi-Fi), 12-21-03 (router "Not secure"); jotf 12-20-01 (visitor badge),
+  12-20-02 (40 tabs); nba 12-21-02 (Lakers adı), 12-21-03 (koç itirazı), 12-22-02 (Warriors 73-9); plus the long videos Kobe and Port
+  Forwarding. Facts re-checked: Kobe 81 vs Toronto 22 Jan 2006, 122-104, 28/46 FG, 18/20 FT, 60 in the 101-96 farewell at 37, traded for
+  Divac; Warriors 73-9, 24-0, Curry 402 threes and unanimous MVP, 3-1 lead lost 3-4; Lakers Minneapolis 1947 / LA 1960, Jazz 1974/1979:
+  nothing wrong. These old renders show the known, already-fixed defects (packet "ON THE JOB" title static ~10 s at 34-45 s in 12-20-03;
+  jotf 12-20-01 static hook ~0-5 s and DEV visitor badge; nba empty "SIRA SENDE" text frames). New: longform `term` mid-word wraps
+  (PRIORITY 1) and two same-day long/Short topic collisions (plan.py item + QUALITY.md rule). Buffer (metrics 12-31 12:53, packet 12-30
+  21:15): no new failed post (the 3 `error` posts are the old 12-28/12-29 ones). Studio-era first-day views are lower than the Buffer era
+  (jotf 76-139 vs 216-543, packet hotspot 31) and long videos have 0-4 views so far: too early, re-check on 01-02.
 - [x] 2026-12-31 (night studio) PRIORITY 1 studio queue: never re-add a Short that is already on YouTube. Last night's PRIORITY 1 fix appended packet
   2026-12-28-01 (hotspot), jotf 2026-12-29-01 (reply by EOD) and nba 2027-01-02-03 (serbest atış) to the end of the queue, but all
   three were ALREADY PUBLISHED on YouTube: Buffer lists them as `sent` posts with via `network` (= uploaded in Studio, not by Buffer)
