@@ -1631,5 +1631,53 @@
   "src": "spec",
   "file": "nba/episodes/2027-01-02-03/video.mp4",
   "note": "Already published on YouTube 2026-12-29 20:00 UTC (Buffer lists it as a network post with this exact description). Do NOT upload again. (daily review 2026-12-30)"
+ },
+ {
+  "ch": "nba",
+  "id": "long-kobe",
+  "date": "2026-12-31",
+  "time": "21:00",
+  "done": "",
+  "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/nba-kobe.mp4",
+  "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/nba-kobe.jpg",
+  "title": "Kobe Bryant: 81 Sayı ve Mamba Zihniyeti | Efsaneler",
+  "desc": "18 sayı gerideyken tek başına 81 sayı: Kobe Bryant'ın kariyerini anlatıyoruz. Liseden doğrudan NBA'e gelen 17 yaşındaki çocuk, çaylakken attığı dört airball, Shaq ile üç şampiyonluk, 2006'daki 81 sayılık gece, 2010 finalinin yedinci maçı ve 60 sayılık veda. Efsaneler serisinin yeni bölümü.\n\nSence Kobe'nin en büyük anı hangisi: 81 sayılık gece mi, 2010 finalinin yedinci maçı mı, yoksa 60 sayılık veda mı? Yorumlara yaz.\n\nBölümler\n0:00 Giriş\n0:25 İTALYA'DAN PHILADELPHIA'YA\n1:10 13. SIRA VE DÖRT KÖTÜ ŞUT\n2:01 SHAQ İLE ÜÇ YÜZÜK\n2:43 81 SAYILIK GECE\n3:54 MVP, YENİLGİ VE RÖVANŞ\n4:52 AŞİL VE VEDA\n5:45 MİRAS\n\nKaynaklar\n- https://www.nba.com/news/kobe-bryant-81-point-game-20th-anniversary\n- https://www.wral.com/kobe-bryant-fast-facts/16855938/\n- https://www.foxsports.com/articles/nba/ap-was-there-kobe-bryant-scores-81-points\n- https://global.espn.com/nba/story/_/id/15202045/kobe-bryant-final-game-flurry-jump-shots-glory\n- https://www.nba.com/lakers/tdikh/1220\n- https://news.yahoo.com/date-lakers-trade-pau-gasol-042814851.html\n- https://www.espn.com/blog/statsinfo/post/_/id/113928/by-the-numbers-10-year-anniversary-of-kobe-bryants-81-point-game\n- https://www.nba.com/news/kobe-bryant-10-things-to-know\n- https://www.fox5ny.com/news/timeline-a-look-at-the-legendary-career-of-kobe-bryant\n- https://www.npr.org/sections/thetwo-way/2016/04/13/474107238/kobe-bryants-life-and-career-by-the-numbers\n- https://www.cbssports.com/nba/news/lakers-kobe-bryant-scores-60-points-makes-nba-history-in-final-game\n- https://www.cbsnews.com/news/lakers-beat-celtics-for-championship-83-79/\n- https://www.nbcnewyork.com/news/lakers-storm-back-from-13-down-to-win-nba-ttitle/1890455/\n- https://www.si.com/nba/lakers/news/lakers-how-four-air-balls-helped-make-kobe-bryant-a-playoff-legend-ee21\n- https://www.nbclosangeles.com/news/sports/Kobe-Bryant-reflects-on-air-balls-against-Utah-Jazz-365539921.html\n- https://www.nba.com/lakers/tdikh/0412\n- https://www.espn.com/blog/los-angeles/lakers/post/_/id/36428/dont-forget-bryants-free-throws\n- https://www.nba.com/news/legendary-moments-shaquille-oneal-trade-lakers-heat\n- https://www.nba.com/news/history-top-moments-lakers-complete-5th-three-peat-in-nba-history\n- https://wtop.com/washington-wizards/2026/03/most-points-game/\n- https://www.npr.org/2026/03/11/g-s1-113255/bam-heats-adebayo-scores-83-points-2nd-only-to-wilt-chamberlain-in-nba-history\n- https://www.nbcnews.com/news/sports/kobe-bryant-posthumously-elected-basketball-hall-fame-n1176761\n- https://www.cbsnews.com/amp/news/naismith-memorial-basketball-hall-of-fame-kobe-bryant-tim-duncan-kevin-garnett-today-2020-04-04\n\nSeslendirme yapay zekâ ile üretildi. Görseller nba1o1 tarafından çizildi; logo, fotoğraf veya maç görüntüsü kullanılmadı.\n\n#nba #kobebryant #lakers #basketbol #efsaneler",
+  "tags": "kobe bryant, kobe bryant 81 sayı, kobe bryant kariyeri, mamba zihniyeti, los angeles lakers, nba efsaneleri, nba belgesel, shaq kobe, 2010 nba finali, kobe bryant son maç 60 sayı, nba türkçe, efsaneler"
+ },
+ {
+  "ch": "packet",
+  "id": "long-port-forwarding",
+  "date": "2026-12-31",
+  "time": "22:00",
+  "done": "",
+  "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/packet-port-forwarding.mp4",
+  "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/packet-port-forwarding.jpg",
+  "title": "Port Forwarding Explained: Reach Your Home Server (Real Linux Lab)",
+  "desc": "Your home server works on Wi-Fi, but your friend gets nothing from outside — why? In a real Linux lab we show why the internet can't reach private addresses, add a port forward (DNAT) and watch it fail again because the router's firewall drops it, fix it, and follow the address rewrite in conntrack, tcpdump and the server log. Then a stranger's scanner finds both forwarded ports in a second — and we lock SSH to one source address. Plus hairpin NAT, carrier-grade NAT and the checklist a network engineer runs when \"port forwarding doesn't work\".\n\nAll terminal output is from a real lab (Linux network namespaces, iptables, conntrack, tcpdump, nc, curl). Internet addresses use documentation ranges (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24); port 22 is a stand-in listener for SSH.\n\nChapters\n0:00 Intro\n0:22 The house\n1:03 Why the outside can't get in\n2:12 The forward rule\n3:44 Watch the rewrite\n5:07 Who else can reach you?\n6:31 What an engineer checks\n\n#networking #portforwarding #nat #iptables #linux #homelab #ccna\n\nNarration is AI-generated (synthetic voice); script, lab and editing by Packet Secrets.",
+  "tags": "port forwarding, port forwarding explained, dnat, nat explained, iptables port forward, home server remote access, hairpin nat, cgnat, carrier grade nat, homelab, ccna, linux networking lab"
+ },
+ {
+  "ch": "nba",
+  "id": "long-96-bulls",
+  "date": "2027-01-01",
+  "time": "21:00",
+  "done": "",
+  "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/nba-96-bulls.mp4",
+  "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/nba-96-bulls.jpg",
+  "title": "1995-96 Chicago Bulls: 72 Galibiyetlik Takım | Efsaneler",
+  "desc": "Bir yıl önce Orlando'ya elenen Bulls, nasıl 72-10'luk bir sezon oynadı? Jordan'ın 45 numarayla dönüşü, Dennis Rodman takası, 41-3'lük başlangıç, Milwaukee'de gelen 70. galibiyet, Seattle'a karşı 3-0'dan 3-2'ye düşen final ve Babalar Günü'nde gelen şampiyonluk. Efsaneler serisinin yeni bölümü.\n\nSizce hangisi daha iyi takım: 72 galibiyetli ve şampiyon olan Bulls mu, 73 galibiyetli Warriors mı? Yorumlara yaz.\n\nBölümler\n0:00 Giriş\n0:33 KIRK BEŞ NUMARA\n1:07 RİSKLİ TAKAS\n1:54 HERKESİN BİR İŞİ VAR\n2:41 YETMİŞ DUVARI\n3:44 RÖVANŞ\n4:51 BABALAR GÜNÜ\n5:46 72'NİN MİRASI\n\nKaynaklar\n- https://www.wikiwand.com/en/1995-96_Chicago_Bulls\n- https://www.nba.com/news/history-season-review-1995-96\n- https://www.nba.com/news/history-top-moments-bulls-win-72-games\n- https://www.spokesman.com/stories/1996/jun/17/invincibull-chicago-wraps-up-title-series/\n- https://www.spokesman.com/stories/1996/apr/17/bulls-set-record-with-70th-chicago-sets-record\n- https://spokesman.com/stories/1995/oct/03/bulls-trade-for-rodman-jordan-pippen-ok-deal-to\n- https://www.cbssports.com/nba/news/dennis-rodman-trade-how-michael-jordans-bulls-dealt-their-backup-center-for-the-nbas-best-rebounder\n- https://www.nba.com/bulls/history/rodman_pippen_110810.html\n- https://www.espn.com/blog/nba/post/_/id/2648/flashback-20-years-ago-today-anderson-forces-mj-back-to-no-23\n- https://www.nba.com/magic/date-magic-history-nick-anderson-steals-ball-michael-jordan-20200507\n- https://en.wikipedia.org/wiki/1995%E2%80%9396_Seattle_SuperSonics_season\n- https://api-hub.nba.com/news/archive-75-gary-payton\n- https://www.cbssports.com/nba/news/michael-jordan-did-have-a-problem-with-the-glove-how-gary-paytons-defense-changed-the-1996-nba-finals\n- https://statmuse.com/nba/ask/michael-jordan-1996-finals-stats-game-6\n- https://archive.seattletimes.com/archive/19960617/2335204/emotions-spill-over-for-jordan-on-fathers-day----bull-recalls-slain-dad-after-victory\n\nSeslendirme yapay zekâ ile üretildi.",
+  "tags": "Chicago Bulls, 1995-96 Bulls, 72-10, Michael Jordan, Scottie Pippen, Dennis Rodman, Phil Jackson, NBA tarihi, NBA Finalleri 1996, Efsaneler, nba1o1, basketbol belgeseli"
+ },
+ {
+  "ch": "packet",
+  "id": "long-dns-deep",
+  "date": "2027-01-01",
+  "time": "22:00",
+  "done": "",
+  "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/packet-dns-deep.mp4",
+  "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/9e2549a6b3e190d682d42668677e38b523c17de2/packet-dns-deep.jpg",
+  "title": "What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)",
+  "desc": "Your laptop asks one server. That server asks the root, the .test TLD server and the authoritative server, and caches the answer. We build a private mini-internet with its own root server (BIND + Unbound in Linux network namespaces), capture one lookup hop by hop, walk the referrals by hand with dig +norecurse, watch the TTL count down, and break it twice: NXDOMAIN vs SERVFAIL.\nAll terminal output is from a real lab.\n\nChapters\n0:00 Intro\n0:30 The cast\n1:28 One question\n2:41 Walk the chain by hand\n3:57 The cache\n4:57 Two ways to fail\n6:32 What an engineer checks\n\nWhich resolver does your home network use: your router, your provider, or a public one? Tell me in the comments.\n\nNarration is AI-generated.",
+  "tags": "dns, how dns works, dns lookup, recursive resolver, root server, authoritative dns, dig command, unbound, bind9, nxdomain vs servfail, dns ttl, linux networking"
  }
 ]
