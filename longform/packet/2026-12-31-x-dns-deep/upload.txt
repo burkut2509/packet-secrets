@@ -1,0 +1,27 @@
+TITLE
+What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)
+
+DESCRIPTION
+Your laptop asks one server. That server asks the root, the .test TLD server and the authoritative server, and caches the answer. We build a private mini-internet with its own root server (BIND + Unbound in Linux network namespaces), capture one lookup hop by hop, walk the referrals by hand with dig +norecurse, watch the TTL count down, and break it twice: NXDOMAIN vs SERVFAIL.
+All terminal output is from a real lab.
+
+Chapters
+0:00 Intro
+0:30 The cast
+1:28 One question
+2:41 Walk the chain by hand
+3:57 The cache
+4:57 Two ways to fail
+6:32 What an engineer checks
+
+Which resolver does your home network use: your router, your provider, or a public one? Tell me in the comments.
+
+Narration is AI-generated.
+
+TAGS
+dns, how dns works, dns lookup, recursive resolver, root server, authoritative dns, dig command, unbound, bind9, nxdomain vs servfail, dns ttl, linux networking
+
+CATEGORY
+28 (Science & Technology)
+
+Altered or synthetic content: yes (AI voice)

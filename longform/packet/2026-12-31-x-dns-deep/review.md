@@ -1,0 +1,8 @@
+# Review — 2026-12-31-x-dns-deep (extra night run, engine v2)
+- Lab: labs/dns_lookup.sh — router ns + laptop, Unbound resolver, BIND root / .test TLD / authoritative ns1, web server, all in network namespaces with documentation ranges; every terminal card is read verbatim from out/ by make_script.py (tabs expanded, long lines only wrapped). Spoken numbers (query times, TTLs, SERVFAIL time, seconds between lookups) are read from out/ by the script, so text and screen cannot drift.
+- Lab fixes: Unbound blocks the reserved .test TLD by default → `local-zone: "test." nodefault`; Unbound's discard-timeout dropped the slow query so the client only saw timeouts → `discard-timeout: 0` to get the real SERVFAIL (said honestly in the video, and the default timeout behaviour is shown first); dig output too tall for 25 px → `+nocmd +noedns +noquestion` (+nostats on referrals), tcpdump `-t`; the command shown is the command run.
+- Real failures shown: NXDOMAIN typo with negative-cache SOA, ns1 down → client timeouts, then SERVFAIL after ~19 s, while the cached www keeps working.
+- prev: compare card heading overflow (AUTHORITATIVE) → "OWNERS"; term font < 25 px on 10 cards → shorter dig flags (above). Final: OVERFLOW none, VARIETY 100 %. Thumbnail title shrunk off the globe.
+- Watch 1 (final render, one frame every 10 s, 0–460 s, 4 contact sheets): scenes match narration (topo hook, ladder with 9 hops, referral pkt, flags compare, cache topo, servfail ladder with drops). Minor: packet labels briefly cover node labels on the topo; no fix needed.
+- Transcript 1:15–2:15, 4:10–5:10, 5:30–6:30: matches the script; speech clear over music (whisper spells "SOA" as "SO a", "ns1" as "an S1").
+- 7:44; video.mp4 105 MB → small.mp4 (85 MB) per the hand-over rule.

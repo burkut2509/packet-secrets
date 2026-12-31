@@ -1,0 +1,12 @@
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 14177
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; ANSWER SECTION:
+www.packetsecrets.test.	300	IN	A	203.0.113.80
+
+;; Query time: 0 msec
+;; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)
+;; WHEN: Thu Dec 31 05:48:38 +03 2026
+;; MSG SIZE  rcvd: 56
+

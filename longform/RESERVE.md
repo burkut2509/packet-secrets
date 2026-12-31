@@ -11,3 +11,5 @@ When Kutay uploads one, mark it `uploaded: <date>`.
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-x-port-forwarding · Port Forwarding Explained: Reach Your Home Server (Real Linux Lab) · 8:00 · uploaded: no (upload-tmp: packet-port-forwarding)
 - 2026-12-30 · nba1o1 · longform/nba/2026-12-30-duncan · Tim Duncan: Sessiz Efsane, Beş Yüzük | Efsaneler · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (files sent to Kutay directly; not on upload-tmp)
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-ospf · How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting) · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: no (files sent to Kutay directly; not on upload-tmp)
+- 2026-12-31 · nba1o1 · longform/nba/2026-12-31-x-96-bulls · 1995-96 Chicago Bulls: 72 Galibiyetlik Takım | Efsaneler · 6:53 · uploaded: no (upload-tmp: nba-96-bulls)
+- 2026-12-31 · Packet Secrets · longform/packet/2026-12-31-x-dns-deep · What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab) · 7:44 · uploaded: no (upload-tmp: packet-dns-deep, small.mp4 85 MB)

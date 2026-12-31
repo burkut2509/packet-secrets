@@ -1,0 +1,1792 @@
+{
+ "channel": "packet",
+ "title": "What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "engine": 2,
+ "seed": 4,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "WHO DID IT<br>ASK?",
+  "size": 160,
+  "sub": "ONE DNS LOOKUP",
+  "art": "globe"
+ },
+ "segments": [
+  {
+   "say": "You type a name, and in a blink your laptop knows where to go. But your laptop asked exactly one machine. So who did that machine ask?",
+   "card": {
+    "k": "topo",
+    "head": "ONE QUESTION, MANY SERVERS",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 200,
+      "y": 180,
+      "label": "your laptop",
+      "sub": "192.0.2.10",
+      "w": 280
+     },
+     {
+      "id": "resolver",
+      "x": 200,
+      "y": 520,
+      "label": "resolver",
+      "sub": "192.0.2.53 · Unbound",
+      "w": 320
+     },
+     {
+      "id": "root",
+      "x": 900,
+      "y": 130,
+      "label": "root server",
+      "sub": "198.51.100.1",
+      "w": 290
+     },
+     {
+      "id": "tld",
+      "x": 900,
+      "y": 370,
+      "label": ".test server",
+      "sub": "198.51.100.2",
+      "w": 290
+     },
+     {
+      "id": "ns1",
+      "x": 900,
+      "y": 610,
+      "label": "ns1 · authoritative",
+      "sub": "198.51.100.3",
+      "w": 330
+     },
+     {
+      "id": "web",
+      "x": 1520,
+      "y": 370,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 290
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "resolver"
+     ],
+     [
+      "resolver",
+      "root"
+     ],
+     [
+      "resolver",
+      "tld"
+     ],
+     [
+      "resolver",
+      "ns1"
+     ],
+     [
+      "laptop",
+      "web"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "resolver",
+      "A?"
+     ],
+     [
+      "resolver",
+      "root",
+      "A?"
+     ],
+     [
+      "resolver",
+      "tld",
+      "A?"
+     ],
+     [
+      "resolver",
+      "ns1",
+      "A?"
+     ],
+     [
+      "ns1",
+      "resolver",
+      "203.0.113.80"
+     ],
+     [
+      "resolver",
+      "laptop",
+      "203.0.113.80"
+     ]
+    ],
+    "hl": [
+     "resolver"
+    ]
+   }
+  },
+  {
+   "say": "Today we build a tiny private internet with its own root server, follow one DNS lookup hop by hop, and then break it twice.",
+   "card": {
+    "k": "title",
+    "kicker": "PACKET SECRETS · LAB",
+    "title": "What really<br>happens in<br>a DNS lookup",
+    "sub": "resolver · root · TLD · authoritative",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Everything on screen comes from a real Linux lab, running BIND and Unbound, the same DNS software used on real networks. No simulator, and no output typed by hand.",
+   "card": {
+    "k": "big",
+    "head": "RULE",
+    "big": "REAL OUTPUT<br>ONLY",
+    "size": 1,
+    "sub": "network namespaces · BIND · Unbound · dig · tcpdump",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Part one: the cast.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "The cast",
+    "art": "server"
+   }
+  },
+  {
+   "say": "Six machines. Your laptop. A recursive resolver, the server that does the searching.",
+   "card": {
+    "k": "topo",
+    "head": "THE LAB",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 200,
+      "y": 180,
+      "label": "your laptop",
+      "sub": "192.0.2.10",
+      "w": 280
+     },
+     {
+      "id": "resolver",
+      "x": 200,
+      "y": 520,
+      "label": "resolver",
+      "sub": "192.0.2.53 · Unbound",
+      "w": 320
+     },
+     {
+      "id": "root",
+      "x": 900,
+      "y": 130,
+      "label": "root server",
+      "sub": "198.51.100.1",
+      "w": 290
+     },
+     {
+      "id": "tld",
+      "x": 900,
+      "y": 370,
+      "label": ".test server",
+      "sub": "198.51.100.2",
+      "w": 290
+     },
+     {
+      "id": "ns1",
+      "x": 900,
+      "y": 610,
+      "label": "ns1 · authoritative",
+      "sub": "198.51.100.3",
+      "w": 330
+     },
+     {
+      "id": "web",
+      "x": 1520,
+      "y": 370,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 290
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "resolver"
+     ],
+     [
+      "resolver",
+      "root"
+     ],
+     [
+      "resolver",
+      "tld"
+     ],
+     [
+      "resolver",
+      "ns1"
+     ],
+     [
+      "laptop",
+      "web"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "resolver",
+      "query"
+     ],
+     [
+      "resolver",
+      "root",
+      "?"
+     ],
+     [
+      "resolver",
+      "tld",
+      "?"
+     ],
+     [
+      "resolver",
+      "ns1",
+      "?"
+     ]
+    ],
+    "hl": [
+     "resolver"
+    ]
+   },
+   "show": "Six machines. Your laptop. A recursive resolver, the server that does the searching."
+  },
+  {
+   "say": "And three servers that each know one slice of the name: the root, the dot test server, and n s one, which holds the actual record. Plus the web server we want to reach.",
+   "card": {
+    "k": "topo",
+    "head": "THE LAB",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 200,
+      "y": 180,
+      "label": "your laptop",
+      "sub": "192.0.2.10",
+      "w": 280
+     },
+     {
+      "id": "resolver",
+      "x": 200,
+      "y": 520,
+      "label": "resolver",
+      "sub": "192.0.2.53 · Unbound",
+      "w": 320
+     },
+     {
+      "id": "root",
+      "x": 900,
+      "y": 130,
+      "label": "root server",
+      "sub": "198.51.100.1",
+      "w": 290
+     },
+     {
+      "id": "tld",
+      "x": 900,
+      "y": 370,
+      "label": ".test server",
+      "sub": "198.51.100.2",
+      "w": 290
+     },
+     {
+      "id": "ns1",
+      "x": 900,
+      "y": 610,
+      "label": "ns1 · authoritative",
+      "sub": "198.51.100.3",
+      "w": 330
+     },
+     {
+      "id": "web",
+      "x": 1520,
+      "y": 370,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 290
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "resolver"
+     ],
+     [
+      "resolver",
+      "root"
+     ],
+     [
+      "resolver",
+      "tld"
+     ],
+     [
+      "resolver",
+      "ns1"
+     ],
+     [
+      "laptop",
+      "web"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "resolver",
+      "query"
+     ],
+     [
+      "resolver",
+      "root",
+      "?"
+     ],
+     [
+      "resolver",
+      "tld",
+      "?"
+     ],
+     [
+      "resolver",
+      "ns1",
+      "?"
+     ]
+    ],
+    "hl": [
+     "resolver"
+    ]
+   },
+   "show": "And three servers that each know one slice of the name: the root, the .test server, and ns1, which holds the actual record. Plus the web server we want to reach."
+  },
+  {
+   "say": "Two very different jobs. The resolver asks questions on your behalf and remembers the answers. Authoritative servers never search: they only answer for their own zone.",
+   "card": {
+    "k": "compare",
+    "head": "TWO KINDS OF DNS SERVER",
+    "a": {
+     "t": "RESOLVER",
+     "lines": [
+      "Asks for you",
+      "Follows referrals",
+      "Caches answers"
+     ]
+    },
+    "b": {
+     "t": "OWNERS",
+     "lines": [
+      "Authoritative",
+      "Answer their zone",
+      "Never search"
+     ]
+    },
+    "art": "server"
+   }
+  },
+  {
+   "say": "Dot test is a top level domain reserved for testing, so nothing here can clash with the real internet.",
+   "card": {
+    "k": "big",
+    "head": "WHY .TEST?",
+    "big": "RESERVED<br>FOR LABS",
+    "size": 1,
+    "sub": ".test is reserved for testing (RFC 2606)",
+    "art": "shield"
+   },
+   "show": ".test is a top-level domain reserved for testing, so nothing here can clash with the real internet."
+  },
+  {
+   "say": "The laptop's whole DNS knowledge is one line: a single nameserver, one nine two dot zero dot two dot fifty three. That's the resolver.",
+   "card": {
+    "k": "term",
+    "cmd": "cat /etc/resolv.conf",
+    "out": [
+     "nameserver 192.0.2.53"
+    ],
+    "prompt": "laptop$",
+    "head": "ALL THE LAPTOP KNOWS",
+    "hl": [
+     "192.0.2.53"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.0.2.10"
+      },
+      {
+       "id": "resolver",
+       "t": "resolver",
+       "s": "192.0.2.53"
+      },
+      {
+       "id": "root",
+       "t": "root server",
+       "s": "198.51.100.1"
+      },
+      {
+       "id": "tld",
+       "t": ".test server",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "ns1",
+       "t": "ns1 (authoritative)",
+       "s": "198.51.100.3"
+      },
+      {
+       "id": "web",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "The laptop's whole DNS knowledge is one line: a single nameserver, 192.0.2.53. That's the resolver."
+  },
+  {
+   "say": "At home that address usually points at your router or your provider. The resolver itself knows even less about our name. It has a single hint: the address of the root server.",
+   "card": {
+    "k": "pkt",
+    "head": "The resolver's starting point",
+    "hl": [
+     1
+    ],
+    "fields": [
+     {
+      "n": "CACHE",
+      "v": [
+       "empty"
+      ],
+      "w": 1
+     },
+     {
+      "n": "ROOT HINT",
+      "v": [
+       "a.root-servers.test",
+       "198.51.100.1"
+      ],
+      "w": 1.6
+     },
+     {
+      "n": "WWW ADDRESS",
+      "v": [
+       "unknown"
+      ],
+      "w": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Part two: one question.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "One question",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Guess first. To find www dot packet secrets dot test from an empty cache, how many servers will the resolver ask?",
+   "card": {
+    "k": "big",
+    "head": "GUESS FIRST",
+    "big": "HOW MANY<br>SERVERS?",
+    "size": 1,
+    "sub": "empty cache · www.packetsecrets.test",
+    "art": "q"
+   },
+   "show": "Guess first. To find www.packetsecrets.test from an empty cache, how many servers will the resolver ask?"
+  },
+  {
+   "say": "The laptop runs dig. Status: no error. The answer: two oh three dot zero dot one thirteen dot eighty, with a time to live of three hundred. Query time: zero milliseconds.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion www.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 14177",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0",
+     "",
+     ";; ANSWER SECTION:",
+     "www.packetsecrets.test. 300     IN      A       203.0.113.80",
+     "",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:48:38 +03 2026",
+     ";; MSG SIZE  rcvd: 56"
+    ],
+    "prompt": "laptop$",
+    "head": "THE FIRST LOOKUP",
+    "hl": [
+     "status: NOERROR",
+     "203.0.113.80",
+     "Query time: 0 msec"
+    ]
+   },
+   "show": "The laptop runs dig. Status: NOERROR. The answer: 203.0.113.80, with a time to live of 300. Query time: 0 ms."
+  },
+  {
+   "say": "Every server here sits on one machine, so even several hops are instant. Watch the packets instead.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion www.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 14177",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0",
+     "",
+     ";; ANSWER SECTION:",
+     "www.packetsecrets.test. 300     IN      A       203.0.113.80",
+     "",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:48:38 +03 2026",
+     ";; MSG SIZE  rcvd: 56"
+    ],
+    "prompt": "laptop$",
+    "head": "THE FIRST LOOKUP",
+    "hl": [
+     "status: NOERROR",
+     "203.0.113.80",
+     "Query time: 0 msec"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Every server here sits on one machine, so even several hops are instant. Watch the packets instead."
+  },
+  {
+   "say": "Now the same lookup, captured on the resolver. One question comes in from the laptop.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -t -i eth0 -l 'udp port 53'",
+    "out": [
+     "IP 192.0.2.10.45341 > 192.0.2.53.53: 14177+ A? www.packetsecrets.test. (40)",
+     "IP 192.0.2.53.19934 > 198.51.100.1.53: 17879% [1au] NS? . (28)",
+     "IP 198.51.100.1.53 > 192.0.2.53.19934: 17879*- 1/0/2 NS a.root-servers.test. (76)",
+     "IP 192.0.2.53.40556 > 198.51.100.1.53: 707% [1au] A? test. (33)",
+     "IP 198.51.100.1.53 > 192.0.2.53.40556: 707- 0/1/2 (74)",
+     "IP 192.0.2.53.38681 > 198.51.100.2.53: 51079% [1au] A? packetsecrets.test. (47)",
+     "IP 198.51.100.2.53 > 192.0.2.53.38681: 51079- 0/1/2 (81)",
+     "IP 192.0.2.53.63088 > 198.51.100.3.53: 21785% [1au] A? www.packetsecrets.test. (51)",
+     "IP 198.51.100.3.53 > 192.0.2.53.63088: 21785*- 1/1/2 A 203.0.113.80 (101)",
+     "IP 192.0.2.53.53 > 192.0.2.10.45341: 14177 1/0/0 A 203.0.113.80 (56)"
+    ],
+    "prompt": "resolver$",
+    "head": "CAPTURE ON THE RESOLVER",
+    "hl": [
+     "198.51.100.1.53",
+     "198.51.100.2.53",
+     "198.51.100.3.53"
+    ]
+   }
+  },
+  {
+   "say": "Then the resolver sends four questions of its own, to three different servers, before it answers.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -t -i eth0 -l 'udp port 53'",
+    "out": [
+     "IP 192.0.2.10.45341 > 192.0.2.53.53: 14177+ A? www.packetsecrets.test. (40)",
+     "IP 192.0.2.53.19934 > 198.51.100.1.53: 17879% [1au] NS? . (28)",
+     "IP 198.51.100.1.53 > 192.0.2.53.19934: 17879*- 1/0/2 NS a.root-servers.test. (76)",
+     "IP 192.0.2.53.40556 > 198.51.100.1.53: 707% [1au] A? test. (33)",
+     "IP 198.51.100.1.53 > 192.0.2.53.40556: 707- 0/1/2 (74)",
+     "IP 192.0.2.53.38681 > 198.51.100.2.53: 51079% [1au] A? packetsecrets.test. (47)",
+     "IP 198.51.100.2.53 > 192.0.2.53.38681: 51079- 0/1/2 (81)",
+     "IP 192.0.2.53.63088 > 198.51.100.3.53: 21785% [1au] A? www.packetsecrets.test. (51)",
+     "IP 198.51.100.3.53 > 192.0.2.53.63088: 21785*- 1/1/2 A 203.0.113.80 (101)",
+     "IP 192.0.2.53.53 > 192.0.2.10.45341: 14177 1/0/0 A 203.0.113.80 (56)"
+    ],
+    "prompt": "resolver$",
+    "head": "CAPTURE ON THE RESOLVER",
+    "hl": [
+     "198.51.100.1.53",
+     "198.51.100.2.53",
+     "198.51.100.3.53"
+    ]
+   },
+   "hold": 1.0
+  },
+  {
+   "say": "Read it as a ladder. First the resolver checks its list of root servers.",
+   "card": {
+    "k": "seq",
+    "head": "One lookup, four hops",
+    "hosts": [
+     {
+      "t": "Laptop",
+      "s": "192.0.2.10"
+     },
+     {
+      "t": "Resolver",
+      "s": "192.0.2.53"
+     },
+     {
+      "t": "Root",
+      "s": ".1"
+     },
+     {
+      "t": ".test",
+      "s": ".2"
+     },
+     {
+      "t": "ns1",
+      "s": ".3"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "A? www…"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "NS? ."
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "A? test."
+     },
+     {
+      "f": 2,
+      "t": 1,
+      "l": "ask 198.51.100.2"
+     },
+     {
+      "f": 1,
+      "t": 3,
+      "l": "A? packetsecrets.test."
+     },
+     {
+      "f": 3,
+      "t": 1,
+      "l": "ask 198.51.100.3"
+     },
+     {
+      "f": 1,
+      "t": 4,
+      "l": "A? www.packetsecrets.test."
+     },
+     {
+      "f": 4,
+      "t": 1,
+      "l": "203.0.113.80",
+      "hl": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "203.0.113.80",
+      "hl": 1
+     }
+    ]
+   },
+   "show": "Read it as a ladder. First the resolver checks its list of root servers."
+  },
+  {
+   "say": "Then it asks the root about dot test, the dot test server about packet secrets dot test, and finally n s one for the full name. Only n s one has the answer.",
+   "card": {
+    "k": "seq",
+    "head": "One lookup, four hops",
+    "hosts": [
+     {
+      "t": "Laptop",
+      "s": "192.0.2.10"
+     },
+     {
+      "t": "Resolver",
+      "s": "192.0.2.53"
+     },
+     {
+      "t": "Root",
+      "s": ".1"
+     },
+     {
+      "t": ".test",
+      "s": ".2"
+     },
+     {
+      "t": "ns1",
+      "s": ".3"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "A? www…"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "NS? ."
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "A? test."
+     },
+     {
+      "f": 2,
+      "t": 1,
+      "l": "ask 198.51.100.2"
+     },
+     {
+      "f": 1,
+      "t": 3,
+      "l": "A? packetsecrets.test."
+     },
+     {
+      "f": 3,
+      "t": 1,
+      "l": "ask 198.51.100.3"
+     },
+     {
+      "f": 1,
+      "t": 4,
+      "l": "A? www.packetsecrets.test."
+     },
+     {
+      "f": 4,
+      "t": 1,
+      "l": "203.0.113.80",
+      "hl": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "203.0.113.80",
+      "hl": 1
+     }
+    ]
+   },
+   "show": "Then it asks the root about .test, the .test server about packetsecrets.test, and finally ns1 for the full name. Only ns1 has the answer."
+  },
+  {
+   "say": "Notice what the root was asked: just test, not the whole name. That's QNAME minimisation.",
+   "card": {
+    "k": "pkt",
+    "head": "Who sees which part of the name",
+    "hl": [
+     2
+    ],
+    "fields": [
+     {
+      "n": "ROOT SAW",
+      "v": [
+       "test."
+      ],
+      "w": 1
+     },
+     {
+      "n": ".TEST SAW",
+      "v": [
+       "packetsecrets.test."
+      ],
+      "w": 1.5
+     },
+     {
+      "n": "NS1 SAW",
+      "v": [
+       "www.packetsecrets.test."
+      ],
+      "w": 1.8
+     }
+    ]
+   },
+   "show": "Notice what the root was asked: just “test”, not the whole name. That's QNAME minimisation."
+  },
+  {
+   "say": "Each server only learns the part of the name it needs, which leaks less about what you browse.",
+   "card": {
+    "k": "pkt",
+    "head": "Who sees which part of the name",
+    "hl": [
+     2
+    ],
+    "fields": [
+     {
+      "n": "ROOT SAW",
+      "v": [
+       "test."
+      ],
+      "w": 1
+     },
+     {
+      "n": ".TEST SAW",
+      "v": [
+       "packetsecrets.test."
+      ],
+      "w": 1.5
+     },
+     {
+      "n": "NS1 SAW",
+      "v": [
+       "www.packetsecrets.test."
+      ],
+      "w": 1.8
+     }
+    ]
+   },
+   "show": "Each server only learns the part of the name it needs, which leaks less about what you browse."
+  },
+  {
+   "say": "Part three: walk the chain by hand.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "Walk the chain<br>by hand",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "We can do the resolver's job ourselves. Ask each server directly with dig, and switch recursion off, so the server answers only from what it knows.",
+   "card": {
+    "k": "big",
+    "head": "THE TRICK",
+    "big": "dig @server<br>+norecurse",
+    "size": 1,
+    "sub": "ask one server, no searching on our behalf",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "The root. Answer section: empty. Instead, the authority section says: test is handled by n s dot nic dot test. And the additional section adds its address, one nine eight dot fifty one dot one hundred dot two.",
+   "card": {
+    "k": "term",
+    "cmd": "dig @198.51.100.1 www.packetsecrets.test +norecurse +nocmd +noedns +noquestion +nostats",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59888",
+     ";; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1",
+     "",
+     ";; AUTHORITY SECTION:",
+     "test.                   86400   IN      NS      ns.nic.test.",
+     "",
+     ";; ADDITIONAL SECTION:",
+     "ns.nic.test.            86400   IN      A       198.51.100.2"
+    ],
+    "prompt": "laptop$",
+    "head": "ASK THE ROOT",
+    "hl": [
+     "ANSWER: 0",
+     "ns.nic.test.",
+     "198.51.100.2"
+    ]
+   },
+   "hold": 1.0,
+   "show": "The root. Answer section: empty. Instead, the authority section says: test is handled by ns.nic.test. And the additional section adds its address, 198.51.100.2."
+  },
+  {
+   "say": "That's a referral: I don't know, ask them. The extra address is called glue.",
+   "card": {
+    "k": "pkt",
+    "head": "A referral",
+    "hl": [
+     1,
+     2
+    ],
+    "fields": [
+     {
+      "n": "ANSWER",
+      "v": [
+       "(empty)"
+      ],
+      "w": 1
+     },
+     {
+      "n": "AUTHORITY",
+      "v": [
+       "test. NS",
+       "ns.nic.test."
+      ],
+      "w": 1.3
+     },
+     {
+      "n": "ADDITIONAL (GLUE)",
+      "v": [
+       "ns.nic.test. A",
+       "198.51.100.2"
+      ],
+      "w": 1.5
+     }
+    ]
+   },
+   "show": "That's a referral: I don't know, ask them. The extra address is called glue."
+  },
+  {
+   "say": "Without it, the resolver would need to look up the dot test server's name before it could ask it anything.",
+   "card": {
+    "k": "pkt",
+    "head": "A referral",
+    "hl": [
+     1,
+     2
+    ],
+    "fields": [
+     {
+      "n": "ANSWER",
+      "v": [
+       "(empty)"
+      ],
+      "w": 1
+     },
+     {
+      "n": "AUTHORITY",
+      "v": [
+       "test. NS",
+       "ns.nic.test."
+      ],
+      "w": 1.3
+     },
+     {
+      "n": "ADDITIONAL (GLUE)",
+      "v": [
+       "ns.nic.test. A",
+       "198.51.100.2"
+      ],
+      "w": 1.5
+     }
+    ]
+   },
+   "show": "Without it, the resolver would need to look up the .test server's name before it could ask it anything."
+  },
+  {
+   "say": "The dot test server does the same one level down: packet secrets dot test lives on n s one, at one nine eight dot fifty one dot one hundred dot three.",
+   "card": {
+    "k": "term",
+    "cmd": "dig @198.51.100.2 www.packetsecrets.test +norecurse +nocmd +noedns +noquestion +nostats",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40865",
+     ";; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1",
+     "",
+     ";; AUTHORITY SECTION:",
+     "packetsecrets.test.     86400   IN      NS      ns1.packetsecrets.test.",
+     "",
+     ";; ADDITIONAL SECTION:",
+     "ns1.packetsecrets.test. 86400   IN      A       198.51.100.3"
+    ],
+    "prompt": "laptop$",
+    "head": "ASK THE .TEST SERVER",
+    "hl": [
+     "ANSWER: 0",
+     "NS      ns1.packetsecrets.test.",
+     "198.51.100.3"
+    ]
+   },
+   "hold": 1.0,
+   "show": "The .test server does the same one level down: packetsecrets.test lives on ns1, at 198.51.100.3."
+  },
+  {
+   "say": "And n s one finally answers: two oh three dot zero dot one thirteen dot eighty. Look at the flags. A A: authoritative answer. This server owns the zone.",
+   "card": {
+    "k": "term",
+    "cmd": "dig @198.51.100.3 www.packetsecrets.test +norecurse +nocmd +noedns +noquestion +nostats",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13044",
+     ";; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 1",
+     "",
+     ";; ANSWER SECTION:",
+     "www.packetsecrets.test. 300     IN      A       203.0.113.80",
+     "",
+     ";; AUTHORITY SECTION:",
+     "packetsecrets.test.     300     IN      NS      ns1.packetsecrets.test.",
+     "",
+     ";; ADDITIONAL SECTION:",
+     "ns1.packetsecrets.test. 300     IN      A       198.51.100.3"
+    ],
+    "prompt": "laptop$",
+    "head": "ASK NS1",
+    "hl": [
+     "flags: qr aa;",
+     "203.0.113.80"
+    ]
+   },
+   "hold": 1.0,
+   "show": "And ns1 finally answers: 203.0.113.80. Look at the flags. aa: authoritative answer. This server owns the zone."
+  },
+  {
+   "say": "Compare that with the answer the laptop got from the resolver: flags r d and r a, recursion desired and recursion available, but no A A. The resolver is passing on someone else's answer.",
+   "card": {
+    "k": "compare",
+    "head": "READ THE FLAGS",
+    "a": {
+     "t": "FROM THE RESOLVER",
+     "lines": [
+      "qr rd ra",
+      "recursion done for you",
+      "no aa: second-hand"
+     ]
+    },
+    "b": {
+     "t": "FROM NS1",
+     "lines": [
+      "qr aa",
+      "authoritative answer",
+      "straight from the owner"
+     ]
+    },
+    "art": "shield"
+   },
+   "show": "Compare that with the answer the laptop got from the resolver: flags rd and ra, recursion desired and available, but no aa. The resolver is passing on someone else's answer."
+  },
+  {
+   "say": "Part four: the cache.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "The cache",
+    "art": "server"
+   }
+  },
+  {
+   "say": "Now we ask the exact same question again. Predict: how many packets leave the resolver this time?",
+   "card": {
+    "k": "big",
+    "head": "PREDICT",
+    "big": "SAME QUESTION,<br>AGAIN",
+    "size": 1,
+    "sub": "how many packets leave the resolver?",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Same answer. And look at the number before I N: two ninety two. The first answer said three hundred. Eight seconds have passed.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion www.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56642",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0",
+     "",
+     ";; ANSWER SECTION:",
+     "www.packetsecrets.test. 292     IN      A       203.0.113.80",
+     "",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:48:46 +03 2026",
+     ";; MSG SIZE  rcvd: 56"
+    ],
+    "prompt": "laptop$",
+    "head": "THE SECOND LOOKUP",
+    "hl": [
+     "Query time: 0 msec",
+     "292"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Same answer. And look at the number before IN: 292. The first answer said 300. Eight seconds have passed."
+  },
+  {
+   "say": "The capture on the resolver: one question in, one answer out. Two packets instead of ten. Nothing goes to the root, the dot test server or n s one.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -t -i eth0 -l 'udp port 53'",
+    "out": [
+     "IP 192.0.2.10.51001 > 192.0.2.53.53: 49382+ [1au] A? www.packetsecrets.test. (63)",
+     "IP 192.0.2.53.53 > 192.0.2.10.51001: 49382 1/0/1 A 203.0.113.80 (67)"
+    ],
+    "prompt": "resolver$",
+    "head": "CAPTURE: SECOND LOOKUP",
+    "hl": [
+     "192.0.2.10",
+     "203.0.113.80"
+    ]
+   },
+   "hold": 1.0,
+   "show": "The capture on the resolver: one question in, one answer out. Two packets instead of ten. Nothing goes to the root, the .test server or ns1."
+  },
+  {
+   "say": "That number is the TTL, time to live, in seconds. The zone owner set three hundred. The resolver keeps the answer and counts down. At zero, it has to ask again.",
+   "card": {
+    "k": "topo",
+    "head": "ANSWERED FROM CACHE",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 200,
+      "y": 180,
+      "label": "your laptop",
+      "sub": "192.0.2.10",
+      "w": 280
+     },
+     {
+      "id": "resolver",
+      "x": 200,
+      "y": 520,
+      "label": "resolver",
+      "sub": "192.0.2.53 · Unbound",
+      "w": 320
+     },
+     {
+      "id": "root",
+      "x": 900,
+      "y": 130,
+      "label": "root server",
+      "sub": "198.51.100.1",
+      "w": 290
+     },
+     {
+      "id": "tld",
+      "x": 900,
+      "y": 370,
+      "label": ".test server",
+      "sub": "198.51.100.2",
+      "w": 290
+     },
+     {
+      "id": "ns1",
+      "x": 900,
+      "y": 610,
+      "label": "ns1 · authoritative",
+      "sub": "198.51.100.3",
+      "w": 330
+     },
+     {
+      "id": "web",
+      "x": 1520,
+      "y": 370,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 290
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "resolver"
+     ],
+     [
+      "resolver",
+      "root"
+     ],
+     [
+      "resolver",
+      "tld"
+     ],
+     [
+      "resolver",
+      "ns1"
+     ],
+     [
+      "laptop",
+      "web"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "resolver",
+      "A?"
+     ],
+     [
+      "resolver",
+      "laptop",
+      "TTL 292"
+     ]
+    ],
+    "hl": [
+     "resolver"
+    ]
+   }
+  },
+  {
+   "say": "One more ask a moment later, answer only: two ninety one. Still counting.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +noall +answer www.packetsecrets.test",
+    "out": [
+     "www.packetsecrets.test. 291     IN      A       203.0.113.80"
+    ],
+    "prompt": "laptop$",
+    "head": "THE COUNTDOWN",
+    "hl": [
+     "291"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.0.2.10"
+      },
+      {
+       "id": "resolver",
+       "t": "resolver",
+       "s": "192.0.2.53"
+      },
+      {
+       "id": "root",
+       "t": "root server",
+       "s": "198.51.100.1"
+      },
+      {
+       "id": "tld",
+       "t": ".test server",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "ns1",
+       "t": "ns1 (authoritative)",
+       "s": "198.51.100.3"
+      },
+      {
+       "id": "web",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "One more ask a moment later, answer only: 291. Still counting."
+  },
+  {
+   "say": "This is why a changed DNS record doesn't show up everywhere at once.",
+   "card": {
+    "k": "big",
+    "head": "ON THE JOB",
+    "big": "LOWER THE TTL<br>BEFORE A MOVE",
+    "size": 1,
+    "sub": "old answers live until their TTL expires",
+    "art": "server"
+   }
+  },
+  {
+   "say": "Every resolver keeps the old answer until its TTL runs out. Engineers lower the TTL days before they move a server.",
+   "card": {
+    "k": "big",
+    "head": "ON THE JOB",
+    "big": "LOWER THE TTL<br>BEFORE A MOVE",
+    "size": 1,
+    "sub": "old answers live until their TTL expires",
+    "art": "server"
+   }
+  },
+  {
+   "say": "Part five: two ways to fail.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "Two ways<br>to fail",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "First, a typo: four Ws. Status: N X domain. The name does not exist, and n s one says so with authority.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion wwww.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 17633",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0",
+     "",
+     ";; AUTHORITY SECTION:",
+     "packetsecrets.test.     60      IN      SOA     ns1.packetsecrets.test. admin.pa",
+     "cketsecrets.test. 1 3600 600 86400 60",
+     "",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:48:50 +03 2026",
+     ";; MSG SIZE  rcvd: 87"
+    ],
+    "prompt": "laptop$",
+    "head": "A TYPO",
+    "hl": [
+     "status: NXDOMAIN",
+     "SOA"
+    ]
+   },
+   "show": "First, a typo: four Ws. Status: NXDOMAIN. The name does not exist, and ns1 says so with authority."
+  },
+  {
+   "say": "The S O A record at the bottom tells resolvers to remember that no for sixty seconds.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion wwww.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 17633",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0",
+     "",
+     ";; AUTHORITY SECTION:",
+     "packetsecrets.test.     60      IN      SOA     ns1.packetsecrets.test. admin.pa",
+     "cketsecrets.test. 1 3600 600 86400 60",
+     "",
+     ";; Query time: 0 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:48:50 +03 2026",
+     ";; MSG SIZE  rcvd: 87"
+    ],
+    "prompt": "laptop$",
+    "head": "A TYPO",
+    "hl": [
+     "status: NXDOMAIN",
+     "SOA"
+    ]
+   },
+   "hold": 1.0,
+   "show": "The SOA record at the bottom tells resolvers to remember that “no” for 60 seconds."
+  },
+  {
+   "say": "Now something worse. We stop the DNS server on n s one. Then we ask for shop dot packet secrets dot test, a name nobody has asked for yet. What does the laptop see?",
+   "card": {
+    "k": "big",
+    "head": "BREAK IT",
+    "big": "NS1 IS<br>DOWN",
+    "size": 1,
+    "sub": "then ask for shop.packetsecrets.test",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   },
+   "show": "Now something worse. We stop the DNS server on ns1. Then we ask for shop.packetsecrets.test, a name nobody has asked for yet. What does the laptop see?"
+  },
+  {
+   "say": "No answer at all. dig tries three times, five seconds each, then gives up: no servers could be reached. That's misleading. The resolver is fine. It's still waiting on n s one.",
+   "card": {
+    "k": "term",
+    "cmd": "dig shop.packetsecrets.test",
+    "out": [
+     ";; communications error to 192.0.2.53#53: timed out",
+     ";; communications error to 192.0.2.53#53: timed out",
+     ";; communications error to 192.0.2.53#53: timed out",
+     "",
+     "; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> shop.packetsecrets.test",
+     ";; global options: +cmd",
+     ";; no servers could be reached"
+    ],
+    "prompt": "laptop$",
+    "head": "THE LAPTOP WAITS",
+    "hl": [
+     "timed out",
+     "no servers could be reached"
+    ]
+   },
+   "hold": 1.0,
+   "show": "No answer at all. dig tries three times, five seconds each, then gives up: no servers could be reached. That's misleading. The resolver is fine. It's still waiting on ns1."
+  },
+  {
+   "say": "Give it more patience, one try with a sixty second timeout, and the real verdict arrives after nineteen seconds: SERVFAIL. Server failure.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +nocmd +noedns +noquestion +tries=1 +timeout=60 shop.packetsecrets.test",
+    "out": [
+     ";; Got answer:",
+     ";; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 14553",
+     ";; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0",
+     "",
+     ";; Query time: 19124 msec",
+     ";; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)",
+     ";; WHEN: Thu Dec 31 05:49:25 +03 2026",
+     ";; MSG SIZE  rcvd: 41"
+    ],
+    "prompt": "laptop$",
+    "head": "THE REAL VERDICT",
+    "hl": [
+     "status: SERVFAIL",
+     "Query time: 19124 msec"
+    ]
+   },
+   "hold": 1.0,
+   "show": "Give it more patience, one try with a 60-second timeout, and the real verdict arrives after 19 seconds: SERVFAIL. Server failure."
+  },
+  {
+   "say": "One honest note: we set Unbound's discard timeout to zero so it sends that SERVFAIL.",
+   "card": {
+    "k": "big",
+    "head": "LAB SETTING",
+    "big": "discard-timeout: 0",
+    "size": 1,
+    "sub": "default Unbound drops slow queries instead of answering",
+    "art": "server"
+   }
+  },
+  {
+   "say": "With the default, it silently drops a client query that takes this long, and you only ever see the timeout.",
+   "card": {
+    "k": "big",
+    "head": "LAB SETTING",
+    "big": "discard-timeout: 0",
+    "size": 1,
+    "sub": "default Unbound drops slow queries instead of answering",
+    "art": "server"
+   }
+  },
+  {
+   "say": "On the wire, the resolver keeps retrying n s one and gets nothing back. In the end it gives up and tells the laptop it failed.",
+   "card": {
+    "k": "seq",
+    "head": "The authoritative server is down",
+    "hosts": [
+     {
+      "t": "Laptop",
+      "s": "192.0.2.10"
+     },
+     {
+      "t": "Resolver",
+      "s": "192.0.2.53"
+     },
+     {
+      "t": "Root",
+      "s": ".1"
+     },
+     {
+      "t": ".test",
+      "s": ".2"
+     },
+     {
+      "t": "ns1",
+      "s": ".3"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "A? shop…"
+     },
+     {
+      "f": 1,
+      "t": 4,
+      "l": "A? shop…",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 4,
+      "l": "retry",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 4,
+      "l": "retry",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "SERVFAIL",
+      "hl": 1
+     }
+    ]
+   },
+   "show": "On the wire, the resolver keeps retrying ns1 and gets nothing back. In the end it gives up and tells the laptop it failed."
+  },
+  {
+   "say": "But www still works. Answer from the cache, TTL two fifty three. As long as the countdown runs, the cache hides the outage.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +noall +answer www.packetsecrets.test",
+    "out": [
+     "www.packetsecrets.test. 253     IN      A       203.0.113.80"
+    ],
+    "prompt": "laptop$",
+    "head": "WWW STILL WORKS",
+    "hl": [
+     "253",
+     "203.0.113.80"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.0.2.10"
+      },
+      {
+       "id": "resolver",
+       "t": "resolver",
+       "s": "192.0.2.53"
+      },
+      {
+       "id": "root",
+       "t": "root server",
+       "s": "198.51.100.1"
+      },
+      {
+       "id": "tld",
+       "t": ".test server",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "ns1",
+       "t": "ns1 (authoritative)",
+       "s": "198.51.100.3"
+      },
+      {
+       "id": "web",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "But www still works. Answer from the cache, TTL 253. As long as the countdown runs, the cache hides the outage."
+  },
+  {
+   "say": "Remember the difference. N X domain is a clear answer: that name does not exist. SERVFAIL means nobody could give an answer. One is a typo, the other is a broken server.",
+   "card": {
+    "k": "compare",
+    "head": "NXDOMAIN VS SERVFAIL",
+    "a": {
+     "t": "NXDOMAIN",
+     "lines": [
+      "A real answer",
+      "The name does not exist",
+      "Check the spelling"
+     ]
+    },
+    "b": {
+     "t": "SERVFAIL",
+     "lines": [
+      "No answer possible",
+      "A server is down or broken",
+      "Check the authoritative servers"
+     ]
+    },
+    "art": "shield"
+   },
+   "show": "Remember the difference. NXDOMAIN is a clear answer: that name does not exist. SERVFAIL means nobody could give an answer. One is a typo, the other is a broken server."
+  },
+  {
+   "say": "Part six: what a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "What an engineer<br>checks",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "With a name that resolves, everything else just works. The laptop fetches the page from two oh three dot zero dot one thirteen dot eighty.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -sS -m 3 http://www.packetsecrets.test/",
+    "out": [
+     "Welcome to packetsecrets.test (203.0.113.80)"
+    ],
+    "prompt": "laptop$",
+    "head": "THE NAME DOES ITS JOB",
+    "hl": [
+     "203.0.113.80"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.0.2.10"
+      },
+      {
+       "id": "resolver",
+       "t": "resolver",
+       "s": "192.0.2.53"
+      },
+      {
+       "id": "root",
+       "t": "root server",
+       "s": "198.51.100.1"
+      },
+      {
+       "id": "tld",
+       "t": ".test server",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "ns1",
+       "t": "ns1 (authoritative)",
+       "s": "198.51.100.3"
+      },
+      {
+       "id": "web",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "With a name that resolves, everything else just works. The laptop fetches the page from 203.0.113.80."
+  },
+  {
+   "say": "For quick checks, dig plus short prints only the address.",
+   "card": {
+    "k": "term",
+    "cmd": "dig +short www.packetsecrets.test",
+    "out": [
+     "203.0.113.80"
+    ],
+    "prompt": "laptop$",
+    "head": "QUICK CHECK",
+    "hl": [
+     "203.0.113.80"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.0.2.10"
+      },
+      {
+       "id": "resolver",
+       "t": "resolver",
+       "s": "192.0.2.53"
+      },
+      {
+       "id": "root",
+       "t": "root server",
+       "s": "198.51.100.1"
+      },
+      {
+       "id": "tld",
+       "t": ".test server",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "ns1",
+       "t": "ns1 (authoritative)",
+       "s": "198.51.100.3"
+      },
+      {
+       "id": "web",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 1.0,
+   "show": "For quick checks, dig +short prints only the address."
+  },
+  {
+   "say": "When a name fails, an engineer splits the problem in two. Which resolver am I using, and what does it say?",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "Which resolver? (resolv.conf, SERVER line)",
+     "Status: NOERROR, NXDOMAIN or SERVFAIL?",
+     "Ask the authoritative server: +norecurse, aa",
+     "Different answers? Compare the TTLs"
+    ],
+    "art": "laptop"
+   },
+   "show": "When a name fails, an engineer splits the problem in two. Which resolver am I using, and what does it say?"
+  },
+  {
+   "say": "Then ask the authoritative server directly with plus no recurse, and look for the A A flag. If the two disagree, it's a cache, so compare the TTLs.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "Which resolver? (resolv.conf, SERVER line)",
+     "Status: NOERROR, NXDOMAIN or SERVFAIL?",
+     "Ask the authoritative server: +norecurse, aa",
+     "Different answers? Compare the TTLs"
+    ],
+    "art": "laptop"
+   },
+   "show": "Then ask the authoritative server directly with +norecurse, and look for the aa flag. If the two disagree, it's a cache, so compare the TTLs."
+  },
+  {
+   "say": "The recap. Your laptop asks one resolver.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Laptop → one resolver",
+     "Root → TLD → authoritative (referrals + glue)",
+     "Cache for the TTL",
+     "NXDOMAIN ≠ SERVFAIL"
+    ],
+    "art": "globe"
+   },
+   "show": "The recap. Your laptop asks one resolver."
+  },
+  {
+   "say": "The resolver follows referrals from the root, to the top level domain, to the authoritative server, and caches the answer for its TTL.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Laptop → one resolver",
+     "Root → TLD → authoritative (referrals + glue)",
+     "Cache for the TTL",
+     "NXDOMAIN ≠ SERVFAIL"
+    ],
+    "art": "globe"
+   },
+   "show": "The resolver follows referrals from the root, to the top-level domain, to the authoritative server, and caches the answer for its TTL."
+  },
+  {
+   "say": "N X domain means no such name. SERVFAIL means something in the chain is broken.",
+   "card": {
+    "k": "bullets",
+    "head": "RECAP",
+    "items": [
+     "Laptop → one resolver",
+     "Root → TLD → authoritative (referrals + glue)",
+     "Cache for the TTL",
+     "NXDOMAIN ≠ SERVFAIL"
+    ],
+    "art": "globe"
+   },
+   "show": "NXDOMAIN means no such name. SERVFAIL means something in the chain is broken."
+  },
+  {
+   "say": "Which resolver does your home network use: your router, your provider, or a public one? Run cat on resolv dot conf, or check your router, and tell me in the comments.",
+   "card": {
+    "k": "big",
+    "head": "YOUR TURN",
+    "big": "WHO IS YOUR<br>RESOLVER?",
+    "size": 1,
+    "sub": "tell me in the comments",
+    "art": "router"
+   },
+   "show": "Which resolver does your home network use: your router, your provider, or a public one? Check /etc/resolv.conf or your router, and tell me in the comments."
+  },
+  {
+   "say": "And subscribe to Packet Secrets for a new real lab every couple of days.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "sub": "a new real lab every couple of days",
+    "art": "globe"
+   }
+  }
+ ]
+}

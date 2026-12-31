@@ -48,14 +48,13 @@
    "date": "2026-12-30",
    "title": "Tim Duncan: Sessiz Efsane, Beş Yüzük",
    "task": "every-2-days long-form run"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "96-bulls",
-   "title": "1995-96 Chicago Bulls: 72 galibiyetlik takım",
    "date": "2026-12-31",
+   "title": "1995-96 Chicago Bulls: 72 Galibiyetlik Takım",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

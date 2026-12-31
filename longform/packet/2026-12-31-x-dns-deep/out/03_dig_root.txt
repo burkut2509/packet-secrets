@@ -1,0 +1,10 @@
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59888
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; AUTHORITY SECTION:
+test.			86400	IN	NS	ns.nic.test.
+
+;; ADDITIONAL SECTION:
+ns.nic.test.		86400	IN	A	198.51.100.2
+

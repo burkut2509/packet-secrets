@@ -42,14 +42,13 @@
    "date": "2026-12-30",
    "title": "How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)",
    "task": "every-2-days long-form run"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "dns-deep",
-   "title": "What really happens in a DNS lookup: recursive resolver, root, TLD, authoritative",
    "date": "2026-12-31",
+   "title": "What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

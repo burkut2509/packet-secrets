@@ -1,0 +1,12 @@
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 17633
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
+
+;; AUTHORITY SECTION:
+packetsecrets.test.	60	IN	SOA	ns1.packetsecrets.test. admin.packetsecrets.test. 1 3600 600 86400 60
+
+;; Query time: 0 msec
+;; SERVER: 192.0.2.53#53(192.0.2.53) (UDP)
+;; WHEN: Thu Dec 31 05:48:50 +03 2026
+;; MSG SIZE  rcvd: 87
+

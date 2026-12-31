@@ -1,0 +1,13 @@
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13044
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 1
+
+;; ANSWER SECTION:
+www.packetsecrets.test.	300	IN	A	203.0.113.80
+
+;; AUTHORITY SECTION:
+packetsecrets.test.	300	IN	NS	ns1.packetsecrets.test.
+
+;; ADDITIONAL SECTION:
+ns1.packetsecrets.test.	300	IN	A	198.51.100.3
+

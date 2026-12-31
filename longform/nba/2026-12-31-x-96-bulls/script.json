@@ -1,0 +1,1674 @@
+{
+ "channel": "nba",
+ "title": "1995-96 Chicago Bulls: 72 Galibiyetlik Takım",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "engine": 2,
+ "seed": 5,
+ "thumb": {
+  "kicker": "1995-96 BULLS",
+  "title": "BİR YIL<br>ÖNCE<br>ELENDİLER",
+  "size": 170,
+  "sub": "SONRA 72-10",
+  "player": {
+   "team": "CHI",
+   "num": "23",
+   "surname": "JORDAN",
+   "skin": "dark",
+   "bald": true
+  },
+  "pose": "shoot",
+  "y": 760,
+  "s": 1.95
+ },
+ "sources": [
+  "https://www.wikiwand.com/en/1995-96_Chicago_Bulls",
+  "https://www.nba.com/news/history-season-review-1995-96",
+  "https://www.nba.com/news/history-top-moments-bulls-win-72-games",
+  "https://www.spokesman.com/stories/1996/jun/17/invincibull-chicago-wraps-up-title-series/",
+  "https://www.spokesman.com/stories/1996/apr/17/bulls-set-record-with-70th-chicago-sets-record",
+  "https://spokesman.com/stories/1995/oct/03/bulls-trade-for-rodman-jordan-pippen-ok-deal-to",
+  "https://www.cbssports.com/nba/news/dennis-rodman-trade-how-michael-jordans-bulls-dealt-their-backup-center-for-the-nbas-best-rebounder",
+  "https://www.nba.com/bulls/history/rodman_pippen_110810.html",
+  "https://www.espn.com/blog/nba/post/_/id/2648/flashback-20-years-ago-today-anderson-forces-mj-back-to-no-23",
+  "https://www.nba.com/magic/date-magic-history-nick-anderson-steals-ball-michael-jordan-20200507",
+  "https://en.wikipedia.org/wiki/1995%E2%80%9396_Seattle_SuperSonics_season",
+  "https://api-hub.nba.com/news/archive-75-gary-payton",
+  "https://www.cbssports.com/nba/news/michael-jordan-did-have-a-problem-with-the-glove-how-gary-paytons-defense-changed-the-1996-nba-finals",
+  "https://statmuse.com/nba/ask/michael-jordan-1996-finals-stats-game-6",
+  "https://archive.seattletimes.com/archive/19960617/2335204/emotions-spill-over-for-jordan-on-fathers-day----bull-recalls-slain-dad-after-victory"
+ ],
+ "segments": [
+  {
+   "say": "7 Mayıs 1995, Orlando. Pleyof maçının son saniyeleri. Chicago bir sayı önde ve top Michael Jordan'da.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "45",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "ORL",
+     "skin": "dark"
+    },
+    "head": "7 MAYIS 1995 · ORLANDO",
+    "big": "BULLS<br>1 SAYI ÖNDE",
+    "size": 120
+   }
+  },
+  {
+   "say": "Arkadan Nick Anderson geliyor ve topu Jordan'ın elinden çalıyor. Birkaç saniye sonra Horace Grant smaç basıyor ve maçı Magic alıyor.",
+   "card": {
+    "k": "dunk",
+    "head": "SON SANİYELER",
+    "big": "TOP<br>ÇALINDI",
+    "player": {
+     "team": "ORL",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Magic seriyi altı maçta, Chicago'da bitiriyor. Bulls, ikinci turda eleniyor.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "1995 · DOĞU YARI FİNALİ",
+    "big": "MAGIC 4-2",
+    "size": 150,
+    "player": {
+     "team": "CHI",
+     "num": "45",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Bir yıl sonra aynı takım, normal sezon ve pleyofla birlikte 87 maç kazanacak, sadece 13 maç kaybedecekti.",
+   "card": {
+    "k": "bars",
+    "head": "BİR YIL SONRA · 1995-96 BULLS",
+    "items": [
+     {
+      "v": 87,
+      "l": "galibiyet",
+      "hl": true
+     },
+     {
+      "v": 13,
+      "l": "mağlubiyet"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Peki bir yıl önce elenen bu takım, nasıl oldu da NBA tarihine geçen bir sezon oynadı?",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "1995-96<br>CHICAGO<br>BULLS",
+    "sub": "72 galibiyetlik takım",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Birinci bölüm: Kırk beş numara.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "KIRK BEŞ<br>NUMARA",
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "JORDAN",
+     "num": "45"
+    }
+   }
+  },
+  {
+   "say": "Jordan, Mart bin dokuz yüz doksan beşte, on sekiz aylık aradan ve kısa bir beyzbol denemesinden sonra basketbola döndü.",
+   "card": {
+    "k": "walk",
+    "head": "MART 1995",
+    "big": "DÖNÜŞ",
+    "size": 170,
+    "sub": "18 aylık aradan sonra",
+    "player": {
+     "team": "CHI",
+     "num": "45",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Jordan, Mart 1995'te, 18 aylık aradan ve kısa bir beyzbol denemesinden sonra basketbola döndü."
+  },
+  {
+   "say": "Ama sırtında artık yirmi üç değil, kırk beş numara vardı.",
+   "card": {
+    "k": "big",
+    "head": "YENİ NUMARA",
+    "big": "23 DEĞİL<br>45",
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "JORDAN",
+     "num": "45"
+    }
+   },
+   "show": "Ama sırtında artık 23 değil, 45 numara vardı."
+  },
+  {
+   "say": "Orlando serisinin ikinci maçında eski numarasına, yirmi üçe geri döndü. Ama numara değişse de sonuç değişmedi.",
+   "card": {
+    "k": "duel",
+    "head": "1995 · ORLANDO SERİSİ",
+    "big": "YİNE 23",
+    "size": 150,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "ORL",
+     "skin": "dark"
+    }
+   },
+   "show": "Orlando serisinin ikinci maçında eski numarasına, 23'e geri döndü. Ama numara değişse de sonuç değişmedi."
+  },
+  {
+   "say": "Bu seri bir şeyi açıkça gösterdi: Jordan geri dönmüştü, ama kadroda hâlâ bir eksik vardı.",
+   "card": {
+    "k": "duel",
+    "head": "ORLANDO 4-2",
+    "big": "BİR EKSİK",
+    "size": 140,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "ORL",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Seri bittiğinde Bulls'un önünde zor bir soru vardı: Bu kadro, şampiyonluk için yeterli miydi?",
+   "card": {
+    "k": "bench",
+    "head": "1995 YAZI",
+    "big": "EKSİK<br>PARÇA",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Cevap, ribaunt alacak, pota altında sert oynayacak bir uzundu. Ve Bulls bunun için büyük bir risk aldı.",
+   "card": {
+    "k": "big",
+    "head": "ARANAN",
+    "big": "RİBAUNTÇU",
+    "sub": "sert oynayan bir uzun",
+    "art": "q"
+   }
+  },
+  {
+   "say": "İkinci bölüm: Riskli takas.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "RİSKLİ<br>TAKAS",
+    "player": {
+     "team": "SAS",
+     "num": "10",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531"
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "İki Ekim bin dokuz yüz doksan beş. Bulls, San Antonio Spurs'ten Dennis Rodman'ı alıyor.",
+   "card": {
+    "k": "route",
+    "head": "2 EKİM 1995 · TAKAS",
+    "stops": [
+     {
+      "x": 760,
+      "y": 640,
+      "t": "SAN ANTONIO",
+      "s": "Spurs"
+     },
+     {
+      "x": 1260,
+      "y": 420,
+      "t": "CHICAGO",
+      "s": "Bulls"
+     }
+    ]
+   },
+   "show": "2 Ekim 1995. Bulls, San Antonio Spurs'ten Dennis Rodman'ı alıyor."
+  },
+  {
+   "say": "Karşılığında Spurs'e giden oyuncu, yedek pivot Will Perdue'ydu.",
+   "card": {
+    "k": "duel",
+    "head": "TAKAS",
+    "big": "RODMAN<br>↔ PERDUE",
+    "size": 110,
+    "a": {
+     "team": "SAS",
+     "num": "10",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531"
+    },
+    "b": {
+     "team": "CHI",
+     "skin": "light",
+     "surname": "PERDUE"
+    }
+   }
+  },
+  {
+   "say": "Rodman otuz dört yaşındaydı ve son dört sezonun hepsinde ligin ribaunt lideri olmuştu.",
+   "card": {
+    "k": "big",
+    "head": "ÜST ÜSTE 4 SEZON",
+    "big": "RİBAUNT<br>LİDERİ",
+    "sub": "34 yaşında",
+    "art": {
+     "k": "medal",
+     "t": "4",
+     "c": "#C8102E"
+    }
+   },
+   "show": "Rodman 34 yaşındaydı ve son dört sezonun hepsinde ligin ribaunt lideri olmuştu."
+  },
+  {
+   "say": "Üstelik yılın savunma oyuncusu ödülünü daha önce kazanmış, tecrübeli bir savunmacıydı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "SAS",
+     "num": "10",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light",
+     "flip": true
+    },
+    "head": "DETROIT VE SAN ANTONIO",
+    "big": "SAVUNMA<br>UZMANI",
+    "size": 120
+   }
+  },
+  {
+   "say": "Ama sahada ne kadar değerliyse, sahanın dışında da o kadar tartışmalıydı. Bu takas, ya tutacak ya da takımı dağıtacaktı.",
+   "card": {
+    "k": "bench",
+    "head": "RİSK",
+    "big": "YA TUTAR<br>YA DAĞITIR",
+    "size": 110,
+    "player": {
+     "team": "CHI",
+     "num": "91",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531",
+     "name": "RODMAN"
+    }
+   }
+  },
+  {
+   "say": "Chicago'da ondan tek bir şey istendi: kaçan şutları toplamak.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "miss": true,
+    "head": "TEK GÖREV",
+    "big": "RİBAUNT",
+    "size": 150
+   }
+  },
+  {
+   "say": "Ve o işi yine en iyi o yaptı. Sezonu maç başına 14,9 ribauntla, yine ligin lideri olarak bitirdi.",
+   "card": {
+    "k": "big",
+    "head": "1995-96 · RİBAUNT LİDERİ",
+    "big": "14,9",
+    "size": 190,
+    "sub": "maç başına ribaunt",
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "RODMAN",
+     "num": "91"
+    }
+   }
+  },
+  {
+   "say": "Sezon tamamen sorunsuz da geçmedi. 16 Mart'ta New Jersey'de bir hakemle kafa kafaya geldi ve altı maç ceza aldı.",
+   "card": {
+    "k": "bench",
+    "head": "16 MART 1996 · NEW JERSEY",
+    "big": "ALTI MAÇ<br>CEZA",
+    "size": 120,
+    "player": {
+     "team": "CHI",
+     "num": "91",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531",
+     "name": "RODMAN"
+    }
+   }
+  },
+  {
+   "say": "Ama ceza bitince yine pota altındaki yerine döndü. Takas, tam da Bulls'un umduğu gibi tutmuştu.",
+   "card": {
+    "k": "dunk",
+    "head": "DÖNÜŞ",
+    "big": "TAKAS<br>TUTTU",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "91",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531",
+     "name": "RODMAN"
+    }
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: Herkesin bir işi var.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "HERKESİN<br>BİR İŞİ VAR",
+    "player": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN"
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Koç Phil Jackson'ın takımında roller çok netti.",
+   "card": {
+    "k": "roster",
+    "head": "KOÇ: PHIL JACKSON",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN",
+      "role": "ribaunt"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true,
+      "name": "JORDAN",
+      "role": "skor"
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN",
+      "role": "her şey"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sayıların çoğu Jordan'dan geliyordu. Maç başına 30,4 sayıyla yine ligin sayı kralı oldu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "SAYI KRALI",
+    "big": "30,4",
+    "size": 180,
+    "sub": "maç başına sayı"
+   }
+  },
+  {
+   "say": "Bu, kariyerindeki sekizinci sayı krallığıydı. Wilt Chamberlain'in yedi krallığı artık geride kalmıştı.",
+   "card": {
+    "k": "big",
+    "head": "SEKİZİNCİ KEZ",
+    "big": "SAYI<br>KRALI",
+    "size": 150,
+    "sub": "Chamberlain'in rekoru geçildi",
+    "art": {
+     "k": "medal",
+     "t": "8",
+     "c": "#C8102E"
+    }
+   }
+  },
+  {
+   "say": "Scottie Pippen ise hem oyunu kuruyor, hem de çoğu gece rakibin en tehlikeli oyuncusunu savunuyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "SCOTTIE PIPPEN",
+    "big": "İKİ YÖNLÜ",
+    "size": 140
+   }
+  },
+  {
+   "say": "Kulübeden gelen Toni Kukoč, sezonun en iyi altıncı adamı seçildi.",
+   "card": {
+    "k": "bench",
+    "head": "YEDEK KULÜBESİ",
+    "big": "TONI KUKOČ",
+    "size": 120,
+    "sub": "Yılın Altıncı Adamı",
+    "player": {
+     "team": "CHI",
+     "num": "7",
+     "surname": "KUKOC",
+     "skin": "light",
+     "name": "KUKOČ"
+    }
+   }
+  },
+  {
+   "say": "Ron Harper, Luc Longley ve Steve Kerr da işin geri kalanını tamamlıyordu.",
+   "card": {
+    "k": "roster",
+    "head": "TAMAMLAYICILAR",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "9",
+      "surname": "HARPER",
+      "skin": "dark",
+      "name": "HARPER"
+     },
+     {
+      "team": "CHI",
+      "num": "13",
+      "surname": "LONGLEY",
+      "skin": "light",
+      "name": "LONGLEY"
+     },
+     {
+      "team": "CHI",
+      "num": "25",
+      "surname": "KERR",
+      "skin": "light",
+      "hair": "#B48A55",
+      "name": "KERR"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu dağılım, bir şeyi değiştiriyordu: Jordan'ın her gece tek başına maç kazanması gerekmiyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "FARK",
+    "big": "TEK BAŞINA<br>DEĞİL",
+    "size": 120
+   }
+  },
+  {
+   "say": "Ama bu takımı asıl ayıran savunmaydı. Jordan, Pippen ve Rodman, üçü birden ligin en iyi savunma beşlisine seçildi.",
+   "card": {
+    "k": "cheer",
+    "head": "ALL-DEFENSIVE 1. TAKIM",
+    "big": "ÜÇÜ DE<br>BULLS",
+    "size": 130,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kâğıt üzerinde her şey yerindeydi. Peki bu parçalar sahada gerçekten birbirine uyacak mıydı?",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "KASIM 1995",
+    "big": "SEZON<br>BAŞLIYOR",
+    "size": 130
+   }
+  },
+  {
+   "say": "Dördüncü bölüm: Yetmiş duvarı.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "YETMİŞ<br>DUVARI",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Sezon başladı ve Bulls kaybetmeyi neredeyse unuttu. Bir ara üst üste on sekiz maç kazandılar.",
+   "card": {
+    "k": "dunk",
+    "head": "GALİBİYET SERİSİ",
+    "big": "18 MAÇ",
+    "size": 170,
+    "sub": "üst üste",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Sezon başladı ve Bulls kaybetmeyi neredeyse unuttu. Bir ara üst üste 18 maç kazandılar."
+  },
+  {
+   "say": "Rakipler Bulls maçını sezonun en büyük sınavı gibi oynuyordu. Ama sonuç çoğu gece değişmiyordu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "dark"
+    },
+    "head": "HER GECE",
+    "big": "AYNI SONUÇ",
+    "size": 130
+   }
+  },
+  {
+   "say": "İki Şubat'ta tablo şuydu: 41 galibiyet, sadece 3 mağlubiyet.",
+   "card": {
+    "k": "bars",
+    "head": "2 ŞUBAT 1996",
+    "items": [
+     {
+      "v": 41,
+      "l": "galibiyet",
+      "hl": true
+     },
+     {
+      "v": 3,
+      "l": "mağlubiyet"
+     }
+    ]
+   },
+   "show": "2 Şubat'ta tablo şuydu: 41 galibiyet, sadece 3 mağlubiyet."
+  },
+  {
+   "say": "Kendi salonları United Center'da sezon boyunca sadece iki maç kaybettiler.",
+   "card": {
+    "k": "cheer",
+    "head": "UNITED CENTER",
+    "big": "EVDE 39-2",
+    "size": 150,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Deplasmanda ise 33 galibiyet aldılar. Bu, o güne kadar NBA tarihinin en iyi deplasman derecesiydi.",
+   "card": {
+    "k": "walk",
+    "bg": "street",
+    "head": "DEPLASMAN",
+    "big": "33<br>GALİBİYET",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "O güne kadar rekor, 1971-72 sezonundaki Los Angeles Lakers'ındı: 69 galibiyet.",
+   "card": {
+    "k": "big",
+    "head": "ESKİ REKOR · 1971-72",
+    "big": "LAKERS<br>69-13",
+    "size": 140,
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Artık herkes aynı şeyi soruyordu: Bir takım yetmiş maç kazanabilir mi?",
+   "card": {
+    "k": "clock",
+    "head": "SORU",
+    "big": "70?",
+    "size": 170,
+    "from": 0,
+    "to": 0
+   }
+  },
+  {
+   "say": "16 Nisan 1996. Bulls, Milwaukee deplasmanında. Maç zorlu geçiyor ve skor düşük.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "MIL",
+     "skin": "light"
+    },
+    "head": "16 NİSAN 1996 · MILWAUKEE",
+    "big": "TARİHİ<br>GECE",
+    "size": 130
+   }
+  },
+  {
+   "say": "Bulls 86-80 kazanıyor ve NBA tarihinde yetmiş galibiyete ulaşan ilk takım oluyor.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "MIL",
+     "skin": "light"
+    },
+    "head": "İLK KEZ",
+    "big": "70 GALİBİYET",
+    "size": 120,
+    "board": {
+     "a": "CHI",
+     "b": "MIL",
+     "sa": 86,
+     "sb": 80,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Yetmişinci galibiyet geldiğinde, sezonun bitmesine hâlâ üç maç vardı.",
+   "card": {
+    "k": "clock",
+    "head": "70-9",
+    "big": "3 MAÇ<br>KALDI",
+    "size": 150,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "say": "Sezonun sonunda tabelada 72 galibiyet, 10 mağlubiyet yazıyordu. Lakers'ın rekoru üç galibiyet farkla geçilmişti.",
+   "card": {
+    "k": "bars",
+    "head": "NORMAL SEZON · GALİBİYET",
+    "items": [
+     {
+      "v": 69,
+      "l": "LAKERS 1971-72"
+     },
+     {
+      "v": 72,
+      "l": "BULLS 1995-96",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama Jordan için bu rekor yeterli değildi. Asıl hesap, bir yıl önce yarım kalan pleyoftaydı.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "72-10",
+    "big": "ŞİMDİ<br>PLEYOF",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Rövanş.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "RÖVANŞ",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Pleyofa girerken tek bir soru kalmıştı: Bu rekor, bir yüzüğe dönüşecek miydi?",
+   "card": {
+    "k": "big",
+    "head": "72-10 YETER Mİ?",
+    "big": "YÜZÜK<br>YOKSA HİÇ",
+    "size": 130,
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Bulls önce Miami'yi 3-0, sonra New York'u 4-1 geçti.",
+   "card": {
+    "k": "trophies",
+    "head": "1996 PLEYOFLARI",
+    "items": [
+     {
+      "y": "MIAMI",
+      "t": "3-0"
+     },
+     {
+      "y": "NEW YORK",
+      "t": "4-1"
+     },
+     {
+      "y": "ORLANDO",
+      "t": "?"
+     },
+     {
+      "y": "FİNAL",
+      "t": "?"
+     }
+    ],
+    "on": 2
+   }
+  },
+  {
+   "say": "Doğu finalinde karşılarında yine Orlando Magic vardı. Bir yıl önce onları eleyen takım.",
+   "card": {
+    "k": "duel",
+    "head": "1996 · DOĞU FİNALİ",
+    "big": "YİNE<br>ORLANDO",
+    "size": 130,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "ORL",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Bu kez Bulls tek maç bile vermedi. Seri 4-0 bitti.",
+   "card": {
+    "k": "trophies",
+    "head": "1996 PLEYOFLARI",
+    "items": [
+     {
+      "y": "MIAMI",
+      "t": "3-0"
+     },
+     {
+      "y": "NEW YORK",
+      "t": "4-1"
+     },
+     {
+      "y": "ORLANDO",
+      "t": "4-0"
+     },
+     {
+      "y": "FİNAL",
+      "t": "?"
+     }
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Bir yıl önceki yenilginin hesabı, dört maçta kapanmıştı. Ama asıl sınav daha bitmemişti.",
+   "card": {
+    "k": "walk",
+    "head": "HESAP KAPANDI",
+    "big": "SIRADA<br>FİNAL",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Finalde rakip Seattle SuperSonics'ti. O sezon 64 maç kazanmış, Batı'nın en iyi takımı.",
+   "card": {
+    "k": "duel",
+    "head": "1996 NBA FİNALİ",
+    "big": "BULLS –<br>SONICS",
+    "size": 120,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "SEA",
+     "num": "20",
+     "surname": "PAYTON",
+     "skin": "dark",
+     "bald": true,
+     "name": "PAYTON"
+    }
+   }
+  },
+  {
+   "say": "Shawn Kemp pota altında güçlüydü. Gary Payton ise yılın savunma oyuncusu ödülünü kazanan tek oyun kurucuydu.",
+   "card": {
+    "k": "roster",
+    "head": "SEATTLE SUPERSONICS",
+    "items": [
+     {
+      "team": "SEA",
+      "num": "40",
+      "surname": "KEMP",
+      "skin": "dark",
+      "name": "KEMP",
+      "role": "pota altı"
+     },
+     {
+      "team": "SEA",
+      "num": "20",
+      "surname": "PAYTON",
+      "skin": "dark",
+      "bald": true,
+      "name": "PAYTON",
+      "role": "savunma"
+     }
+    ]
+   }
+  },
+  {
+   "say": "İkinci maçta Bulls 92-88 kazandı. Rodman o gece on bir hücum ribauntu aldı.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN"
+    },
+    "def": {
+     "team": "SEA",
+     "num": "40",
+     "surname": "KEMP",
+     "skin": "dark",
+     "name": "KEMP",
+     "flip": true
+    },
+    "miss": true,
+    "head": "FİNAL · 2. MAÇ",
+    "big": "92-88",
+    "size": 170,
+    "board": {
+     "a": "CHI",
+     "b": "SEA",
+     "sa": 92,
+     "sb": 88,
+     "per": "MAÇ SONU"
+    }
+   },
+   "show": "İkinci maçta Bulls 92-88 kazandı. Rodman o gece 11 hücum ribauntu aldı."
+  },
+  {
+   "say": "Üçüncü maçı da Seattle'da kazandılar. Seri 3-0 olmuştu ve süpürme kapıdaydı.",
+   "card": {
+    "k": "cheer",
+    "head": "FİNAL · İLK 3 MAÇ",
+    "big": "3-0",
+    "size": 190,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sonra Seattle koçu George Karl bir değişiklik yaptı ve Payton'ı Jordan'ın üzerine verdi.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "SEA",
+     "num": "20",
+     "surname": "PAYTON",
+     "skin": "dark",
+     "bald": true,
+     "name": "PAYTON"
+    },
+    "head": "4. MAÇTAN İTİBAREN",
+    "big": "PAYTON<br>JORDAN'DA",
+    "size": 120
+   }
+  },
+  {
+   "say": "Payton'ın baskısı altında Jordan'ın şut yüzdesi düştü. Bulls'un hücumu ilk kez tökezledi.",
+   "card": {
+    "k": "duel",
+    "head": "PAYTON – JORDAN",
+    "big": "İLK KEZ<br>TÖKEZLEME",
+    "size": 110,
+    "a": {
+     "team": "SEA",
+     "num": "20",
+     "surname": "PAYTON",
+     "skin": "dark",
+     "bald": true,
+     "name": "PAYTON"
+    },
+    "b": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Bir an için herkesin aklına aynı soru geldi: Tarihin en iyi sezonlarından biri, finalde mi çökecekti?",
+   "card": {
+    "k": "big",
+    "head": "3-2",
+    "big": "ÇÖKÜŞ<br>MÜ?",
+    "size": 150,
+    "art": "q"
+   }
+  },
+  {
+   "say": "Sonics, evinde oynanan dördüncü ve beşinci maçları kazandı. Seri 3-2'ye geldi.",
+   "card": {
+    "k": "bench",
+    "head": "SEATTLE · 4. VE 5. MAÇ",
+    "big": "SERİ 3-2",
+    "size": 150,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "Sonics, evinde oynanan dördüncü ve beşinci maçları kazandı. Seri 3-2'ye geldi."
+  },
+  {
+   "say": "Altıncı maç Chicago'daydı. Ve tarih, Jordan için çok özel bir güne denk geliyordu.",
+   "card": {
+    "k": "big",
+    "head": "6. MAÇ · CHICAGO",
+    "big": "ÖZEL<br>BİR GÜN",
+    "art": {
+     "k": "calendar",
+     "m": "HAZİRAN",
+     "d": "16",
+     "y": "1996"
+    }
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Babalar Günü.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "BABALAR<br>GÜNÜ",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "16 Haziran 1996. O pazar, Babalar Günü'ydü. Jordan, babasını üç yıl önce, bin dokuz yüz doksan üçte kaybetmişti.",
+   "card": {
+    "k": "walk",
+    "head": "16 HAZİRAN 1996",
+    "big": "BABALAR<br>GÜNÜ",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "16 Haziran 1996. O pazar, Babalar Günü'ydü. Jordan, babasını üç yıl önce, 1993'te kaybetmişti."
+  },
+  {
+   "say": "Maçta Bulls'un savunması Seattle'ı 75 sayıda tuttu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "SEA",
+     "num": "20",
+     "surname": "PAYTON",
+     "skin": "dark",
+     "bald": true,
+     "name": "PAYTON"
+    },
+    "def": {
+     "team": "CHI",
+     "num": "33",
+     "surname": "PIPPEN",
+     "skin": "dark",
+     "name": "PIPPEN",
+     "flip": true
+    },
+    "miss": true,
+    "head": "BULLS SAVUNMASI",
+    "big": "75 SAYI",
+    "size": 150
+   }
+  },
+  {
+   "say": "Dennis Rodman on bir hücum ribauntu aldı. Bu, final rekoruna eşitti ve Rodman bunu bu seride ikinci kez yapıyordu.",
+   "card": {
+    "k": "big",
+    "head": "DENNIS RODMAN · 6. MAÇ",
+    "big": "11 HÜCUM<br>RİBAUNTU",
+    "size": 120,
+    "sub": "final rekoruna eşit",
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "RODMAN",
+     "num": "91"
+    }
+   },
+   "show": "Dennis Rodman 11 hücum ribauntu aldı. Bu, final rekoruna eşitti ve Rodman bunu bu seride ikinci kez yapıyordu."
+  },
+  {
+   "say": "Jordan'ın satırı: 22 sayı, 9 ribaunt, 7 asist.",
+   "card": {
+    "k": "bars",
+    "head": "JORDAN · 6. MAÇ",
+    "items": [
+     {
+      "v": 22,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 9,
+      "l": "ribaunt"
+     },
+     {
+      "v": 7,
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Son düdük: 87-75. Bulls, altı yılda dördüncü kez şampiyon.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "1996 NBA ŞAMPİYONU",
+    "big": "87-75",
+    "size": 170,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     }
+    ],
+    "board": {
+     "a": "CHI",
+     "b": "SEA",
+     "sa": 87,
+     "sb": 75,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Jordan, dördüncü kez finalin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "trophies",
+    "head": "FINALS MVP",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Aynı sezon normal sezonun da en değerli oyuncusuydu; bu, kariyerindeki dördüncü MVP ödülüydü. All-Star maçının MVP'si de oydu. Tek sezonda üç büyük ödül.",
+   "card": {
+    "k": "big",
+    "head": "1995-96 · JORDAN",
+    "big": "3 MVP",
+    "size": 190,
+    "sub": "sezon · All-Star · final",
+    "art": {
+     "k": "medal",
+     "t": "MVP",
+     "c": "#C8102E"
+    }
+   }
+  },
+  {
+   "say": "Maç bitince Jordan duygularını tutamadı. Bu yüzük, onun için başka bir anlam taşıyordu.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "MAÇ SONU",
+    "big": "DUYGU<br>DOLU GECE",
+    "size": 120,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   }
+  },
+  {
+   "say": "Dönüşünden sonraki ilk tam sezonu, böylece bir yüzükle bitti. Ama bu sezonun bıraktığı iz, bir yüzükten fazlasıydı.",
+   "card": {
+    "k": "trophies",
+    "ring": true,
+    "head": "JORDAN · YÜZÜKLER",
+    "items": [
+     {
+      "y": "1991"
+     },
+     {
+      "y": "1992"
+     },
+     {
+      "y": "1993"
+     },
+     {
+      "y": "1996"
+     }
+    ],
+    "on": 4
+   }
+  },
+  {
+   "say": "Yedinci bölüm: Yetmiş ikinin mirası.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "72'NİN<br>MİRASI",
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Bulls o pleyofta sadece üç maç kaybetti. Normal sezonla birlikte toplam: 87 galibiyet, 13 mağlubiyet.",
+   "card": {
+    "k": "stats",
+    "head": "1995-96 · TOPLAM",
+    "items": [
+     {
+      "v": "72-10",
+      "l": "normal sezon"
+     },
+     {
+      "v": "15-3",
+      "l": "pleyof"
+     },
+     {
+      "v": "87-13",
+      "l": "toplam"
+     }
+    ],
+    "art": {
+     "k": "jersey",
+     "team": "CHI",
+     "name": "BULLS",
+     "num": "72"
+    }
+   }
+  },
+  {
+   "say": "Ödüller de dağıtılmıştı. Rodman beşinci kez üst üste ribaunt lideri oldu. Kukoč yılın altıncı adamı, Phil Jackson da yılın koçu seçildi.",
+   "card": {
+    "k": "roster",
+    "head": "1995-96 ÖDÜLLERİ",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN",
+      "role": "ribaunt lideri"
+     },
+     {
+      "team": "CHI",
+      "num": "7",
+      "surname": "KUKOC",
+      "skin": "light",
+      "name": "KUKOČ",
+      "role": "6. adam"
+     },
+     {
+      "team": "GEN",
+      "skin": "light",
+      "name": "JACKSON",
+      "role": "yılın koçu"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Yetmiş iki galibiyet rekoru tam yirmi sezon dayandı.",
+   "card": {
+    "k": "walk",
+    "head": "REKOR",
+    "big": "20 SEZON<br>AYAKTA",
+    "size": 140,
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    }
+   },
+   "show": "72 galibiyet rekoru tam yirmi sezon dayandı."
+  },
+  {
+   "say": "Sonunda 2015-16 sezonunda Golden State Warriors, 73 galibiyetle rekoru kırdı.",
+   "card": {
+    "k": "bars",
+    "head": "NORMAL SEZON REKORU",
+    "items": [
+     {
+      "v": 69,
+      "l": "LAKERS 1971-72"
+     },
+     {
+      "v": 72,
+      "l": "BULLS 1995-96"
+     },
+     {
+      "v": 73,
+      "l": "WARRIORS 2015-16",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama Warriors o yıl finali kaybetti. Bulls ise rekorunu şampiyonlukla taçlandırmıştı.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "FARK",
+    "big": "REKOR +<br>YÜZÜK",
+    "size": 130,
+    "players": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve bu sadece bir başlangıçtı. Bulls sonraki iki sezonda da şampiyon oldu ve ikinci üçlemesini tamamladı.",
+   "card": {
+    "k": "trophies",
+    "head": "İKİNCİ ÜÇLEME",
+    "items": [
+     {
+      "y": "1996"
+     },
+     {
+      "y": "1997"
+     },
+     {
+      "y": "1998"
+     }
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Üstelik bu rekoru, bir yıl önce elenen ve kadrosuna otuz dört yaşında bir ribauntçu ekleyen bir takım kırmıştı.",
+   "card": {
+    "k": "walk",
+    "head": "KISACA",
+    "big": "ELENEN<br>TAKIM",
+    "size": 150,
+    "player": {
+     "team": "CHI",
+     "num": "91",
+     "surname": "RODMAN",
+     "skin": "dark",
+     "hair": "#C6D531",
+     "name": "RODMAN"
+    }
+   },
+   "show": "Üstelik bu rekoru, bir yıl önce elenen ve kadrosuna 34 yaşında bir ribauntçu ekleyen bir takım kırmıştı."
+  },
+  {
+   "say": "Bir yıl önce son saniyede çalınan bir topla elenen takım, ertesi yıl neredeyse hiç kaybetmedi.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "def": {
+     "team": "ORL",
+     "skin": "dark"
+    },
+    "head": "BİR YILDA",
+    "big": "ELENMEKTEN<br>72-10'A",
+    "size": 110
+   }
+  },
+  {
+   "say": "Peki bu takımı bu kadar özel yapan neydi? Jordan'ın skoru mu, Pippen'in her yerde olması mı, yoksa riskli bir takasla gelen Rodman mı?",
+   "card": {
+    "k": "roster",
+    "head": "SIR NEYDİ?",
+    "items": [
+     {
+      "team": "CHI",
+      "num": "91",
+      "surname": "RODMAN",
+      "skin": "dark",
+      "hair": "#C6D531",
+      "name": "RODMAN",
+      "role": "takas"
+     },
+     {
+      "team": "CHI",
+      "num": "23",
+      "surname": "JORDAN",
+      "skin": "dark",
+      "bald": true,
+      "name": "JORDAN",
+      "role": "skor"
+     },
+     {
+      "team": "CHI",
+      "num": "33",
+      "surname": "PIPPEN",
+      "skin": "dark",
+      "name": "PIPPEN",
+      "role": "her şey"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sizce hangisi daha iyi takım: 72 galibiyetli ve şampiyon olan Bulls mu, 73 galibiyetli Warriors mı? Gerekçenle birlikte yorumlara yaz.",
+   "card": {
+    "k": "duel",
+    "head": "SENCE?",
+    "big": "BULLS –<br>WARRIORS",
+    "size": 120,
+    "a": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "b": {
+     "team": "GSW",
+     "num": "30",
+     "surname": "CURRY",
+     "skin": "medium"
+    }
+   }
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol. Bir sonraki efsanede görüşmek üzere.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "CHI",
+     "num": "23",
+     "surname": "JORDAN",
+     "skin": "dark",
+     "bald": true
+    },
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "size": 150,
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}
