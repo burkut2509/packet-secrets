@@ -1,10 +1,6 @@
 {
  "next": [
   {
-   "id": "96-bulls",
-   "title": "1995-96 Chicago Bulls: 72 galibiyetlik takım"
-  },
-  {
    "id": "jokic",
    "title": "Nikola Jokić: 41. sıradan üç MVP'ye"
   },
@@ -54,5 +50,12 @@
    "task": "every-2-days long-form run"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "96-bulls",
+   "title": "1995-96 Chicago Bulls: 72 galibiyetlik takım",
+   "date": "2026-12-31",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }

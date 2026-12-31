@@ -6,10 +6,6 @@
    "note": "cloud kernel has no CONFIG_VLAN_8021Q (no vlan devices, no bridge vlan_filtering) — needs a machine with 802.1Q; skipped 2026-12-29"
   },
   {
-   "id": "dns-deep",
-   "title": "What really happens in a DNS lookup: recursive resolver, root, TLD, authoritative"
-  },
-  {
    "id": "wireshark-tcp",
    "title": "TCP handshake and retransmissions under packet loss (tc netem lab)",
    "note": "cloud kernel has no sch_netem (tc netem) — check before claiming"
@@ -48,5 +44,12 @@
    "task": "every-2-days long-form run"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "dns-deep",
+   "title": "What really happens in a DNS lookup: recursive resolver, root, TLD, authoritative",
+   "date": "2026-12-31",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }
