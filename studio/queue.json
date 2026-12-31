@@ -1679,5 +1679,17 @@
   "title": "What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)",
   "desc": "Your laptop asks one server. That server asks the root, the .test TLD server and the authoritative server, and caches the answer. We build a private mini-internet with its own root server (BIND + Unbound in Linux network namespaces), capture one lookup hop by hop, walk the referrals by hand with dig +norecurse, watch the TTL count down, and break it twice: NXDOMAIN vs SERVFAIL.\nAll terminal output is from a real lab.\n\nChapters\n0:00 Intro\n0:30 The cast\n1:28 One question\n2:41 Walk the chain by hand\n3:57 The cache\n4:57 Two ways to fail\n6:32 What an engineer checks\n\nWhich resolver does your home network use: your router, your provider, or a public one? Tell me in the comments.\n\nNarration is AI-generated.",
   "tags": "dns, how dns works, dns lookup, recursive resolver, root server, authoritative dns, dig command, unbound, bind9, nxdomain vs servfail, dns ttl, linux networking"
+ },
+ {
+  "ch": "packet",
+  "id": "long-ospf",
+  "date": "2027-01-02",
+  "time": "22:00",
+  "done": "",
+  "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/ee1ea5bb86c27f00627ad6f06a65197b53f8d5b0/packet-ospf.mp4",
+  "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/ee1ea5bb86c27f00627ad6f06a65197b53f8d5b0/packet-ospf.jpg",
+  "title": "How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)",
+  "desc": "The main link between two offices dies, but every cable still looks fine. How long until traffic finds the backup path? In a real Linux lab with three FRRouting routers we start with no routing at all (Destination Net Unreachable), turn on OSPF and read what it learns — neighbors, the link state database, the [110/20] route — then break the main link the quiet way: the switch stops forwarding while both router ports stay up. Result: 33 seconds of lost pings, because OSPF waits for the 40-second dead timer. With hello 1 s / dead 3 s the same failure costs about 3.6 seconds. Plus BFD, and the checklist a network engineer runs when a path looks wrong.\n\nAll terminal output is from a real lab (Linux network namespaces, FRRouting 8.4 zebra + ospfd, ping, traceroute). The lab script is longform/packet/labs/ospf.sh.\n\nChapters\n0:00 Intro\n0:34 Two offices\n1:47 Turn on OSPF\n3:25 The quiet failure\n5:00 The fix\n5:56 What an engineer checks\n\n#networking #ospf #routing #frrouting #linux #homelab #ccna\n\nNarration is AI-generated (synthetic voice); script, lab and editing by Packet Secrets.",
+  "tags": "ospf, ospf explained, how routers find paths, ospf lab, frrouting, ospf dead interval, ospf hello timer, routing protocol, network failover, link state routing, ccna, linux networking lab"
  }
 ]
