@@ -1685,7 +1685,7 @@
   "id": "long-ospf",
   "date": "2027-01-02",
   "time": "22:00",
-  "done": "",
+  "done": "V1FJsxVBxhQ",
   "file": "https://raw.githubusercontent.com/burkut2509/packet-secrets/ee1ea5bb86c27f00627ad6f06a65197b53f8d5b0/packet-ospf.mp4",
   "thumb": "https://raw.githubusercontent.com/burkut2509/packet-secrets/ee1ea5bb86c27f00627ad6f06a65197b53f8d5b0/packet-ospf.jpg",
   "title": "How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting)",
