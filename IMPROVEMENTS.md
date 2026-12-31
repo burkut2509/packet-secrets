@@ -10,14 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 studio queue: never re-add a Short that is already on YouTube. Last night's PRIORITY 1 fix appended packet
-  2026-12-28-01 (hotspot), jotf 2026-12-29-01 (reply by EOD) and nba 2027-01-02-03 (serbest atış) to the end of the queue, but all
-  three were ALREADY PUBLISHED on YouTube: Buffer lists them as `sent` posts with via `network` (= uploaded in Studio, not by Buffer)
-  on 12-29 22:00 UTC, 12-30 13:00 UTC and 12-29 20:00 UTC, with exactly the queue descriptions (the jotf one is plan.py's TAKEN
-  12-30 16:00 slot). The daily review 2026-12-30 set their `done` to "ALREADY-ON-YOUTUBE" (+ `note`) so studio/auto.js skips them.
-  Fix in studio/plan.py: before queuing, also read Buffer `sent` posts with via `network` for each channel and treat an episode as
-  posted when its description's first ~60 characters match; never clear a non-empty `done`. Re-run plan.py in dry mode and check
-  that no queued entry matches a network post.
 - [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
@@ -83,6 +75,23 @@ long-term investments that are specific to it.
 Parked (lower value now): all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2026-12-31 (night studio) PRIORITY 1 studio queue: never re-add a Short that is already on YouTube. Last night's PRIORITY 1 fix appended packet
+  2026-12-28-01 (hotspot), jotf 2026-12-29-01 (reply by EOD) and nba 2027-01-02-03 (serbest atış) to the end of the queue, but all
+  three were ALREADY PUBLISHED on YouTube: Buffer lists them as `sent` posts with via `network` (= uploaded in Studio, not by Buffer)
+  on 12-29 22:00 UTC, 12-30 13:00 UTC and 12-29 20:00 UTC, with exactly the queue descriptions (the jotf one is plan.py's TAKEN
+  12-30 16:00 slot). The daily review 2026-12-30 set their `done` to "ALREADY-ON-YOUTUBE" (+ `note`) so studio/auto.js skips them.
+  Fix in studio/plan.py: before queuing, also read Buffer `sent` posts with via `network` for each channel and treat an episode as
+  posted when its description's first ~60 characters match; never clear a non-empty `done`. Re-run plan.py in dry mode and check
+  that no queued entry matches a network post.
+  DONE: studio/plan.py now takes `--buffer <file>` (Buffer list_posts output or a trimmed list) and counts an episode as posted when
+  the first 60 characters of its description (spec youtube.description, whitespace collapsed, case ignored) match a `sent` post with
+  via `network`. Done entries of the current queue.json are kept verbatim on their slots (their slots are taken, never re-planned or
+  cleared), new entries get title/desc/file from the spec, and it refuses to write if a queued entry matches a network post. New
+  `--check` mode checks the existing queue.json alone; `--dry` writes nothing. Tested with Buffer sent posts since 12-20 (15 network
+  posts): `--check` on queue.json -> 0 problems; same queue with the 3 ALREADY-ON-YOUTUBE marks cleared -> exactly those 3 flagged;
+  `--dry` re-plan -> 148 entries, 0 problems, the 3 never queued again. Test previews (packet 12-08-01, office test-quick-sync, nba
+  test-3-saniye) looked at: unchanged (no renderer touched). Ahead-buffer skipped per POSTING CURRENT RULE (Short production paused
+  until 2027-01-08; Buffer had 0 scheduled posts on all 3 channels).
 - [x] 2026-12-30 (daily review) no new Shorts were rendered today (Short production paused until 01-08), so it watched what YouTube
   Studio publishes today and tomorrow (10 frames each, 15 Shorts): packet 12-29-01, 12-31-01, 12-19-02, 12-19-03, 12-20-02; jotf
   12-30-01, 12-31-01, 12-19-02, 12-19-03; nba 2027-01-03-01, 12-19-02, 12-19-03, 12-20-01, 12-20-02, 12-20-03. Facts re-checked for
