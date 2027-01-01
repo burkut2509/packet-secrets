@@ -44,14 +44,13 @@
    "date": "2026-12-31",
    "title": "What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab)",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "bgp",
-   "title": "BGP between two 'ISPs': how the internet glues networks together (FRRouting)",
    "date": "2027-01-01",
+   "title": "BGP Explained: How Internet Providers Find Each Other (Real Linux Lab)",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

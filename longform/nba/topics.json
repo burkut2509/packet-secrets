@@ -50,14 +50,13 @@
    "date": "2026-12-31",
    "title": "1995-96 Chicago Bulls: 72 Galibiyetlik Takım",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "jokic",
-   "title": "Nikola Jokić: 41. sıradan üç MVP'ye",
    "date": "2027-01-01",
+   "title": "Nikola Jokić: 41. Sıradan Üç MVP'ye",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

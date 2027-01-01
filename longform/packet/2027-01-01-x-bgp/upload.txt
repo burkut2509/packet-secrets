@@ -1,0 +1,31 @@
+TITLE
+BGP Explained: How Internet Providers Find Each Other (Real Linux Lab)
+
+DESCRIPTION
+Your laptop is on one provider, the website on another, and nobody typed a route between them. We build three ISPs with FRRouting in Linux network namespaces, bring up BGP (and hit the "(Policy)" wall first), read the BGP table and its AS paths, cut the direct cable, then let a third network hijack traffic with a more specific /25 - and watch the first filter fail before the real fix works.
+All terminal output is from a real lab.
+
+Chapters
+0:00 Intro
+0:37 Three networks
+1:44 Turning on BGP
+2:59 Reading the BGP table
+4:04 Cut the cable
+4:55 The hijack
+5:52 Two fixes
+7:04 What an engineer checks
+
+Should every network be forced to check routes against RPKI, even if some smaller providers can't keep up? Tell me in the comments.
+
+Narration is AI-generated.
+
+TAGS
+bgp, bgp explained, border gateway protocol, how the internet works, bgp hijack, route leak, frrouting, autonomous system, as path, prefix list, rpki, linux networking
+
+CATEGORY
+28 (Science & Technology)
+
+Altered or synthetic content: yes (AI voice)
+
+SCHEDULING NOTE
+A Packet Short "BGP Explained: How Facebook Vanished for 6 Hours" is queued for 4 Jan 20:30 - do not publish this long video between 3 and 5 Jan (same-topic rule). Upload file: small.mp4 (91 MB) / upload-tmp: packet-bgp.mp4

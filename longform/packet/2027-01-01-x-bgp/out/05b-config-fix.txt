@@ -1,0 +1,5 @@
+  neighbor 192.0.2.2 route-map ALLOW in
+  neighbor 192.0.2.2 route-map ALLOW out
+  neighbor 192.0.2.6 route-map ALLOW in
+  neighbor 192.0.2.6 route-map ALLOW out
+route-map ALLOW permit 10

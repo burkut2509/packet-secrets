@@ -1,0 +1,1 @@
+ispb|vtysh -c "conf t" -c "ip prefix-list NOT-MINE seq 5 deny 203.0.113.0/24 le 32" -c "ip prefix-list NOT-MINE seq 10 permit 0.0.0.0/0 le 24" -c "router bgp 64501" -c "neighbor 192.0.2.9 prefix-list NOT-MINE in"

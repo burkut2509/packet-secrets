@@ -1,0 +1,2 @@
+ip route 203.0.113.0/25 blackhole
+  network 203.0.113.0/25

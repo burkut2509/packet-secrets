@@ -1,0 +1,11 @@
+# Review — 2027-01-01-x-bgp (extra night run, engine v2)
+- Lab: labs/bgp.sh — ISP A (AS 64500), ISP B (AS 64501), ISP C (AS 64502), laptop + web server, FRRouting 8.4.4 (zebra, staticd, bgpd) in namespaces, documentation ASNs/addresses. make_script.py reads every terminal card, the loss figure and the FRR version from out/.
+- Real failures shown: (1) sessions Established but "(Policy)" = 0 prefixes (FRR ebgp-requires-policy, RFC 8212) → route-map ALLOW; (2) ISP C announces 203.0.113.0/25 (blackhole) → longest prefix wins, site down; (3) filter on A only → the /25 comes back via B (AS path 64501 64502) because B accepted a piece of its own block → owner filter NOT-MINE on B fixes it.
+- Cable cut: interface down → session dropped at once, 0% loss over 100 pings at 0.2 s (said honestly; hold-timer case explained, not demonstrated).
+- Lab fixes while building: grep missed the second-path lines; staticd was not started (blackhole route failed); connect-retry 120 s kept the A–B session down after the cut → "timers connect 5"; wide "show bgp summary" → awk/column; abbreviated config commands replaced by real "show running-config | grep" output.
+- prev: cap154 on 3 captions → shorter show; term font < 25 px on 2 config cards → running-config cards. Final OVERFLOW none, VARIETY 100 %.
+- Watch 1 (final render, one frame every 10 s, 5 contact sheets 0–500 s): scenes match narration (topos, OPEN/UPDATE ladder, policy drop ladder, two-path table, cut topo, backup path, prefix bars, black-hole trace, leak ladder, fixed table). Minor: packet label briefly over the laptop label on the hijack topo.
+- Transcript 1:00–2:00, 3:35–4:35, 6:15–7:15 (faster-whisper base.en): complete and clear over music; "AS" was read as the word "as" → say "A-S" (captions keep AS), 9 clips re-voiced and re-filmed; re-checked clips 4 and 11.
+- Watch 2: re-filmed video, captions and chapters re-checked; thumbnail sub changed "LIVE" → "A REAL BGP HIJACK" (it is a recorded lab, not live).
+- 8:21; video.mp4 109 MB → small.mp4 91 MB.
+- Scheduling: BGP Short queued 4 Jan → don't publish 3–5 Jan.

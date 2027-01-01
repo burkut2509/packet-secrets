@@ -1,0 +1,12 @@
+hostname ispa
+router bgp 64500
+ bgp router-id 1.1.1.1
+ neighbor 192.0.2.2 remote-as 64501
+ neighbor 192.0.2.2 timers 3 9
+ neighbor 192.0.2.2 timers connect 5
+ neighbor 192.0.2.6 remote-as 64502
+ neighbor 192.0.2.6 timers 3 9
+ neighbor 192.0.2.6 timers connect 5
+ address-family ipv4 unicast
+  network 198.51.100.0/24
+ exit-address-family

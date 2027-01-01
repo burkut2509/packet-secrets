@@ -1,0 +1,3 @@
+192.0.2.0/30 dev toB proto kernel scope link src 192.0.2.1 
+192.0.2.4/30 dev toC proto kernel scope link src 192.0.2.5 
+198.51.100.0/24 dev lan proto kernel scope link src 198.51.100.1 

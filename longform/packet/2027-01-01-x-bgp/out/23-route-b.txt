@@ -1,0 +1,3 @@
+Paths: (1 available, best #1, table default)
+  64502
+      Origin IGP, metric 0, valid, external, best (First path received)

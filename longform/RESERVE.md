@@ -13,3 +13,5 @@ When Kutay uploads one, mark it `uploaded: <date>`.
 - 2026-12-30 · Packet Secrets · longform/packet/2026-12-30-ospf · How Routers Find Paths: OSPF in a Real 3-Router Lab (FRRouting) · 6:56 · regular every-2-days episode (sent to Kutay) · uploaded: 2026-12-31 (Studio, 2 Jan 22:00; upload-tmp: packet-ospf)
 - 2026-12-31 · nba1o1 · longform/nba/2026-12-31-x-96-bulls · 1995-96 Chicago Bulls: 72 Galibiyetlik Takım | Efsaneler · 6:53 · uploaded: 2026-12-31 (Studio, 1 Jan 21:00) (upload-tmp: nba-96-bulls)
 - 2026-12-31 · Packet Secrets · longform/packet/2026-12-31-x-dns-deep · What Really Happens in a DNS Lookup: Root, TLD, Authoritative (Real Linux Lab) · 7:44 · uploaded: 2026-12-31 (Studio, 1 Jan 22:00) (upload-tmp: packet-dns-deep, small.mp4 85 MB)
+- 2027-01-01 · nba1o1 · longform/nba/2027-01-01-x-jokic · Nikola Jokić: 41. Sıradan Üç MVP'ye | Efsaneler · 6:49 · uploaded: no (upload-tmp: nba-jokic; avoid 7–12 Jan, Jokić Shorts)
+- 2027-01-01 · Packet Secrets · longform/packet/2027-01-01-x-bgp · BGP Explained: How Internet Providers Find Each Other (Real Linux Lab) · 8:21 · uploaded: no (upload-tmp: packet-bgp, small.mp4 91 MB; avoid 3–5 Jan, BGP Short 4 Jan)

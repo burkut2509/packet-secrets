@@ -1,0 +1,11 @@
+# Review — 2027-01-01-x-jokic (extra night run, engine v2)
+- Facts: every number/date checked against two independent sources (script.json "sources"). MVP years 2021/2022/2024 (NBA.com's 2025 article wrongly lists 2023 — not used); SGA won 2025 and 2026 with Jokić second both times, so "three MVPs" still holds. Dropped single-sourced details: 3 L/day soda, asleep on draft night, first All-Star year, Barcelona deal, Dec 2016 starter date, height, Westbrook's 207, unanimous Finals MVP, WCF MVP, 2,000/1,000/500 season. Game 5 late sequence (Butler 8-0, Miami +1 at 2:45, FTs at 1:58, Bruce Brown putback) from ESPN recap + Chicago Sun-Times.
+- Pacing keys squeeze 0.16 / tempo 1.06 / gap [0.04, 0.12]; gaps > 0.4 s in voice.wav: 29 (< 40), longest 1.34 s (chapter pauses).
+- prev: OVERFLOW none; VARIETY 100 %, no kind 3x in a row, no two plain text cards in a row.
+- TTS: worker was OOM-killed once while the Packet film rendered → resumed from clip 26 (never run Chatterbox and film together again).
+- QA (faster-whisper small): 20 flagged → 12 re-voiced (seed 101; 36/37 had hallucinated tails); 23, 43 failed twice → rephrased (43 three times: English names in one breath garbled; card still shows LAKERS 4-0 + James), 55 reworded. 38/43/55 confirmed with whisper medium. Remaining flags are name/number spellings.
+- Watch 1 (final render, one frame every 10 s, 4 contact sheets 0–410 s): scenes match narration. Found: three `clock` cards (4 UZATMA, EN UZUN MAÇ, MIAMI 1 ÖNDE) showed shot-clock decimals (2,7 / 0,3 / 2,0) that mean nothing → replaced with dribble / big+star / shot (Butler vs Jokić). Thumbnail wording "DRAFTTA REKLAMDA KALDI" → "DRAFTTA REKLAMA KURBAN GİTTİ".
+- Transcript 0:40–1:40, 3:10–4:10, 5:00–6:00: complete, speech clear over music.
+- Watch 2: re-rendered cards 20, 22, 47, end card and new thumbnail checked in the final video.
+- Duration 6:49 (1,053 words); video.mp4 77 MB (no copy needed).
+- Scheduling: Shorts with Jokić as an option on 8 and 11 Jan → avoid 7–12 Jan.

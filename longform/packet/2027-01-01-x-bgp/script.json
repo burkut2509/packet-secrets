@@ -1,0 +1,1768 @@
+{
+ "channel": "packet",
+ "title": "BGP Explained: How Internet Providers Find Each Other (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "engine": 2,
+ "seed": 5,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "ONE /25<br>STOLE IT",
+  "size": 140,
+  "sub": "A REAL BGP HIJACK",
+  "art": {
+   "k": "shield",
+   "bad": true
+  }
+ },
+ "segments": [
+  {
+   "say": "Your laptop is on one internet provider. The website is on another. Nobody ever typed a route between them. So how does your provider know where that server is?",
+   "card": {
+    "k": "topo",
+    "head": "TWO PROVIDERS, ONE PING",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "AS 64502",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "ispa",
+      "PING"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "?"
+     ],
+     [
+      "ispb",
+      "srv",
+      "?"
+     ]
+    ],
+    "hl": [
+     "ispa",
+     "ispb"
+    ]
+   }
+  },
+  {
+   "say": "The answer is BGP, the protocol networks use to tell each other what they can reach. And in this lab, a third network will quietly steal that traffic, and our first fix will not work.",
+   "card": {
+    "k": "big",
+    "head": "TODAY",
+    "big": "BGP",
+    "size": 1,
+    "sub": "how separate networks find each other, and how they get fooled",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "Everything on screen is real: Linux network namespaces running FRRouting, the open source routing suite, version 8.4.4. Addresses and network numbers are from the ranges reserved for documentation.",
+   "card": {
+    "k": "bullets",
+    "head": "THE LAB",
+    "items": [
+     "Three ISPs, one laptop, one web server",
+     "FRRouting 8.4.4 (zebra + bgpd)",
+     "Documentation IPs and AS numbers",
+     "Every output is real"
+    ],
+    "art": "laptop"
+   },
+   "show": "Real lab: Linux namespaces, FRRouting 8.4.4, documentation addresses."
+  },
+  {
+   "say": "Part one: three networks.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "Three networks",
+    "art": "globe"
+   }
+  },
+  {
+   "say": "On the internet, each independent network is an autonomous system, with its own number. ISP A, A-S sixty-four thousand five hundred, serves our laptop. ISP B, A-S sixty-four thousand five hundred one, hosts the web server.",
+   "card": {
+    "k": "topo",
+    "head": "AUTONOMOUS SYSTEMS",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "AS 64502",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "ispa",
+      "PING"
+     ]
+    ],
+    "hl": [
+     "ispa",
+     "ispb"
+    ]
+   },
+   "show": "ISP A = AS 64500 serves the laptop. ISP B = AS 64501 hosts the web server."
+  },
+  {
+   "say": "ISP C is a third network, connected to both. So there are two ways from A to B: the direct cable, or the long way through C.",
+   "card": {
+    "k": "topo",
+    "head": "TWO WAYS FROM A TO B",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "AS 64502",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc",
+      "long way"
+     ],
+     [
+      "ispc",
+      "ispb",
+      "long way"
+     ]
+    ],
+    "hl": [
+     "ispc"
+    ]
+   }
+  },
+  {
+   "say": "All cables are plugged in and every router has its addresses. Guess first: can the laptop reach the web server?",
+   "card": {
+    "k": "big",
+    "head": "GUESS FIRST",
+    "big": "CAN IT<br>REACH B?",
+    "size": 1,
+    "sub": "cables up · addresses set · no routing yet",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "No. The answer comes from one nine eight dot fifty-one dot one hundred dot one. That's ISP A's own router, saying destination net unreachable.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 3 -W 1 203.0.113.80",
+    "out": [
+     "PING 203.0.113.80 (203.0.113.80) 56(84) bytes of data.",
+     "From 198.51.100.1 icmp_seq=1 Destination Net Unreachable",
+     "From 198.51.100.1 icmp_seq=2 Destination Net Unreachable",
+     "From 198.51.100.1 icmp_seq=3 Destination Net Unreachable",
+     "",
+     "--- 203.0.113.80 ping statistics ---",
+     "3 packets transmitted, 0 received, +3 errors, 100% packet loss, time 2048ms"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PROBLEM",
+    "hl": [
+     "Destination Net Unreachable",
+     "100% packet loss"
+    ]
+   },
+   "hold": 0.9,
+   "show": "No. 198.51.100.1, ISP A's own router, answers: Destination Net Unreachable."
+  },
+  {
+   "say": "Here's why. ISP A's routing table only knows the networks on its own cables. Nothing about two oh three dot zero dot one one three.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route",
+    "out": [
+     "192.0.2.0/30 dev toB proto kernel scope link src 192.0.2.1",
+     "192.0.2.4/30 dev toC proto kernel scope link src 192.0.2.5",
+     "198.51.100.0/24 dev lan proto kernel scope link src 198.51.100.1"
+    ],
+    "prompt": "ispa$",
+    "head": "ISP A'S ROUTING TABLE",
+    "hl": [
+     "198.51.100.0/24"
+    ]
+   },
+   "hold": 0.9,
+   "show": "ISP A only knows its own cables. Nothing about 203.0.113.0/24."
+  },
+  {
+   "say": "Inside one company you could type routes by hand. Between companies, nobody does that. Each network announces its own address blocks to its neighbors, and they pass the news on.",
+   "card": {
+    "k": "compare",
+    "head": "WHO TELLS ISP A ABOUT ISP B?",
+    "a": {
+     "t": "STATIC ROUTES",
+     "lines": [
+      "Typed by hand",
+      "Breaks when anything changes"
+     ]
+    },
+    "b": {
+     "t": "BGP",
+     "lines": [
+      "Neighbors announce blocks",
+      "News is passed on"
+     ]
+    },
+    "art": "router"
+   }
+  },
+  {
+   "say": "Part two: turning on BGP.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "Turning on BGP",
+    "art": "router"
+   }
+  },
+  {
+   "say": "This is ISP A's whole BGP config. Our A-S number, two neighbors with their A-S numbers, and one network we announce: our own block, where the laptop lives.",
+   "card": {
+    "k": "term",
+    "cmd": "cat /etc/frr/ispa/bgpd.conf",
+    "out": [
+     "hostname ispa",
+     "router bgp 64500",
+     " bgp router-id 1.1.1.1",
+     " neighbor 192.0.2.2 remote-as 64501",
+     " neighbor 192.0.2.2 timers 3 9",
+     " neighbor 192.0.2.2 timers connect 5",
+     " neighbor 192.0.2.6 remote-as 64502",
+     " neighbor 192.0.2.6 timers 3 9",
+     " neighbor 192.0.2.6 timers connect 5",
+     " address-family ipv4 unicast",
+     "  network 198.51.100.0/24",
+     " exit-address-family"
+    ],
+    "prompt": "ispa$",
+    "head": "ISP A · BGPD.CONF",
+    "hl": [
+     "router bgp 64500",
+     "remote-as 64501",
+     "remote-as 64502",
+     "network 198.51.100.0/24"
+    ]
+   },
+   "hold": 0.9,
+   "show": "This is ISP A's whole BGP config. Our AS number, two neighbors with their AS numbers, and one network we announce: our own block, where the laptop lives."
+  },
+  {
+   "say": "Each pair of routers opens a TCP session on port one seven nine, says who it is, and then sends updates: here are the blocks I can reach, and the list of networks you'd pass through.",
+   "card": {
+    "k": "seq",
+    "head": "A BGP SESSION",
+    "hosts": [
+     {
+      "t": "ISP A",
+      "s": "AS 64500"
+     },
+     {
+      "t": "ISP B",
+      "s": "AS 64501"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "OPEN · AS 64500"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "OPEN · AS 64501"
+     },
+     {
+      "f": 0,
+      "t": 1,
+      "l": "UPDATE 198.51.100.0/24"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "UPDATE 203.0.113.0/24",
+      "hl": 1
+     }
+    ]
+   },
+   "show": "TCP port 179: OPEN, then UPDATE messages with the blocks each side can reach."
+  },
+  {
+   "say": "Both sides start BGP. Predict: does the ping work now?",
+   "card": {
+    "k": "big",
+    "head": "PREDICT",
+    "big": "PING<br>NOW?",
+    "size": 1,
+    "sub": "BGP running on all three ISPs",
+    "art": "q"
+   }
+  },
+  {
+   "say": "First real failure. Both sessions are up, but instead of a number of routes we see policy. Zero routes received, zero sent.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show bgp summary\" | awk '/^Neighbor|^192/{print $1,$3,$9,$10,$11}' | column -t",
+    "out": [
+     "Neighbor   AS     Up/Down   State/PfxRcd  PfxSnt",
+     "192.0.2.2  64501  00:00:12  (Policy)      (Policy)",
+     "192.0.2.6  64502  00:00:11  (Policy)      (Policy)"
+    ],
+    "prompt": "ispa$",
+    "head": "SESSIONS UP, NO ROUTES",
+    "hl": [
+     "(Policy)"
+    ]
+   },
+   "hold": 0.9,
+   "show": "Both sessions up, but State/PfxRcd says (Policy): nothing received, nothing sent."
+  },
+  {
+   "say": "So the ping still fails.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 -W 1 203.0.113.80",
+    "out": [
+     "PING 203.0.113.80 (203.0.113.80) 56(84) bytes of data.",
+     "From 198.51.100.1 icmp_seq=1 Destination Net Unreachable",
+     "From 198.51.100.1 icmp_seq=2 Destination Net Unreachable",
+     "",
+     "--- 203.0.113.80 ping statistics ---",
+     "2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1004ms"
+    ],
+    "prompt": "laptop$",
+    "head": "STILL BROKEN",
+    "hl": [
+     "Destination Net Unreachable"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "This is on purpose. FRRouting follows RFC eighty-two twelve: with a neighbor in another A-S, nothing is accepted or sent until you write a policy. Announcing by accident is how outages start.",
+   "card": {
+    "k": "seq",
+    "head": "NO POLICY, NO ROUTES",
+    "hosts": [
+     {
+      "t": "ISP A",
+      "s": "AS 64500"
+     },
+     {
+      "t": "ISP B",
+      "s": "AS 64501"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "OPEN"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "OPEN"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "203.0.113.0/24",
+      "drop": 1
+     },
+     {
+      "f": 0,
+      "t": 1,
+      "l": "198.51.100.0/24",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   },
+   "show": "RFC 8212: no accept or send policy on an external neighbor, no routes."
+  },
+  {
+   "say": "The fix: a route map called ALLOW that permits everything, applied in and out on every neighbor. In a real network this is where your filters go. We start simple, and we'll pay for that later.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show running-config\" | grep -E 'route-map'",
+    "out": [
+     "  neighbor 192.0.2.2 route-map ALLOW in",
+     "  neighbor 192.0.2.2 route-map ALLOW out",
+     "  neighbor 192.0.2.6 route-map ALLOW in",
+     "  neighbor 192.0.2.6 route-map ALLOW out",
+     "route-map ALLOW permit 10"
+    ],
+    "prompt": "ispa$",
+    "head": "THE FIX: A POLICY",
+    "hl": [
+     "route-map ALLOW"
+    ]
+   },
+   "hold": 0.9,
+   "show": "The fix: a route map ALLOW that permits everything, in and out on every neighbor."
+  },
+  {
+   "say": "Now each neighbor sent us one route and we sent two.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show bgp summary\" | awk '/^Neighbor|^192/{print $1,$3,$9,$10,$11}' | column -t",
+    "out": [
+     "Neighbor   AS     Up/Down   State/PfxRcd  PfxSnt",
+     "192.0.2.2  64501  00:00:21  1             2",
+     "192.0.2.6  64502  00:00:20  1             2"
+    ],
+    "prompt": "ispa$",
+    "head": "ROUTES FLOWING",
+    "hl": [
+     "64501",
+     "64502"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Part three: reading the BGP table.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "Reading the BGP table",
+    "art": "server"
+   }
+  },
+  {
+   "say": "This is the BGP table on ISP A. Two paths to the web server's block. One says sixty-four five oh one: straight to B. The other says sixty-four five oh two, then sixty-four five oh one: through C, then B.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp\" | grep -E '^ +Network|^[*]'",
+    "out": [
+     "   Network          Next Hop            Metric LocPrf Weight Path",
+     "*> 198.51.100.0/24  0.0.0.0                  0         32768 i",
+     "*> 203.0.113.0/24   192.0.2.2                0             0 64501 i",
+     "*                   192.0.2.6                              0 64502 64501 i"
+    ],
+    "prompt": "ispa$",
+    "head": "TWO PATHS, ONE BEST",
+    "hl": [
+     "64501 i",
+     "64502 64501 i"
+    ]
+   },
+   "hold": 0.9,
+   "show": "Path 64501: straight to B. Path 64502 64501: through C, then B."
+  },
+  {
+   "say": "That path column is the A-S path, the list of networks a packet would cross. The star and arrow mark the best one. Here it wins because its A-S path is shorter: one network instead of two.",
+   "card": {
+    "k": "pkt",
+    "head": "ONE LINE OF THE TABLE",
+    "hl": [
+     3
+    ],
+    "fields": [
+     {
+      "n": "*>",
+      "v": [
+       "valid, best"
+      ],
+      "w": 0.9
+     },
+     {
+      "n": "NETWORK",
+      "v": [
+       "203.0.113.0/24"
+      ],
+      "w": 1.4
+     },
+     {
+      "n": "NEXT HOP",
+      "v": [
+       "192.0.2.2",
+       "ISP B"
+      ],
+      "w": 1.2
+     },
+     {
+      "n": "AS PATH",
+      "v": [
+       "64501",
+       "1 network"
+      ],
+      "w": 1.2
+     }
+    ]
+   },
+   "show": "That path column is the AS path, the list of networks a packet would cross. The star and arrow mark the best one. Here it wins because its AS path is shorter: one network instead of two."
+  },
+  {
+   "say": "The A-S path also stops loops: a router that sees its own A-S number in a path throws that path away.",
+   "card": {
+    "k": "seq",
+    "head": "LOOP CHECK",
+    "hosts": [
+     {
+      "t": "ISP A",
+      "s": "AS 64500"
+     },
+     {
+      "t": "ISP B",
+      "s": "AS 64501"
+     },
+     {
+      "t": "ISP C",
+      "s": "AS 64502"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "203… via 64500"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "via 64501 64500"
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "64502 64501 64500",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   },
+   "show": "A router that sees its own AS number in the path rejects it."
+  },
+  {
+   "say": "And now the ping works.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 3 -W 1 203.0.113.80",
+    "out": [
+     "PING 203.0.113.80 (203.0.113.80) 56(84) bytes of data.",
+     "64 bytes from 203.0.113.80: icmp_seq=1 ttl=62 time=0.055 ms",
+     "64 bytes from 203.0.113.80: icmp_seq=2 ttl=62 time=0.064 ms",
+     "64 bytes from 203.0.113.80: icmp_seq=3 ttl=62 time=0.045 ms",
+     "",
+     "--- 203.0.113.80 ping statistics ---",
+     "3 packets transmitted, 3 received, 0% packet loss, time 2036ms",
+     "rtt min/avg/max/mdev = 0.045/0.054/0.064/0.007 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "IT WORKS",
+    "hl": [
+     "0% packet loss"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "198.51.100.10"
+      },
+      {
+       "id": "ispa",
+       "t": "ISP A",
+       "s": "AS 64500"
+      },
+      {
+       "id": "ispc",
+       "t": "ISP C",
+       "s": "AS 64502"
+      },
+      {
+       "id": "ispb",
+       "t": "ISP B",
+       "s": "AS 64501"
+      },
+      {
+       "id": "srv",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Traceroute shows the path the table picked: ISP A, then ISP B at one nine two dot zero dot two dot two, then the server.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 203.0.113.80",
+    "out": [
+     "traceroute to 203.0.113.80 (203.0.113.80), 30 hops max, 60 byte packets",
+     " 1  198.51.100.1  0.026 ms",
+     " 2  192.0.2.2  0.008 ms",
+     " 3  203.0.113.80  0.009 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PATH",
+    "hl": [
+     "192.0.2.2"
+    ]
+   },
+   "hold": 0.9,
+   "show": "Traceroute: ISP A, then ISP B (192.0.2.2), then the server."
+  },
+  {
+   "say": "And the web page loads.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s http://203.0.113.80/",
+    "out": [
+     "hello from ISP B"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PAGE",
+    "hl": [
+     "hello from ISP B"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "198.51.100.10"
+      },
+      {
+       "id": "ispa",
+       "t": "ISP A",
+       "s": "AS 64500"
+      },
+      {
+       "id": "ispc",
+       "t": "ISP C",
+       "s": "AS 64502"
+      },
+      {
+       "id": "ispb",
+       "t": "ISP B",
+       "s": "AS 64501"
+      },
+      {
+       "id": "srv",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "BGP chose the route, then installed it into the normal routing table. The B means it came from BGP.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip route bgp\" | grep '^B'",
+    "out": [
+     "B>* 203.0.113.0/24 [20/0] via 192.0.2.2, toB, weight 1, 00:00:10"
+    ],
+    "prompt": "ispa$",
+    "head": "INTO THE ROUTING TABLE",
+    "hl": [
+     "B>*",
+     "via 192.0.2.2"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Part four: cut the cable.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "Cut the cable",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "A ping runs five times a second while we pull the direct cable between A and B. Predict: how many pings get lost?",
+   "card": {
+    "k": "topo",
+    "head": "CUT THE DIRECT LINK",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "AS 64502",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "CUT"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "ispa",
+      "PING"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "PING",
+      "drop"
+     ]
+    ],
+    "hl": [
+     "ispa",
+     "ispb"
+    ]
+   }
+  },
+  {
+   "say": "The best path is gone. The long way through C takes over: sixty-four five oh two, sixty-four five oh one.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp\" | grep -E '^ +Network|^[*]'",
+    "out": [
+     "   Network          Next Hop            Metric LocPrf Weight Path",
+     "*> 198.51.100.0/24  0.0.0.0                  0         32768 i",
+     "*> 203.0.113.0/24   192.0.2.6                              0 64502 64501 i"
+    ],
+    "prompt": "ispa$",
+    "head": "THE BACKUP PATH",
+    "hl": [
+     "64502 64501 i"
+    ]
+   },
+   "hold": 0.9,
+   "show": "The long way through C takes over: 64502 64501."
+  },
+  {
+   "say": "Traceroute agrees: ISP A, ISP C, ISP B, server. One hop longer.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 203.0.113.80",
+    "out": [
+     "traceroute to 203.0.113.80 (203.0.113.80), 30 hops max, 60 byte packets",
+     " 1  198.51.100.1  0.029 ms",
+     " 2  192.0.2.6  0.008 ms",
+     " 3  192.0.2.10  0.032 ms",
+     " 4  203.0.113.80  0.008 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "THE LONG WAY",
+    "hl": [
+     "192.0.2.6",
+     "192.0.2.10"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "And the ping: 0 percent loss. Not one reply missing.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -i 0.2 -c 100 203.0.113.80 | tail -2",
+    "out": [
+     "100 packets transmitted, 100 received, 0% packet loss, time 20338ms",
+     "rtt min/avg/max/mdev = 0.035/0.047/0.085/0.006 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "HOW MANY LOST?",
+    "hl": [
+     "0% packet loss"
+    ]
+   },
+   "hold": 0.9,
+   "show": "0% packet loss. Not one reply missing."
+  },
+  {
+   "say": "That's fast because the cable really went down, so the router dropped that session at once. If the link had stayed up but the neighbor went silent, BGP waits for the hold timer: nine seconds in this lab, three minutes with FRRouting's defaults.",
+   "card": {
+    "k": "bars",
+    "head": "HOW LONG UNTIL BGP NOTICES?",
+    "items": [
+     {
+      "v": 0,
+      "l": "cable down: at once",
+      "hl": true
+     },
+     {
+      "v": 9,
+      "l": "silent neighbor, lab: 9 s"
+     },
+     {
+      "v": 180,
+      "l": "silent neighbor, default: 180 s"
+     }
+    ]
+   }
+  },
+  {
+   "say": "We plug the cable back in, and the direct session comes back.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show bgp summary\" | awk '/^Neighbor|^192/{print $1,$3,$9,$10,$11}' | column -t",
+    "out": [
+     "Neighbor   AS     Up/Down   State/PfxRcd  PfxSnt",
+     "192.0.2.2  64501  00:00:15  1             2",
+     "192.0.2.6  64502  00:00:58  1             2"
+    ],
+    "prompt": "ispa$",
+    "head": "BACK TO NORMAL",
+    "hl": [
+     "64501"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Part five: the hijack.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "The hijack",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Now ISP C makes a mistake. A static route to nowhere, and it starts announcing two oh three dot zero dot one one three dot zero slash twenty-five. That's half of ISP B's block, the half where our web server lives.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show running-config\" | grep -E '203.0.113'",
+    "out": [
+     "ip route 203.0.113.0/25 blackhole",
+     "  network 203.0.113.0/25"
+    ],
+    "prompt": "ispc$",
+    "head": "ISP C ANNOUNCES B'S HALF",
+    "hl": [
+     "203.0.113.0/25"
+    ],
+    "where": {
+     "on": "ispc",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "198.51.100.10"
+      },
+      {
+       "id": "ispa",
+       "t": "ISP A",
+       "s": "AS 64500"
+      },
+      {
+       "id": "ispc",
+       "t": "ISP C",
+       "s": "AS 64502"
+      },
+      {
+       "id": "ispb",
+       "t": "ISP B",
+       "s": "AS 64501"
+      },
+      {
+       "id": "srv",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 0.9,
+   "show": "ISP C announces 203.0.113.0/25: half of ISP B's block, the half with the web server."
+  },
+  {
+   "say": "ISP A now has a slash twenty-four from B, and a slash twenty-five from C. Which one wins for the web server?",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp\" | grep -E '^ +Network|^[*]'",
+    "out": [
+     "   Network          Next Hop            Metric LocPrf Weight Path",
+     "*> 198.51.100.0/24  0.0.0.0                  0         32768 i",
+     "*> 203.0.113.0/24   192.0.2.2                0             0 64501 i",
+     "*                   192.0.2.6                              0 64502 64501 i",
+     "*  203.0.113.0/25   192.0.2.2                              0 64501 64502 i",
+     "*>                  192.0.2.6                0             0 64502 i"
+    ],
+    "prompt": "ispa$",
+    "head": "TWO ANSWERS",
+    "hl": [
+     "203.0.113.0/25",
+     "64502 i"
+    ]
+   },
+   "hold": 0.9,
+   "show": "A /24 from B and a /25 from C. Which one wins?"
+  },
+  {
+   "say": "The more specific one always wins. A slash twenty-five is smaller, so it beats the slash twenty-four, no matter how short or long the A-S path is.",
+   "card": {
+    "k": "bars",
+    "head": "LONGEST PREFIX WINS",
+    "items": [
+     {
+      "v": 24,
+      "l": "/24 from ISP B (real)"
+     },
+     {
+      "v": 25,
+      "l": "/25 from ISP C (wrong)",
+      "hl": true
+     }
+    ]
+   },
+   "show": "The more specific one always wins. A slash twenty-five is smaller, so it beats the slash twenty-four, no matter how short or long the AS path is."
+  },
+  {
+   "say": "Traceroute: after ISP A, nothing. ISP C swallows the packets.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 -m 4 203.0.113.80",
+    "out": [
+     "traceroute to 203.0.113.80 (203.0.113.80), 4 hops max, 60 byte packets",
+     " 1  198.51.100.1  0.089 ms",
+     " 2  *",
+     " 3  *",
+     " 4  *"
+    ],
+    "prompt": "laptop$",
+    "head": "INTO A BLACK HOLE",
+    "hl": [
+     "*"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "And the page never loads.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -m 3 http://203.0.113.80/ || echo 'curl: no answer (timeout)'",
+    "out": [
+     "curl: no answer (timeout)"
+    ],
+    "prompt": "laptop$",
+    "head": "THE SITE IS DOWN",
+    "hl": [
+     "curl: no answer (timeout)"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "This really happens. In two thousand eight, a more specific announcement from one provider pulled YouTube's traffic worldwide into a black hole for about two hours.",
+   "card": {
+    "k": "topo",
+    "head": "HIJACKED",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "announces /25",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "ispa",
+      "GET /"
+     ],
+     [
+      "ispa",
+      "ispc",
+      "GET /",
+      "drop"
+     ]
+    ],
+    "hl": [
+     "ispc"
+    ]
+   },
+   "show": "2008: a more specific announcement pulled YouTube's traffic into a black hole for about two hours."
+  },
+  {
+   "say": "Part six: two fixes.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "Two fixes",
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Fix one, on ISP A: from C, never accept anything longer than a slash twenty-four.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip prefix-list FROM-C\" | grep -m2 seq",
+    "out": [
+     "   seq 5 deny 0.0.0.0/0 ge 25",
+     "   seq 10 permit 0.0.0.0/0 le 24"
+    ],
+    "prompt": "ispa$",
+    "head": "FIX ONE, ON ISP A",
+    "hl": [
+     "deny 0.0.0.0/0 ge 25"
+    ],
+    "where": {
+     "on": "ispa",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "198.51.100.10"
+      },
+      {
+       "id": "ispa",
+       "t": "ISP A",
+       "s": "AS 64500"
+      },
+      {
+       "id": "ispc",
+       "t": "ISP C",
+       "s": "AS 64502"
+      },
+      {
+       "id": "ispb",
+       "t": "ISP B",
+       "s": "AS 64501"
+      },
+      {
+       "id": "srv",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 0.9,
+   "show": "Fix one on ISP A: from C, deny anything longer than /24."
+  },
+  {
+   "say": "Predict: the page loads now? It doesn't. Still no answer.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -m 3 http://203.0.113.80/ || echo 'curl: no answer (timeout)'",
+    "out": [
+     "curl: no answer (timeout)"
+    ],
+    "prompt": "laptop$",
+    "head": "STILL DOWN",
+    "hl": [
+     "curl: no answer (timeout)"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Look at the table. The slash twenty-five is still there, now with path sixty-four five oh one, sixty-four five oh two. It comes from B.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp\" | grep -E '^ +Network|^[*]'",
+    "out": [
+     "   Network          Next Hop            Metric LocPrf Weight Path",
+     "*> 198.51.100.0/24  0.0.0.0                  0         32768 i",
+     "*> 203.0.113.0/24   192.0.2.2                0             0 64501 i",
+     "*                   192.0.2.6                              0 64502 64501 i",
+     "*> 203.0.113.0/25   192.0.2.2                              0 64501 64502 i"
+    ],
+    "prompt": "ispa$",
+    "head": "THE LEAK CAME BACK",
+    "hl": [
+     "64501 64502 i"
+    ]
+   },
+   "hold": 0.9,
+   "show": "The /25 is back, now via path 64501 64502: ISP B passed it on."
+  },
+  {
+   "say": "ISP B itself believed C. It accepted a piece of its own network from someone else, and passed it on to A.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp 203.0.113.0/25\" | grep -E 'Paths|64502|best'",
+    "out": [
+     "Paths: (1 available, best #1, table default)",
+     "  64502",
+     "      Origin IGP, metric 0, valid, external, best (First path received)"
+    ],
+    "prompt": "ispb$",
+    "head": "ISP B BELIEVED C",
+    "hl": [
+     "64502",
+     "best"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Traceroute shows it: the packet reaches B, B hands it to C, and C drops it.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 -m 4 203.0.113.80",
+    "out": [
+     "traceroute to 203.0.113.80 (203.0.113.80), 4 hops max, 60 byte packets",
+     " 1  198.51.100.1  0.037 ms",
+     " 2  192.0.2.2  0.011 ms",
+     " 3  *",
+     " 4  *"
+    ],
+    "prompt": "laptop$",
+    "head": "A TO B TO NOWHERE",
+    "hl": [
+     "192.0.2.2",
+     "*"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "That's how leaks spread: every network that accepts a bad route hands it to its own neighbors.",
+   "card": {
+    "k": "seq",
+    "head": "HOW A LEAK SPREADS",
+    "hosts": [
+     {
+      "t": "ISP A",
+      "s": "AS 64500"
+     },
+     {
+      "t": "ISP B",
+      "s": "AS 64501"
+     },
+     {
+      "t": "ISP C",
+      "s": "AS 64502"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 2,
+      "t": 1,
+      "l": "203.0.113.0/25"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "203.0.113.0/25"
+     },
+     {
+      "f": 0,
+      "t": 1,
+      "l": "GET /"
+     },
+     {
+      "f": 1,
+      "t": 2,
+      "l": "GET /"
+     },
+     {
+      "f": 2,
+      "t": 2,
+      "l": "drop",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fix two, on ISP B, the owner: never accept any part of two oh three dot zero dot one one three dot zero slash twenty-four from anyone else.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show running-config\" | grep -E 'NOT-MINE'",
+    "out": [
+     "  neighbor 192.0.2.1 prefix-list NOT-MINE in",
+     "  neighbor 192.0.2.9 prefix-list NOT-MINE in",
+     "ip prefix-list NOT-MINE seq 5 deny 203.0.113.0/24 le 32",
+     "ip prefix-list NOT-MINE seq 10 permit 0.0.0.0/0 le 24"
+    ],
+    "prompt": "ispb$",
+    "head": "FIX TWO, ON ISP B",
+    "hl": [
+     "deny 203.0.113.0/24 le 32"
+    ]
+   },
+   "hold": 0.9,
+   "show": "Fix two on ISP B: never accept any part of 203.0.113.0/24 from a neighbor."
+  },
+  {
+   "say": "Now the slash twenty-five is gone from ISP A's table. Only the real block is left, with both paths.",
+   "card": {
+    "k": "term",
+    "cmd": "vtysh -c \"show ip bgp\" | grep -E '^ +Network|^[*]'",
+    "out": [
+     "   Network          Next Hop            Metric LocPrf Weight Path",
+     "*> 198.51.100.0/24  0.0.0.0                  0         32768 i",
+     "*> 203.0.113.0/24   192.0.2.2                0             0 64501 i",
+     "*                   192.0.2.6                              0 64502 64501 i"
+    ],
+    "prompt": "ispa$",
+    "head": "CLEAN TABLE",
+    "hl": [
+     "203.0.113.0/24"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Traceroute goes straight to B again.",
+   "card": {
+    "k": "term",
+    "cmd": "traceroute -n -q 1 -w 1 203.0.113.80",
+    "out": [
+     "traceroute to 203.0.113.80 (203.0.113.80), 30 hops max, 60 byte packets",
+     " 1  198.51.100.1  0.110 ms",
+     " 2  192.0.2.2  0.036 ms",
+     " 3  203.0.113.80  0.037 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "BACK ON THE RIGHT PATH",
+    "hl": [
+     "192.0.2.2"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "And the page loads.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s http://203.0.113.80/",
+    "out": [
+     "hello from ISP B"
+    ],
+    "prompt": "laptop$",
+    "head": "FIXED",
+    "hl": [
+     "hello from ISP B"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "198.51.100.10"
+      },
+      {
+       "id": "ispa",
+       "t": "ISP A",
+       "s": "AS 64500"
+      },
+      {
+       "id": "ispc",
+       "t": "ISP C",
+       "s": "AS 64502"
+      },
+      {
+       "id": "ispb",
+       "t": "ISP B",
+       "s": "AS 64501"
+      },
+      {
+       "id": "srv",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ]
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "What a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "What an engineer checks",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "First, show bgp summary: is every session up, and how many prefixes each neighbor sends. A zero, or policy, means a session that is up but useless.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "show bgp summary → sessions up? how many prefixes?"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Then show ip bgp for the block you care about: which paths exist, which is best, and does the A-S path make sense. Then traceroute, to see where packets really go.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "show bgp summary → sessions up? how many prefixes?",
+     "show ip bgp → best path? AS path sensible?",
+     "traceroute → same path as the table?"
+    ],
+    "art": "laptop"
+   },
+   "show": "Then show ip bgp for the block you care about: which paths exist, which is best, and does the AS path make sense. Then traceroute, to see where packets really go."
+  },
+  {
+   "say": "And filters on every neighbor, both directions: what you accept, and what you send. Real networks also check announcements against RPKI, signed records that say which A-S may announce which block.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "show bgp summary → sessions up? how many prefixes?",
+     "show ip bgp → best path? AS path sensible?",
+     "traceroute → same path as the table?",
+     "filters in and out on every neighbor",
+     "RPKI: who may announce which block"
+    ],
+    "art": "shield"
+   },
+   "show": "Filters in and out on every neighbor. RPKI: signed records of who may announce which block."
+  },
+  {
+   "say": "Recap. Networks announce their address blocks with BGP. Each route carries an A-S path, and the shortest path is usually preferred. When a cable dies, the backup path takes over.",
+   "card": {
+    "k": "topo",
+    "head": "RECAP",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 150,
+      "y": 360,
+      "label": "laptop",
+      "sub": "198.51.100.10",
+      "w": 250
+     },
+     {
+      "id": "ispa",
+      "x": 540,
+      "y": 360,
+      "label": "ISP A",
+      "sub": "AS 64500",
+      "w": 220
+     },
+     {
+      "id": "ispb",
+      "x": 1150,
+      "y": 150,
+      "label": "ISP B",
+      "sub": "AS 64501",
+      "w": 220
+     },
+     {
+      "id": "ispc",
+      "x": 1150,
+      "y": 580,
+      "label": "ISP C",
+      "sub": "AS 64502",
+      "w": 220
+     },
+     {
+      "id": "srv",
+      "x": 1600,
+      "y": 150,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 260
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "ispa"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "direct"
+     ],
+     [
+      "ispa",
+      "ispc"
+     ],
+     [
+      "ispc",
+      "ispb"
+     ],
+     [
+      "ispb",
+      "srv"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "ispa",
+      "PING"
+     ],
+     [
+      "ispa",
+      "ispb",
+      "PING"
+     ],
+     [
+      "ispb",
+      "srv",
+      "PING"
+     ]
+    ],
+    "hl": [
+     "ispa",
+     "ispb"
+    ]
+   },
+   "show": "Recap. Networks announce their address blocks with BGP. Each route carries an AS path, and the shortest path is usually preferred. When a cable dies, the backup path takes over."
+  },
+  {
+   "say": "But a more specific route always wins, so one wrong announcement can pull traffic away. The fix is filtering, and the owner of a block has to filter too.",
+   "card": {
+    "k": "compare",
+    "head": "RECAP",
+    "a": {
+     "t": "WHAT WENT WRONG",
+     "lines": [
+      "No policy: no routes",
+      "A /25 beat the /24"
+     ]
+    },
+    "b": {
+     "t": "WHAT FIXED IT",
+     "lines": [
+      "A route map",
+      "Filters on A and on B"
+     ]
+    },
+    "art": "shield"
+   }
+  },
+  {
+   "say": "Question for the comments: should every network be forced to check routes against RPKI, even if some smaller providers can't keep up?",
+   "card": {
+    "k": "big",
+    "head": "YOUR TURN",
+    "big": "FORCE RPKI<br>FOR ALL?",
+    "size": 1,
+    "sub": "tell me in the comments",
+    "art": "q"
+   }
+  },
+  {
+   "say": "If this lab helped, subscribe. Every episode is a real network you can rebuild yourself.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "size": 1,
+    "sub": "real Linux labs, real output",
+    "art": "globe"
+   }
+  }
+ ]
+}

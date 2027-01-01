@@ -1,0 +1,8 @@
+0:00 Intro
+0:37 Three networks
+1:44 Turning on BGP
+2:59 Reading the BGP table
+4:04 Cut the cable
+4:55 The hijack
+5:52 Two fixes
+7:04 What an engineer checks

@@ -1,0 +1,1467 @@
+{
+ "channel": "nba",
+ "title": "Nikola Jokić: 41. Sıradan Üç MVP'ye",
+ "intro_chapter": "Giriş",
+ "right": "EFSANELER",
+ "squeeze": 0.16,
+ "tempo": 1.06,
+ "gap": [
+  0.04,
+  0.12
+ ],
+ "engine": 2,
+ "seed": 5,
+ "thumb": {
+  "kicker": "NIKOLA JOKIĆ",
+  "title": "DRAFTTA<br>REKLAMA<br>KURBAN GİTTİ",
+  "size": 160,
+  "sub": "SONRA 3 MVP",
+  "player": {
+   "team": "DEN",
+   "num": "15",
+   "surname": "JOKIC",
+   "skin": "light",
+   "hair": "#4A3426",
+   "name": "JOKIĆ"
+  },
+  "pose": "dribA",
+  "y": 760,
+  "s": 1.95
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+  "https://www.nba.com/nuggets/news/how-denver-nuggets-discovered-nikola-jokic-062019",
+  "https://businessinsider.nl/nba-mvp-nikola-jokic-was-such-a-little-known-prospect-that-espn-played-a-taco-bell-commercial-while-he-was-drafted",
+  "https://www.nba.com/nuggets/news/jokic-mvp-20200326",
+  "https://bleacherreport.com/articles/2641215-nba-all-rookie-team-2015-16-announced-1st-2nd-teams-selections-and-reaction",
+  "https://africa.espn.com/nba/story/_/id/26667411/blazers-prevail-historic-4ot-battle-attrition",
+  "https://www.espn.com/nba/story/_/id/29895725/nuggets-call-some-respect-upending-clippers-game-7-complete-historic-postseason-comeback",
+  "https://www.cbsnews.com/colorado/news/denver-nuggets-clippers-murray-jokic",
+  "https://www.nba.com/news/nikola-jokic-wins-2020-21-kia-nba-most-valuable-player-award",
+  "https://www.foxsports.com/articles/nba/nikola-jokic-becomes-lowest-draft-pick-ever-to-win-mvp-award",
+  "https://www.nba.com/news/finals-mvp-resume-nikola-jokic-2023",
+  "https://www.espn.com/nba/story/_/id/37844421/nuggets-star-nikola-jokic-named-nba-finals-mvp",
+  "https://www.cbssports.com/nba/news/nuggets-nikola-jokic-wins-nba-mvp-for-second-straight-year-tops-joel-embiid-giannis-antetokounmpo-for-award/",
+  "https://www.nba.com/nuggets/news/nuggets-2021-22-player-reviews-nikola-jokic",
+  "https://www.nba.com/news/history-season-review-2022-23",
+  "https://africa.espn.com/nba/story/_/id/37710989/nuggets-finish-sweep-lakers-secure-first-ever-nba-finals-appearance",
+  "https://www.espn.com/nba/recap/_/gameId/401544850",
+  "https://chicago.suntimes.com/2023/6/12/23758894/nuggets-win-their-first-nba-title-by-beating-heat-in-five-games",
+  "https://sports.inquirer.net/?p=348257",
+  "https://www.tsn.ca/nba/denver-nuggets-nikola-jokic-wins-third-nba-mvp-award-in-four-years-1.2117068",
+  "https://www.nba.com/news/nikola-jokic-5th-straight-top-2-finish-kia-nba-mvp-voting",
+  "https://www.nba.com/news/nuggets-nikola-jokic-averages-triple-double-for-season",
+  "https://www.nba.com/news/nikola-jokic-passes-oscar-robertson-for-no-2-in-career-triple-doubles",
+  "https://www.ksl.com/article/51445058/nikola-jokic-passes-oscar-robertson-for-2nd-most-triple-doubles-as-nuggets-top-bulls-136-120",
+  "https://www.si.com/nba/nuggets/onsi/nikola-jokic-matches-historic-nba-mark-with-2nd-place-mvp-finish",
+  "https://abcnews.go.com/Sports/wireStory/nikola-jokic-leads-serbia-olympic-basketball-bronze-medal-112735779",
+  "https://www.fiba.basketball/en/news/serbia-pick-up-bronze-in-rematch-of-world-cup-final"
+ ],
+ "segments": [
+  {
+   "say": "26 Haziran 2014. NBA draftının ikinci turu. Denver Nuggets, kırk birinci sırada bir ismi açıklıyor. Ama televizyon o an bir Taco Bell reklamı gösteriyor.",
+   "card": {
+    "k": "big",
+    "head": "26 HAZİRAN 2014 · DRAFT",
+    "big": "41.<br>SEÇİM",
+    "size": 170,
+    "sub": "ekranda bir reklam var",
+    "art": {
+     "k": "calendar",
+     "m": "HAZİRAN",
+     "d": "26",
+     "y": "2014"
+    }
+   },
+   "show": "26 Haziran 2014. NBA draftının ikinci turu. Denver Nuggets, 41. sırada bir ismi açıklıyor. Ama televizyon o an bir Taco Bell reklamı gösteriyor."
+  },
+  {
+   "say": "Seçilen oyuncunun adı, reklamın altındaki kayan yazıda sessizce geçip gidiyor. Adı Nikola Jokić. On dokuz yaşında, Sırbistan'da oynayan, pek kimsenin tanımadığı bir pivot.",
+   "card": {
+    "k": "bench",
+    "head": "SOMBOR'DAN DENVER'A",
+    "big": "KİMSE<br>GÖRMEDİ",
+    "size": 130,
+    "player": {
+     "team": [
+      "#E8E8E8",
+      "#C8102E"
+     ],
+     "skin": "light",
+     "hair": "#4A3426",
+     "surname": "JOKIC",
+     "num": "15"
+    }
+   }
+  },
+  {
+   "say": "Dokuz yıl sonra aynı oyuncu, finalin beşinci maçında Miami'yi yeniyor ve Denver'a tarihindeki ilk şampiyonluğu getiriyor.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "HAZİRAN 2023",
+    "big": "İLK<br>ŞAMPİYONLUK",
+    "size": 130,
+    "players": [
+     {
+      "team": "DEN",
+      "num": "27",
+      "surname": "MURRAY",
+      "skin": "medium",
+      "name": "MURRAY"
+     },
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "JOKIĆ"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Peki kırk birinci sıradan seçilen bir oyuncu, nasıl üç MVP ödülü kazandı ve oyunun nasıl oynandığını değiştirdi?",
+   "card": {
+    "k": "title",
+    "kicker": "nba1o1 · EFSANELER",
+    "title": "NIKOLA<br>JOKIĆ",
+    "sub": "41. sıradan üç MVP'ye",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "pose": "dribA"
+   },
+   "show": "Peki 41. sıradan seçilen bir oyuncu, nasıl üç MVP ödülü kazandı ve oyunun nasıl oynandığını değiştirdi?"
+  },
+  {
+   "say": "Birinci bölüm: Sombor'dan Belgrad'a.",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "SOMBOR'DAN<br>BELGRAD'A",
+    "player": {
+     "team": [
+      "#E8E8E8",
+      "#C8102E"
+     ],
+     "skin": "light",
+     "hair": "#4A3426",
+     "surname": "JOKIC",
+     "num": "15"
+    },
+    "pose": "stand"
+   }
+  },
+  {
+   "say": "Jokić, on dokuz Şubat bin dokuz yüz doksan beşte Sırbistan'ın kuzeyindeki Sombor şehrinde doğdu.",
+   "card": {
+    "k": "route",
+    "head": "19 ŞUBAT 1995",
+    "stops": [
+     {
+      "x": 700,
+      "y": 420,
+      "t": "SOMBOR",
+      "s": "doğduğu şehir"
+     },
+     {
+      "x": 1180,
+      "y": 620,
+      "t": "BELGRAD",
+      "s": "Mega"
+     }
+    ]
+   },
+   "show": "Jokić, 19 Şubat 1995'te Sırbistan'ın kuzeyindeki Sombor şehrinde doğdu."
+  },
+  {
+   "say": "On altı yaşında Belgrad'daki Mega takımına geçti. Orada üç yıl oynadı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": [
+      "#E8E8E8",
+      "#C8102E"
+     ],
+     "skin": "light",
+     "hair": "#4A3426",
+     "surname": "JOKIC",
+     "num": "15"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light"
+    },
+    "head": "MEGA · BELGRAD",
+    "big": "16 YAŞINDA",
+    "size": 150,
+    "sub": "üç sezon"
+   }
+  },
+  {
+   "say": "Skoutların gözünde iki sorun vardı: istatistikleri dikkat çekmiyordu ve vücudu bir NBA oyuncusuna benzemiyordu.",
+   "card": {
+    "k": "big",
+    "head": "SKOUT RAPORU",
+    "big": "İKİ<br>SORU İŞARETİ",
+    "size": 130,
+    "sub": "istatistik ve fizik",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Draft öncesinde menajeri onu listeden çekmeyi bile düşündü. Denver ise onu Sırbistan'da saatlerce izlemişti ve ikinci turda riski aldı.",
+   "card": {
+    "k": "walk",
+    "head": "DRAFT ÖNCESİ",
+    "big": "DENVER<br>RİSK ALDI",
+    "size": 130,
+    "player": {
+     "team": [
+      "#E8E8E8",
+      "#C8102E"
+     ],
+     "skin": "light",
+     "hair": "#4A3426",
+     "surname": "JOKIC",
+     "num": "15"
+    }
+   }
+  },
+  {
+   "say": "Seçildikten sonra hemen Amerika'ya gitmedi. Bir sezon daha Mega'da kaldı ve o sezon her şeyi değiştirdi.",
+   "card": {
+    "k": "bench",
+    "head": "2014-15",
+    "big": "BİR SEZON<br>DAHA",
+    "size": 130,
+    "player": {
+     "team": [
+      "#E8E8E8",
+      "#C8102E"
+     ],
+     "skin": "light",
+     "hair": "#4A3426",
+     "surname": "JOKIC",
+     "num": "15"
+    }
+   }
+  },
+  {
+   "say": "Adriyatik Ligi'nde maç başına 15,4 sayı, 3,5 asist ve ligin en yüksek ortalaması olan 9,3 ribaunt.",
+   "card": {
+    "k": "bars",
+    "head": "2014-15 · ABA LİGİ",
+    "dec": 1,
+    "items": [
+     {
+      "v": 15.4,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 9.3,
+      "l": "ribaunt"
+     },
+     {
+      "v": 3.5,
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ve bin on beşte ligin en değerli oyuncusu seçildi. Artık Denver'ın sırası gelmişti.",
+   "card": {
+    "k": "big",
+    "head": "2015 · ABA LİGİ",
+    "big": "MVP",
+    "size": 200,
+    "sub": "20 yaşında",
+    "art": {
+     "k": "medal",
+     "t": "MVP",
+     "c": "#FEC524"
+    }
+   },
+   "show": "Ve 2015'te ligin en değerli oyuncusu seçildi. Artık Denver'ın sırası gelmişti."
+  },
+  {
+   "say": "İkinci bölüm: Pas veren pivot.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "PAS VEREN<br>PİVOT",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "pose": "dribA"
+   }
+  },
+  {
+   "say": "Jokić bin on beş sonbaharında Denver'a geldi. İlk sezonunda ligin en iyi çaylak beşine seçildi.",
+   "card": {
+    "k": "walk",
+    "head": "2015-16 · ÇAYLAK",
+    "big": "DENVER",
+    "size": 170,
+    "sub": "en iyi çaylak beşi",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    }
+   },
+   "show": "Jokić 2015 sonbaharında Denver'a geldi. İlk sezonunda ligin en iyi çaylak beşine seçildi."
+  },
+  {
+   "say": "Ama onu farklı yapan şey sayı değil, paslarıydı. Pota altında oynaması beklenen bir pivot, oyunu bir oyun kurucu gibi yönetiyordu.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light"
+    },
+    "head": "YENİ BİR PİVOT",
+    "big": "OYUN<br>KURUCU GİBİ",
+    "size": 120
+   }
+  },
+  {
+   "say": "Topu tepeden alıyor, kesen arkadaşını buluyor, bazen de sahanın öbür ucuna tek elle pas atıyordu.",
+   "card": {
+    "k": "roster",
+    "head": "DENVER HÜCUMU",
+    "items": [
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "JOKIĆ",
+      "role": "pas"
+     },
+     {
+      "team": "DEN",
+      "num": "27",
+      "surname": "MURRAY",
+      "skin": "medium",
+      "name": "MURRAY",
+      "role": "kesen"
+     },
+     {
+      "team": "DEN",
+      "skin": "dark",
+      "name": "GORDON",
+      "num": "50",
+      "surname": "GORDON",
+      "role": "smaç"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Çok hızlı koşmuyor, çok yükseğe zıplamıyordu. Ama topun nereye gideceğini herkesten önce görüyordu.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light"
+    },
+    "head": "SIRRI",
+    "big": "ÖNCE<br>GÖRÜYOR",
+    "size": 150
+   }
+  },
+  {
+   "say": "Kısa sürede ilk beşe yerleşti ve Denver'ın bütün hücumu onun çevresinde kurulmaya başladı.",
+   "card": {
+    "k": "dunk",
+    "head": "DENVER",
+    "big": "HÜCUMUN<br>MERKEZİ",
+    "size": 130,
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    }
+   }
+  },
+  {
+   "say": "Peki bu sakin ve yavaş görünen oyun, pleyofun sert gecelerinde de işe yarayacak mıydı?",
+   "card": {
+    "k": "big",
+    "head": "ASIL SINAV",
+    "big": "PLEYOF?",
+    "size": 170,
+    "art": "q"
+   }
+  },
+  {
+   "say": "Üçüncü bölüm: Altmış beş dakika.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "ALTMIŞ BEŞ<br>DAKİKA",
+    "art": {
+     "k": "calendar",
+     "m": "MAYIS",
+     "d": "3",
+     "y": "2019"
+    }
+   }
+  },
+  {
+   "say": "Mayıs bin on dokuz. Batı yarı finali, üçüncü maç, Portland. Maç dört uzatmaya gidiyor.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "POR",
+     "skin": "dark"
+    },
+    "head": "2019 · PORTLAND · 3. MAÇ",
+    "big": "4 UZATMA",
+    "size": 150
+   },
+   "show": "Mayıs 2019. Batı yarı finali, üçüncü maç, Portland. Maç dört uzatmaya gidiyor."
+  },
+  {
+   "say": "Jokić sahada neredeyse altmış beş dakika kalıyor ve 33 sayı, 18 ribaunt, 14 asistle oynuyor.",
+   "card": {
+    "k": "bars",
+    "head": "JOKIĆ · 4 UZATMA",
+    "items": [
+     {
+      "v": 33,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 18,
+      "l": "ribaunt"
+     },
+     {
+      "v": 14,
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dört uzatma, NBA pleyof tarihinin en uzun maç rekoruna eşitti. İki takım da ayakta zor duruyordu.",
+   "card": {
+    "k": "big",
+    "head": "REKORA EŞİT",
+    "big": "EN UZUN<br>MAÇ",
+    "size": 140,
+    "sub": "pleyof tarihinde",
+    "art": "star"
+   }
+  },
+  {
+   "say": "Ama sonuç acı. Portland maçı üç sayı farkla kazanıyor.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "POR",
+     "skin": "dark"
+    },
+    "miss": true,
+    "head": "DÖRDÜNCÜ UZATMA",
+    "big": "140-137",
+    "size": 170,
+    "board": {
+     "a": "DEN",
+     "b": "POR",
+     "sa": 137,
+     "sb": 140,
+     "per": "4. UZATMA"
+    }
+   }
+  },
+  {
+   "say": "Denver o seriyi yedinci maçta kaybetti. Ama bir şey ortaya çıkmıştı: Bu pivot, yorulsa da oyundan düşmüyordu.",
+   "card": {
+    "k": "walk",
+    "away": true,
+    "head": "2019 · 7. MAÇ",
+    "big": "ELENDİLER",
+    "size": 150,
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    }
+   }
+  },
+  {
+   "say": "Dördüncü bölüm: Balondaki geri dönüşler.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "BALONDAKİ<br>GERİ DÖNÜŞLER",
+    "player": {
+     "team": "DEN",
+     "num": "27",
+     "surname": "MURRAY",
+     "skin": "medium",
+     "name": "MURRAY"
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Bir yıl sonra Denver, kimsenin beklemediği bir geri dönüş hikâyesi yazacaktı. Üstelik bunu iki kez yapacaktı.",
+   "card": {
+    "k": "big",
+    "head": "2020",
+    "big": "GERİ<br>DÖNÜŞ",
+    "size": 170,
+    "art": "star"
+   }
+  },
+  {
+   "say": "Bin yirmi pleyofları, pandemi yüzünden Florida'daki kapalı bir tesiste, seyircisiz oynandı.",
+   "card": {
+    "k": "big",
+    "head": "2020 · FLORIDA",
+    "big": "SEYİRCİSİZ<br>PLEYOF",
+    "size": 120,
+    "art": "ball"
+   },
+   "show": "2020 pleyofları, pandemi yüzünden Florida'daki kapalı bir tesiste, seyircisiz oynandı."
+  },
+  {
+   "say": "İlk turda Denver, Utah'a karşı 3-1 geriye düştü. Elenmelerine tek maç kalmıştı.",
+   "card": {
+    "k": "duel",
+    "head": "İLK TUR · UTAH",
+    "big": "3-1<br>GERİDE",
+    "size": 130,
+    "a": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "b": {
+     "team": "UTA",
+     "skin": "medium"
+    }
+   }
+  },
+  {
+   "say": "Sonraki üç maçı üst üste kazandılar ve seriyi 4-3 aldılar.",
+   "card": {
+    "k": "trophies",
+    "head": "UTAH SERİSİ",
+    "items": [
+     {
+      "y": "5. MAÇ",
+      "t": "G"
+     },
+     {
+      "y": "6. MAÇ",
+      "t": "G"
+     },
+     {
+      "y": "7. MAÇ",
+      "t": "G"
+     }
+    ],
+    "on": 3
+   }
+  },
+  {
+   "say": "Sonra ikinci turda, Los Angeles Clippers'a karşı aynı şey tekrar oldu: yine 3-1 geride.",
+   "card": {
+    "k": "duel",
+    "head": "2. TUR · CLIPPERS",
+    "big": "YİNE<br>3-1 GERİDE",
+    "size": 120,
+    "a": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "b": {
+     "team": "LAC",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Yedinci maçta Jamal Murray 40 sayı attı. Jokić ise 16 sayı, 22 ribaunt ve 13 asistlik bir triple-double yaptı. Skor 104-89.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "DEN",
+     "num": "27",
+     "surname": "MURRAY",
+     "skin": "medium",
+     "name": "MURRAY"
+    },
+    "def": {
+     "team": "LAC",
+     "skin": "dark"
+    },
+    "head": "7. MAÇ · CLIPPERS",
+    "big": "104-89",
+    "size": 170,
+    "board": {
+     "a": "DEN",
+     "b": "LAC",
+     "sa": 104,
+     "sb": 89,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Denver, aynı pleyofta iki kez 3-1 geriden dönen ilk takım oldu. Ve ertesi sezon, Jokić kişisel olarak en büyük ödüle uzanacaktı.",
+   "card": {
+    "k": "cheer",
+    "head": "NBA TARİHİNDE İLK",
+    "big": "İKİ KEZ<br>3-1 GERİDEN",
+    "size": 110,
+    "players": [
+     {
+      "team": "DEN",
+      "num": "27",
+      "surname": "MURRAY",
+      "skin": "medium",
+      "name": "MURRAY"
+     },
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "JOKIĆ"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Beşinci bölüm: Kırk birinci sıradan MVP.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "41. SIRADAN<br>MVP",
+    "art": {
+     "k": "medal",
+     "t": "MVP",
+     "c": "#FEC524"
+    }
+   }
+  },
+  {
+   "say": "Bin yirmi, yirmi bir sezonunda Jokić yetmiş iki maçın hepsinde oynadı. Maç başına 26,4 sayı, 10,9 ribaunt ve 8,4 asist.",
+   "card": {
+    "k": "bars",
+    "head": "2020-21 · 72 MAÇIN 72'Sİ",
+    "dec": 1,
+    "items": [
+     {
+      "v": 26.4,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 10.9,
+      "l": "ribaunt"
+     },
+     {
+      "v": 8.4,
+      "l": "asist"
+     }
+    ]
+   },
+   "show": "2020-21 sezonunda Jokić 72 maçın hepsinde oynadı. Maç başına 26,4 sayı, 10,9 ribaunt ve 8,4 asist."
+  },
+  {
+   "say": "Haziran bin yirmi birde sezonun en değerli oyuncusu seçildi. Yüz bir oylamacıdan doksan biri onu birinci sıraya yazmıştı.",
+   "card": {
+    "k": "big",
+    "head": "HAZİRAN 2021 · MVP",
+    "big": "91 / 101",
+    "size": 170,
+    "sub": "birincilik oyu",
+    "art": {
+     "k": "medal",
+     "t": "MVP",
+     "c": "#FEC524"
+    }
+   },
+   "show": "Haziran 2021'de sezonun en değerli oyuncusu seçildi. 101 oylamacıdan 91'i onu birinci sıraya yazmıştı."
+  },
+  {
+   "say": "Bu, Denver'ın ilk MVP ödülüydü. Jokić aynı zamanda ikinci turdan seçilip MVP olan ilk oyuncuydu.",
+   "card": {
+    "k": "bars",
+    "head": "MVP OLANLARIN DRAFT SIRASI",
+    "items": [
+     {
+      "v": 15,
+      "l": "NASH"
+     },
+     {
+      "v": 15,
+      "l": "GIANNIS"
+     },
+     {
+      "v": 41,
+      "l": "JOKIĆ",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ertesi sezon işler zorlaştı. Jamal Murray sakatlık yüzünden tek maç bile oynayamadı, Michael Porter Junior ise sadece dokuz maçta sahaya çıktı.",
+   "card": {
+    "k": "bench",
+    "head": "2021-22",
+    "big": "İKİ YILDIZ<br>SAKAT",
+    "size": 120,
+    "player": {
+     "team": "DEN",
+     "num": "27",
+     "surname": "MURRAY",
+     "skin": "medium",
+     "name": "MURRAY"
+    }
+   }
+  },
+  {
+   "say": "Jokić yükü tek başına taşıdı: maç başına 27,1 sayı, 13,8 ribaunt ve 7,9 asist. Ve ikinci MVP ödülünü de kazandı.",
+   "card": {
+    "k": "bars",
+    "head": "2021-22 · SEZON ORTALAMASI",
+    "dec": 1,
+    "items": [
+     {
+      "v": 27.1,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 13.8,
+      "l": "ribaunt"
+     },
+     {
+      "v": 7.9,
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Arka arkaya iki MVP. Ama Denver o pleyofta da ilk turda Golden State'e elendi ve hâlâ final bile görmemişti.",
+   "card": {
+    "k": "trophies",
+    "head": "JOKIĆ · MVP",
+    "items": [
+     {
+      "y": "2021"
+     },
+     {
+      "y": "2022"
+     },
+     {
+      "y": "?"
+     }
+    ],
+    "on": 2
+   }
+  },
+  {
+   "say": "Eleştirmenler aynı şeyi söylüyordu: Güzel oynuyor, ödül topluyor, ama takımını finale taşıyamıyor. Peki asıl hedef olan yüzük ne zaman gelecekti?",
+   "card": {
+    "k": "big",
+    "head": "EKSİK PARÇA",
+    "big": "YÜZÜK?",
+    "size": 170,
+    "art": "ring"
+   }
+  },
+  {
+   "say": "Altıncı bölüm: Denver'ın ilk yüzüğü.",
+   "card": {
+    "k": "chapter",
+    "n": 6,
+    "title": "DENVER'IN<br>İLK YÜZÜĞÜ",
+    "art": "trophy"
+   }
+  },
+  {
+   "say": "Bin yirmi üç pleyofları, Jokić'in en iyi baharıydı. Tek bir pleyofta on triple-double yaptı. Bu, NBA tarihinde bir rekordu.",
+   "card": {
+    "k": "big",
+    "head": "2023 PLEYOFLARI",
+    "big": "10",
+    "size": 230,
+    "sub": "triple-double · rekor",
+    "art": {
+     "k": "jersey",
+     "team": "DEN",
+     "name": "JOKIC",
+     "num": "15"
+    }
+   },
+   "show": "2023 pleyofları, Jokić'in en iyi baharıydı. Tek bir pleyofta 10 triple-double yaptı. Bu, NBA tarihinde bir rekordu."
+  },
+  {
+   "say": "Batı finalinde Denver, rakibini tek maç bile kaybetmeden dört maçta süpürdü.",
+   "card": {
+    "k": "duel",
+    "head": "2023 · BATI FİNALİ",
+    "big": "LAKERS<br>4-0",
+    "size": 140,
+    "a": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "b": {
+     "team": "LAL",
+     "num": "23",
+     "surname": "JAMES",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Böylece Denver, NBA'deki kırk altıncı sezonunda ilk kez finale yükseldi.",
+   "card": {
+    "k": "trophies",
+    "head": "2023 PLEYOFLARI",
+    "items": [
+     {
+      "y": "MINNESOTA",
+      "t": "4-1"
+     },
+     {
+      "y": "PHOENIX",
+      "t": "4-2"
+     },
+     {
+      "y": "BATI",
+      "t": "4-0"
+     },
+     {
+      "y": "FİNAL",
+      "t": "?"
+     }
+    ],
+    "on": 3
+   },
+   "show": "Böylece Denver, NBA'deki 46. sezonunda ilk kez finale yükseldi."
+  },
+  {
+   "say": "Finalde rakip Miami Heat'ti. Miami'deki üçüncü maçta Jokić 32 sayı, 21 ribaunt ve 10 asist yaptı.",
+   "card": {
+    "k": "bars",
+    "head": "FİNAL · 3. MAÇ · MIAMI",
+    "items": [
+     {
+      "v": 32,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 21,
+      "l": "ribaunt"
+     },
+     {
+      "v": 10,
+      "l": "asist"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bu, final tarihinin ilk 30 sayı, 20 ribaunt, 10 asistlik maçıydı. Denver seride 2-1 öne geçti.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "MIA",
+     "skin": "medium"
+    },
+    "head": "FİNAL TARİHİNDE İLK",
+    "big": "30-20-10",
+    "size": 150,
+    "board": {
+     "a": "DEN",
+     "b": "MIA",
+     "sa": 109,
+     "sb": 94,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Seri 3-1'e geldi ve beşinci maç Denver'da oynandı. Dördüncü çeyrekte Jimmy Butler üst üste sekiz sayı attı ve Miami, bitime iki dakika kırk beş saniye kala bir sayı öne geçti.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "MIA",
+     "skin": "medium",
+     "num": "22",
+     "surname": "BUTLER"
+    },
+    "def": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ",
+     "flip": true
+    },
+    "head": "FİNAL · 5. MAÇ · 2:45 KALA",
+    "big": "MIAMI<br>1 ÖNDE",
+    "size": 140
+   }
+  },
+  {
+   "say": "Bir dakika elli sekiz saniye kala Butler iki serbest atışla yine Miami'yi öne geçirdi. Denver'ın ilk yüzüğü, son iki dakikaya sıkışmıştı.",
+   "card": {
+    "k": "duel",
+    "head": "1:58 KALA",
+    "big": "YİNE<br>MIAMI",
+    "size": 150,
+    "a": {
+     "team": "MIA",
+     "skin": "medium",
+     "num": "22",
+     "surname": "BUTLER"
+    },
+    "b": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    }
+   }
+  },
+  {
+   "say": "Sonraki hücumda Bruce Brown, kaçan şutun ribauntunu aldı ve topu potaya bıraktı. Denver öne geçti ve bir daha bu üstünlüğü bırakmadı.",
+   "card": {
+    "k": "dunk",
+    "head": "BRUCE BROWN",
+    "big": "HÜCUM<br>RİBAUNTU",
+    "size": 130,
+    "player": {
+     "team": "DEN",
+     "num": "11",
+     "surname": "BROWN",
+     "skin": "dark"
+    }
+   }
+  },
+  {
+   "say": "Jokić o gece 28 sayı ve 16 ribauntla oynadı. Son düdükte skor 94-89'du.",
+   "card": {
+    "k": "shot",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "MIA",
+     "skin": "medium"
+    },
+    "head": "SON DÜDÜK",
+    "big": "94-89",
+    "size": 170,
+    "board": {
+     "a": "DEN",
+     "b": "MIA",
+     "sa": [
+      89,
+      94
+     ],
+     "sb": 89,
+     "per": "MAÇ SONU"
+    }
+   }
+  },
+  {
+   "say": "Denver, kırk yedi sezonluk NBA geçmişinde ilk kez şampiyon oldu.",
+   "card": {
+    "k": "cheer",
+    "trophy": 1,
+    "head": "2023 NBA ŞAMPİYONU",
+    "big": "DENVER",
+    "size": 170,
+    "players": [
+     {
+      "team": "DEN",
+      "num": "27",
+      "surname": "MURRAY",
+      "skin": "medium",
+      "name": "MURRAY"
+     },
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "JOKIĆ"
+     }
+    ]
+   },
+   "show": "Denver, 47 sezonluk NBA geçmişinde ilk kez şampiyon oldu."
+  },
+  {
+   "say": "Jokić finalde maç başına 30,2 sayı, 14 ribaunt ve 7,2 asistle finalin en değerli oyuncusu seçildi.",
+   "card": {
+    "k": "stats",
+    "head": "FİNAL MVP · 2023",
+    "items": [
+     {
+      "v": "30,2",
+      "l": "sayı"
+     },
+     {
+      "v": "14",
+      "l": "ribaunt"
+     },
+     {
+      "v": "7,2",
+      "l": "asist"
+     }
+    ],
+    "art": {
+     "k": "medal",
+     "t": "MVP",
+     "c": "#FEC524"
+    }
+   }
+  },
+  {
+   "say": "Bir yıl sonra, bin yirmi dörtte, üçüncü MVP ödülü de geldi. Dört sezonda üç MVP.",
+   "card": {
+    "k": "trophies",
+    "head": "JOKIĆ · MVP",
+    "items": [
+     {
+      "y": "2021"
+     },
+     {
+      "y": "2022"
+     },
+     {
+      "y": "2024"
+     }
+    ],
+    "on": 3
+   },
+   "show": "Bir yıl sonra, 2024'te, üçüncü MVP ödülü de geldi. Dört sezonda üç MVP."
+  },
+  {
+   "say": "Yedinci bölüm: Triple-double makinesi.",
+   "card": {
+    "k": "chapter",
+    "n": 7,
+    "title": "TRIPLE-DOUBLE<br>MAKİNESİ",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "pose": "shoot"
+   }
+  },
+  {
+   "say": "Sonraki sezonda Jokić, bütün sezonu triple-double ortalamasıyla bitirdi: 29,6 sayı, 12,7 ribaunt ve 10,2 asist.",
+   "card": {
+    "k": "bars",
+    "head": "2024-25 · SEZON ORTALAMASI",
+    "dec": 1,
+    "items": [
+     {
+      "v": 29.6,
+      "l": "sayı",
+      "hl": true
+     },
+     {
+      "v": 12.7,
+      "l": "ribaunt"
+     },
+     {
+      "v": 10.2,
+      "l": "asist"
+     }
+    ]
+   },
+   "show": "Sonraki sezonda (2024-25) Jokić, bütün sezonu triple-double ortalamasıyla bitirdi: 29,6 sayı, 12,7 ribaunt ve 10,2 asist."
+  },
+  {
+   "say": "Bunu ondan önce sadece iki oyuncu yapmıştı: Oscar Robertson ve Russell Westbrook.",
+   "card": {
+    "k": "roster",
+    "head": "TRIPLE-DOUBLE ORTALAMASI",
+    "items": [
+     {
+      "team": [
+       "#1D4C92",
+       "#FFFFFF"
+      ],
+      "skin": "dark",
+      "name": "ROBERTSON",
+      "num": "14",
+      "surname": "ROBERTSON",
+      "role": "1961-62"
+     },
+     {
+      "team": "OKC",
+      "skin": "dark",
+      "name": "WESTBROOK",
+      "num": "0",
+      "surname": "WESTBROOK",
+      "role": "4 sezon"
+     },
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "JOKIĆ",
+      "role": "2024-25"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sekiz Şubat bin yirmi altıda Chicago'da kariyerinin 182. triple-double'ını yaptı ve Oscar Robertson'ı geçerek tarihte ikinci sıraya yükseldi.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "CHI",
+     "skin": "dark"
+    },
+    "head": "8 ŞUBAT 2026 · CHICAGO",
+    "big": "182",
+    "size": 200,
+    "sub": "tarihte 2. sıra"
+   },
+   "show": "8 Şubat 2026'da Chicago'da kariyerinin 182. triple-double'ını yaptı ve Oscar Robertson'ı geçerek tarihte ikinci sıraya yükseldi."
+  },
+  {
+   "say": "O sezonu da triple-double ortalamasıyla kapattı. Üstelik ligi hem ribauntta hem asistte maç başına ortalamayla ilk bitiren oyuncu oldu.",
+   "card": {
+    "k": "bars",
+    "head": "2025-26 · SEZON ORTALAMASI",
+    "dec": 1,
+    "items": [
+     {
+      "v": 27.7,
+      "l": "sayı"
+     },
+     {
+      "v": 12.9,
+      "l": "ribaunt · lider",
+      "hl": true
+     },
+     {
+      "v": 10.7,
+      "l": "asist · lider",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ama iki sezonda da MVP ödülü Oklahoma City'den Shai Gilgeous-Alexander'a gitti. Jokić iki kez de ikinci oldu.",
+   "card": {
+    "k": "duel",
+    "head": "2025 VE 2026 MVP",
+    "big": "İKİ KEZ<br>İKİNCİ",
+    "size": 130,
+    "a": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "b": {
+     "team": "OKC",
+     "num": "2",
+     "surname": "GILGEOUS",
+     "skin": "dark",
+     "name": "GILGEOUS-ALEXANDER"
+    }
+   }
+  },
+  {
+   "say": "Bu yine de bir rekora eşitti: altı sezon üst üste MVP oylamasında ilk iki. Bunu daha önce sadece Bill Russell ve Larry Bird yapmıştı.",
+   "card": {
+    "k": "big",
+    "head": "ÜST ÜSTE 6 SEZON",
+    "big": "İLK İKİ",
+    "size": 170,
+    "sub": "Russell ve Bird ile aynı seri",
+    "art": "star"
+   }
+  },
+  {
+   "say": "Peki bu kadar rakam, onu tarihin en büyük pivotlarının arasına koymaya yeter mi? Belki cevap, ülkesinin formasında da saklı.",
+   "card": {
+    "k": "big",
+    "head": "SORU",
+    "big": "TARİHİN<br>EN İYİLERİ?",
+    "size": 120,
+    "art": "q"
+   }
+  },
+  {
+   "say": "Sırbistan formasıyla da madalyaları var: 2016'da Rio'da gümüş, 2024'te Paris'te bronz.",
+   "card": {
+    "k": "trophies",
+    "head": "SIRBİSTAN · OLİMPİYAT",
+    "items": [
+     {
+      "y": "2016",
+      "t": "GÜMÜŞ"
+     },
+     {
+      "y": "2024",
+      "t": "BRONZ"
+     }
+    ],
+    "on": 2
+   }
+  },
+  {
+   "say": "Paris'teki bronz maçında Almanya'yı 93-83 yendiler. Jokić o maçı da 19 sayı, 12 ribaunt, 11 asistlik bir triple-double ile bitirdi.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": [
+      "#C6363C",
+      "#FFFFFF"
+     ],
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": [
+      "#1b1b1b",
+      "#FFCE00"
+     ],
+     "skin": "light"
+    },
+    "head": "PARİS 2024 · BRONZ MAÇI",
+    "big": "93-83",
+    "size": 170
+   }
+  },
+  {
+   "say": "Ondan önce pivotlardan pota altında sayı ve ribaunt beklenirdi. Jokić ise takımının bütün hücumunu elinde tutan bir pivot oldu.",
+   "card": {
+    "k": "bars",
+    "head": "KARİYER · TRIPLE-DOUBLE",
+    "items": [
+     {
+      "v": 181,
+      "l": "ROBERTSON"
+     },
+     {
+      "v": 182,
+      "l": "JOKIĆ · ŞUBAT 2026",
+      "hl": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kırk birinci sıradan seçilen, draft gecesi bir reklamın arkasında kalan oyuncu, bugün basketbolu en çok değiştiren isimlerden biri.",
+   "card": {
+    "k": "walk",
+    "head": "KISACA",
+    "big": "REKLAMDAN<br>EFSANEYE",
+    "size": 130,
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    }
+   },
+   "show": "41. sıradan seçilen, draft gecesi bir reklamın arkasında kalan oyuncu, bugün basketbolu en çok değiştiren isimlerden biri."
+  },
+  {
+   "say": "Üstelik hâlâ oynuyor. Yani bu hikâyenin son bölümü henüz yazılmadı.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "def": {
+     "team": "GEN",
+     "skin": "light"
+    },
+    "head": "HİKÂYE SÜRÜYOR",
+    "big": "DAHA<br>BİTMEDİ",
+    "size": 130
+   }
+  },
+  {
+   "say": "Sizce Jokić'in en büyük başarısı hangisi: üç MVP ödülü mü, Denver'ın ilk yüzüğü mü, yoksa iki ayrı triple-double sezonu mu? Gerekçenle birlikte yorumlara yaz.",
+   "card": {
+    "k": "roster",
+    "head": "SENCE?",
+    "items": [
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "3 MVP",
+      "role": "ödüller"
+     },
+     {
+      "team": "DEN",
+      "num": "27",
+      "surname": "MURRAY",
+      "skin": "medium",
+      "name": "YÜZÜK",
+      "role": "2023"
+     },
+     {
+      "team": "DEN",
+      "num": "15",
+      "surname": "JOKIC",
+      "skin": "light",
+      "hair": "#4A3426",
+      "name": "TRIPLE-DOUBLE",
+      "role": "2 sezon"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Efsaneler serisinin sonraki bölümleri için kanala abone ol. Bir sonraki efsanede görüşmek üzere.",
+   "card": {
+    "k": "dribble",
+    "player": {
+     "team": "DEN",
+     "num": "15",
+     "surname": "JOKIC",
+     "skin": "light",
+     "hair": "#4A3426",
+     "name": "JOKIĆ"
+    },
+    "head": "nba1o1",
+    "big": "ABONE OL",
+    "size": 150,
+    "sub": "Efsaneler serisi devam ediyor"
+   }
+  }
+ ]
+}

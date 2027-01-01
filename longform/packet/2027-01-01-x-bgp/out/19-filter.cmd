@@ -1,0 +1,1 @@
+ispa|vtysh -c "conf t" -c "ip prefix-list FROM-C seq 5 deny 0.0.0.0/0 ge 25" -c "ip prefix-list FROM-C seq 10 permit 0.0.0.0/0 le 24" -c "router bgp 64500" -c "address-family ipv4 unicast" -c "neighbor 192.0.2.6 prefix-list FROM-C in"
