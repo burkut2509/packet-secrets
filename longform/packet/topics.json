@@ -9,10 +9,6 @@
    "id": "wireshark-tcp",
    "title": "TCP handshake and retransmissions under packet loss (tc netem lab)",
    "note": "cloud kernel has no sch_netem (tc netem) — check before claiming"
-  },
-  {
-   "id": "vpn",
-   "title": "Build a VPN tunnel with WireGuard between two sites"
   }
  ],
  "done": [
@@ -52,5 +48,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "vpn",
+   "title": "Build a VPN tunnel with WireGuard between two sites",
+   "date": "2027-01-01",
+   "task": "every-2-days long-form run"
+  }
+ ]
 }

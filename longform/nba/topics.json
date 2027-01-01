@@ -5,10 +5,6 @@
    "title": "Stephen Curry: basketbolu değiştiren şutör"
   },
   {
-   "id": "mehmet-okur",
-   "title": "Mehmet Okur: NBA şampiyonu ilk Türk"
-  },
-  {
    "id": "magic-bird",
    "title": "Magic ve Bird: ligi kurtaran rekabet"
   },
@@ -58,5 +54,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "mehmet-okur",
+   "title": "Mehmet Okur: NBA şampiyonu ilk Türk",
+   "date": "2027-01-01",
+   "task": "every-2-days long-form run"
+  }
+ ]
 }
