@@ -123,3 +123,11 @@ The output is real, the extender is not. When a lab models radio or hardware wit
 in right now). Keep the "number on your screen looks wrong" family and the viewer's own home/phone; avoid travel-only situations. Natural
 test: since 12-30 Studio posts Packet at 20:30 / 23:00 / 01:30 TR (18:30 / 21:00 / 23:30 Belgrade), so the first slot is back in the old
 ~18:40 window that did 217-233 views. Compare the 20:30 posts with the 01:30 ones after ~3 days before changing any topic rule.
+**Calculated is not "real output" (daily review 2027-01-01):** 2027-01-01-02 (band.py: channel -> MHz table) and 2027-01-01-03 (hop.py: "79
+channels ... 1600 hops/s ... 21 of 79") print numbers a script computes from the standard, under the caption "real output · my lab"; so did
+12-23-02 (channel math). The numbers are right, but per the simulated-labs rule above such a terminal's caption says "calculated" or
+"my lab script" — "real output" only for real tools measuring a real link or system.
+**Views, Studio era (daily review 2027-01-01, Buffer packet metrics 01-01 03:45):** after ~1-1.5 days the Studio-posted Packet Shorts have
+4-20 views (dBm 18, GPS-off 20, ARP 20, Wi-Fi cracking 11, hotel login 8) and the long videos 1-5, while the Buffer-era posts reached 50-300
+within a few days; nba in the same days keeps 200-980 (serbest atış 902). Three Packet Shorts a day plus a long video now share the audience
+of one. For the weekly review (Kutay's call): compare per-post views after 3 days of 12-30..01-01 with 12-20..12-27 before changing topics.

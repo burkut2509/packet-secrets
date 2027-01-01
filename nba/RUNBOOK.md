@@ -85,3 +85,7 @@ disagreement with a reason ("Hangisi daha büyük hata: Hawks 2018 mi, Dallas 20
 **No count-up on the hook (daily review 2026-12-29):** 2027-01-05-02 opens on "18 evet oyu / 2 hayır oyu" at 0.3 s while the real vote was
 56-13: the `stat` count-up shows wrong numbers on the frame a swiping viewer judges. Until nba/render.py changes the default
 (/IMPROVEMENTS.md PRIORITY 2), set `"count": false` on every row of scene 1 and on every value > 99, and check the 0.3 s frame (not only 0.8 s).
+**Static hook stat (daily review 2027-01-01):** 2027-01-01-03 opens on the full 3-row `stat` "17 blok / 12 sayı / 16 ribaund" and holds that
+exact picture ~0-11 s while the voice moves on to the 1973 record. A hook `stat` lasts <= 5 s; cut to the next visual (`title` year, `court`,
+`list`) on the words that change the subject. Keep English names in captions in their own spelling (no "WİLT", "CHAMBERLAİN"): write them
+in `show` as the renderer prints them until the keep-case item in /IMPROVEMENTS.md is done.

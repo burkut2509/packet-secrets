@@ -10,12 +10,12 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
+- [ ] PRIORITY 1 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
   `count: false` the default (final value at once + a short pulse), keep count-up only with an explicit `count: true` and <= 0.5 s,
   never in scene 1. Rule added to nba/RUNBOOK.md meanwhile. Must be done before Short production restarts on 2027-01-08.
-- [ ] PRIORITY 3 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
+- [ ] PRIORITY 2 office: camera. (a) bottom ~30-35% is brick floor in every frame of every Short since 12-15, still in all 12-25,
   12-26 and 12-29 renders: zoom the camera so faces and laptop text are ~1.4x bigger. (b) joke text on laptop/whiteboard is ~40 px
   ("TIME ZONE: HAWAII", "JET ENGINE 10 HOURS" on 12-29; "1:1 MOVED TO DUCK" 12-25; 12-27-01 hook "4,000 FILES CHANGED" ~20 px): make
   it >= 48 px. (c) a slow push-in on every beat longer than 2.5 s (12-25-01 same `talk` frame ~4.7-7.1 s; 12-29-02 last `talk` beat
@@ -27,12 +27,25 @@ long-term investments that are specific to it.
   3 channels in the last 7 days (Buffer 12-18..12-24: 891-1,115 on 4 posts), so its look matters as much as the other two now.
   Again in all three 2027-01-02 renders (floor ~30-35%; laptop "PAYDAY = HOLIDAY", "BALANCE: $3.12", "PHONE ON CEILING FAN", "LABEL:
   BUILDING" ~40 px - the last two are punchlines). Smallest useful fix still (a) + (b).
+- [ ] PRIORITY 3 packet terminal (promoted 2027-01-01: it is the hook or the longest scene in all three 01-01 Shorts, which go out 01-08): (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
+  colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
+  `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
+  is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
+  full-height box): let the box grow with its lines. (4) short output: 12-26-02 "THE MATH", 12-26-03 "WHY IT WORKS", 12-27-02 "SAME
+  BEACON, FIXED" (3 rows) leave ~2/3 of the band empty: centre a short terminal and scale its font up when it has <= 5 rows.
+  (3)+(4) again in every 12-28 Short: 12-28-01 TTL lab (4 rows, ~15-26 s), 12-28-02 curl (3 rows, ~4-11 s), 12-28-03 psk.py (4 rows,
+  ~24-35 s) all sit in the top fifth of the band with ~2/3 empty below; the terminal is now the weakest-looking packet scene.
+  Again in 12-31-01: the HOOK is a 2-row terminal ("-67 dBm = 0.0000002 mW") in the top fifth at 0.3 s, ~3/4 of the frame empty, and
+  the 5-row "THE REAL NUMBERS" terminal ~12-20 s fills only the upper third. Again 2027-01-01-01 (hook iperf3 4 rows in the top third,
+  lower half empty at 0.3 s), 01-01-02 band.py and 01-01-03 hop.py (4 rows, ~2/3 of the band empty). Smallest useful fix: (4) centre + scale up short terminals.
+  Daily review 2027-01-01: 01-01-03 hop.py terminal holds ~12-26 s (a 1-row box with a cursor until ~15 s, then 4 rows in the top third);
+  01-01-02 band.py 4 rows ~19-28 s in the top third; tomorrow's Studio Short 12-22-01 curl (4-7 rows, ~24-33 s) the same. Do (4) first.
 - [ ] studio/plan.py `--check`: flag a long video and a Short of the same channel within +-1 day whose titles share 2+ key words or whose
   closing questions name the same options. Seen: packet Short "Port Forwarding: Who Can Reach Your Camera?" 12-31 20:30 TR and the long
   "Port Forwarding Explained" 12-31 22:00 TR (same day, same topic); nba Short "Warriors 73-9" (question "Warriors mı, Bulls mu?")
   01-01 22:30 TR and the long "1995-96 Chicago Bulls" 01-01 21:00 TR (same question). Report only; never move a `done` entry. Rule added
   to QUALITY.md meanwhile.
-- [ ] packet + nba long static beats (next after the 3 PRIORITY items) on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
+- [ ] packet + nba long static beats (next after the 3 PRIORITY items; 2027-01-01 review: nba 01-01-03 opens on a full 3-row `stat` "17 blok / 12 sayı / 16 ribaund" unchanged ~0-11 s; Studio 12-23-02 "2.45 GHz" `title` hook ~0-12 s) on half-empty frames (nba: the big-number `title` too, e.g. 2027-01-01-03 "1973-74"
   ~9.4-18 s and 2027-01-01-01 "%89,9" ~19.9-27 s, both one line in the top third of the band): a slow push-in on every scene longer than 4 s, plus optional `steps`
   (2-3 short lines revealed on their words) for `flow` and `title`. The runbook "Hold time" rule alone is not holding: 12-27-01
   `chain` "THE ROUTE FROM YOUR SEAT" ~5-19 s (only the request/page tags move), 12-25-01 `chain` ~5.6-20 s, 12-25-03 `flow` ~27-40 s,
@@ -45,23 +58,12 @@ long-term investments that are specific to it.
   `list` ~25-38 s; nba 2027-01-04-01 hook `title` "0-2 GERİDE" ~0-7.8 s (one line + subtitle, lower 2/3 empty) and 01-03-01
   "YİNE TAKAS" ~24-29 s. 2027-01-05-02 `title` "NBA'CİLER YASAK" ~8 s static (its review.md "accepted" it); 2027-01-05-01 "ALL-NBA üçüncü
   takım" one line in the top third.
-- [ ] packet terminal (next after long static beats): (1) the wrapped part of a command is drawn in the output colour, so it reads like a reply (12-19-02, 12-18-03):
-  colour continuation rows of a command green too. (2) long raw error lines wrap into 6-7 small rows (12-21-03 openssl): per-line
-  `trim` option showing "…" + the readable tail. (3) the box is drawn at its final height from the first line, so a typing terminal
-  is mostly an empty box (12-27-01 at ~19.6 s, 12-27-03 at ~39.6 s, 12-25-03 at 13.8 s, 12-23-02, 12-22-0x: one command line in a
-  full-height box): let the box grow with its lines. (4) short output: 12-26-02 "THE MATH", 12-26-03 "WHY IT WORKS", 12-27-02 "SAME
-  BEACON, FIXED" (3 rows) leave ~2/3 of the band empty: centre a short terminal and scale its font up when it has <= 5 rows.
-  (3)+(4) again in every 12-28 Short: 12-28-01 TTL lab (4 rows, ~15-26 s), 12-28-02 curl (3 rows, ~4-11 s), 12-28-03 psk.py (4 rows,
-  ~24-35 s) all sit in the top fifth of the band with ~2/3 empty below; the terminal is now the weakest-looking packet scene.
-  Again in 12-31-01: the HOOK is a 2-row terminal ("-67 dBm = 0.0000002 mW") in the top fifth at 0.3 s, ~3/4 of the frame empty, and
-  the 5-row "THE REAL NUMBERS" terminal ~12-20 s fills only the upper third. Again 2027-01-01-01 (hook iperf3 4 rows in the top third,
-  lower half empty at 0.3 s), 01-01-02 band.py and 01-01-03 hop.py (4 rows, ~2/3 of the band empty). Smallest useful fix: (4) centre + scale up short terminals.
 - [ ] packet + nba: text under the Shorts right-side buttons. Keep TEXT at x <= 940 for y >= 900 (card borders may go wider).
   Seen: compare right card text to x~1010 (12-23-01/02), chain labels x~1030 (12-17-01), nba stat labels x~997 (12-18-03).
 - [ ] packet: forced upper-case breaks technical names: compare heads "IPV4/IPV6" (12-15-01), "SNMPV2C/SNMPV3" (12-16-03), caption
   "MYS3CRET" for the case-sensitive "MyS3cret". Add a keep-case list (IPv4, IPv6, SNMPv2c, SNMPv3, Wi-Fi, iPhone, iperf3...) and a
   per-word keep-case option for heads, node labels and captions. nba too: tr_upper turns English names into "BİRD", "CELTİCS",
-  "WİLLİAM" in captions (12-27-02/03); keep-case them.
+  "WİLLİAM" in captions (12-27-02/03), "YANİ WİLT" and "SENCE CHAMBERLAİN" in 2027-01-01-03; keep-case them.
 - [ ] nba: new scene type "timeline" (years on a line with count-up) for record/history topics. Would have replaced stacked stat
   rows in 12-12-02, 12-15-01 (Jordan 1991-93 / 1996-98), 12-16-03 (Russell 8 in a row), 12-25-01 (Kareem MVPs 1971-1980) and
   12-30-02 (All-Star 2024 / 2025 / 2026 formats).
@@ -72,10 +74,27 @@ long-term investments that are specific to it.
   not-yet-uploaded jotf entries (dates/times stay on the same slots, never touch an entry with `done`) so that no day has two Shorts
   opening on the same picture (e.g. boss + Dev standing on the blue `talk` set) or ending on the same picture. Seen in the uploaded
   part: 2026-12-31 16:00 (PTO, 12-31-01) and 20:15 (6-week change, 12-19-03) both open on boss left + Dev right on `talk`, and
-  12-19-03 holds that one frame ~5 s (0.3-4.1 s), the static hook the 12-19 rule forbids. Packet and nba are fully uploaded.
+  12-19-03 holds that one frame ~5 s (0.3-4.1 s), the static hook the 12-19 rule forbids. Again 2027-01-02 (already uploaded): 16:00
+  (12-21-01 temp fix) and 20:15 (12-21-03 quick favor) both open on Dev alone at the desk, window + clock left, laptop right (09:00 / 09:10).
+  Packet and nba are fully uploaded.
+- [ ] office: the object the punchline is about is never drawn. 2027-01-01-02 "Second Monitor Approved... It's 6 Inches Wide" (Studio
+  01-08 20:15, NOT uploaded yet): no small monitor appears in any frame; the "6-inch" screen is the normal laptop showing "HELLO" and then
+  "17:00", so the joke only works through the voice. Smallest fix: a `mini_monitor` desk prop (a ~120 px screen beside the laptop that can
+  carry 1-2 words) in office/render.py, then re-render 01-01-02 to the SAME path before the Studio session uploads it. If the prop is not
+  ready by 01-07, leave the video as is (it is correct, just weaker). Rule added to office/RUNBOOK.md (punchline object on screen).
 Parked (lower value now): office: 2 new sets (kitchen, elevator), new poses and a per-character `badge` text (12-20-01 visitor badge still says DEV; parked while JOTF may be replaced); all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2027-01-01 (daily review) Short production is paused, so it watched the folder-dated renders packet / office / nba 2027-01-01 (Studio
+  01-08..01-09) and the not-yet-reviewed Studio Shorts of 01-02: packet 12-22-01 (4 steps), 12-22-03 (guest Wi-Fi), 12-23-02 (microwave);
+  jotf 12-21-01 (temp fix), 12-21-03 (quick favor); nba 12-22-03 (Knicks adı), 12-23-01 (Dirk), 12-23-03 (flagrant) - 10 frames each.
+  Facts re-checked: Irving's 1809 "History of New York" as Diedrich Knickerbocker; Dirk 9th pick 1998, 2007 MVP (first European), 14
+  All-Star, 21 seasons, 2006 Finals 2-0 -> 2-4, 2011 4-2 + Finals MVP; flagrant 2 = immediate ejection, two flagrant 1 = ejection, 2 FT +
+  ball; microwave ~2.45 GHz vs ch 1/6/11 centres 2412/2437/2462 MHz: nothing wrong. Changes: packet terminal -> PRIORITY 3 (count-up P1,
+  office camera P2), new office punchline-object item + rule, packet "calculated" caption rule sharpened, nba hook-stat hold rule.
+  Buffer (packet metrics 01-01 03:45, others 12-31 12:53): no new failed post (the 3 `error` posts are the old 12-28/12-29 ones).
+  Studio-era Packet Shorts are far below the Buffer era after ~1.5 days (dBm 18, GPS-off 20, hotel login 8, ARP 20, Wi-Fi cracking 11)
+  and the long videos have 1-5 views; nba holds (serbest atış 902, All-Star formatı 982, draft 473). Note for the weekly review (RUNBOOK.md).
 - [x] 2027-01-01 (night studio) PRIORITY 1 longform engine v2 (night studio works on longform until 01-08, POSTING CURRENT RULE): `term` wraps long lines in the
   middle of a token, so numbers and words are cut across rows. packet-port-forwarding (on YouTube 12-31 22:00 TR) at ~240 s, conntrack:
   "dport=808" / "0 src=192.168.1.20", "sport=58706 dpor" / "t=8080"; at ~288 s curl: "Couldn't connec" / "t to server". In term2() in

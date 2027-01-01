@@ -54,3 +54,7 @@ rules; at most 1 is about a tech/IT tool. Re-check after another week.
 **Views, week to 12-28 (daily review 2026-12-28, Buffer refreshed 12-27 19:13):** pizza instead of raises 1,125 and 4,000 reply-all 980
 (posted ~00:00-00:30 Belgrade) vs Secret Santa 215, out-of-office 245, AI note-taker 187 (00:58-01:17 or tech). Everyday pay/email
 premises still win; holiday-only premises did not. Keep the premise weighting; seasonal premises at most 1 per day.
+**Punchline object on screen (daily review 2027-01-01):** 2027-01-01-02 ("Second monitor... 6 inches wide") never shows the small monitor:
+the normal laptop plays it ("HELLO", then "17:00"), so a viewer with the sound off misses the joke. The thing the punchline is about must
+be visible and recognisable in the punchline beat (a prop, or laptop/whiteboard text that names it, e.g. "6-INCH SCREEN"); if the renderer
+cannot draw it, pick a premise it can show.
