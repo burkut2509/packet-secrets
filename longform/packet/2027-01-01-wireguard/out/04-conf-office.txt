@@ -1,0 +1,8 @@
+[Interface]
+ListenPort = 51820
+PrivateKey = (hidden)
+
+[Peer]
+PublicKey = UdDgytqdKa9IpSktqJXDR8WIUOvCEDGXYJ+sXpaohSQ=
+AllowedIPs = 10.99.0.2/32
+Endpoint = 198.51.100.20:51820

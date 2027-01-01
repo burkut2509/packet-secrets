@@ -1,0 +1,32 @@
+TITLE
+WireGuard Site-to-Site VPN: Connect Home and Office (Real Linux Lab)
+
+DESCRIPTION
+Your office file server sits on a private 10.x address, so from home the internet itself says "Destination Net Unreachable". We build a home and an office in Linux network namespaces, connect them with a WireGuard tunnel (key pairs, the handshake on UDP 51820, what one data packet looks like), and then hit two real failures: a tunnel nobody uses, and packets that vanish without an error because of AllowedIPs (cryptokey routing). Then we prove the internet sees only encrypted UDP and test the 1420 MTU.
+All terminal output is from a real lab (wireguard-go, the official userspace WireGuard; same protocol and wg commands as the kernel module).
+
+Chapters
+0:00 Intro
+0:42 Why you can't just reach it
+1:45 Keys, not passwords
+2:37 The first handshake
+3:51 The tunnel nobody uses
+4:33 The packet that vanished
+6:01 It works
+6:54 What an engineer checks
+
+For a ten-person office, would you connect the sites like this, or give every laptop its own VPN to the office? Tell me why in the comments.
+
+Narration is AI-generated.
+
+TAGS
+wireguard, wireguard vpn, site to site vpn, vpn explained, wireguard allowedips, cryptokey routing, linux networking, home lab, network namespaces, mtu, wg show, networking tutorial
+
+CATEGORY
+28 (Science & Technology)
+
+Altered or synthetic content: yes (AI voice)
+
+SCHEDULING NOTE
+Upload file: small.mp4 (video.mp4 is 113 MB) / upload-tmp: packet-wireguard.mp4 + packet-wireguard.jpg
+No WireGuard/VPN Short is in studio/queue.json, so no same-topic conflict.

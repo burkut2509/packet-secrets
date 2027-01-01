@@ -1,0 +1,8 @@
+interface: wg-home
+  public key: UdDgytqdKa9IpSktqJXDR8WIUOvCEDGXYJ+sXpaohSQ=
+  private key: (hidden)
+  listening port: 51820
+
+peer: ohpeWlyuhCp86R5SXtqFUrF1RVi1EzWDVoaVI9LGLFg=
+  endpoint: 203.0.113.10:51820
+  allowed ips: 10.99.0.1/32

@@ -1,0 +1,5 @@
+wireguard-go v0.0.20230223
+
+Userspace WireGuard daemon for linux-amd64.
+Information available at https://www.wireguard.com.
+Copyright (C) Jason A. Donenfeld <Jason@zx2c4.com>.

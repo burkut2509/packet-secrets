@@ -1,0 +1,2 @@
+10.1.0.10 dev wg-home src 10.99.0.2 uid 0 
+    cache 

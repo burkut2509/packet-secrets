@@ -52,14 +52,13 @@
    "date": "2027-01-01",
    "title": "Nikola Jokić: 41. Sıradan Üç MVP'ye",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "mehmet-okur",
-   "title": "Mehmet Okur: NBA şampiyonu ilk Türk",
    "date": "2027-01-01",
+   "title": "Mehmet Okur: Kulübeden All-Star'a",
    "task": "every-2-days long-form run"
   }
- ]
+ ],
+ "claimed": []
 }

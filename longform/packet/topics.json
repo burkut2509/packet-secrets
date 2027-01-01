@@ -46,14 +46,13 @@
    "date": "2027-01-01",
    "title": "BGP Explained: How Internet Providers Find Each Other (Real Linux Lab)",
    "task": "extra night run (reserve)"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "vpn",
-   "title": "Build a VPN tunnel with WireGuard between two sites",
    "date": "2027-01-01",
+   "title": "WireGuard Site-to-Site VPN: Connect Home and Office (Real Linux Lab)",
    "task": "every-2-days long-form run"
   }
- ]
+ ],
+ "claimed": []
 }
