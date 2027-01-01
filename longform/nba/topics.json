@@ -1,10 +1,6 @@
 {
  "next": [
   {
-   "id": "jokic",
-   "title": "Nikola Jokić: 41. sıradan üç MVP'ye"
-  },
-  {
    "id": "curry",
    "title": "Stephen Curry: basketbolu değiştiren şutör"
   },
@@ -56,5 +52,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "jokic",
+   "title": "Nikola Jokić: 41. sıradan üç MVP'ye",
+   "date": "2027-01-01",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }

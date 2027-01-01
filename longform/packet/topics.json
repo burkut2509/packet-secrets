@@ -11,10 +11,6 @@
    "note": "cloud kernel has no sch_netem (tc netem) — check before claiming"
   },
   {
-   "id": "bgp",
-   "title": "BGP between two 'ISPs': how the internet glues networks together (FRRouting)"
-  },
-  {
    "id": "vpn",
    "title": "Build a VPN tunnel with WireGuard between two sites"
   }
@@ -50,5 +46,12 @@
    "task": "extra night run (reserve)"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "bgp",
+   "title": "BGP between two 'ISPs': how the internet glues networks together (FRRouting)",
+   "date": "2027-01-01",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }
