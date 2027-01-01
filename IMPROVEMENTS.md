@@ -10,12 +10,6 @@ replaced next week (chess, or an English NBA channel) — but its daily quality 
 long-term investments that are specific to it.
 
 ## Open
-- [ ] PRIORITY 1 longform engine v2 (night studio works on longform until 01-08, POSTING CURRENT RULE): `term` wraps long lines in the
-  middle of a token, so numbers and words are cut across rows. packet-port-forwarding (on YouTube 12-31 22:00 TR) at ~240 s, conntrack:
-  "dport=808" / "0 src=192.168.1.20", "sport=58706 dpor" / "t=8080"; at ~288 s curl: "Couldn't connec" / "t to server". In term2() in
-  longform/engine/scenes.js: break only at spaces (then at = , / : as a fallback), indent continuation rows, and when a line still does not
-  fit at >= 25 px, use the existing `focus`-style trim ("…" + readable tail) instead of a mid-word break. Test with `prev` on the
-  port-forwarding cards (conntrack, curl) and dns-deep; check that no row starts or ends inside a number.
 - [ ] PRIORITY 2 nba `stat` count-up shows WRONG numbers, now on a hook frame: 2027-01-05-02 (Rüya Takım) opens on "18 evet oyu /
   2 hayır oyu" at 0.3 s (real 56 / 13) - the frame a swiping viewer sees. Earlier: 12-30-02 "195 toplam sayı" (real 397) at ~7.4 s,
   12-30-01 "55 takım sayı rekoru" (real 186) at ~21.4 s, 12-31-02 "8" triple-doubles (real 41) at ~14.5 s. In nba/render.py make
@@ -82,6 +76,22 @@ long-term investments that are specific to it.
 Parked (lower value now): office: 2 new sets (kitchen, elevator), new poses and a per-character `badge` text (12-20-01 visitor badge still says DEV; parked while JOTF may be replaced); all: smoother scene transitions (slide/zoom) instead of hard cuts (the push-in items come first); all: progress bar at top of the video (no evidence it is needed yet); packet terminal split variant (terminal top, diagram bottom; readability itself was solved on 12-16); packet animated background grid; nba Topik mascot reactions; per-channel music beds; Dev shirt colours/mug/headphones.
 
 ## Done
+- [x] 2027-01-01 (night studio) PRIORITY 1 longform engine v2 (night studio works on longform until 01-08, POSTING CURRENT RULE): `term` wraps long lines in the
+  middle of a token, so numbers and words are cut across rows. packet-port-forwarding (on YouTube 12-31 22:00 TR) at ~240 s, conntrack:
+  "dport=808" / "0 src=192.168.1.20", "sport=58706 dpor" / "t=8080"; at ~288 s curl: "Couldn't connec" / "t to server". In term2() in
+  longform/engine/scenes.js: break only at spaces (then at = , / : as a fallback), indent continuation rows, and when a line still does not
+  fit at >= 25 px, use the existing `focus`-style trim ("…" + readable tail) instead of a mid-word break. Test with `prev` on the
+  port-forwarding cards (conntrack, curl) and dns-deep; check that no row starts or ends inside a number.
+  DONE: scenes.js wraps `term` output itself (wrapL/termLay): rows break only after a space (fallback after = , / :), never inside a
+  highlighted phrase; continuation rows are indented (line's own indent + 4); a token that still does not fit shows "…" + its tail.
+  Font: whole lines when they fit at >= 32 px (column tables such as `iptables -L` at >= 25 px, so columns stay aligned), else the
+  largest 25-42 px size at which the wrapped rows fit; a wrapped command keeps the command colour. build.py `prev` now also reports
+  "term mid-word wrap" (a break between two letters/digits) and notes trimmed tokens. port-forwarding and dns-deep make_script.py no
+  longer chunk lines at 80 chars (script.json regenerated: only `out` lines changed). `prev` on all 17 long-line cards of port-forwarding
+  (conntrack, curl, tcpdump, iptables) and 5 of dns-deep: OVERFLOW [], no row starts/ends inside a number, stills looked at
+  (conntrack now "dst=203.0.113.2" / "sport=58700 dport=8080 ..."; curl "... after 0 ms:" / "Couldn't connect to server").
+  Left as is: `iptables -L -v -n` table (font would be < 25 px) still wraps at spaces, so its header row breaks the columns.
+  Shorts previews (packet 12-08-01, office test-quick-sync, nba test-3-saniye) unchanged (no Shorts renderer touched).
 - [x] 2026-12-31 (daily review) Short production is paused, so it watched what YouTube publishes today/tomorrow and had not been reviewed yet
   (10 frames each): packet 12-20-03 (ARP), 12-21-02 (Ethernet vs Wi-Fi), 12-21-03 (router "Not secure"); jotf 12-20-01 (visitor badge),
   12-20-02 (40 tabs); nba 12-21-02 (Lakers adı), 12-21-03 (koç itirazı), 12-22-02 (Warriors 73-9); plus the long videos Kobe and Port

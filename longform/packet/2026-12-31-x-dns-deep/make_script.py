@@ -5,7 +5,7 @@ def rd(f, W=80, drop_blank=False):
     for l in open(os.path.join(O, f)).read().rstrip('\n').split('\n'):
         l = l.rstrip().expandtabs(8)
         if drop_blank and not l: continue
-        while len(l) > W: L.append(l[:W]); l = l[W:]
+        # whole lines: engine v2 (scenes.js wrapL) wraps long ones at spaces since 2027-01-01
         L.append(l)
     return L
 NO = [dict(id='laptop', t='laptop', s='192.0.2.10'), dict(id='resolver', t='resolver', s='192.0.2.53'),

@@ -76,6 +76,8 @@ Besides SendUserFile, push video.mp4 (< 95 MB) + thumbnail.jpg to the separate b
 - Videos are NOT committed (size). Commit script.json, lab scripts, outputs (out/), chapters.txt, upload.txt.
 
 ## Packet Secrets lab rules
+- `term` `out`: give WHOLE lines (no chunking in make_script.py). The engine wraps at spaces, indents continuation rows and keeps
+  highlighted phrases together (2027-01-01); `prev` flags any mid-word wrap. `nowrap: true` on a card keeps lines whole.
 - Every terminal output on screen comes from a lab script in longform/packet/labs/ run in Linux network
   namespaces (never typed by hand, never edited; long lines may be wrapped). The command shown must be the command
   that produced the output. Use documentation IP ranges (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24) for

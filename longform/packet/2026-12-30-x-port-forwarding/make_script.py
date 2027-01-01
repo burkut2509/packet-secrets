@@ -4,7 +4,7 @@ def rd(f, W=80):
     L = []
     for l in open(os.path.join(O, f)).read().rstrip('\n').split('\n'):
         l = l.rstrip()
-        while len(l) > W: L.append(l[:W]); l = l[W:]
+        # whole lines: engine v2 (scenes.js wrapL) wraps long ones at spaces since 2027-01-01
         L.append(l)
     return L
 NO = [dict(id='laptop', t='laptop', s='192.168.1.10'), dict(id='pi', t='home server (pi)', s='192.168.1.20'),

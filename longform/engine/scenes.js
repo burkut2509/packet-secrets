@@ -139,17 +139,38 @@ const artS=(a,s)=>{if(!a)return'';if(typeof a=='string')a={k:a};const f=ART[a.k]
 // v2 terminal (night studio 2026-12-30): the command is typed at a readable pace with a blinking cursor, output lines arrive one by
 // one (all visible by ~2.6 s, so the voice is never ahead of the screen), highlighted words glow once everything is shown, and the
 // whole box pushes in slowly over the beat, so a long terminal beat is never a frozen frame.
+// Terminal wrapping (night studio 2027-01-01): lab output now comes in whole lines and the engine wraps it. A row breaks only
+// after a space (fallback: after = , / :), never inside a highlighted phrase; continuation rows are indented; a single token that
+// still does not fit is shown as "…" + its readable tail instead of being cut in the middle.
+const TIND='    ';
+function wrapL(l,cols,hl){if(l.length<=cols)return[{a:0,b:l.length,t:l}];const IN=' '.repeat(Math.min(l.search(/\S|$/),12))+TIND,prot=[];(hl||[]).forEach(w=>{if(!w)return;let i=l.indexOf(w);while(i>=0){prot.push([i,i+w.length]);i=l.indexOf(w,i+1)}});
+ const ok=p=>!prot.some(([a,b])=>p>a&&p<b),P1=[],P2=[];for(let p=1;p<l.length;p++){if(!ok(p))continue;if(l[p-1]==' '&&l[p]!=' ')P1.push(p);else if('=,/:'.includes(l[p-1])&&l[p]!=' ')P2.push(p)}
+ const R=[];let st=0;while(st<l.length){const w=R.length?cols-IN.length:cols,pre=R.length?IN:'';if(l.length-st<=w){R.push({a:st,b:l.length,t:pre+l.slice(st),p:pre});break}
+  const f=A=>{let q=-1;for(const p of A){if(p>st&&p-st<=w)q=p;if(p-st>w)break}return q};let p=f(P1);if(p<0)p=f(P2);
+  if(p<0){let e=P1.find(x=>x>st);if(e===undefined)e=l.length;R.push({a:st,b:e,t:pre+'…'+l.slice(st,e).trimEnd().slice(-(w-1)),cut:1,p:pre});st=e;continue}
+  R.push({a:st,b:p,t:pre+l.slice(st,p).trimEnd(),p:pre});st=p}
+ return R}
+// Picks the font size: whole lines when they fit at >= 32 px (column tables: >= 25 px, so columns stay aligned); otherwise the
+// largest size 25-42 px at which the wrapped rows fit, used when it is >= 4 px bigger than the unwrapped size (or that is < 25 px).
+function termLay(c){const P=(c.prompt||'lab$')+' ',raw=[P+(c.cmd||''),...(c.out||[])],W=(c.where?1250:1700)-84,H=c.head?470:540,
+ mxl=Math.max(...raw.map(x=>x.length)),z0=Math.floor(Math.min(42,W/(mxl*.603),H/(raw.length*1.42)));const tab=(c.out||[]).filter(l=>/\S {3,}\S/.test(l)).length>=2;if(z0>=32||c.nowrap||(tab&&z0>=25))return{z:z0};
+ for(let t=42;t>=25;t--){const cols=Math.floor(W/(t*.603)),w=raw.map((l,i)=>wrapL(l,cols,i?c.hl:null)),rows=w.reduce((a,r)=>a+r.length,0);
+  if(rows*1.42*t<=H)return t>=z0+4||z0<25?{z:t,lay:w,raw}:{z:z0}}return{z:z0}}
+// Typed command over wrapped rows: prompt in its colour, every command row (continuations too) in the command colour.
+function cmdRows(c,k){const P=(c.prompt||'lab$')+' ',n=P.length+k;return c.lay[0].map((r,j)=>{if(r.a>=n&&j)return null;const e=Math.min(r.b,n),pre=r.p||'',
+ m=r.a<P.length?esc(P.slice(r.a,Math.min(e,P.length))):'',x=esc((r.cut?r.t.slice(pre.length):P.slice(0,0)+(P+(c.cmd||'')).slice(Math.max(r.a,P.length),e)).trimEnd());
+ return pre+`<span class="m">${m}</span><span class="c">${x}</span>`}).filter(x=>x!=null).join('\n')}
 function term2(c,s){const L0=c.out||[],cm=c.cmd||'',n=L0.length,ty=Math.min(1,Math.max(.4,cm.length*.035)),k=Math.ceil(C01(s/ty)*cm.length),
  st=n?Math.min(.14,(2.4-ty)/n):0,t0=ty+.15,shown=L0.filter((_,i)=>s>=t0+i*st).length,typing=k<cm.length,cur=Math.floor(s*2.2)%2==0,
  g=shown==n&&s>t0+n*st?(6+6*Math.sin((s-t0-n*st)*2.4)):0,
- rows=L0.slice(0,shown).map((l,i)=>{const a=C01((s-t0-i*st)/.15);return `<span class="o" style="opacity:${a.toFixed(3)}">${hl(l,c.hl).split('<mark>').join(`<mark style="text-shadow:0 0 ${g.toFixed(1)}px var(--acc)">`)}</span>`}).join('\n');
- return `${c.head?`<div class="head">${esc(c.head)}</div>`:''}<div class="term" style="${c.fs?`font-size:${c.fs}px`:''}"><div class="bar"><i></i><i></i><i></i></div><span class="m">${esc(c.prompt||'lab$')} </span><span class="c">${esc(cm.slice(0,k))}</span>${typing||!n?`<span style="display:inline-block;width:.6em;height:1.05em;vertical-align:-.15em;background:var(--acc2);opacity:${cur?.9:0}"></span>`:''}\n${rows}</div>`}
+ rows=L0.slice(0,shown).map((l,i)=>{const a=C01((s-t0-i*st)/.15),tx=c.lay?c.lay[i+1].map(r=>r.t).join('\n'):l;return `<span class="o" style="opacity:${a.toFixed(3)}">${(c.lay?c.lay[i+1].map(r=>hl(r.t,c.hl)).join('\n'):hl(tx,c.hl)).split('<mark>').join(`<mark style="text-shadow:0 0 ${g.toFixed(1)}px var(--acc)">`)}</span>`}).join('\n');
+ return `${c.head?`<div class="head">${esc(c.head)}</div>`:''}<div class="term" style="${c.fs?`font-size:${c.fs}px`:''}"><div class="bar"><i></i><i></i><i></i></div>${c.lay?cmdRows(c,k):`<span class="m">${esc(c.prompt||'lab$')} </span><span class="c">${esc(cm.slice(0,k))}</span>`}${typing||!n?`<span style="display:inline-block;width:.6em;height:1.05em;vertical-align:-.15em;background:var(--acc2);opacity:${cur?.9:0}"></span>`:''}\n${rows}</div>`}
 function draw2(d,s,D){const th=d.theme,c=d.card,nba=th.grid=='court';for(const k in th.vars)document.body.style.setProperty('--'+k,th.vars[k]);
  const kind=c.bg||(nba?'arena':'tech');setBg(kind,s,D,th);let h;const t=s*1.9; // old cards: same speed as engine v1
  if(c.k=='title'||c.k=='chapter'){const e=OUT(s*1.6),x=OUT(s*1.3);
   h=`<div style="position:absolute;inset:0;clip-path:polygon(0 0,${L(0,112,x)}% 0,${L(-20,92,x)}% 100%,0 100%);background:var(--acc)"></div><div style="position:absolute;left:120px;right:${c.player||c.art?760:300}px;top:${c.k=='title'?210:320}px;color:var(--bg);opacity:${e};transform:translateX(${(1-e)*-90+s*3}px)"><div style="font-size:50px;font-weight:900;letter-spacing:.08em">${esc(c.k=='chapter'?(th.chword||'PART')+' '+c.n:c.kicker||'')}</div><div class="H" style="font-size:${c.size||(c.title.replace(/<br>/g,'').length>22?120:158)}px;line-height:${nba?1.22:1.06};margin-top:${nba?12:26}px">${c.title}</div>${c.sub?`<div style="font-size:50px;font-weight:700;margin-top:34px;opacity:.88">${esc(c.sub)}</div>`:''}</div>`
   +(c.player?svgW(shadow(1500,960,150,.25)+fig(mix(POSE[c.pose||'stand'],{...POSE[c.pose||'stand']},0),{x:1500+(1-e)*300,y:960-215*1.75+Math.sin(s*1.8)*5,s:1.75,back:(c.pose||'stand')=='stand'||c.pose=='cheer',...c.player})):'')+(c.art?`<div style="--acc:#fff;--acc2:${nba?'#FFD166':'#A3E635'}">${artS({...(typeof c.art=='string'?{k:c.art}:c.art),s:1.35,Y:540},s)}</div>`:'')}
- else{let b;if(SCN[c.k])b=SCN[c.k](c,s,D);else if(c.k=='term'){const ln=[(c.prompt||'lab$')+' '+(c.cmd||''),...(c.out||[])],mxl=Math.max(...ln.map(x=>x.length)),W=(c.where?1250:1700)-84,z=Math.floor(Math.min(42,W/(mxl*.603),(c.head?470:540)/(ln.length*1.42)));window.TFS=z;b=`<div id="mid" style="${c.where?'right:560px;':''}transform:scale(${1+.03*IO(s/Math.max(D||6,3))});transform-origin:50% 50%">${term2({...c,fs:z},s)}</div>`+(c.where?where(c.where,s):'')}
+ else{let b;if(SCN[c.k])b=SCN[c.k](c,s,D);else if(c.k=='term'){const Y=termLay(c),z=Y.z;window.TFS=z;window.TWRAP=Y.lay?Y.lay.map((r,i)=>({l:Y.raw[i],b:r.slice(0,-1).map(q=>q.b),cut:r.some(q=>q.cut)})):null;b=`<div id="mid" style="${c.where?'right:560px;':''}transform:scale(${1+.03*IO(s/Math.max(D||6,3))});transform-origin:50% 50%">${term2({...c,fs:z,lay:Y.lay},s)}</div>`+(c.where?where(c.where,s):'')}
   else if(c.k=='topo')b=`<div id="mid">${c.head?`<div class="head">${esc(c.head)}</div>`:''}<div style="height:620px">${topo({...c,pkts:null},t).replace('</svg>',loopPk(c,s)+'</svg>')}</div></div>`;
   else if(c.k=='player')b=svgW(shadow(330,FL+30,130)+fig(mix(POSE.stand,{...POSE.stand,ha:[-66,-14],hb:[66,-14]},cyc(s,.4)),{x:330,y:FL+30-215*1.42+Math.sin(s*1.7)*4+(1-OUT(s*2))*80,s:1.42,back:true,team:[c.c1,c.c2],skin:c.skin,num:c.num,surname:c.surname}))+`<div style="position:absolute;left:640px;top:270px;right:110px;opacity:${OUT(s*2-.3)}"><div class="head">${esc(c.head||'')}</div><div class="H" style="font-size:${(c.name||'').length>16?110:138}px;line-height:1.08">${esc(c.name||'')}</div><div class="sub" style="color:var(--fg)">${esc(c.sub||'')}</div></div>`;
   else b=artS(c.art,s)+`<div id="mid" style="${nba?'--muted:#F1E6DE;':''}${c.art?'right:760px':''}">${body(c,t)}</div>`;

@@ -117,6 +117,11 @@ def prev(ep, cards, ids, v2=False):
         for i, c in enumerate(cards):
             g.evaluate("([c])=>draw2(c,3.2,5)" if v2 else "([c])=>draw(c,9)", [c])
             if v2 and c["card"]["k"] == "term" and g.evaluate("window.TFS") < 25: over.append((i, "term font < 25px: shorten or wrap lines"))
+            if v2 and c["card"]["k"] == "term":  # engine wrap must never cut a word or number across rows (2027-01-01)
+                for w in (g.evaluate("window.TWRAP") or []):
+                    for q in w["b"]:
+                        if w["l"][q - 1].isalnum() and w["l"][q].isalnum(): over.append((i, "term mid-word wrap: " + w["l"][max(0, q - 12):q] + " | " + w["l"][q:q + 12]))
+                    if w["cut"]: print("note: card", i, "shows a trimmed token (…):", w["l"][:60])
             o = g.evaluate("""()=>{const r=[];const m=document.querySelector('#mid');if(m){const M=m.getBoundingClientRect();
               for(const e of m.querySelectorAll('*')){const q=e.getBoundingClientRect();if(q.right>M.right+4||q.bottom>M.bottom+4){r.push(e.className||e.tagName);break}}
               const s=document.querySelector('#cap span').getBoundingClientRect();if(s.height>150)r.push('cap'+Math.round(s.height))}

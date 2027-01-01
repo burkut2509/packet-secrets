@@ -303,8 +303,7 @@
     "k": "term",
     "cmd": "ip -4 addr show wan0",
     "out": [
-     "5: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP g",
-     "roup default qlen 1000 link-netns internet",
+     "5: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000 link-netns internet",
      "    inet 203.0.113.2/24 scope global wan0",
      "       valid_lft forever preferred_lft forever"
     ],
@@ -344,8 +343,7 @@
     "k": "term",
     "cmd": "curl -sS -m 3 http://192.168.1.20/",
     "out": [
-     "curl: (7) Failed to connect to 192.168.1.20 port 80 after 0 ms: Couldn't connect",
-     " to server"
+     "curl: (7) Failed to connect to 192.168.1.20 port 80 after 0 ms: Couldn't connect to server"
     ],
     "prompt": "phone$",
     "head": "THE PI'S OWN ADDRESS",
@@ -418,8 +416,7 @@
     "k": "term",
     "cmd": "curl -sS -m 3 http://203.0.113.2/",
     "out": [
-     "curl: (7) Failed to connect to 203.0.113.2 port 80 after 0 ms: Couldn't connect ",
-     "to server"
+     "curl: (7) Failed to connect to 203.0.113.2 port 80 after 0 ms: Couldn't connect to server"
     ],
     "prompt": "phone$",
     "head": "THE PUBLIC ADDRESS",
@@ -435,11 +432,8 @@
     "k": "term",
     "cmd": "tcpdump -n -i wan0 -c 2 'tcp port 80'",
     "out": [
-     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 36796169",
-     "80, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], l",
-     "ength 0",
-     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack ",
-     "3679616981, win 0, length 0"
+     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 3679616980, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], length 0",
+     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack 3679616981, win 0, length 0"
     ],
     "prompt": "router$",
     "head": "CAPTURE ON THE ROUTER",
@@ -455,11 +449,8 @@
     "k": "term",
     "cmd": "tcpdump -n -i wan0 -c 2 'tcp port 80'",
     "out": [
-     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 36796169",
-     "80, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], l",
-     "ength 0",
-     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack ",
-     "3679616981, win 0, length 0"
+     "05:58:50.990992 IP 198.51.100.25.35096 > 203.0.113.2.80: Flags [S], seq 3679616980, win 64240, options [mss 1460,sackOK,TS val 619534943 ecr 0,nop,wscale 10], length 0",
+     "05:58:50.991016 IP 203.0.113.2.80 > 198.51.100.25.35096: Flags [R.], seq 0, ack 3679616981, win 0, length 0"
     ],
     "prompt": "router$",
     "head": "CAPTURE ON THE ROUTER",
@@ -564,8 +555,7 @@
     "cmd": "iptables -t nat -S PREROUTING",
     "out": [
      "-P PREROUTING ACCEPT",
-     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -j DNAT --to-destination 192.16",
-     "8.1.20:80"
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -j DNAT --to-destination 192.168.1.20:80"
     ],
     "prompt": "router$",
     "head": "THE FORWARD RULE",
@@ -648,8 +638,7 @@
     "out": [
      "Chain FORWARD (policy DROP 4 packets, 240 bytes)",
      " pkts bytes target     prot opt in     out     source               destination",
-     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0   ",
-     "         ctstate RELATED,ESTABLISHED",
+     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED",
      "    0     0 ACCEPT     0    --  br0    wan0    0.0.0.0/0            0.0.0.0/0",
      "    1    60 ACCEPT     0    --  br0    br0     0.0.0.0/0            0.0.0.0/0"
     ],
@@ -668,8 +657,7 @@
     "out": [
      "Chain FORWARD (policy DROP 4 packets, 240 bytes)",
      " pkts bytes target     prot opt in     out     source               destination",
-     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0   ",
-     "         ctstate RELATED,ESTABLISHED",
+     "   11   853 ACCEPT     0    --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED",
      "    0     0 ACCEPT     0    --  br0    wan0    0.0.0.0/0            0.0.0.0/0",
      "    1    60 ACCEPT     0    --  br0    br0     0.0.0.0/0            0.0.0.0/0"
     ],
@@ -761,8 +749,7 @@
      "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT",
      "-A FORWARD -i br0 -o wan0 -j ACCEPT",
      "-A FORWARD -i br0 -o br0 -j ACCEPT",
-     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
-     "ck --ctstate DNAT -j ACCEPT"
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -j ACCEPT"
     ],
     "prompt": "router$",
     "head": "THE ALLOW RULE",
@@ -781,8 +768,7 @@
      "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT",
      "-A FORWARD -i br0 -o wan0 -j ACCEPT",
      "-A FORWARD -i br0 -o br0 -j ACCEPT",
-     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
-     "ck --ctstate DNAT -j ACCEPT"
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -j ACCEPT"
     ],
     "prompt": "router$",
     "head": "THE ALLOW RULE",
@@ -947,11 +933,8 @@
     "k": "term",
     "cmd": "conntrack -L -p tcp --dport 8080",
     "out": [
-     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=808",
-     "0 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
-     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dpor",
-     "t=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 ",
-     "use=1"
+     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 use=1"
     ],
     "prompt": "router$",
     "head": "THE CONNECTION TABLE"
@@ -964,11 +947,8 @@
     "k": "term",
     "cmd": "conntrack -L -p tcp --dport 8080",
     "out": [
-     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=808",
-     "0 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
-     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dpor",
-     "t=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 ",
-     "use=1"
+     "tcp      6 118 TIME_WAIT src=198.51.100.25 dst=203.0.113.2 sport=58700 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58700 [ASSURED] mark=0 use=1",
+     "tcp      6 431998 ESTABLISHED src=198.51.100.25 dst=203.0.113.2 sport=58706 dport=8080 src=192.168.1.20 dst=198.51.100.25 sport=80 dport=58706 [ASSURED] mark=0 use=1"
     ],
     "prompt": "router$",
     "head": "TWO DIRECTIONS",
@@ -1033,12 +1013,8 @@
     "k": "term",
     "cmd": "tcpdump -n -i eth0 -c 2 'tcp port 80 and tcp[tcpflags] & tcp-syn != 0'",
     "out": [
-     "05:59:00.586505 IP 198.51.100.25.58720 > 192.168.1.20.80: Flags [S], seq 2074973",
-     "297, win 64240, options [mss 1460,sackOK,TS val 959678725 ecr 0,nop,wscale 10], ",
-     "length 0",
-     "05:59:00.586516 IP 192.168.1.20.80 > 198.51.100.25.58720: Flags [S.], seq 319967",
-     "3472, ack 2074973298, win 65160, options [mss 1460,sackOK,TS val 2443750151 ecr ",
-     "959678725,nop,wscale 10], length 0"
+     "05:59:00.586505 IP 198.51.100.25.58720 > 192.168.1.20.80: Flags [S], seq 2074973297, win 64240, options [mss 1460,sackOK,TS val 959678725 ecr 0,nop,wscale 10], length 0",
+     "05:59:00.586516 IP 192.168.1.20.80 > 198.51.100.25.58720: Flags [S.], seq 3199673472, ack 2074973298, win 65160, options [mss 1460,sackOK,TS val 2443750151 ecr 959678725,nop,wscale 10], length 0"
     ],
     "prompt": "pi$",
     "head": "CAPTURE ON THE PI",
@@ -1152,8 +1128,7 @@
     "k": "term",
     "cmd": "curl -sS -m 3 http://203.0.113.2:8080/",
     "out": [
-     "curl: (7) Failed to connect to 203.0.113.2 port 8080 after 0 ms: Couldn't connec",
-     "t to server"
+     "curl: (7) Failed to connect to 203.0.113.2 port 8080 after 0 ms: Couldn't connect to server"
     ],
     "prompt": "laptop$",
     "head": "FROM INSIDE?",
@@ -1673,10 +1648,8 @@
     "cmd": "iptables -t nat -v -S PREROUTING",
     "out": [
      "-P PREROUTING ACCEPT -c 3 180",
-     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -c 8 480 -j DNAT --to-destinati",
-     "on 192.168.1.20:80",
-     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 2222 -c 5 300 -j DNAT --to-destinati",
-     "on 192.168.1.20:22"
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 8080 -c 8 480 -j DNAT --to-destination 192.168.1.20:80",
+     "-A PREROUTING -i wan0 -p tcp -m tcp --dport 2222 -c 5 300 -j DNAT --to-destination 192.168.1.20:22"
     ],
     "prompt": "router$",
     "head": "IS THE RULE HIT?",
@@ -1698,10 +1671,8 @@
      "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -c 63 4228 -j ACCEPT",
      "-A FORWARD -i br0 -o wan0 -c 0 0 -j ACCEPT",
      "-A FORWARD -i br0 -o br0 -c 1 60 -j ACCEPT",
-     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
-     "ck --ctstate DNAT -c 4 240 -j ACCEPT",
-     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp -",
-     "-dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -c 4 240 -j ACCEPT",
+     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
     ],
     "prompt": "router$",
     "head": "IS IT ALLOWED?",
@@ -1723,10 +1694,8 @@
      "-A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -c 63 4228 -j ACCEPT",
      "-A FORWARD -i br0 -o wan0 -c 0 0 -j ACCEPT",
      "-A FORWARD -i br0 -o br0 -c 1 60 -j ACCEPT",
-     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntra",
-     "ck --ctstate DNAT -c 4 240 -j ACCEPT",
-     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp -",
-     "-dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
+     "-A FORWARD -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 80 -m conntrack --ctstate DNAT -c 4 240 -j ACCEPT",
+     "-A FORWARD -s 198.51.100.25/32 -d 192.168.1.20/32 -i wan0 -o br0 -p tcp -m tcp --dport 22 -m conntrack --ctstate DNAT -c 1 60 -j ACCEPT"
     ],
     "prompt": "router$",
     "head": "IS IT ALLOWED?",
