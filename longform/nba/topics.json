@@ -1,10 +1,6 @@
 {
  "next": [
   {
-   "id": "curry",
-   "title": "Stephen Curry: basketbolu değiştiren şutör"
-  },
-  {
    "id": "magic-bird",
    "title": "Magic ve Bird: ligi kurtaran rekabet"
   },
@@ -60,5 +56,12 @@
    "task": "every-2-days long-form run"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "curry",
+   "title": "Stephen Curry: basketbolu değiştiren şutör",
+   "date": "2027-01-02",
+   "task": "extra night run (reserve)"
+  }
+ ]
 }

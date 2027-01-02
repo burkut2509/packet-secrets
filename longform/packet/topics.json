@@ -8,7 +8,7 @@
   {
    "id": "wireshark-tcp",
    "title": "TCP handshake and retransmissions under packet loss (tc netem lab)",
-   "note": "cloud kernel has no sch_netem (tc netem) — check before claiming"
+   "note": "cloud kernel has no sch_netem (tc netem) — check before claiming; re-checked 2027-01-02: still no netem (and no 802.1Q/vlan_filtering) — skipped"
   }
  ],
  "done": [
@@ -54,5 +54,13 @@
    "task": "every-2-days long-form run"
   }
  ],
- "claimed": []
+ "claimed": [
+  {
+   "id": "mtu",
+   "title": "MTU black hole: why some sites hang over VPN/PPPoE (PMTUD, ICMP frag-needed, MSS clamping)",
+   "date": "2027-01-02",
+   "task": "extra night run (reserve)",
+   "note": "added by the night run: both next topics need kernel features this cloud kernel lacks"
+  }
+ ]
 }
