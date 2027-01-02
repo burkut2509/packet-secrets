@@ -54,14 +54,13 @@
    "date": "2027-01-01",
    "title": "Mehmet Okur: Kulübeden All-Star'a",
    "task": "every-2-days long-form run"
-  }
- ],
- "claimed": [
+  },
   {
    "id": "curry",
-   "title": "Stephen Curry: basketbolu değiştiren şutör",
    "date": "2027-01-02",
+   "title": "Stephen Curry: Basketbolu Değiştiren Şutör",
    "task": "extra night run (reserve)"
   }
- ]
+ ],
+ "claimed": []
 }

@@ -1,0 +1,3 @@
+Chain FORWARD (policy ACCEPT 335 packets, 318K bytes)
+ pkts bytes target     prot opt in     out     source               destination
+    4   240 TCPMSS     6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp flags:0x06/0x02 TCPMSS clamp to PMTU

@@ -1,0 +1,8 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+05:38:35.452892 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556
+05:38:35.452895 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556
+05:38:35.452895 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556
+3 packets captured
+12 packets received by filter
+0 packets dropped by kernel

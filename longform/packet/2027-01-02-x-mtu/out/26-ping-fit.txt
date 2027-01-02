@@ -1,0 +1,7 @@
+PING 203.0.113.1 (203.0.113.1) 1372(1400) bytes of data.
+1380 bytes from 203.0.113.1: icmp_seq=1 ttl=63 time=0.057 ms
+1380 bytes from 203.0.113.1: icmp_seq=2 ttl=63 time=0.051 ms
+
+--- 203.0.113.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1028ms
+rtt min/avg/max/mdev = 0.051/0.054/0.057/0.003 ms

@@ -10,7 +10,7 @@ for i, seed in todo:
     p = f"{ep}/wav/{i:03d}.wav"
     if os.path.exists(p) and not redo: continue
     N += 1
-    if N > 20: sys.exit(3)
+    if N > 12: sys.exit(3)
     for a in range(4):
         torch.manual_seed(seed + a)
         with torch.inference_mode(): w = m.generate(sp[i], language_id="tr", exaggeration=.5, cfg_weight=.5)

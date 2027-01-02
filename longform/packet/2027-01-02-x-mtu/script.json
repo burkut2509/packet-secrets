@@ -1,0 +1,1544 @@
+{
+ "channel": "packet",
+ "title": "MTU Black Hole: Why Big Downloads Hang on VPN and PPPoE (Real Linux Lab)",
+ "intro_chapter": "Intro",
+ "right": "REAL LAB",
+ "speed": 0.93,
+ "engine": 2,
+ "seed": 6,
+ "thumb": {
+  "kicker": "REAL LINUX LAB",
+  "title": "PING WORKS.<br>PHOTO HANGS.",
+  "size": 125,
+  "sub": "ONE BLOCKED PACKET",
+  "art": {
+   "k": "shield",
+   "bad": true
+  }
+ },
+ "segments": [
+  {
+   "say": "The website's first page loads instantly. Then you click the photo, and it spins forever. Ping works. Speed tests look fine. Only the big things hang.",
+   "card": {
+    "k": "topo",
+    "head": "SMALL OK · BIG HANGS",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 190,
+      "y": 560,
+      "label": "laptop",
+      "sub": "192.168.1.10",
+      "w": 230
+     },
+     {
+      "id": "home",
+      "x": 640,
+      "y": 330,
+      "label": "home router",
+      "sub": "198.51.100.2",
+      "w": 250
+     },
+     {
+      "id": "isp",
+      "x": 1130,
+      "y": 330,
+      "label": "ISP router",
+      "sub": "203.0.113.1",
+      "w": 250
+     },
+     {
+      "id": "server",
+      "x": 1600,
+      "y": 560,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 250
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "home"
+     ],
+     [
+      "home",
+      "isp",
+      "MTU 1400"
+     ],
+     [
+      "isp",
+      "server"
+     ]
+    ],
+    "pkts": [
+     [
+      "server",
+      "isp",
+      "small page"
+     ],
+     [
+      "isp",
+      "home",
+      "small page"
+     ],
+     [
+      "home",
+      "laptop",
+      "small page"
+     ],
+     [
+      "server",
+      "isp",
+      "BIG PHOTO"
+     ],
+     [
+      "isp",
+      "home",
+      "BIG PHOTO",
+      "drop"
+     ]
+    ],
+    "hl": [
+     "home"
+    ]
+   },
+   "show": "The first page loads instantly. The photo spins forever. Ping works. Only the big things hang."
+  },
+  {
+   "say": "That pattern has a name: an MTU black hole. It shows up after you switch to fiber with PPPoE, turn on a VPN, or start a tunnel between offices. Today we build one, watch the exact packet that goes missing, and fix it two ways.",
+   "card": {
+    "k": "big",
+    "head": "TODAY",
+    "big": "THE MTU<br>BLACK HOLE",
+    "size": 1,
+    "sub": "small pages work, big downloads hang",
+    "art": "globe"
+   },
+   "show": "It's called an MTU black hole: after PPPoE, a VPN or a tunnel. We build one, find the missing packet, and fix it two ways."
+  },
+  {
+   "say": "Everything on screen is real: four Linux network namespaces, a real web server, and documentation addresses for the internet.",
+   "card": {
+    "k": "bullets",
+    "head": "THE LAB",
+    "items": [
+     "laptop → home router → ISP → web server",
+     "Linux network namespaces",
+     "A real web server: tiny page + 300 KB photo",
+     "Every output is real"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Part one: how big can a packet be?",
+   "card": {
+    "k": "chapter",
+    "n": 1,
+    "title": "How big can a packet be?",
+    "art": "router"
+   }
+  },
+  {
+   "say": "Every link has a maximum transmission unit, the biggest IP packet it can carry in one piece. Ethernet and Wi-Fi at home: fifteen hundred bytes. But a PPPoE line adds eight bytes of its own, so it carries only fourteen ninety-two. A VPN adds more.",
+   "card": {
+    "k": "bars",
+    "head": "ONE FULL PACKET · 1500 BYTES",
+    "items": [
+     {
+      "v": 20,
+      "l": "IP header"
+     },
+     {
+      "v": 20,
+      "l": "TCP header"
+     },
+     {
+      "v": 1460,
+      "l": "data",
+      "hl": true
+     }
+    ]
+   },
+   "show": "MTU: the biggest IP packet a link carries in one piece. Ethernet/Wi-Fi: 1500. PPPoE adds 8 bytes → 1492. A VPN adds more."
+  },
+  {
+   "say": "Here is our home router. Both sides start at fifteen hundred.",
+   "card": {
+    "k": "term",
+    "cmd": "ip link show lan0 | head -1; ip link show wan0 | head -1",
+    "out": [
+     "2: lan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000",
+     "3: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000"
+    ],
+    "prompt": "home$",
+    "head": "HOME ROUTER · BEFORE",
+    "hl": [
+     "mtu 1500"
+    ],
+    "where": {
+     "on": "home",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "The laptop fetches the small page, fifteen bytes. Then the photo, three hundred thousand bytes. Both arrive in milliseconds.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/photo.jpg",
+    "out": [
+     "200  300000 bytes  0.004599s"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PHOTO · 1500 LINE",
+    "hl": [
+     "200",
+     "300000 bytes"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "The small page (15 bytes) and the photo (300,000 bytes) both arrive in milliseconds."
+  },
+  {
+   "say": "Now we make the internet side smaller, the way a VPN or tunnel line would be: fourteen hundred bytes. The laptop's own network still says fifteen hundred. It has no idea.",
+   "card": {
+    "k": "term",
+    "cmd": "ip link set wan0 mtu 1400",
+    "out": [
+     "3: wan0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1400 qdisc noqueue state UP mode DEFAULT group default qlen 1000"
+    ],
+    "prompt": "home$",
+    "head": "THE LINE SHRINKS",
+    "hl": [
+     "mtu 1400"
+    ],
+    "where": {
+     "on": "home",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "The internet side becomes 1400, like a VPN or tunnel line. The laptop's own network still says 1500. It has no idea."
+  },
+  {
+   "say": "So what happens to the server's fifteen hundred byte packets when they reach the fourteen hundred link? Pause and guess.",
+   "card": {
+    "k": "big",
+    "head": "PREDICT",
+    "big": "1500 INTO<br>1400?",
+    "size": 1,
+    "sub": "cut in pieces, dropped, or something else?",
+    "art": "q"
+   }
+  },
+  {
+   "say": "Part two: the packet that says too big.",
+   "card": {
+    "k": "chapter",
+    "n": 2,
+    "title": "The packet that says \"too big\"",
+    "art": {
+     "k": "shield"
+    }
+   }
+  },
+  {
+   "say": "The photo still loads. Same three hundred thousand bytes. So what happened to the big packets?",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/photo.jpg",
+    "out": [
+     "200  300000 bytes  0.004462s"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PHOTO · 1400 LINE",
+    "hl": [
+     "300000 bytes"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Modern systems mark their TCP packets with a flag: don't fragment. A router is not allowed to cut them. So the ISP router drops the first big packet and sends a short message back to the server: too big, the next link takes fourteen hundred.",
+   "card": {
+    "k": "seq",
+    "head": "PATH MTU DISCOVERY",
+    "hosts": [
+     {
+      "t": "web server",
+      "s": "203.0.113.80"
+     },
+     {
+      "t": "ISP router",
+      "s": "next link: 1400"
+     },
+     {
+      "t": "home router",
+      "s": "198.51.100.2"
+     },
+     {
+      "t": "laptop",
+      "s": "192.168.1.10"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "1500 B · DF"
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "ICMP: too big, mtu 1400",
+      "hl": 1
+     },
+     {
+      "f": 0,
+      "t": 3,
+      "l": "1400 B packets · OK"
+     }
+    ]
+   },
+   "show": "Packets carry 'don't fragment'. The ISP router drops the big one and answers: too big, the next link takes 1400."
+  },
+  {
+   "say": "We caught that message on the wire. From the ISP router to the server: unreachable, need to frag, M T U fourteen hundred. It's ICMP, the same protocol as ping.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i to-server -c 2 icmp",
+    "out": [
+     "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode",
+     "listening on to-server, link-type EN10MB (Ethernet), snapshot length 262144 bytes",
+     "05:38:26.252854 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556",
+     "05:38:26.252857 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556",
+     "2 packets captured",
+     "11 packets received by filter",
+     "0 packets dropped by kernel"
+    ],
+    "prompt": "isp$",
+    "head": "CAUGHT ON THE WIRE",
+    "hl": [
+     "need to frag (mtu 1400)"
+    ]
+   },
+   "hold": 0.9,
+   "show": "From 203.0.113.1 to the server: unreachable - need to frag (mtu 1400). It's ICMP, the same protocol as ping."
+  },
+  {
+   "say": "And the server remembers it. For our address, it now uses fourteen hundred, for the next six hundred seconds. This is path M T U discovery, and it happens thousands of times a day without anyone noticing.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route get 198.51.100.2",
+    "out": [
+     "198.51.100.2 via 203.0.113.1 dev eth0 src 203.0.113.80 uid 0",
+     "    cache expires 599sec mtu 1400"
+    ],
+    "prompt": "server$",
+    "head": "THE SERVER LEARNED",
+    "hl": [
+     "mtu 1400",
+     "expires 599sec"
+    ],
+    "where": {
+     "on": "server",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "The server now uses 1400 for our address, for ~600 seconds. Path MTU discovery, invisible when it works."
+  },
+  {
+   "say": "It works because one small ICMP message gets through. Now imagine a server admin who read that ICMP is dangerous and blocked all of it.",
+   "card": {
+    "k": "big",
+    "head": "THE TURN",
+    "big": "WHAT IF ICMP<br>IS BLOCKED?",
+    "size": 1,
+    "sub": "\"ping is dangerous, block it all\"",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "Part three: the black hole.",
+   "card": {
+    "k": "chapter",
+    "n": 3,
+    "title": "The black hole",
+    "art": {
+     "k": "shield",
+     "bad": true
+    }
+   }
+  },
+  {
+   "say": "One rule on the server: drop every ICMP packet. It prints nothing. It looks harmless.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -A INPUT -p icmp -j DROP",
+    "out": [],
+    "prompt": "server$",
+    "head": "THE SERVER FIREWALL",
+    "hl": [
+     "-j DROP"
+    ],
+    "where": {
+     "on": "server",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "The small page still works, because it fits in one small packet.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/index.html",
+    "out": [
+     "200  15 bytes  0.000754s"
+    ],
+    "prompt": "laptop$",
+    "head": "SMALL PAGE",
+    "hl": [
+     "15 bytes"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "The photo: status two hundred, zero bytes, and curl gives up after six seconds. The connection opened, the headers arrived, and then nothing. In a browser, that's the spinner that never stops.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/photo.jpg",
+    "out": [
+     "200  0 bytes  6.002182s"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PHOTO",
+    "hl": [
+     "0 bytes",
+     "6.002182s"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "Status 200, 0 bytes, gave up after 6.002182s. Connected, headers arrived, then nothing: the endless spinner."
+  },
+  {
+   "say": "Here's the loop. The server sends a full size packet. The ISP router drops it and warns the server. The firewall drops the warning. So the server waits, sends the same packet again, and the same thing happens. Forever.",
+   "card": {
+    "k": "seq",
+    "head": "THE BLACK HOLE",
+    "hosts": [
+     {
+      "t": "web server",
+      "s": "203.0.113.80"
+     },
+     {
+      "t": "ISP router",
+      "s": "next link: 1400"
+     },
+     {
+      "t": "home router",
+      "s": "198.51.100.2"
+     },
+     {
+      "t": "laptop",
+      "s": "192.168.1.10"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 0,
+      "t": 1,
+      "l": "1500 B · DF",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "ICMP: too big",
+      "drop": 1,
+      "hl": 1
+     },
+     {
+      "f": 0,
+      "t": 1,
+      "l": "1500 B again",
+      "drop": 1
+     },
+     {
+      "f": 1,
+      "t": 0,
+      "l": "ICMP: too big",
+      "drop": 1,
+      "hl": 1
+     }
+    ]
+   },
+   "show": "Server sends 1500 → dropped. Warning sent → firewall drops it. Server retries the same packet. Forever."
+  },
+  {
+   "say": "The proof is on the server itself. tcpdump sees the warnings arrive: need to frag, M T U fourteen hundred. They reach the machine.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 3 icmp",
+    "out": [
+     "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode",
+     "listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes",
+     "05:38:35.452892 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556",
+     "05:38:35.452895 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556",
+     "05:38:35.452895 IP 203.0.113.1 > 203.0.113.80: ICMP 198.51.100.2 unreachable - need to frag (mtu 1400), length 556",
+     "3 packets captured",
+     "12 packets received by filter",
+     "0 packets dropped by kernel"
+    ],
+    "prompt": "server$",
+    "head": "THE WARNINGS ARRIVE",
+    "hl": [
+     "need to frag (mtu 1400)"
+    ]
+   },
+   "hold": 0.9,
+   "show": "tcpdump on the server sees every warning arrive: need to frag (mtu 1400)."
+  },
+  {
+   "say": "And the firewall counter shows where they went: 34 packets dropped. Protocol one is ICMP.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L INPUT -v -n",
+    "out": [
+     "Chain INPUT (policy ACCEPT 17 packets, 1161 bytes)",
+     " pkts bytes target     prot opt in     out     source               destination",
+     "   34 19584 DROP       1    --  *      *       0.0.0.0/0            0.0.0.0/0"
+    ],
+    "prompt": "server$",
+    "head": "WHERE THEY WENT",
+    "hl": [
+     "DROP"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "So the server never learns. No M T U in its route, just fifteen hundred, again and again.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route get 198.51.100.2",
+    "out": [
+     "198.51.100.2 via 203.0.113.1 dev eth0 src 203.0.113.80 uid 0",
+     "    cache"
+    ],
+    "prompt": "server$",
+    "head": "NOTHING LEARNED",
+    "hl": [
+     "cache"
+    ],
+    "where": {
+     "on": "server",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Pings are tiny, and a speed test server that lets ICMP through works perfectly. Only servers that drop the warning break. That's why this bug looks like one slow website, not a broken network.",
+   "card": {
+    "k": "topo",
+    "head": "WHY IT HIDES",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 190,
+      "y": 560,
+      "label": "laptop",
+      "sub": "192.168.1.10",
+      "w": 230
+     },
+     {
+      "id": "home",
+      "x": 640,
+      "y": 330,
+      "label": "home router",
+      "sub": "198.51.100.2",
+      "w": 250
+     },
+     {
+      "id": "isp",
+      "x": 1130,
+      "y": 330,
+      "label": "ISP router",
+      "sub": "203.0.113.1",
+      "w": 250
+     },
+     {
+      "id": "server",
+      "x": 1600,
+      "y": 560,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 250
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "home"
+     ],
+     [
+      "home",
+      "isp",
+      "MTU 1400"
+     ],
+     [
+      "isp",
+      "server"
+     ]
+    ],
+    "pkts": [
+     [
+      "laptop",
+      "isp",
+      "ping 84 B"
+     ],
+     [
+      "isp",
+      "laptop",
+      "reply"
+     ],
+     [
+      "server",
+      "isp",
+      "1500 B",
+      "drop"
+     ]
+    ],
+    "hl": [
+     "isp"
+    ]
+   },
+   "show": "Pings are tiny. Speed test servers that allow ICMP work fine. Only this server breaks: it looks like one slow website."
+  },
+  {
+   "say": "Part four: fix it from our side.",
+   "card": {
+    "k": "chapter",
+    "n": 4,
+    "title": "Fix it from our side",
+    "art": "router"
+   }
+  },
+  {
+   "say": "We can't change someone else's server. But we can change one thing: the promise our laptop makes when it connects.",
+   "card": {
+    "k": "big",
+    "head": "THE IDEA",
+    "big": "CHANGE THE<br>PROMISE",
+    "size": 1,
+    "sub": "not their server, our handshake",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Every TCP connection starts with a SYN packet, and inside it is the maximum segment size: the biggest chunk of data I can receive. The laptop sees fifteen hundred on its own link, so it says fourteen sixty.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 1 'tcp[tcpflags] & tcp-syn != 0 and dst port 80'",
+    "out": [
+     "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode",
+     "listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes",
+     "05:38:42.529513 IP 198.51.100.2.34412 > 203.0.113.80.80: Flags [S], seq 3251317302, win 64240, options [mss 1460,sackOK,TS val 3915879727 ecr 0,nop,wscale 10], length 0",
+     "1 packet captured",
+     "1 packet received by filter",
+     "0 packets dropped by kernel"
+    ],
+    "prompt": "server$",
+    "head": "THE SYN · BEFORE",
+    "hl": [
+     "mss 1460"
+    ]
+   },
+   "hold": 0.9,
+   "show": "The SYN carries the MSS: the biggest data chunk I can receive. Laptop sees 1500, so it says 1460."
+  },
+  {
+   "say": "So on the home router we add one rule: MSS clamping. For every SYN going through, lower the MSS to fit the real outgoing link.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -t mangle -A FORWARD -p tcp --tcp-flags SYN,RST SYN -j TCPMSS --clamp-mss-to-pmtu",
+    "out": [],
+    "prompt": "home$",
+    "head": "MSS CLAMPING",
+    "hl": [
+     "--clamp-mss-to-pmtu"
+    ],
+    "where": {
+     "on": "home",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "One rule on the home router: rewrite the MSS in every SYN to fit the real outgoing link."
+  },
+  {
+   "say": "Same laptop, same request. The SYN that reaches the server now says thirteen sixty. Fourteen hundred, minus twenty bytes of IP and twenty of TCP.",
+   "card": {
+    "k": "term",
+    "cmd": "tcpdump -n -i eth0 -c 1 'tcp[tcpflags] & tcp-syn != 0 and dst port 80'",
+    "out": [
+     "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode",
+     "listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes",
+     "05:38:43.677362 IP 198.51.100.2.34424 > 203.0.113.80.80: Flags [S], seq 2514332260, win 64240, options [mss 1360,sackOK,TS val 3846794903 ecr 0,nop,wscale 10], length 0",
+     "1 packet captured",
+     "1 packet received by filter",
+     "0 packets dropped by kernel"
+    ],
+    "prompt": "server$",
+    "head": "THE SYN · AFTER",
+    "hl": [
+     "mss 1360"
+    ]
+   },
+   "hold": 0.9,
+   "show": "Now the server sees mss 1360: 1400 minus 20 bytes IP minus 20 bytes TCP."
+  },
+  {
+   "say": "The server never sends anything too big, so it never needs the warning it can't hear.",
+   "card": {
+    "k": "seq",
+    "head": "WITH MSS CLAMPING",
+    "hosts": [
+     {
+      "t": "web server",
+      "s": "203.0.113.80"
+     },
+     {
+      "t": "ISP router",
+      "s": "next link: 1400"
+     },
+     {
+      "t": "home router",
+      "s": "198.51.100.2"
+     },
+     {
+      "t": "laptop",
+      "s": "192.168.1.10"
+     }
+    ],
+    "msgs": [
+     {
+      "f": 3,
+      "t": 2,
+      "l": "SYN · mss 1460"
+     },
+     {
+      "f": 2,
+      "t": 0,
+      "l": "SYN · mss 1360",
+      "hl": 1
+     },
+     {
+      "f": 0,
+      "t": 3,
+      "l": "1400 B packets · OK"
+     }
+    ]
+   },
+   "show": "The server never sends anything too big, so it never needs the warning it can't hear."
+  },
+  {
+   "say": "The server's firewall is still broken, and the photo arrives anyway. Three hundred thousand bytes.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/photo.jpg",
+    "out": [
+     "200  300000 bytes  0.004384s"
+    ],
+    "prompt": "laptop$",
+    "head": "THE PHOTO · CLAMPED",
+    "hl": [
+     "300000 bytes"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "The counter shows the rule at work: four SYN packets rewritten. This is why almost every PPPoE router has MSS clamping on by default.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -t mangle -L FORWARD -v -n",
+    "out": [
+     "Chain FORWARD (policy ACCEPT 335 packets, 318K bytes)",
+     " pkts bytes target     prot opt in     out     source               destination",
+     "    4   240 TCPMSS     6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp flags:0x06/0x02 TCPMSS clamp to PMTU"
+    ],
+    "prompt": "home$",
+    "head": "THE RULE AT WORK",
+    "hl": [
+     "TCPMSS clamp to PMTU"
+    ]
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "And the real fix belongs on the server. Let through one kind of ICMP: type three, code four, fragmentation needed.",
+   "card": {
+    "k": "compare",
+    "head": "TWO FIXES",
+    "a": {
+     "t": "OUR ROUTER",
+     "lines": [
+      "MSS clamping",
+      "only fixes TCP"
+     ]
+    },
+    "b": {
+     "t": "THEIR SERVER",
+     "lines": [
+      "allow ICMP type 3 code 4",
+      "fixes everything"
+     ]
+    },
+    "art": {
+     "k": "shield"
+    }
+   },
+   "show": "The real fix belongs on the server: allow ICMP type 3 code 4, fragmentation needed."
+  },
+  {
+   "say": "One rule, inserted above the drop.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -I INPUT -p icmp --icmp-type fragmentation-needed -j ACCEPT",
+    "out": [],
+    "prompt": "server$",
+    "head": "THE SERVER FIX",
+    "hl": [
+     "fragmentation-needed"
+    ],
+    "where": {
+     "on": "server",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Clamping is off again. The photo still loads.",
+   "card": {
+    "k": "term",
+    "cmd": "curl -s -o /dev/null -m 6 -w \"%{http_code}  %{size_download} bytes  %{time_total}s\\n\" http://203.0.113.80/photo.jpg",
+    "out": [
+     "200  300000 bytes  0.004755s"
+    ],
+    "prompt": "laptop$",
+    "head": "NO CLAMPING · PHOTO",
+    "hl": [
+     "300000 bytes"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "Because now the server can hear the warning: fourteen hundred, learned for six hundred seconds.",
+   "card": {
+    "k": "term",
+    "cmd": "ip route get 198.51.100.2",
+    "out": [
+     "198.51.100.2 via 203.0.113.1 dev eth0 src 203.0.113.80 uid 0",
+     "    cache expires 599sec mtu 1400"
+    ],
+    "prompt": "server$",
+    "head": "THE SERVER HEARS",
+    "hl": [
+     "mtu 1400"
+    ],
+    "where": {
+     "on": "server",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "Because now the server hears the warning: mtu 1400, learned for ~600 seconds."
+  },
+  {
+   "say": "The counters tell the story: eleven warnings accepted, the rest of ICMP still dropped. You can block ping and still keep path M T U discovery alive.",
+   "card": {
+    "k": "term",
+    "cmd": "iptables -L INPUT -v -n",
+    "out": [
+     "Chain INPUT (policy ACCEPT 253 packets, 14151 bytes)",
+     " pkts bytes target     prot opt in     out     source               destination",
+     "   11  6336 ACCEPT     1    --  *      *       0.0.0.0/0            0.0.0.0/0            icmptype 3 code 4",
+     "   35 20160 DROP       1    --  *      *       0.0.0.0/0            0.0.0.0/0"
+    ],
+    "prompt": "server$",
+    "head": "BOTH RULES",
+    "hl": [
+     "icmptype 3 code 4"
+    ]
+   },
+   "hold": 0.9,
+   "show": "11 warnings accepted, other ICMP still dropped. Block ping if you want, keep type 3 code 4."
+  },
+  {
+   "say": "Part five: what a network engineer checks.",
+   "card": {
+    "k": "chapter",
+    "n": 5,
+    "title": "What a network engineer checks",
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Find the path M T U with don't fragment pings. A full size ping, fourteen seventy two bytes plus twenty eight of headers, is fifteen hundred. The home router answers: frag needed, M T U fourteen hundred.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 -M do -s 1472 203.0.113.1",
+    "out": [
+     "PING 203.0.113.1 (203.0.113.1) 1472(1500) bytes of data.",
+     "From 192.168.1.1 icmp_seq=1 Frag needed and DF set (mtu = 1400)",
+     "ping: local error: message too long, mtu=1400",
+     "",
+     "--- 203.0.113.1 ping statistics ---",
+     "2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1004ms"
+    ],
+    "prompt": "laptop$",
+    "head": "TEST 1 · 1472 + 28 = 1500",
+    "hl": [
+     "Frag needed and DF set (mtu = 1400)"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "ping -M do: 1472 + 28 bytes of headers = 1500. The home router answers: Frag needed, mtu = 1400."
+  },
+  {
+   "say": "Thirteen seventy two plus twenty eight is exactly fourteen hundred. It goes through.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 -M do -s 1372 203.0.113.1",
+    "out": [
+     "PING 203.0.113.1 (203.0.113.1) 1372(1400) bytes of data.",
+     "1380 bytes from 203.0.113.1: icmp_seq=1 ttl=63 time=0.057 ms",
+     "1380 bytes from 203.0.113.1: icmp_seq=2 ttl=63 time=0.051 ms",
+     "",
+     "--- 203.0.113.1 ping statistics ---",
+     "2 packets transmitted, 2 received, 0% packet loss, time 1028ms",
+     "rtt min/avg/max/mdev = 0.051/0.054/0.057/0.003 ms"
+    ],
+    "prompt": "laptop$",
+    "head": "TEST 2 · 1372 + 28 = 1400",
+    "hl": [
+     "1372(1400)",
+     "0% packet loss"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "One byte more, and it fails. That's your path M T U: fourteen hundred.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 1 -M do -s 1373 203.0.113.1",
+    "out": [
+     "PING 203.0.113.1 (203.0.113.1) 1373(1401) bytes of data.",
+     "From 192.168.1.1 icmp_seq=1 Frag needed and DF set (mtu = 1400)",
+     "",
+     "--- 203.0.113.1 ping statistics ---",
+     "1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms"
+    ],
+    "prompt": "laptop$",
+    "head": "TEST 3 · ONE BYTE MORE",
+    "hl": [
+     "1373(1401)",
+     "Frag needed"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9
+  },
+  {
+   "say": "And a last clue. The server doesn't answer ping at all. When a site blocks ping and big downloads hang, suspect a black hole first.",
+   "card": {
+    "k": "term",
+    "cmd": "ping -c 2 -W 1 203.0.113.80",
+    "out": [
+     "PING 203.0.113.80 (203.0.113.80) 56(84) bytes of data.",
+     "",
+     "--- 203.0.113.80 ping statistics ---",
+     "2 packets transmitted, 0 received, 100% packet loss, time 1017ms"
+    ],
+    "prompt": "laptop$",
+    "head": "CLUE",
+    "hl": [
+     "100% packet loss"
+    ],
+    "where": {
+     "on": "laptop",
+     "nodes": [
+      {
+       "id": "laptop",
+       "t": "laptop",
+       "s": "192.168.1.10"
+      },
+      {
+       "id": "home",
+       "t": "home router",
+       "s": "198.51.100.2"
+      },
+      {
+       "id": "isp",
+       "t": "ISP router",
+       "s": "203.0.113.1"
+      },
+      {
+       "id": "server",
+       "t": "web server",
+       "s": "203.0.113.80"
+      }
+     ],
+     "link": true
+    }
+   },
+   "hold": 0.9,
+   "show": "The server doesn't answer ping at all. Blocked ping + hanging downloads: suspect a black hole first."
+  },
+  {
+   "say": "So the checklist: small works but big hangs. Don't fragment pings to find the path M T U. MSS clamping on your router. And never block ICMP type three, code four.",
+   "card": {
+    "k": "bullets",
+    "head": "THE CHECKLIST",
+    "items": [
+     "Small works, big hangs?",
+     "ping -M do -s 1472 … then smaller",
+     "MSS clamping on the router",
+     "Never drop ICMP type 3 code 4"
+    ],
+    "art": "laptop"
+   }
+  },
+  {
+   "say": "Recap. Links have different maximum sizes. Servers learn the smallest one from a tiny ICMP message. Block that message, and full size packets fall into a hole, while everything small keeps working.",
+   "card": {
+    "k": "topo",
+    "head": "RECAP",
+    "nodes": [
+     {
+      "id": "laptop",
+      "x": 190,
+      "y": 560,
+      "label": "laptop",
+      "sub": "192.168.1.10",
+      "w": 230
+     },
+     {
+      "id": "home",
+      "x": 640,
+      "y": 330,
+      "label": "home router",
+      "sub": "198.51.100.2",
+      "w": 250
+     },
+     {
+      "id": "isp",
+      "x": 1130,
+      "y": 330,
+      "label": "ISP router",
+      "sub": "203.0.113.1",
+      "w": 250
+     },
+     {
+      "id": "server",
+      "x": 1600,
+      "y": 560,
+      "label": "web server",
+      "sub": "203.0.113.80",
+      "w": 250
+     }
+    ],
+    "links": [
+     [
+      "laptop",
+      "home"
+     ],
+     [
+      "home",
+      "isp",
+      "MTU 1400"
+     ],
+     [
+      "isp",
+      "server"
+     ]
+    ],
+    "pkts": [
+     [
+      "server",
+      "isp",
+      "1500 B"
+     ],
+     [
+      "isp",
+      "server",
+      "ICMP too big"
+     ],
+     [
+      "server",
+      "isp",
+      "1400 B"
+     ],
+     [
+      "isp",
+      "home",
+      "1400 B"
+     ],
+     [
+      "home",
+      "laptop",
+      "1400 B"
+     ]
+    ],
+    "hl": [
+     "isp"
+    ]
+   },
+   "show": "Recap: links have different sizes. Servers learn the smallest from one ICMP message. Block it, and big packets vanish."
+  },
+  {
+   "say": "Question for the comments: have you ever had a VPN or a new fiber line where some sites just wouldn't load? What was the M T U?",
+   "card": {
+    "k": "big",
+    "head": "YOUR TURN",
+    "big": "EVER HAD<br>THIS BUG?",
+    "size": 1,
+    "sub": "VPN, fiber, tunnel? tell me the MTU",
+    "art": "q"
+   }
+  },
+  {
+   "say": "If this lab helped, subscribe. Every episode is a real network you can rebuild yourself.",
+   "card": {
+    "k": "big",
+    "head": "PACKET SECRETS",
+    "big": "SUBSCRIBE",
+    "size": 1,
+    "sub": "real Linux labs, real output",
+    "art": "globe"
+   }
+  }
+ ]
+}

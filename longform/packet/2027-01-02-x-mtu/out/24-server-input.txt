@@ -1,0 +1,4 @@
+Chain INPUT (policy ACCEPT 253 packets, 14151 bytes)
+ pkts bytes target     prot opt in     out     source               destination
+   11  6336 ACCEPT     1    --  *      *       0.0.0.0/0            0.0.0.0/0            icmptype 3 code 4
+   35 20160 DROP       1    --  *      *       0.0.0.0/0            0.0.0.0/0

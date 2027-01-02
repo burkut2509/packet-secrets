@@ -1,0 +1,6 @@
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+05:38:43.677362 IP 198.51.100.2.34424 > 203.0.113.80.80: Flags [S], seq 2514332260, win 64240, options [mss 1360,sackOK,TS val 3846794903 ecr 0,nop,wscale 10], length 0
+1 packet captured
+1 packet received by filter
+0 packets dropped by kernel

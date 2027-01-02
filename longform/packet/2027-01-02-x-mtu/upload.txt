@@ -1,0 +1,30 @@
+TITLE
+MTU Black Hole: Why Big Downloads Hang on VPN and PPPoE (Real Linux Lab)
+
+DESCRIPTION
+The first page loads, the photo spins forever, and ping works fine. That is an MTU black hole. We build one in Linux network namespaces: shrink the internet link to 1400 bytes, watch path MTU discovery work (the ISP router's "need to frag (mtu 1400)" message and the server's learned route), then block ICMP on the server and watch a 300 KB download stop at 0 bytes. Then two fixes: MSS clamping on your own router (the SYN goes from mss 1460 to 1360) and allowing ICMP type 3 code 4 on the server, plus the don't-fragment ping test that finds the path MTU.
+All terminal output is from a real lab.
+
+Chapters
+0:00 Intro
+0:34 How big can a packet be?
+1:28 The packet that says "too big"
+2:32 The black hole
+3:52 Fix it from our side
+5:39 What a network engineer checks
+
+Have you ever had a VPN or a new fiber line where some sites just wouldn't load? What was the MTU? Tell me in the comments.
+
+Narration is AI-generated.
+
+TAGS
+mtu, mtu black hole, path mtu discovery, pmtud, mss clamping, icmp fragmentation needed, pppoe mtu, vpn mtu, tcp mss, linux networking, network namespaces, networking tutorial
+
+CATEGORY
+28 (Science & Technology)
+
+Altered or synthetic content: yes (AI voice)
+
+SCHEDULING NOTE
+Upload file: small.mp4 (78 MB; video.mp4 is 95 MB) / upload-tmp: packet-mtu.mp4 + packet-mtu.jpg
+No MTU Short is in studio/queue.json, so no same-topic conflict. The WireGuard long video (reserve) also mentions the MTU briefly; keep at least a day between them.
